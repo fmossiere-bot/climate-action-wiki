@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-12-04",
   "note": "Generated from wiki/myths/ by build_claims.py. Do not edit by hand.",
   "verdicts": {
     "false": {
@@ -1354,6 +1354,10 @@
         {
           "label": "New Scientist, wealthy environmentalists.",
           "url": "https://www.newscientist.com/"
+        },
+        {
+          "label": "Tim Lenton, *Positive Tipping Points*, 2024. Part II: \"Transformation\" (Chapters 7-12). [Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)",
+          "url": ""
         }
       ],
       "wiki": ""
@@ -1485,6 +1489,10 @@
         {
           "label": "IEA World Energy Outlook 2024.",
           "url": "https://www.iea.org/reports/world-energy-outlook-2024"
+        },
+        {
+          "label": "Tim Lenton, *Positive Tipping Points*, 2024. Part II: \"Transformation\" (Chapters 7-12). [Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)",
+          "url": ""
         }
       ],
       "wiki": ""
@@ -1579,6 +1587,10 @@
         },
         {
           "label": "IEA, Iron and Steel Roadmap",
+          "url": ""
+        },
+        {
+          "label": "Tim Lenton, *Positive Tipping Points*, 2024. Part II: \"Transformation\" (Chapters 7-12). [Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)",
           "url": ""
         }
       ],
