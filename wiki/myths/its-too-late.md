@@ -1,16 +1,16 @@
 ---
 title: "Myth: it's too late, we're heading for 5 or 6 degrees, so nothing matters"
 category: myths
-tags:
-  - "#myth"
+tags: ["#myth"]
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - UNEP Emissions Gap Report 2024
   - IEA World Energy Outlook 2024
+  - Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12
 created: 2026-07-27
-updated: 2026-10-28
+updated: 2026-12-04
 cover_image: ""
-summary: it's too late, doomism, RCP8.5, 5 degrees, 6 degrees, Mark Lynas Six Degrees, 1.5C dead, 2C unlikely, current policies 2.5 to 3C, net zero pledges 1.8C, every fraction of a degree matters, tipping points not one global switch, Hannah Ritchie, Emissions Gap Report, catastrophism, defeatism, we're doomed, nothing matters, why bother, moral licensing, coral reefs, food security, heatwaves
+summary: it's too late, doomism, RCP8.5, 5 degrees, 6 degrees, Mark Lynas Six Degrees, 1.5C dead, 2C unlikely, current policies 2.5 to 3C, net zero pledges 1.8C, every fraction of a degree matters, tipping points not one global switch, Hannah Ritchie, Emissions Gap Report, catastrophism, defeatism, we're doomed, nothing matters, why bother, moral licensing, coral reefs, food security, heatwaves, Tim Lenton Positive Tipping Points Part II, Norway 90 percent EVs 2023, last UK coal plant 2024, renewables cheapest new power 82 percent
 claim_id: its-too-late
 verdict: mostly-false
 topic: systemic
@@ -18,6 +18,7 @@ related:
   - The Energy Supercycle is Unstoppable
   - Emission Gap Report 2024 - UNEP
   - live-good-life-planetary-boundaries
+  - positive-tipping-points
 ---
 
 # Myth: it's too late, we're heading for 5 or 6 degrees, so nothing matters
@@ -82,8 +83,11 @@ The UN Emissions Gap Report 2026 does say 1.5°C can now only be reached through
 
 **Good tipping points too.** Tim Lenton (*Positive Tipping Points*, 2024) makes a stronger version of this argument. The bad climate tipping points (AMOC, Greenland, Amazon, permafrost) are our biggest risk, but the same self-reinforcing feedback can also drive fast good change. Norway went from 0.25% to 84% EV sales in 14 years, UK coal fell from 40% to 2% of electricity in 7 years, and wind and solar double worldwide every 3 years. His colleague Simon Sharpe argues we need to move "Five Times Faster" (cutting emissions 7% a year) to stay below 2°C, and ten times faster to keep 1.5°C alive. Lenton suggests swapping the question "how much damage can we avoid" for a more hopeful one: "which good tipping points can we trigger fastest". See [Climate Tipping Points](../climate-science/climate-tipping-points.md).
 
+**Change already under way.** In Part II of *Positive Tipping Points*, Tim Lenton adds evidence of change that has already happened ([Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)). Norway's electric car share of new sales reached 90% in 2023, the last UK coal plant closed in September 2024, renewables were the cheapest new power in 82% of the world in 2022, and 83% of new power capacity that year was renewable. Lenton is clear it is not yet fast enough: on current trends solar and wind reach about a third of global power by 2030, when 1.5°C needs over 40%. His argument is that the tools for speeding up are known, such as zero emission vehicle mandates or a rising green ammonia requirement for fertiliser. See [Positive Tipping Points](../concepts/key-ideas/positive-tipping-points.md).
+
 ## Sources
 
 - Hannah Ritchie, *Not the End of the World* (Chatto & Windus, 2024)
 - UNEP Emissions Gap Report 2024. https://www.unep.org/resources/emissions-gap-report-2024
 - IEA World Energy Outlook 2024. https://www.iea.org/reports/world-energy-outlook-2024
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)

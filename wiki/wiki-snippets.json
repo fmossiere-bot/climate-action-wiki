@@ -59,7 +59,7 @@
     "slug": "forests-and-land-our-most-important-carbon-sink",
     "filename": "biodiversity-land/Forests and Land - Our Most Important Carbon Sink.md",
     "label": "Forests and Land: Our Most Important Carbon Sink",
-    "summary": "Forests absorb roughly 30% of the carbon humans emit each year, making them one of the most important tools we have against climate change. But that role is under serious threat. In 2024, tropical forest loss nearly doubled compared to the previous year, driven by fires, drought and agricultural expansion. Some forests are already becoming net carbon emitters rather than absorbers. Mixed forests outperform monocultures significantly, capturing up to 25% more carbon. The priority is clear: protect what exists first, then restore. Reforestation helps, but it cannot replace primary forests that took centuries to develop. Also covers: Tropical Forest Forever Facility TFFF funding gap, $4 per hectare, Brazil Amazon deforestation down 41 percent, 8 million hectares lost 2024, Indigenous Peoples and local communities 54 percent of intact forests, sociobioeconomy, land defenders killed, $7.3 trillion harmful finance vs $220 billion nature-based solutions, Ireland temperate rainforest, Hometree Wild Atlantic Rainforest Project.",
+    "summary": "Forests absorb roughly 30% of the carbon humans emit each year, making them one of the most important tools we have against climate change. But that role is under serious threat. In 2024, tropical forest loss nearly doubled compared to the previous year, driven by fires, drought and agricultural expansion. Some forests are already becoming net carbon emitters rather than absorbers. Mixed forests outperform monocultures significantly, capturing up to 25% more carbon. The priority is clear: protect what exists first, then restore. Reforestation helps, but it cannot replace primary forests that took centuries to develop. Also covers: Tropical Forest Forever Facility TFFF funding gap, $4 per hectare, Brazil Amazon deforestation down 41 percent, 8 million hectares lost 2024, Indigenous Peoples and local communities 54 percent of intact forests, sociobioeconomy, land defenders killed, $7.3 trillion harmful finance vs $220 billion nature-based solutions, Ireland temperate rainforest, Hometree Wild Atlantic Rainforest Project, Tim Lenton, Positive Tipping Points, TIST tree planting Kenya Tanzania, kujengana, carbon payments for farmers, johads Rajasthan Rajendra Singh, Thailand agroforestry Khao Din, keystone species, valuing nature, biodiversity credits, 20 dollars per tonne to stop Amazon deforestation",
     "category": "solutions",
     "tags": [
       "forest",
@@ -2024,7 +2024,7 @@
     "slug": "climate-communications",
     "filename": "concepts/key-ideas/Climate Communications.md",
     "label": "Climate Communications: How to Talk About Climate Change So People Listen",
-    "summary": "Katharine Hayhoe, Yale Global Warming's Six Americas, dismissives deniers doubters, World Risk Poll, shared values communication, farmers climate variability language, solutions-focused messaging, Media Matters climate coverage study, journalist background vs off the record, IPCC Summary for All, 25% Revolution social tipping point, Damon Centola research, cognitive biases hyperbolic discounting, bystander effect, sunk-cost fallacy, Dunbar's number, endowment effect, social comparison theory, Exposure Labs Chasing Ice, energy bill nudges",
+    "summary": "Katharine Hayhoe, Yale Global Warming's Six Americas, dismissives deniers doubters, World Risk Poll, shared values communication, farmers climate variability language, solutions-focused messaging, Media Matters climate coverage study, journalist background vs off the record, IPCC Summary for All, 25% Revolution social tipping point, Damon Centola research, cognitive biases hyperbolic discounting, bystander effect, sunk-cost fallacy, Dunbar's number, endowment effect, social comparison theory, Exposure Labs Chasing Ice, energy bill nudges, Tim Lenton, Positive Tipping Points, first follower, Greta Thunberg Fridays for Future, Derek Sivers, critical mass, 3.5% rule Chenoweth Stephan, Everett Rogers 10-40%, UK public opinion on climate change",
     "category": "concepts",
     "tags": [
       "behaviour",
@@ -2040,18 +2040,18 @@
       "hyperbolic discounting",
       "dunbar's number",
       "https",
+      "already",
       "science",
+      "future",
       "talk",
-      "matters",
-      "report",
-      "future"
+      "matters"
     ]
   },
   {
     "slug": "climate-politics-and-climate-justice",
     "filename": "concepts/key-ideas/Climate Politics and Climate Justice.md",
     "label": "Climate Politics and Climate Justice: Who Is Responsible, and Who Pays",
-    "summary": "UNFCCC, Paris Agreement, COP27, COP28, loss and damage fund, Nationally Determined Contributions NDCs, CBDR-RC common but differentiated responsibilities, cumulative emissions since 1751, per capita emissions, fair shares, net-zero commitments, climate litigation, Montana youth case, Ecuador tribal land case, polluting elite, Stockholm Environment Institute Oxfam carbon inequality, 3.5% rule social tipping points, France energy efficiency housing rules, Sultan Ahmed Al-Jaber, fossil fuel exporters, extraction-based accounting, Carbon Brief exported CO2 since 1850, Russia Saudi Arabia Australia, COP31, Make Polluters Pay",
+    "summary": "UNFCCC, Paris Agreement, COP27, COP28, loss and damage fund, Nationally Determined Contributions NDCs, CBDR-RC common but differentiated responsibilities, cumulative emissions since 1751, per capita emissions, fair shares, net-zero commitments, climate litigation, Montana youth case, Ecuador tribal land case, polluting elite, Stockholm Environment Institute Oxfam carbon inequality, 3.5% rule social tipping points, France energy efficiency housing rules, Sultan Ahmed Al-Jaber, fossil fuel exporters, extraction-based accounting, Carbon Brief exported CO2 since 1850, Russia Saudi Arabia Australia, COP31, Make Polluters Pay, Tim Lenton, Positive Tipping Points, Montreal Protocol vs Kyoto Protocol, Great Smog 1952 Clean Air Act, coalition of first movers, win-win solutions, William Pitt slave trade, C40 Cities, Porto Alegre participatory budgeting, UK Climate Assembly, French Citizens' Convention for Climate",
     "category": "concepts",
     "tags": [
       "diplomacy",
@@ -2523,6 +2523,35 @@
       "sara pires",
       "2.3 earths",
       "landscape laboratory"
+    ]
+  },
+  {
+    "slug": "positive-tipping-points",
+    "filename": "concepts/key-ideas/positive-tipping-points.md",
+    "label": "Positive Tipping Points: how small pushes can set off fast climate solutions",
+    "summary": "Tim Lenton, Positive Tipping Points, positive tipping points, social tipping points, technological tipping points, reinforcing feedback, S-curve, increasing returns, Wright's Law learning by doing, niche regime landscape, first followers, 3.5% rule, tipping cascades, super-leverage points, early opportunity signals, Norway electric cars, UK coal carbon price floor, wind and solar, green hydrogen, green ammonia fertiliser mandate, shipping, green steel, diets and alternative proteins, TIST agroforestry, social movements, restricting fossil fuel supply, Earthshot Prize University of Exeter Steve Smith, clean electricity leverage",
+    "category": "concepts",
+    "tags": [
+      "key-ideas",
+      "energy-transition",
+      "behaviour",
+      "science",
+      "renewables",
+      "ev"
+    ],
+    "keywords": [
+      "positive tipping points",
+      "social and technological tipping",
+      "reinforcing feedback",
+      "s-curves",
+      "increasing returns",
+      "niche, regime and landscape",
+      "first followers",
+      "cascades",
+      "super-leverage points",
+      "early opportunity signals",
+      "double worldwide about every three years",
+      "electric vehicles"
     ]
   },
   {
@@ -4311,7 +4340,7 @@
     "slug": "individual-action-pointless",
     "filename": "myths/individual-action-pointless.md",
     "label": "Myth: My individual actions are a drop in the ocean",
-    "summary": "individual action, carbon footprint, BP 2004, personal responsibility, systemic change, social tipping point, 25% threshold, pension, banking, voting, behaviour contagion, norms, 100 companies claim, New Scientist",
+    "summary": "individual action, carbon footprint, BP 2004, personal responsibility, systemic change, social tipping point, 25% threshold, pension, banking, voting, behaviour contagion, norms, 100 companies claim, New Scientist, Tim Lenton Positive Tipping Points, first follower, Greta Thunberg, diets and social contagion, nudging",
     "category": "myths",
     "tags": [
       "myth",
@@ -4322,7 +4351,16 @@
     "keywords": [
       "around 25% of a group",
       "\"it's the corporations, not us\"",
-      "individual"
+      "first followers and dinner plates",
+      "individual",
+      "tipping",
+      "points",
+      "person",
+      "around",
+      "personal",
+      "lenton",
+      "positive",
+      "part"
     ]
   },
   {
@@ -4380,9 +4418,11 @@
     "slug": "its-too-late",
     "filename": "myths/its-too-late.md",
     "label": "Myth: it's too late, we're heading for 5 or 6 degrees, so nothing matters",
-    "summary": "it's too late, doomism, RCP8.5, 5 degrees, 6 degrees, Mark Lynas Six Degrees, 1.5C dead, 2C unlikely, current policies 2.5 to 3C, net zero pledges 1.8C, every fraction of a degree matters, tipping points not one global switch, Hannah Ritchie, Emissions Gap Report, catastrophism, defeatism, we're doomed, nothing matters, why bother, moral licensing, coral reefs, food security, heatwaves",
+    "summary": "it's too late, doomism, RCP8.5, 5 degrees, 6 degrees, Mark Lynas Six Degrees, 1.5C dead, 2C unlikely, current policies 2.5 to 3C, net zero pledges 1.8C, every fraction of a degree matters, tipping points not one global switch, Hannah Ritchie, Emissions Gap Report, catastrophism, defeatism, we're doomed, nothing matters, why bother, moral licensing, coral reefs, food security, heatwaves, Tim Lenton Positive Tipping Points Part II, Norway 90 percent EVs 2023, last UK coal plant 2024, renewables cheapest new power 82 percent",
     "category": "myths",
-    "tags": [],
+    "tags": [
+      "myth"
+    ],
     "keywords": [
       "1.5°c target is now out of reach",
       "unep emissions gap report 2026",
@@ -4390,12 +4430,12 @@
       "the rcp8.5 trap",
       "where the big levers are",
       "good tipping points too",
-      "we're",
+      "change already under way",
       "tipping",
       "points",
+      "we're",
       "current",
-      "nothing",
-      "every"
+      "nothing"
     ]
   },
   {
@@ -4426,7 +4466,7 @@
     "slug": "low-carbon-steel-impossible",
     "filename": "myths/low-carbon-steel-impossible.md",
     "label": "Myth: we'll never be able to make low-carbon steel",
-    "summary": "low-carbon steel, 7% global emissions, 0.8 tonnes coal per tonne steel, hydrogen replaces coke, 4 MWh per tonne green steel, 5200 TWh global 1/5 of world electricity, 25% cost premium tiny finished product impact, house $400 offshore wind 0.5-2%, H2 Green Steel Sweden, Boston Metal Microsoft, ArcelorMittal Spain, electric arc furnace scrap, Hannah Ritchie",
+    "summary": "low-carbon steel, 7% global emissions, 0.8 tonnes coal per tonne steel, hydrogen replaces coke, 4 MWh per tonne green steel, 5200 TWh global 1/5 of world electricity, 25% cost premium tiny finished product impact, house $400 offshore wind 0.5-2%, H2 Green Steel Sweden, Boston Metal Microsoft, ArcelorMittal Spain, electric arc furnace scrap, Hannah Ritchie, Tim Lenton Positive Tipping Points, HYBRIT, Pilbara, steel lock-in, Carbon Border Adjustment Mechanism, SteelZero, Contracts for Difference for green steel",
     "category": "myths",
     "tags": [
       "myth"
@@ -4439,11 +4479,11 @@
       "why scrap recycling isn't enough",
       "location will matter",
       "buyers are starting to pull",
+      "a tipping point for steel?",
       "steel",
-      "coal",
       "green",
-      "hydrogen",
-      "electricity"
+      "coal",
+      "hydrogen"
     ]
   },
   {
@@ -6360,7 +6400,7 @@
     "slug": "active-travel-and-human-powered-transport",
     "filename": "solutions/electrification/Active Travel and Human-Powered Transport.md",
     "label": "Active Travel and Human-Powered Transport",
-    "summary": "active travel, walking, cycling, short car journeys, transport emissions UK, SUV emissions, noise pollution, road infrastructure cost, fourth-power law, cycling to work, health benefits of cycling, air pollution deaths, road safety, 15-minute city, behaviour change",
+    "summary": "active travel, walking, cycling, short car journeys, transport emissions UK, SUV emissions, noise pollution, road infrastructure cost, fourth-power law, cycling to work, health benefits of cycling, air pollution deaths, road safety, 15-minute city, behaviour change, Tim Lenton, Positive Tipping Points, tipping away from cars, Pontevedra car-free centre, Copenhagen cycling, Bogota Ciclovia, Raahgiri Day Gurugram, London transport tipping point, cars and downtown land",
     "category": "solutions",
     "tags": [
       "transport",
@@ -6372,20 +6412,20 @@
       "week 1: learning and preparing",
       "week 3: building habits",
       "week 4: keeping it going",
-      "https",
       "cycling",
+      "https",
       "cycle",
       "walking",
       "transport",
-      "routes",
-      "risk"
+      "cars",
+      "bike"
     ]
   },
   {
     "slug": "decarbonising-aviation-and-shipping",
     "filename": "solutions/electrification/Decarbonising Aviation and Shipping.md",
     "label": "Decarbonising Aviation and Shipping",
-    "summary": "aviation emissions, shipping emissions, IEA, battery electric ships, China electric container ship, wind-powered cargo ships, green hydrogen, electrolysis, hydrogen fuel cells, hydrogen electric plane, sustainable aviation fuel, SAF, drop-in fuel, Climate Action 100+, decarbonisation pathways",
+    "summary": "aviation emissions, shipping emissions, IEA, battery electric ships, China electric container ship, wind-powered cargo ships, green hydrogen, electrolysis, hydrogen fuel cells, hydrogen electric plane, sustainable aviation fuel, SAF, drop-in fuel, Climate Action 100+, decarbonisation pathways, Tim Lenton, Positive Tipping Points, Fortescue ammonia ship Andrew Forrest, green ammonia shipping fuel, green methanol Maersk, ship lock-in, green shipping corridors Singapore Rotterdam, Pilbara iron ore corridor, ZEMBA, power-to-liquid jet fuel, contrails, flygskam flight shame Sweden",
     "category": "solutions",
     "tags": [
       "aviation",
@@ -6395,24 +6435,24 @@
     ],
     "keywords": [
       "aviation",
-      "shipping",
       "ships",
+      "shipping",
       "hydrogen",
-      "https",
       "fuel",
-      "batteries",
-      "international",
-      "fuels",
+      "https",
+      "green",
       "made",
-      "wind",
-      "transport"
+      "lenton",
+      "transport",
+      "fuels",
+      "batteries"
     ]
   },
   {
     "slug": "decarbonising-trucking-and-rail-freight",
     "filename": "solutions/electrification/Decarbonising Trucking and Rail Freight.md",
     "label": "Decarbonising Trucking and Rail Freight",
-    "summary": "medium and heavy duty trucks, battery electric trucks, BEV trucks, fuel cell electric trucks, FCEV, hydrogen trucks, electrofuels, rail electrification, battery trains, India rail electrification, California Advanced Clean Trucks, Advanced Clean Fleets, diesel particulate matter, environmental justice, graphene batteries, total cost of ownership, TCO, IDTechEx, TNO report, Flipturn, diesel to electric trains, overhead lines, WBCSD, rail abatement cost, China rail expansion",
+    "summary": "medium and heavy duty trucks, battery electric trucks, BEV trucks, fuel cell electric trucks, FCEV, hydrogen trucks, electrofuels, rail electrification, battery trains, India rail electrification, California Advanced Clean Trucks, Advanced Clean Fleets, diesel particulate matter, environmental justice, graphene batteries, total cost of ownership, TCO, IDTechEx, TNO report, Flipturn, diesel to electric trains, overhead lines, WBCSD, rail abatement cost, China rail expansion, Tim Lenton, Positive Tipping Points, tipping cascade cars to lorries, electric buses China Shenzhen, Santiago e-buses, India 50,000 e-buses, electric vans, e-cargo bikes, hydrogen lorries twice the cost, robotaxis mobility-as-a-service",
     "category": "solutions",
     "tags": [
       "transport",
@@ -6429,17 +6469,17 @@
       "lorries",
       "https",
       "diesel",
-      "rail",
       "battery",
-      "zero-emission",
-      "cost"
+      "cost",
+      "rail",
+      "freight"
     ]
   },
   {
     "slug": "ev-progress",
     "filename": "solutions/electrification/EV Progress.md",
     "label": "EV Progress",
-    "summary": "electric vehicle sales, EV adoption, Europe EV sales slowdown, US EV growth, China EV market share, EV fleet size, CO2 avoided by EVs, coal plant equivalence",
+    "summary": "electric vehicle sales, EV adoption, Europe EV sales slowdown, US EV growth, China EV market share, EV fleet size, CO2 avoided by EVs, coal plant equivalence, Tim Lenton, Positive Tipping Points, Norway EV tipping point, Morten Harket A-ha, total cost of ownership parity, purchase price parity China, BYD, Dieselgate Volkswagen, ZEV mandates, battery learning rate 20 percent, electric two and three wheelers, India electric rickshaws, Kenya electric motorbikes",
     "category": "solutions",
     "tags": [
       "ev",
@@ -6449,16 +6489,16 @@
     "keywords": [
       "more than 30% of new car sales",
       "under €20,000",
-      "china",
-      "europe",
+      "total cost of owning",
       "sales",
-      "france",
-      "cars",
+      "china",
       "electric",
-      "worldwide",
+      "europe",
       "million",
-      "dric",
-      "philibert"
+      "lenton",
+      "cars",
+      "tipping",
+      "sources"
     ]
   },
   {
@@ -6490,7 +6530,7 @@
     "slug": "electrify-everything",
     "filename": "solutions/electrification/Electrify Everything.md",
     "label": "Electrify Everything",
-    "summary": "electrify everything, renewable electricity share, Mark Jacobson Stanford, IEA net zero roadmap, EV sales, EU 2035 fossil fuel car ban, UK 2030 ICE phase-out, China EV targets, building decarbonisation, operational carbon, embodied carbon, heavy industry emissions, steel, cement, plastics, fertilisers, nitrogen fertiliser emissions, biochar, plastic pollution, bioplastics, fashion industry emissions, greenwashing, packaging, reusable bags, COP31 35 by 35 electrification target, electricity share of final energy 2035, Samuel Guéret Climate Action Tracker, renewables third of global power 2025",
+    "summary": "electrify everything, renewable electricity share, Mark Jacobson Stanford, IEA net zero roadmap, EV sales, EU 2035 fossil fuel car ban, UK 2030 ICE phase-out, China EV targets, building decarbonisation, operational carbon, embodied carbon, heavy industry emissions, steel, cement, plastics, fertilisers, nitrogen fertiliser emissions, biochar, plastic pollution, bioplastics, fashion industry emissions, greenwashing, packaging, reusable bags, COP31 35 by 35 electrification target, electricity share of final energy 2035, Samuel Guéret Climate Action Tracker, renewables third of global power 2025, Tim Lenton, Positive Tipping Points, great connector, renewables and EVs reinforcing, battery storage 37 GW, vehicle-to-grid, electricity 20 to 80 percent of final energy, energy access Africa 760 million, Namibia solar, Bboxx pay-as-you-go solar, energy use in the Global North, Japan Cool Biz, heat pumps",
     "category": "solutions",
     "tags": [
       "electrification",
@@ -6510,9 +6550,9 @@
       "plastic",
       "fertilisers",
       "buildings",
+      "electricity",
       "reuters",
-      "plastics",
-      "fertiliser"
+      "plastics"
     ]
   },
   {
@@ -6749,7 +6789,7 @@
     "slug": "facts-about-fossil-fuel-oil-and-gaz-industry",
     "filename": "solutions/energy-transition/FACTS About Fossil Fuel (Oil and Gaz) Industry.md",
     "label": "FACTS About the Fossil Fuel (Oil and Gas) Industry",
-    "summary": "fossil fuel industry, denial and disinformation, ExxonMobil, TotalEnergies, tobacco industry parallel, Big Oil Reality Check 2022, BP, Chevron, Eni, Repsol, Shell, fossil fuel subsidies, IMF, World Bank, Ajay Banga, bank financing, InfluenceMap, Rainforest Action Network, stranded assets, Carbon Tracker, transition risk, Fossil Fuel Non-Proliferation Treaty, climate justice, Michael Mann, greenwashing, BP shareholder rebellion April 2026, Albert Manifold, Meg O'Neill, Legal General Investment Management, Follow This",
+    "summary": "fossil fuel industry, denial and disinformation, ExxonMobil, TotalEnergies, tobacco industry parallel, Big Oil Reality Check 2022, BP, Chevron, Eni, Repsol, Shell, fossil fuel subsidies, IMF, World Bank, Ajay Banga, bank financing, InfluenceMap, Rainforest Action Network, stranded assets, Carbon Tracker, transition risk, Fossil Fuel Non-Proliferation Treaty, climate justice, Michael Mann, greenwashing, BP shareholder rebellion April 2026, Albert Manifold, Meg O'Neill, Legal General Investment Management, Follow This, Tim Lenton, Positive Tipping Points, restricting fossil fuel supply, supply-side policy, damping feedback, local resistance cancelled projects, Keystone XL, killing of activists, UK protest laws, abolition of the slave trade sugar boycott, phase down vs phase out, $7 trillion fossil fuel subsidies 2022, stranded oil",
     "category": "solutions",
     "tags": [
       "fossil-fuels",
@@ -6766,18 +6806,18 @@
       "$3.8 trillion",
       "$39 trillion",
       "$6 trillion of shares",
+      "$7 trillion in 2022",
       "fossil",
       "fuel",
-      "https",
       "trillion",
-      "subsidies"
+      "https"
     ]
   },
   {
     "slug": "renewable-on-track-to-overtake-coal",
     "filename": "solutions/energy-transition/Renewable on Track to overtake Coal.md",
     "label": "Renewables on Track to Overtake Coal",
-    "summary": "renewable energy, coal phase-out, International Energy Agency, IEA, China, India, United Kingdom, solar, wind, hydroelectricity, Greece, coal imports, coal mining, World Resources Institute, Ember, Climate Action Tracker, Chile, energy mix",
+    "summary": "renewable energy, coal phase-out, International Energy Agency, IEA, China, India, United Kingdom, solar, wind, hydroelectricity, Greece, coal imports, coal mining, World Resources Institute, Ember, Climate Action Tracker, Chile, energy mix, Tim Lenton, Positive Tipping Points, end of UK coal, carbon price floor, merit order, Didcot A, last UK coal plant September 2024, dash for gas, Chile coal 40 to 17 percent, US coal 48 to 16 percent, China coal 61 percent, India coal 75 percent",
     "category": "solutions",
     "tags": [
       "energy-transition",
@@ -6788,15 +6828,15 @@
       "2,400 gigawatts",
       "50%",
       "4% by 2030",
+      "carbon price floor",
       "coal",
       "electricity",
-      "countries",
-      "country",
-      "ember",
       "power",
-      "world's",
-      "https",
-      "supplied"
+      "countries",
+      "lenton",
+      "supplied",
+      "country",
+      "world's"
     ]
   },
   {
@@ -7142,7 +7182,11 @@
     "label": "Why Eating Less Meat Is One of the Most Powerful Things You Can Do for the Climate",
     "summary": "|-",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "food",
+      "behaviour",
+      "meat"
+    ],
     "keywords": [
       "12 gt co₂-equivalent per year",
       "14.5% of global emissions",
@@ -7150,12 +7194,12 @@
       "diets",
       "animal",
       "agriculture",
+      "eating",
+      "plant-based",
       "food",
       "year",
-      "plant-rich",
-      "eating",
-      "around",
-      "greenhouse"
+      "times",
+      "plant-rich"
     ]
   },
   {
@@ -7228,7 +7272,7 @@
     "slug": "facts-about-clean-green-hydrogen",
     "filename": "solutions/renewables/FACTS about Clean & GREEN Hydrogen.md",
     "label": "FACTS about Clean & Green Hydrogen",
-    "summary": "green hydrogen, clean hydrogen, blue hydrogen, grey hydrogen, white hydrogen, natural hydrogen, electrolysis, round-trip efficiency, hydrogen storage, fuel cells, ammonia, steel, shipping, aviation, freight transport, hydrogen leaks, HEVO-Solar concentrated photovoltaic, hydrogen from plastic waste, graphene, geologic hydrogen, Folschviller France hydrogen deposit, Hydrogen Hubs United States, Cepsa Andalusia Spain, PosHYdon, North Sea, Netherlands, Q13a-A platform, offshore gas platform reuse, offshore wind electrolysis, Eni Energy Netherlands",
+    "summary": "green hydrogen, clean hydrogen, blue hydrogen, grey hydrogen, white hydrogen, natural hydrogen, electrolysis, round-trip efficiency, hydrogen storage, fuel cells, ammonia, steel, shipping, aviation, freight transport, hydrogen leaks, HEVO-Solar concentrated photovoltaic, hydrogen from plastic waste, graphene, geologic hydrogen, Folschviller France hydrogen deposit, Hydrogen Hubs United States, Cepsa Andalusia Spain, PosHYdon, North Sea, Netherlands, Q13a-A platform, offshore gas platform reuse, offshore wind electrolysis, Eni Energy Netherlands, Tim Lenton, Positive Tipping Points, green hydrogen tipping point, hard-to-electrify sectors 16 percent, 95 million tonnes hydrogen, 100x by 2030, chicken-and-egg problem, electrolyser learning rate, REPowerEU, Inflation Reduction Act, cascade of tipping points, green ammonia fertiliser mandate, super-leverage point",
     "category": "solutions",
     "tags": [
       "alternative-fuels",
@@ -7282,7 +7326,7 @@
     "slug": "facts-about-solar-energy",
     "filename": "solutions/renewables/FACTS about Solar Energy.md",
     "label": "Facts about Solar Energy",
-    "summary": "floating solar farms, SolarisFloat, agrivoltaics, co-locating crops and solar, photovoltaics, silicon solar cells, thin-film solar cells, cadmium telluride, III-V solar cells, perovskites, quantum dots, organic solar cells, land use, evapotranspiration, Netherlands",
+    "summary": "floating solar farms, SolarisFloat, agrivoltaics, co-locating crops and solar, photovoltaics, silicon solar cells, thin-film solar cells, cadmium telluride, III-V solar cells, perovskites, quantum dots, organic solar cells, land use, evapotranspiration, Netherlands, Tim Lenton, Positive Tipping Points, solar tipping point, solar learning rate 25 percent, solar cost fall 89 percent, Femke Nijsse, Japan net metering, Germany Renewable Energy Sources Act, Suntech Martin Green, IEA forecasts wrong, Uruguay wind, Chile solar, US China India solar shares, Netherlands rooftop solar",
     "category": "solutions",
     "tags": [
       "renewables",
@@ -7298,8 +7342,8 @@
       "silicon solar cells",
       "thin-film solar cells",
       "iii-v solar cells",
-      "nrel",
       "solar",
+      "nrel",
       "https",
       "html"
     ]
@@ -7308,7 +7352,7 @@
     "slug": "facts-about-wind-energy",
     "filename": "solutions/renewables/FACTS about Wind Energy.md",
     "label": "FACTS about Wind Energy",
-    "summary": "wind turbines global capacity 837 GW, onshore offshore floating wind, GE Haliade-X turbine, capacity factor, balsa wood Amazon deforestation, blade recycling, Sofia wind farm Siemens Gamesa recyclable blades, PET foam blade material, decommissioned turbine parking building Lund Sweden, China wind cost breakthrough, Gobi desert, Formosa Wind Farm Taiwan 86 reef fish species, Miaoli County SCUBA survey, artificial reef effect offshore wind, biodiversity co-benefit, groupers snappers lobsters, attraction versus production debate, Hywind Scotland floating wind pilot park, Equinor, 121 forms of sea life, soft corals deep-sea stony corals, mooring lines suction anchors, robot submersible survey, US Atlantic food web modelling southern New England, Biodiversity Research Institute, mussels bivalves sediment invertebrates, mature stable food webs",
+    "summary": "wind turbines global capacity 837 GW, onshore offshore floating wind, GE Haliade-X turbine, capacity factor, balsa wood Amazon deforestation, blade recycling, Sofia wind farm Siemens Gamesa recyclable blades, PET foam blade material, decommissioned turbine parking building Lund Sweden, China wind cost breakthrough, Gobi desert, Formosa Wind Farm Taiwan 86 reef fish species, Miaoli County SCUBA survey, artificial reef effect offshore wind, biodiversity co-benefit, groupers snappers lobsters, attraction versus production debate, Hywind Scotland floating wind pilot park, Equinor, 121 forms of sea life, soft corals deep-sea stony corals, mooring lines suction anchors, robot submersible survey, US Atlantic food web modelling southern New England, Biodiversity Research Institute, mussels bivalves sediment invertebrates, mature stable food webs, Tim Lenton, Positive Tipping Points, Denmark wind cooperatives, feed-in tariff 1976, Vestas, Poul la Cour, Esbjerg, UK Contracts for Difference, offshore wind strike price 40 pounds per MWh, offshore wind tipping point 2015, wind learning rate 13 percent",
     "category": "solutions",
     "tags": [
       "renewables",
@@ -9790,6 +9834,35 @@
       "permafrost",
       "coral reefs",
       "carbon budget"
+    ]
+  },
+  {
+    "slug": "lenton-positive-tipping-points-part2-2026",
+    "filename": "sources/lenton-positive-tipping-points-part2-2026.md",
+    "label": "Positive Tipping Points, Part II: Transformation, by Tim Lenton (summary, 2026)",
+    "summary": "Tim Lenton, Positive Tipping Points, Part II Transformation, social tipping points, technological tipping points, suffragettes Lilian Lenton, horses to cars, S-curve, Everett Rogers diffusion of innovations, increasing returns Brian Arthur, niche regime landscape Frank Geels, 3.5% rule Chenoweth Stephan, Greta Thunberg first follower, Extinction Rebellion, restricting fossil fuel supply, Montreal Protocol vs Kyoto, citizens' assemblies, Porto Alegre participatory budgeting, Norway electric cars Morten Harket A-ha, China EVs BYD, early opportunity signals, ZEV mandates, electric two and three wheelers, Pontevedra Copenhagen car-free, electric buses, UK coal carbon price floor, Denmark wind cooperatives, Contracts for Difference offshore wind, solar learning rate, Uruguay Chile Namibia, Cool Biz Japan, heat pumps, green hydrogen, green ammonia fertiliser mandate, super-leverage point, green shipping corridors, green steel HYBRIT, flygskam, meat and land use, alternative proteins, TIST tree planting Kenya, johads Rajasthan, Thailand agroforestry, valuing nature, Doughnut Economics",
+    "category": "sources",
+    "tags": [
+      "key-ideas",
+      "energy-transition",
+      "ev",
+      "renewables",
+      "food",
+      "behaviour"
+    ],
+    "keywords": [
+      "source",
+      "increasing returns",
+      "s-curve",
+      "niches",
+      "regime",
+      "landscape",
+      "restricting fossil fuel supply",
+      "\"early opportunity signals\"",
+      "carbon price floor",
+      "\"great connector\"",
+      "green hydrogen",
+      "cascade of tipping points"
     ]
   },
   {

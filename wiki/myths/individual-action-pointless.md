@@ -2,14 +2,16 @@
 title: "Myth: My individual actions are a drop in the ocean"
 category: myths
 tags: ["#myth", "#behaviour", "#key-ideas", "#carbon"]
-sources: ["New Scientist, wealthy environmentalists. https://www.newscientist.com/"]
+sources: ["New Scientist, wealthy environmentalists. https://www.newscientist.com/", "Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-07-27
-updated: 2026-10-28
+updated: 2026-12-04
 cover_image: ""
-summary: "individual action, carbon footprint, BP 2004, personal responsibility, systemic change, social tipping point, 25% threshold, pension, banking, voting, behaviour contagion, norms, 100 companies claim, New Scientist"
+summary: "individual action, carbon footprint, BP 2004, personal responsibility, systemic change, social tipping point, 25% threshold, pension, banking, voting, behaviour contagion, norms, 100 companies claim, New Scientist, Tim Lenton Positive Tipping Points, first follower, Greta Thunberg, diets and social contagion, nudging"
 claim_id: individual-action-pointless
 verdict: incomplete
 topic: systemic
+related:
+  - positive-tipping-points
 ---
 
 # Myth: My individual actions are a drop in the ocean
@@ -45,6 +47,9 @@ Agreed, and those corporations respond to regulation and to where the money goes
 <!-- Yours to expand. Nothing in this section reaches the Counter Claims
      card: the card is built only from the six sections above. -->
 
+**First followers and dinner plates.** Tim Lenton, in *Positive Tipping Points*, argues that individual choices matter most when they spread to others ([Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)). Greta Thunberg sat alone outside the Swedish parliament in August 2018, and within 7 months 1 million people had joined Fridays for Future. Lenton describes how a "first follower" closes a reinforcing loop: each person who joins makes it easier for the next. Diet is where he sees the most personal influence, because what we eat depends a lot on what the people around us eat, and doubling the vegetarian options on a menu raised vegetarian sales by 41-79%. He also notes that social norms tip more easily in small groups, so a household, a workplace or a circle of friends can be a starting point. See [Positive Tipping Points](../concepts/key-ideas/positive-tipping-points.md).
+
 ## Sources
 
 - New Scientist, wealthy environmentalists. https://www.newscientist.com/
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)

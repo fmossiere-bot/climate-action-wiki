@@ -2,12 +2,14 @@
 title: "Climate Communications: How to Talk About Climate Change So People Listen"
 category: concepts
 tags: ["#behaviour", "#key-ideas", "#eco-anxiety", "#science"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: Katharine Hayhoe, Yale Global Warming's Six Americas, dismissives deniers doubters, World Risk Poll, shared values communication, farmers climate variability language, solutions-focused messaging, Media Matters climate coverage study, journalist background vs off the record, IPCC Summary for All, 25% Revolution social tipping point, Damon Centola research, cognitive biases hyperbolic discounting, bystander effect, sunk-cost fallacy, Dunbar's number, endowment effect, social comparison theory, Exposure Labs Chasing Ice, energy bill nudges
+updated: 2026-12-04
+summary: Katharine Hayhoe, Yale Global Warming's Six Americas, dismissives deniers doubters, World Risk Poll, shared values communication, farmers climate variability language, solutions-focused messaging, Media Matters climate coverage study, journalist background vs off the record, IPCC Summary for All, 25% Revolution social tipping point, Damon Centola research, cognitive biases hyperbolic discounting, bystander effect, sunk-cost fallacy, Dunbar's number, endowment effect, social comparison theory, Exposure Labs Chasing Ice, energy bill nudges, Tim Lenton, Positive Tipping Points, first follower, Greta Thunberg Fridays for Future, Derek Sivers, critical mass, 3.5% rule Chenoweth Stephan, Everett Rogers 10-40%, UK public opinion on climate change
 related:
   - Talking about Climate Change ACTION GUIDE
   - IRELAND - Climate Change in the Irish Mind
+  - positive-tipping-points
 ---
 
 # Climate Communications: How to Talk About Climate Change So People Listen
@@ -58,6 +60,17 @@ Finally, framing matters. People respond better to positive messages, such as "a
 - "Dunbar's number" puts the limit on a person's stable social relationships at around 150 people, beyond which trust and cooperation weaken.
 - The IPCC's 2021 Summary for All boiled its full Sixth Assessment Report down to just 16 pages for general readers.
 
+## First followers and social tipping points (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, argues that a movement tips when someone breaks a norm and others start to follow ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). His example is Greta Thunberg, who sat alone outside the Swedish parliament in August 2018 with a sign reading "School Strike for Climate". Within 7 months, 1 million people had joined Fridays for Future. Lenton borrows Derek Sivers' idea of the "first follower": the first person to join closes a reinforcing feedback loop, because each new supporter makes it less risky for the next. At a critical mass the social pressure flips, and even people who were not keen feel they should join.
+
+Lenton notes that people who join a movement early usually change what they do before they change what they think. Many already agreed but were not brave enough to act. Later, a movement can shift the views of people who did not care, and afterwards most say they always believed in it, as happened with votes for women and legal abortion in Ireland. He cites Erica Chenoweth and Maria Stephan, who studied more than 300 campaigns from 1900 to 2006 and found that every one with active participation of at least 3.5% of the population succeeded, all of them nonviolent. He also cites Everett Rogers, who put the critical mass for new ideas at usually 10-40% of a population, a wider range than the 25% figure above.
+
+<!-- tag: uk -->
+Lenton argues public opinion is already tipping. In the UK, the share of adults who think humans cause climate change rose from about half in 2013 to about 70% in 2021, and among people over 65 it rose from 36% to 74%. In June 2019 the environment entered the British public's top three issues for the first time, which pollsters credited to Extinction Rebellion.
+
+Worldwide, by Lenton's figures, the share of people who see climate change as a "major threat" went from 54% in 2016 to 71% in 2022. His practical point for anyone trying to persuade others is that people do not need the "right" worldview to switch. If renewables are cheaper or an electric car drives better, people adopt them anyway. See [Positive Tipping Points](positive-tipping-points.md) for the wider framework.
+
 ## Sources
 - TED, Katharine Hayhoe talk. https://www.youtube.com/watch?v=-BvcToPZCLI
 - Katharine Hayhoe, *Saving Us: A Climate Scientist's Case for Hope and Healing in a Divided World*, 2021. https://www.simonandschuster.com/books/Saving-Us/Katharine-Hayhoe/9781982143831
@@ -85,3 +98,4 @@ Finally, framing matters. People respond better to positive messages, such as "a
 - ResearchGate, on reframing environmental messages. https://www.researchgate.net/publication/280016724_Reframing_Environmental_Messages_to_be_Congruent_with_American_Values
 - First Light Group, "Rethinking Climate Communication". https://www.firstlightgroup.io/app/uploads/2023/01/Rethinking-Climate-Comms-final.pdf
 - King's College London / Peritia, cross-country research on trust in climate science. https://www.kcl.ac.uk/policy-institute/assets/peritia-climate-change%E2%80%8B.pdf
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)

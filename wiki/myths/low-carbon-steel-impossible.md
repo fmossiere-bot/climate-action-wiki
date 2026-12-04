@@ -5,10 +5,11 @@ tags: ["#myth"]
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - H2 Green Steel, Boston Metal, ArcelorMittal
+  - Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12
 created: 2026-07-30
-updated: 2026-10-28
+updated: 2026-12-04
 cover_image: ""
-summary: low-carbon steel, 7% global emissions, 0.8 tonnes coal per tonne steel, hydrogen replaces coke, 4 MWh per tonne green steel, 5200 TWh global 1/5 of world electricity, 25% cost premium tiny finished product impact, house $400 offshore wind 0.5-2%, H2 Green Steel Sweden, Boston Metal Microsoft, ArcelorMittal Spain, electric arc furnace scrap, Hannah Ritchie
+summary: low-carbon steel, 7% global emissions, 0.8 tonnes coal per tonne steel, hydrogen replaces coke, 4 MWh per tonne green steel, 5200 TWh global 1/5 of world electricity, 25% cost premium tiny finished product impact, house $400 offshore wind 0.5-2%, H2 Green Steel Sweden, Boston Metal Microsoft, ArcelorMittal Spain, electric arc furnace scrap, Hannah Ritchie, Tim Lenton Positive Tipping Points, HYBRIT, Pilbara, steel lock-in, Carbon Border Adjustment Mechanism, SteelZero, Contracts for Difference for green steel
 claim_id: low-carbon-steel-impossible
 verdict: false
 topic: materials
@@ -86,9 +87,12 @@ The effect on finished products is tiny. A car maker paying 25% more for its ste
 
 **Buyers are starting to pull.** Car makers, wind turbine manufacturers and construction firms all have Scope 3 targets, and their supply chains contain a lot of steel. Volvo, Mercedes and BMW have all committed to buying significant volumes of green steel. That demand is what makes the economics work: plants like H2 Green Steel signed 5-year supply contracts before they even opened.
 
+**A tipping point for steel?** Tim Lenton, in *Positive Tipping Points*, sees green steel as part of a cascade driven by cheaper green hydrogen ([Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)). The world makes nearly 2 billion tonnes of steel a year, over half of it in China. About 70% is made with coking coal, emitting about 2 tonnes of CO2 per tonne of steel, and 30% is recycled in electric arc furnaces using 5 times less energy. He puts green hydrogen steel at about 25% more expensive today, in line with the figure above, and expects the gap to close as hydrogen gets cheaper, with Western Australia's Pilbara the best location and Sweden's HYBRIT project making green hydrogen steel at scale from 2025. Electric arc furnaces rose from 31% of new plants in 2021 to 43% in 2023, but 57% of new and planned plants still use coal and last about 40 years, and 99% of the planned new coal-based plants are in Asia. To speed things up, Lenton suggests Contracts for Difference for green steel, the EU's Carbon Border Adjustment Mechanism from 2026, and buyer groups such as SteelZero, which has more than 40 members. See [Positive Tipping Points](../concepts/key-ideas/positive-tipping-points.md).
+
 ## Sources
 
 - Hannah Ritchie, *Not the End of the World* (Chatto & Windus, 2024)
 - H2 Green Steel, Boden plant technical documentation
 - Boston Metal, direct electrification process
 - IEA, Iron and Steel Roadmap
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)

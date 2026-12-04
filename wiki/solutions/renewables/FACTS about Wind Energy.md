@@ -2,10 +2,10 @@
 title: FACTS about Wind Energy
 category: solutions
 tags: ["#renewables", "#energy-transition", "#biodiversity", "#recycle", "#phaseout"]
-sources: ["Global Wind Energy Council 2022 report", "Frontiers in Marine Science (2026). https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1733177/full", "EcoPortal, July 2026. https://www.ecoportal.net/en/divers-went-check-offshore-wind-turbines/29373/", "EcoPortal, 13 August 2026. https://www.ecoportal.net/en/robot-inspected-underwater-components/32017/", "Karlsson et al., Wind Energ. Sci., 7, 801-814, 2022. https://doi.org/10.5194/wes-7-801-2022", "Lato et al., Scientific Reports, 2026. https://dx.doi.org/10.1038/s41598-026-63407-0"]
+sources: ["Global Wind Energy Council 2022 report", "Frontiers in Marine Science (2026). https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1733177/full", "EcoPortal, July 2026. https://www.ecoportal.net/en/divers-went-check-offshore-wind-turbines/29373/", "EcoPortal, 13 August 2026. https://www.ecoportal.net/en/robot-inspected-underwater-components/32017/", "Karlsson et al., Wind Energ. Sci., 7, 801-814, 2022. https://doi.org/10.5194/wes-7-801-2022", "Lato et al., Scientific Reports, 2026. https://dx.doi.org/10.1038/s41598-026-63407-0", "Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-11-22
-summary: "wind turbines global capacity 837 GW, onshore offshore floating wind, GE Haliade-X turbine, capacity factor, balsa wood Amazon deforestation, blade recycling, Sofia wind farm Siemens Gamesa recyclable blades, PET foam blade material, decommissioned turbine parking building Lund Sweden, China wind cost breakthrough, Gobi desert, Formosa Wind Farm Taiwan 86 reef fish species, Miaoli County SCUBA survey, artificial reef effect offshore wind, biodiversity co-benefit, groupers snappers lobsters, attraction versus production debate, Hywind Scotland floating wind pilot park, Equinor, 121 forms of sea life, soft corals deep-sea stony corals, mooring lines suction anchors, robot submersible survey, US Atlantic food web modelling southern New England, Biodiversity Research Institute, mussels bivalves sediment invertebrates, mature stable food webs"
+updated: 2026-12-04
+summary: "wind turbines global capacity 837 GW, onshore offshore floating wind, GE Haliade-X turbine, capacity factor, balsa wood Amazon deforestation, blade recycling, Sofia wind farm Siemens Gamesa recyclable blades, PET foam blade material, decommissioned turbine parking building Lund Sweden, China wind cost breakthrough, Gobi desert, Formosa Wind Farm Taiwan 86 reef fish species, Miaoli County SCUBA survey, artificial reef effect offshore wind, biodiversity co-benefit, groupers snappers lobsters, attraction versus production debate, Hywind Scotland floating wind pilot park, Equinor, 121 forms of sea life, soft corals deep-sea stony corals, mooring lines suction anchors, robot submersible survey, US Atlantic food web modelling southern New England, Biodiversity Research Institute, mussels bivalves sediment invertebrates, mature stable food webs, Tim Lenton, Positive Tipping Points, Denmark wind cooperatives, feed-in tariff 1976, Vestas, Poul la Cour, Esbjerg, UK Contracts for Difference, offshore wind strike price 40 pounds per MWh, offshore wind tipping point 2015, wind learning rate 13 percent"
 related:
   - FACTS about Clean & GREEN Hydrogen
   - Geothermal energy
@@ -104,6 +104,16 @@ The models suggest offshore wind may shift food webs towards a more mature and s
 
 *Source: [Offshore wind and marine food webs (source summary)](../../sources/offshore-wind-food-webs-phys-2026.md). Lato et al., Scientific Reports, 2026; Phys.org, 5 November 2026*
 
+## As a positive tipping point (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, presents Denmark and the UK as two routes to a wind tipping point ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). He notes that wind power gets about 13% cheaper for each doubling of capacity (Wright's Law), and that onshore wind costs fell 70% between 2009 and 2019.
+
+<!-- tag: denmark -->
+Denmark started the wind revolution. Poul la Cour made electricity from a wind turbine in the 1890s, and the 1973 oil crisis pushed the country to plan its energy. A feed-in tariff in 1976 gave wind a guaranteed, above-market price, a 30% subsidy from 1979 helped a small company called Vestas start mass production, and tax breaks encouraged local wind cooperatives. By 2001, over 2,000 cooperatives and more than 100,000 families owned 86% of the turbines. Growth stalled when the market was liberalised in 2004-2008, which Lenton reads as a warning that a purely free-market approach can stop progress. A new law in 2009 restarted it, and wind rose from 20% of Danish power in 2010 to 49% in 2015 and over 50% today. Local people are guaranteed at least 20% ownership of nearby projects, and the port of Esbjerg retrained oil and gas workers for offshore wind.
+
+<!-- tag: uk -->
+The UK scaled up offshore wind with Contracts for Difference, introduced in 2013. Developers bid in auctions for a fixed "strike price" for 15 years, which gives investors long-term certainty. Over the first three auctions (2015-2019), the strike price fell from over £100/MWh to about £40/MWh. Bigger turbines (from 3-4 MW to 7 MW between 2014 and 2017), learning by doing and a lower cost of capital (10% in 2010, under 7% in 2020) helped Denmark and the UK halve offshore wind costs between 2014 and 2020. In the 2022 auction, over 7 GW was agreed at about £40/MWh, which Lenton says is 9 times cheaper than running gas plants. He dates the UK's offshore wind tipping point to about 2015. The UK has about 30% of the world's offshore wind capacity, and wind is now its biggest source of power, at over a quarter.
+
 ## Sources
 
 - Global Wind Energy Council, Global Wind Report 2022. https://gwec.net/global-wind-report-2022/
@@ -117,3 +127,4 @@ The models suggest offshore wind may shift food webs towards a more mature and s
 - Frontiers in Marine Science (2026), Formosa Wind Farm reef survey. [source summary](../../sources/taiwan-offshore-wind-reef-fish-2026.md)
 - Karlsson et al., Wind Energy Science, 7, 801-814, 2022; EcoPortal, 13 August 2026. [source summary](../../sources/hywind-scotland-robot-reef-survey-2026.md)
 - Lato et al., *Scientific Reports* (2026); Phys.org / Biodiversity Research Institute, 5 November 2026. https://phys.org/news/2026-11-explores-offshore-marine-food-webs.html [source summary](../../sources/offshore-wind-food-webs-phys-2026.md)
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)

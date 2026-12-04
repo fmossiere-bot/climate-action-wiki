@@ -2,14 +2,16 @@
 title: FACTS about Clean & Green Hydrogen
 category: solutions
 tags: ["#alternative-fuels", "#energy-transition", "#renewables", "#science"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: "green hydrogen, clean hydrogen, blue hydrogen, grey hydrogen, white hydrogen, natural hydrogen, electrolysis, round-trip efficiency, hydrogen storage, fuel cells, ammonia, steel, shipping, aviation, freight transport, hydrogen leaks, HEVO-Solar concentrated photovoltaic, hydrogen from plastic waste, graphene, geologic hydrogen, Folschviller France hydrogen deposit, Hydrogen Hubs United States, Cepsa Andalusia Spain, PosHYdon, North Sea, Netherlands, Q13a-A platform, offshore gas platform reuse, offshore wind electrolysis, Eni Energy Netherlands"
+updated: 2026-12-04
+summary: "green hydrogen, clean hydrogen, blue hydrogen, grey hydrogen, white hydrogen, natural hydrogen, electrolysis, round-trip efficiency, hydrogen storage, fuel cells, ammonia, steel, shipping, aviation, freight transport, hydrogen leaks, HEVO-Solar concentrated photovoltaic, hydrogen from plastic waste, graphene, geologic hydrogen, Folschviller France hydrogen deposit, Hydrogen Hubs United States, Cepsa Andalusia Spain, PosHYdon, North Sea, Netherlands, Q13a-A platform, offshore gas platform reuse, offshore wind electrolysis, Eni Energy Netherlands, Tim Lenton, Positive Tipping Points, green hydrogen tipping point, hard-to-electrify sectors 16 percent, 95 million tonnes hydrogen, 100x by 2030, chicken-and-egg problem, electrolyser learning rate, REPowerEU, Inflation Reduction Act, cascade of tipping points, green ammonia fertiliser mandate, super-leverage point"
 related:
   - FACTS about Wind Energy
   - Geothermal energy
   - FACTS about Plastic
   - Sustainable Aviation Fuel -  A Necessary but Complicated Solution
+  - positive-tipping-points
 ---
 
 ## What is Green Hydrogen
@@ -90,6 +92,20 @@ Offshore wind electricity turns seawater into demineralised water, which is then
 
 *Source: [PosHYdon (source summary)](../../sources/poshydon-north-sea-green-hydrogen-forbes-2026.md). Forbes, Gaurav Sharma, 11 August 2026*
 
+## As a positive tipping point (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, sees green hydrogen as the answer for the jobs batteries cannot do: heavy loads over long distances, intense heat, thrust for flying and long-term storage ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). Steel, trucks, shipping, aviation and rail together make about 16% of global emissions. The world makes 95 million tonnes of hydrogen a year, almost all of it "grey" from natural gas, and green hydrogen is under 1%. Lenton estimates it needs to grow about 100 times by 2030 and 1,000 times by 2050. That means doubling every year, a pace last seen in US aircraft and ship production in the Second World War.
+
+The hard part, he argues, is a three-way chicken-and-egg problem: supply, demand and infrastructure all have to be built at once. Costs can fall fast. Electrolysers get about 18% cheaper per doubling, and up to 25% (alkaline) or over 30% (PEM) with economies of scale, faster than solar. In 2023 green hydrogen cost $2-12/kg against $1-3/kg for grey, but grey rose above green in Europe when gas prices spiked in 2021 and after Russia invaded Ukraine in 2022. China has about half of global production capacity.
+
+<!-- tag: eu -->
+The EU's REPowerEU plan aims for green hydrogen to meet 42% of hydrogen demand by 2030.
+
+<!-- tag: us -->
+In the US, the Inflation Reduction Act offers a tax credit worth up to $100 billion.
+
+Lenton's main idea is a **cascade of tipping points**. Cheap renewable power (25% of emissions) makes green hydrogen cheaper. Green ammonia then tips fertiliser (2% of emissions), followed by shipping (3%), steel (7%) and aviation (2%), each sector lowering costs for the next. About a third of today's hydrogen goes into ammonia, and 75% of that ammonia is used for fertiliser. Gas price spikes have already made green ammonia cheaper in many markets, and projects in the pipeline could meet over half of ammonia demand by 2030. That is why he calls a rising requirement for green ammonia in fertiliser a "super-leverage point": a small, early push that starts the whole chain. He also flags side effects to manage, including ammonia leaks and the nitrous oxide that too much fertiliser already causes in rich countries.
+
 ## Sources
 
 - McKinsey & Company, "What is hydrogen energy?" https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-hydrogen-energy
@@ -106,3 +122,4 @@ Offshore wind electricity turns seawater into demineralised water, which is then
 - Sustainability Times, "France Just Hit the Jackpot: World's Largest Hydrogen Treasure Worth $92 Billion"
 - SciTechDaily, "Earth's Secret Hydrogen Jackpot: Enough Clean Power for 170,000 Years"
 - PosHYdon (source summary), Forbes, Gaurav Sharma, 11 August 2026. [wiki summary](../../sources/poshydon-north-sea-green-hydrogen-forbes-2026.md)
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)

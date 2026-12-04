@@ -2,13 +2,15 @@
 title: "FACTS About the Fossil Fuel (Oil and Gas) Industry"
 category: solutions
 tags: ["#fossil-fuels", "#phaseout", "#finance", "#greenwashing", "#energy-transition"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: fossil fuel industry, denial and disinformation, ExxonMobil, TotalEnergies, tobacco industry parallel, Big Oil Reality Check 2022, BP, Chevron, Eni, Repsol, Shell, fossil fuel subsidies, IMF, World Bank, Ajay Banga, bank financing, InfluenceMap, Rainforest Action Network, stranded assets, Carbon Tracker, transition risk, Fossil Fuel Non-Proliferation Treaty, climate justice, Michael Mann, greenwashing, BP shareholder rebellion April 2026, Albert Manifold, Meg O'Neill, Legal General Investment Management, Follow This
+updated: 2026-12-04
+summary: fossil fuel industry, denial and disinformation, ExxonMobil, TotalEnergies, tobacco industry parallel, Big Oil Reality Check 2022, BP, Chevron, Eni, Repsol, Shell, fossil fuel subsidies, IMF, World Bank, Ajay Banga, bank financing, InfluenceMap, Rainforest Action Network, stranded assets, Carbon Tracker, transition risk, Fossil Fuel Non-Proliferation Treaty, climate justice, Michael Mann, greenwashing, BP shareholder rebellion April 2026, Albert Manifold, Meg O'Neill, Legal General Investment Management, Follow This, Tim Lenton, Positive Tipping Points, restricting fossil fuel supply, supply-side policy, damping feedback, local resistance cancelled projects, Keystone XL, killing of activists, UK protest laws, abolition of the slave trade sugar boycott, phase down vs phase out, $7 trillion fossil fuel subsidies 2022, stranded oil
 related:
   - Climate Politics and Climate Justice
   - Renewable on Track to overtake Coal
   - climate-finance/bp-shareholder-rebellion-2026
+  - positive-tipping-points
 ---
 
 # FACTS About the Fossil Fuel (Oil and Gas) Industry
@@ -74,6 +76,19 @@ Separate research suggests that in a net-zero transition, half the world's fossi
 - Research suggests half the world's fossil fuel assets could be worthless by 2036 in a net-zero transition, and $1.35 trillion in bank-held fossil assets has been flagged as exposed (Finance Watch).
 - At least 53 countries reformed fossil fuel subsidies between 2015 and 2020 (Global Subsidies Initiative). Campaigns such as the Fossil Fuel Non-Proliferation Treaty are pushing for a full phase-out. The Paris Agreement never named fossil fuels, and the COP28 outcome in 2023 only called for "transitioning away" from them (UNFCCC).
 
+## Restricting supply as a tipping point (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, argues that there are two ways to stop fossil fuel emissions, cutting demand or restricting supply, and that governments have focused almost entirely on demand, which has not been enough ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). Restricting supply tackles the problem at its source, where there are relatively few places and companies to target. The options he lists include removing subsidies, taxing production or exports, stopping new drilling, pushing investors to divest, and targeting companies and their funders directly.
+
+He sees this as weakening the "damping feedback" that keeps the fossil fuel system stable: the industry hiding its own research and spreading doubt, lobbying for subsidies and tax credits, and banks funding extraction. Local resistance works more often than many people think. Over a quarter of fossil fuel projects facing local resistance worldwide were cancelled, suspended or delayed, including the Keystone XL pipeline in 2021. The cost can be high: around 10% of these cases worldwide involve the killing of activists.
+
+<!-- tag: uk -->
+In the UK, Lenton notes, the government supports extraction while saying it is working towards net zero, and it has answered protest with new laws restricting the right to protest and long prison sentences for activists.
+
+Lenton draws a parallel with the abolition of the slave trade. Sugar was "the crude oil of the time", and supporters of slavery paid lobbyists, ran media campaigns and offered self-regulation. In 1787, 12 people formed a committee that went on to mobilise 300,000 people, about 3% of the British population, to boycott Caribbean sugar. Some wanted the trade to end "gradually", which Lenton compares to today's "phase down" versus "phase out" debate. The trade was outlawed in 1807.
+
+On subsidies, Lenton gives a more recent figure than the IMF estimate above: a record **$7 trillion in 2022**, over $1 trillion of it direct, which is more than 7% of global GDP, against the 4.3% of GDP the world spends on education. He argues that as electric cars spread, oil will be left "stranded" in the ground, and that the biggest financial risk is failing to make the transition.
+
 ## Sources
 
 - Oil Change International / Price of Oil, "Big Oil Reality Check 2022". https://priceofoil.org/2022/05/24/big-oil-reality-check-2022/
@@ -103,3 +118,4 @@ Separate research suggests that in a net-zero transition, half the world's fossi
 - Fossil Fuel Non-Proliferation Treaty campaign. https://fossilfueltreaty.org
 - Oil Change International, "Big Oil Reality Check 2022" press release, 24 May 2022. https://oilchange.org/big-oil-reality-check-2022
 - UNFCCC, "COP28 Agreement Signals Beginning of the End of the Fossil Fuel Era", 13 December 2023. https://unfccc.int/news/cop28-agreement-signals-beginning-of-the-end-of-the-fossil-fuel-era
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)

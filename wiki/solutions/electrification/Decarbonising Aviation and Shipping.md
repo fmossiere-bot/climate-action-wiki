@@ -2,9 +2,10 @@
 title: Decarbonising Aviation and Shipping
 category: solutions
 tags: ["#aviation", "#shipping", "#alternative-fuels", "#transport"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: aviation emissions, shipping emissions, IEA, battery electric ships, China electric container ship, wind-powered cargo ships, green hydrogen, electrolysis, hydrogen fuel cells, hydrogen electric plane, sustainable aviation fuel, SAF, drop-in fuel, Climate Action 100+, decarbonisation pathways
+updated: 2026-12-04
+summary: aviation emissions, shipping emissions, IEA, battery electric ships, China electric container ship, wind-powered cargo ships, green hydrogen, electrolysis, hydrogen fuel cells, hydrogen electric plane, sustainable aviation fuel, SAF, drop-in fuel, Climate Action 100+, decarbonisation pathways, Tim Lenton, Positive Tipping Points, Fortescue ammonia ship Andrew Forrest, green ammonia shipping fuel, green methanol Maersk, ship lock-in, green shipping corridors Singapore Rotterdam, Pilbara iron ore corridor, ZEMBA, power-to-liquid jet fuel, contrails, flygskam flight shame Sweden
 related:
   - Sustainable Aviation Fuel -  A Necessary but Complicated Solution
   - Powering Ships with a kite
@@ -37,6 +38,17 @@ Green hydrogen is another big part of the answer for both sectors. Put simply, e
 
 In the meantime, many airlines are turning to SAF, or sustainable aviation fuel. It is a "drop-in" replacement, meaning it can go straight into existing planes. It can be made from corn stalks or household rubbish, but most often comes from used cooking oil. Climate Action 100+, a group of investors pressing big emitters to act, has reported that a huge, fast increase in SAF production is essential to keep global warming below 1.5°C above pre-industrial levels. For a fuller look at what SAF can and cannot do, see [Sustainable Aviation Fuel: A Necessary but Complicated Solution](Sustainable%20Aviation%20Fuel%20-%20%20A%20Necessary%20but%20Complicated%20Solution.md).
 
+## As a positive tipping point (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, opens his chapter on hard-to-electrify sectors aboard the world's first ship converted to run on ammonia, shown at COP28 in Dubai in 2023 by Andrew Forrest's mining company Fortescue ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). Lenton argues that green ammonia, made from green hydrogen and nitrogen from the air, will be the main fuel for long-range ships, because it is easier to store and transport than hydrogen. Green methanol is a stepping stone, as it works in normal tanks and existing engines. By his figures, shipping makes about 3% of global emissions and aviation about 2%.
+
+He notes that 45% of all ship transport (measured as mass times distance) is moving fossil fuels, a trade that will shrink. Lock-in is the problem: in 2023, 9 out of 10 new ships ordered still ran on oil or LNG, and ships last 20-30 years. About 5% were designed for methanol, and Maersk launched the first of 18 container ships running on green methanol. Lenton sees green shipping corridors as a way through. Between Singapore and Rotterdam, the two biggest fuelling hubs, ports are testing ammonia refuelling and cutting fees for zero-emission ships, aiming for a 20% emissions cut by 2030. On the iron ore route from Western Australia to East Asia, ammonia fuelling is planned by 2027 and ships by 2028. Buyers help too: the Zero-Emission Maritime Buyers Alliance (ZEMBA), which includes Amazon, Ikea and Patagonia, is buying zero-emission shipping from 2025.
+
+For long-haul flights, Lenton expects synthetic "power-to-liquid" jet fuel made from green hydrogen and CO2. It costs more but has fewer impurities, so it causes fewer contrails, which also warm the planet. Aviation could need about 3.5% of green hydrogen, more if flying keeps growing. He adds that flying less matters as much as cleaner fuel.
+
+<!-- tag: sweden -->
+In Sweden, "flight shame" (*flygskam*), started in 2018 by Olympic champion Björn Ferry and taken up by opera singer Malena Ernman, Greta Thunberg's mother, was followed by a 4% drop in passengers at Swedish airports within a year, while flying grew elsewhere in Europe.
+
 ## Sources
 
 - International Energy Agency, Aviation. https://www.iea.org/energy-system/transport/aviation
@@ -49,3 +61,4 @@ In the meantime, many airlines are turning to SAF, or sustainable aviation fuel.
 - Electrek, Universal Hydrogen passenger hydrogen-electric plane maiden flight, March 2023. https://electrek.co/2023/03/02/universal-hydrogen-passenger-hydrogen-electric-plane-maiden-flight/
 - Canary Media, the smelly, greasy truth about how sustainable aviation fuel is made. https://www.canarymedia.com/articles/air-travel/the-smelly-greasy-truth-about-how-sustainable-aviation-fuel-is-made
 - Climate Action 100+, global sector strategy: aviation, 2022. https://www.climateaction100.org/approach/global-sector-strategies/aviation/
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)
