@@ -2,12 +2,14 @@
 title: Renewables on Track to Overtake Coal
 category: solutions
 tags: ["#energy-transition", "#renewables", "#phaseout"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: renewable energy, coal phase-out, International Energy Agency, IEA, China, India, United Kingdom, solar, wind, hydroelectricity, Greece, coal imports, coal mining, World Resources Institute, Ember, Climate Action Tracker, Chile, energy mix
+updated: 2026-12-04
+summary: renewable energy, coal phase-out, International Energy Agency, IEA, China, India, United Kingdom, solar, wind, hydroelectricity, Greece, coal imports, coal mining, World Resources Institute, Ember, Climate Action Tracker, Chile, energy mix, Tim Lenton, Positive Tipping Points, end of UK coal, carbon price floor, merit order, Didcot A, last UK coal plant September 2024, dash for gas, Chile coal 40 to 17 percent, US coal 48 to 16 percent, China coal 61 percent, India coal 75 percent
 related:
   - FACTS About Fossil Fuel (Oil and Gaz) Industry
   - The Energy Supercycle is Unstoppable
+  - positive-tipping-points
 ---
 
 # Renewables on Track to Overtake Coal
@@ -34,6 +36,26 @@ Many factors shape how easily a country can make this shift, including populatio
 
 The World Resources Institute highlights the UK and Chile as two countries that have cut coal successfully in very different national situations. Together they offer two distinct playbooks for other coal-reliant countries.
 
+## The end of UK coal as a tipping point (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, treats the end of UK coal as a textbook tipping point and looks at which countries could follow ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)).
+
+<!-- tag: uk -->
+On 18 August 2019 the cooling towers of Didcot A power station, which once powered a million homes, were blown up. Coal had supplied 38% of UK power in 2012; by 2019 it was down to 2%, and the last plant closed in September 2024. Lenton credits a **carbon price floor**, a minimum price on power station emissions that rose over time. Power plants are normally run cheapest first (the "merit order"), and coal used to come before gas. When the carbon price went up in 2015, gas became cheaper than coal. Coal plants became loss-making almost overnight, investors pulled out, others followed, and idle plants were demolished, which made the change irreversible. By 2020, wind, solar and biomass supplied the 38% that coal had supplied in 2012. Lenton adds that it helped that UK coal mining had already closed, and that the 1990s "dash for gas" had cut coal from 62% of power in 1991 to 33% in 1997.
+
+Lenton sees the same pattern elsewhere. Chile cut coal from 40% of its power in 2017 to 17% in 2023 without subsidies, and the energy company Enel closed all its Chilean coal plants in 2022.
+
+<!-- tag: us -->
+In the US, coal fell from 48% of power in 2008 to 16% in 2023, and Lenton expects no coal by 2030 on current trends.
+
+<!-- tag: china -->
+China still produces about half of the world's coal power, but coal's share of its own electricity fell from 81% in 2007 to 61% in 2023.
+
+<!-- tag: india -->
+India still gets 75% of its power from coal, with fast-growing demand and a large coal mining industry.
+
+Worldwide, coal was 36% of power in 2023, and Lenton notes it needs to fall to about 4% by 2030 for 1.5°C, in line with the Climate Action Tracker figure above. Coal plants being built or planned are half the number of 5 years ago and under a quarter of 10 years ago, and Turkey, Vietnam and Bangladesh have cancelled most of their coal plans.
+
 ## Key facts
 
 - Renewables overtook coal in the global electricity mix in 2025, with 33.8% against 33.0%, as the IEA had forecast (Ember, Global Electricity Review 2026).
@@ -51,3 +73,4 @@ The World Resources Institute highlights the UK and Chile as two countries that 
 - Climate Action Tracker, Paris Agreement Benchmarks for the Power Sector, September 2023. https://climateactiontracker.org/documents/1159/CAT_2023-09-19_Briefing_ParisBenchmarks_PowerSector.pdf
 - International Energy Agency (IEA), renewable capacity growth projections
 - Ember, "Global Electricity Review 2026", 21 April 2026. https://ember-energy.org/latest-insights/global-electricity-review-2026/
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)

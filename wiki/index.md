@@ -1,6 +1,6 @@
 # Climate Action Wiki: Master Index
 
-Last updated: 2026-11-23
+Last updated: 2026-12-04
 
 This index lists all pages in the wiki, organised by category. Use it as the first stop when answering a query.
 
@@ -171,6 +171,7 @@ Summaries of every ingested source file.
 | [[marginal-wells-methane-newscientist-2026]] | New Scientist (Nov 2026): US marginal wells give 5% of oil and gas output but 40% of supply-chain methane (58% of well-site); 10x more polluting per unit; MethaneSat, EDF preprint; Trump rollback |
 | [[antarctica-permafrost-co2-newscientist-2026]] | New Scientist (Nov 2026): Taylor Valley soil CO2 rose from 1.7 to 9.5 g/m²/day (2020-2025); up to 76.8 Mt CO2/year across ice-free Antarctica, about Chile's emissions; cause unclear |
 | [[us-hyperscale-datacentres-electricity-newscientist-2026]] | New Scientist / Nature Sustainability (Nov 2026): 403 US hyperscale data centres used ~82 TWh (1.8% of US electricity, up to 99 TWh), 54% from fossil fuels, ~25.7 Mt CO2 a year; 76% of Americans oppose a local data centre |
+| [[lenton-positive-tipping-points-part2-2026]] | Tim Lenton, *Positive Tipping Points* Part II (Transformation, Ch. 7-12): social and technological tipping (suffragettes, horses to cars, 3.5% rule), the Greta effect and supply-side policy, Norway EVs (0.5% to 90% by 2023), UK coal (38% to 0% by Sept 2024), Denmark and UK wind, solar learning rate, green hydrogen cascade and green ammonia "super-leverage point", diets and alternative proteins, TIST and johads |
 
 ---
 
@@ -273,6 +274,7 @@ Funding the transition: investment, risk, green banking.
 | [[Carbon Footprint of Various Energies]] | Emissions per energy source |
 | [[Companies and Communities Driving Sustainability]] | Bottom-up sustainability action versus government policy |
 | _Data 360 - September 2025 | Data snapshot: September 2025 |
+| [[positive-tipping-points]] | Hub: Tim Lenton's positive tipping points explained (reinforcing feedback, S-curves, increasing returns, first followers, cascades, super-leverage points, early opportunity signals), the Norway EV and UK coal evidence, one entry for each solution (EVs, wind and solar, coal, hydrogen, shipping, steel, diets, nature, movements, fossil fuel supply), and the September 2026 Earthshot report |
 
 ### Behaviour Change (`wiki/concepts/behavior-change/`)
 

@@ -2,12 +2,14 @@
 title: Active Travel and Human-Powered Transport
 category: solutions
 tags: ["#transport", "#behaviour"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: active travel, walking, cycling, short car journeys, transport emissions UK, SUV emissions, noise pollution, road infrastructure cost, fourth-power law, cycling to work, health benefits of cycling, air pollution deaths, road safety, 15-minute city, behaviour change
+updated: 2026-12-04
+summary: active travel, walking, cycling, short car journeys, transport emissions UK, SUV emissions, noise pollution, road infrastructure cost, fourth-power law, cycling to work, health benefits of cycling, air pollution deaths, road safety, 15-minute city, behaviour change, Tim Lenton, Positive Tipping Points, tipping away from cars, Pontevedra car-free centre, Copenhagen cycling, Bogota Ciclovia, Raahgiri Day Gurugram, London transport tipping point, cars and downtown land
 related:
   - Electrify Everything
   - EV Progress
+  - positive-tipping-points
 ---
 
 # Active Travel and Human-Powered Transport
@@ -57,6 +59,24 @@ The health case is just as strong. Only 30 minutes of moderate exercise on most 
 
 **Week 4: keeping it going.** On days when the car feels easier, use music or a podcast to keep yourself going, and plan scenic routes to keep things interesting. If you cycle, think about a safety course to build your confidence, and share your progress to encourage others.
 
+## Tipping away from cars (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, argues that electric cars are not enough: to stay near 1.5°C, car use must also fall in rich countries ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). He points out that cities were built for people for most of history, and that in some US cities cars now take up to 70% of downtown land, mostly for parking. Some places have already tipped the other way.
+
+<!-- tag: spain -->
+In Pontevedra, Spain, a city of 80,000 people, mayor Miguel Anxo Fernández Lores took office in 1999 when 14,000 cars a day passed his window and the centre was in decline. Within a month, the whole 300,000 m² medieval centre was pedestrianised, with free parking around the edge and traffic calming everywhere. Lenton reports 70% less CO2, over 70% of former car trips now made on foot or by bike, traffic deaths down 10 times and 12,000 new residents, all paid for locally. Because residents can see the benefits, the change keeps reinforcing itself.
+
+<!-- tag: denmark -->
+Copenhagen had under 10% of trips by bike after the Second World War. After the 1970s oil crisis it brought in car-free days, less parking, more space for walking and cycling, and a large tax on new cars. By 2018 half of all trips in the city were by bike, and in 2020 it counted 736,600 bikes against 132,200 cars. (The 18% figure above is for Denmark as a whole.)
+
+Lenton also cites Bogotá's Ciclovía, running since 1974, where about 120 km of roads close to cars every Sunday and holiday and about 1.5 million people walk and cycle.
+
+<!-- tag: india -->
+Raahgiri Day in Gurugram, India, closed 4.5 km of road in 2013 and drew 10,000 people. Within 5 years it had spread to more than 70 cities, and about 30% of participants in Gurugram and Mumbai bought bikes.
+
+<!-- tag: uk -->
+In the UK, only 2% of people say the bike is their main way of getting around. London is different: 43% of trips are made walking or cycling and 21% by public transport, and Lenton argues London has passed a tipping point in transport.
+
 ## Further resources
 
 - 15 Minute City. https://www.15minutecity.com/
@@ -82,3 +102,4 @@ The health case is just as strong. Only 30 minutes of moderate exercise on most 
 - UK Committee on the Medical Effects of Air Pollutants, dementia report, 2022. https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1090376/COMEAP-dementia-report-2022.pdf
 - British Medical Journal, University of Glasgow commuting and health study, 2017
 - Royal College of Physicians, air pollution and early deaths in the UK
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)

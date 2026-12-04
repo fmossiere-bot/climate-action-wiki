@@ -1,15 +1,15 @@
 ---
-title: Climate Tipping Points: what they are, which are already close, and where the good ones sit
+title: "Climate Tipping Points: what they are, which are already close, and where the good ones sit"
 category: climate-science
 tags: ["#science", "#key-ideas", "#carbon", "#ocean", "#forest"]
-sources: ["raw/papers/Positive Tipping Points – Part I summary.pdf"]
+sources: ["raw/papers/Positive Tipping Points – Part I summary.pdf", "Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-09-17
-updated: 2026-11-22
+updated: 2026-12-04
 summary: climate tipping points, Tim Lenton, John Schellnhuber tipping elements, 16 elements 5 in danger zone 1.25C, reinforcing damping feedback, S-curve, Norway EVs 0.25 to 84 percent, UK coal 40 to 2 percent, wind solar double every 3 years, Wright's Law learning by doing, Greenland ice sheet 7 metres sea rise, West Antarctica Thwaites Pine Island 3 metres, AMOC slowed 15 percent, Subpolar gyre North Atlantic, Amazon savannisation 40 percent, permafrost 2x human emissions, Antarctic permafrost CO2 Taylor Valley 76.8 million tonnes, coral reefs 70-90 percent at 1.5C, Dansgaard-Oeschger events, positive tipping points, social tipping points, hothouse Earth, climate niche
 related:
   - amoc-collapse-carbon
+  - positive-tipping-points
   - amoc-monitoring-guardian-2026
-  - record-hot-ocean-el-nino-2026
   - wildfires-climate-feedback
   - its-too-late
 ---
@@ -63,29 +63,7 @@ A system close to a tipping point recovers more slowly from small shocks and swi
 
 ## Positive tipping points
 
-Tipping points can also work in a good direction. The same mechanics that build up climate risk can build up climate solutions, if the right feedbacks are set off.
-
-### The Norway EV S-curve
-
-Battery cars went from **0.25% of new sales in 2010 to 84% in 2024**, while petrol and diesel fell from 94% to 4%. Growth followed an "S-curve": slow, then very fast, then levelling off. Worldwide, electric car sales double about every year and a half, so three more doublings would make them the majority. Three reinforcing feedbacks were at work:
-
-1. Learning by doing (Wright's Law): the more we make something, the better we get at it. The labour needed to build an aircraft fell by 20% each time production doubled. Solar and batteries got about 10× cheaper in a decade
-2. Economies of scale: the more we make, the cheaper it gets
-3. Supporting technology: more chargers → more EVs → more chargers
-
-Norway's tax policy made EVs cost the same as petrol cars, which tipped buyers over.
-
-### UK coal
-
-Coal fell from **40% of UK electricity in 2012 to 2% in 2019**. The turning point was a rising minimum price on carbon from 2013, which made coal plants lose money almost overnight. Wind, solar and biomass filled the gap (not gas), doubling every four years. Hardly anyone noticed.
-
-### Wind and solar today
-
-Wind and solar now **double worldwide about every three years**. Solar is forecast to supply over half of the world's electricity by the middle of the century.
-
-### Money can tip too
-
-When UK coal started losing money, investors pulled out. That made coal weaker, so more investors pulled out. It is the mechanics of a run on a bank, working in a good direction.
+Tipping points can also work in a good direction. Tim Lenton's book *Positive Tipping Points* argues that the same self-reinforcing feedback can drive fast change in society and technology, as electric cars did in Norway and the end of coal did in the UK. Those examples, the ideas behind them, and Lenton's case for EVs, wind and solar, green hydrogen, diets and nature now have their own page: [Positive Tipping Points](../concepts/key-ideas/positive-tipping-points.md). The second half of the book is summarised in [Positive Tipping Points, Part II](../sources/lenton-positive-tipping-points-part2-2026.md).
 
 ## Where do tipping points come from historically
 
@@ -104,28 +82,10 @@ Lenton sums up his argument this way: **bad tipping points in climate and societ
 
 Simon Sharpe, a colleague of Lenton's, argues we must go "Five Times Faster", cutting emissions by ~7% a year. That gives good odds of staying below 2°C, and maybe 1.7°C if we get there quickly. Ten times faster would keep 1.5°C within reach. The UK power sector did cut emissions by 10% a year for a while, so it has been done, though not across every sector at once.
 
-## September 2026: which positive tipping points are closest?
-
-A follow-up **University of Exeter and Earthshot Prize report** (September 2026, lead author Dr Steve Smith) applies Lenton's framework to 51 priority areas across five environmental goals: protecting nature, cleaning the air, reviving oceans, eliminating waste and tackling the climate crisis.
-
-Its main finding is that **clean electricity is the transition with the most leverage**. Cheaper solar and wind set off a chain of benefits: better economics for EVs, cheaper heat pumps, cleaner industry and less air pollution, all of which then increase demand for more renewables. Solar and wind have already passed positive tipping points in many major markets. Coordinated policies across power, transport and heating could bring each sector's tipping point forward by 2 to 8 years.
-
-Other levers close to their positive tipping points:
-
-- **Global commodity supply chains** (beef, soy, palm oil, timber, cocoa, coffee): a small number of firms, banks and regulators control this trade. Lining up EU, China, UK and US standards could make deforestation-free products the global norm
-- **Clean cooking and household energy**: pay-as-you-go and small-scale solar are close to a tipping point for the 2.1 billion people still cooking with solid fuels
-- **Methane abatement**: Smith calls it *"one of the fastest levers we have available for limiting peak warming"*, and satellites and drones now reveal leaks that used to be invisible
-- **Adaptation itself**: flood defences and resilient infrastructure reduce losses, which lowers insurance and borrowing costs, which attracts more investment
-
-**The problem is where the money goes, more than how much there is.** The report cites the UN State of Finance for Nature 2026: $7.3 trillion per year goes to activities that damage nature, against $220 billion per year for nature-based solutions. That is a ratio of about $33 spent damaging nature for every $1 spent protecting it. As Smith puts it, *"That's a political choice and it's not a lack of finance. It's where it's used."*
-
-For the biggest lever, clean electricity, the obstacle is **where investment goes**: Africa has 60% of the world's best solar resources but attracts under 2% of global clean-energy investment.
-
-*Source: [Earthshot Positive Tipping Points (source summary)](../sources/earthshot-positive-tipping-points-guardian-2026.md); Guardian, Matthew Pearce, 10 September 2026*
-
 ## Sources
 
 - Tim Lenton, *Positive Tipping Points*, 2024. Part I: "Urgency"
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)
 - Simon Sharpe, *Five Times Faster*, 2023
 - New Scientist, Syris Valentine, "Antarctica's permafrost is emitting worrying amounts of CO2", 4 November 2026. Study: Ruggiero et al., Global Biogeochemical Cycles, DOI: 10.1029/2026GB009134
 - Lenton and Schellnhuber, original "tipping elements" concept, Nature, 2008. Updated to 16 elements in the McKay et al. *Science* review, 2022

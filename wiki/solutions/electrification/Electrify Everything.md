@@ -2,9 +2,10 @@
 title: Electrify Everything
 category: solutions
 tags: ["#electrification", "#energy-transition", "#transport", "#buildings", "#industry", "#key-ideas"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-11-22
-summary: electrify everything, renewable electricity share, Mark Jacobson Stanford, IEA net zero roadmap, EV sales, EU 2035 fossil fuel car ban, UK 2030 ICE phase-out, China EV targets, building decarbonisation, operational carbon, embodied carbon, heavy industry emissions, steel, cement, plastics, fertilisers, nitrogen fertiliser emissions, biochar, plastic pollution, bioplastics, fashion industry emissions, greenwashing, packaging, reusable bags, COP31 35 by 35 electrification target, electricity share of final energy 2035, Samuel Guéret Climate Action Tracker, renewables third of global power 2025
+updated: 2026-12-04
+summary: electrify everything, renewable electricity share, Mark Jacobson Stanford, IEA net zero roadmap, EV sales, EU 2035 fossil fuel car ban, UK 2030 ICE phase-out, China EV targets, building decarbonisation, operational carbon, embodied carbon, heavy industry emissions, steel, cement, plastics, fertilisers, nitrogen fertiliser emissions, biochar, plastic pollution, bioplastics, fashion industry emissions, greenwashing, packaging, reusable bags, COP31 35 by 35 electrification target, electricity share of final energy 2035, Samuel Guéret Climate Action Tracker, renewables third of global power 2025, Tim Lenton, Positive Tipping Points, great connector, renewables and EVs reinforcing, battery storage 37 GW, vehicle-to-grid, electricity 20 to 80 percent of final energy, energy access Africa 760 million, Namibia solar, Bboxx pay-as-you-go solar, energy use in the Global North, Japan Cool Biz, heat pumps
 related:
   - Car Life Cycle Emissions - EV vs Combustion
   - Cement and Concrete - A Hidden Climate Problem
@@ -69,6 +70,19 @@ Electrification became the main goal of COP31 in Antalya. The Turkish presidency
 
 The target has drawn criticism for not saying where the extra electricity should come from. Renewables supplied about a third of the world's electricity in 2025, so electrification only cuts emissions as fast as the grid gets cleaner ([Kite Insights](../../sources/kite-insights-cop31-preview-2026.md)). Samuel Guéret of Climate Action Tracker argues the target "needs to be one of a suite of complementary actions that also includes scaling up renewables, improving energy efficiency and phasing out fossil fuels" ([We Don't Have Time](../../sources/cop31-implementation-wdht-2026.md)). Paying for grids, storage and efficiency also remains a barrier for many poorer countries.
 
+## The great connector (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, calls the power sector the "great connector", comparing it to the AMOC ocean current, which links different parts of the climate ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). Cheaper renewable power is a reason to electrify everything possible, which also improves efficiency. The strongest link, in his view, runs between renewables and electric cars. EVs will make up about 90% of the battery market in 2030, so they push battery prices down (about 20% per doubling of capacity), and cheaper batteries make solar and wind easier to store. Global battery storage was about 37 GW at the end of 2023 and needs to grow 10 times by 2030. EVs can also act as storage, charging when power is plentiful and feeding back at peak times. Lenton argues electricity could grow from about 20% of final energy use today to up to 80% at net zero.
+
+He sees finance as a major barrier in poorer countries, where interest rates are higher. In 2019 about 760 million people had no electricity, nearly 600 million of them in Sub-Saharan Africa (43% of Africans). The IEA estimates that $30 billion a year until 2030 would give everyone electricity, against about $10 billion invested in 2019 and around $1 trillion a year in direct fossil fuel subsidies. By Lenton's figure, Africa has 40% of the world's solar potential. He points to Namibia, where grid solar rose from 2% in 2014 to 37% in 2022, and to the off-grid company Bboxx, whose pay-as-you-go solar saves households about $200 a year and now reaches 3.6 million people.
+
+Lenton also argues that rich countries need to use less energy. The average person uses 2,500 watts, the UK 1.5 times that and the US 3.5 times.
+
+<!-- tag: uk -->
+The UK cut energy use per person by 35% between 2005 and 2020 while GDP per person rose 10%.
+
+Japan's "Cool Biz" campaign of 2005 encouraged office workers to drop jackets and ties so offices could be kept at 28°C instead of 24°C in summer. Lenton describes it as a social norm tipping point: by 2009, 57% of workplaces had adopted it, with 87% approval, and it saved about 0.5 million tonnes of CO2 in 2005 and over 1 million tonnes in 2006. For heating, he highlights heat pumps, which use 3-5 times less energy than gas boilers but meet only about 10% of heating needs today.
+
 ## Sources
 
 - REN21, Renewables 2022 Global Status Report. https://www.ren21.net/gsr-2022/pages/keymessages/keymessages/
@@ -103,3 +117,4 @@ The target has drawn criticism for not saying where the extra electricity should
 - DW, Natalie Muller, 16 November 2026. https://www.dw.com/en/can-a-coalition-of-the-willing-create-momentum-for-a-fossil-fuel-phaseout/a-79926748
 - Kite Insights, What to know ahead of UNFCCC COP31, November 2026
 - We Don't Have Time, Sarah Chabane, November 2026. https://www.wedonthavetime.org/events/cop31
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)

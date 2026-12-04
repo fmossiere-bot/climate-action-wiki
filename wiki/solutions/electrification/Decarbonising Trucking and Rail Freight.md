@@ -2,9 +2,10 @@
 title: Decarbonising Trucking and Rail Freight
 category: solutions
 tags: ["#transport", "#ev", "#alternative-fuels", "#battery"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-11-22
-summary: medium and heavy duty trucks, battery electric trucks, BEV trucks, fuel cell electric trucks, FCEV, hydrogen trucks, electrofuels, rail electrification, battery trains, India rail electrification, California Advanced Clean Trucks, Advanced Clean Fleets, diesel particulate matter, environmental justice, graphene batteries, total cost of ownership, TCO, IDTechEx, TNO report, Flipturn, diesel to electric trains, overhead lines, WBCSD, rail abatement cost, China rail expansion
+updated: 2026-12-04
+summary: medium and heavy duty trucks, battery electric trucks, BEV trucks, fuel cell electric trucks, FCEV, hydrogen trucks, electrofuels, rail electrification, battery trains, India rail electrification, California Advanced Clean Trucks, Advanced Clean Fleets, diesel particulate matter, environmental justice, graphene batteries, total cost of ownership, TCO, IDTechEx, TNO report, Flipturn, diesel to electric trains, overhead lines, WBCSD, rail abatement cost, China rail expansion, Tim Lenton, Positive Tipping Points, tipping cascade cars to lorries, electric buses China Shenzhen, Santiago e-buses, India 50,000 e-buses, electric vans, e-cargo bikes, hydrogen lorries twice the cost, robotaxis mobility-as-a-service
 related:
   - Electrify Everything
   - EV Progress
@@ -64,6 +65,19 @@ A study by TNO, cited by Transport & Environment, found that by 2035 all new ele
 
 As regulation forces fleets to switch, managing charging is becoming a core skill in its own right. Flipturn, a platform that manages EV charging for fleets, was featured on the *My Climate Journey* podcast. Its co-founder and CEO, Katie Siegel, previously helped grow Samsara (a tracking and data platform for trucking and logistics) through its stock market listing. She explained how California's Advanced Clean Fleets law is pushing fleet managers to treat buying power and charging efficiently as central to running a freight business, rather than an afterthought.
 
+## As a positive tipping point (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, sees freight as part of a tipping cascade that has happened before ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). After cars replaced horses, lorries followed: on the London to Folkestone road, the lorry share of freight went from 41% in 1911 to 95% in 1922. Today, he argues, cheaper batteries from the electric car boom are bringing forward tipping points for buses, vans and lorries.
+
+Electric buses are already cheaper than diesel over their lifetime in much of the world, Lenton says, even though they cost more up front (leasing the batteries and subsidies help). Globally they were just over 4% of bus sales in 2022. Santiago in Chile has the largest fleet outside China, and India plans 50,000 e-buses. Europe and the US are far behind.
+
+<!-- tag: china -->
+China has nearly all of the world's electric buses, about 600,000, and bought 138,000 in 2022, a third of its bus market. Shenzhen had an all-electric fleet of 16,000 buses by 2018. Electric heavy lorries were 4% of sales in China in 2022.
+
+Electric vans were just under 4% of sales in 2022, with e-cargo bikes taking on last-mile deliveries. Electric heavy lorries were just over 1% of global sales, but Lenton argues their total cost is already competitive with diesel, a more optimistic view than the 2025 McKinsey figure above. He notes that hydrogen lorries cost about twice as much as battery ones, and that battery lorries are getting cheaper faster. Since usually one technology wins, he expects land transport to take only 10-15% of future green hydrogen demand.
+
+Self-driving robotaxis could in theory make owning a car unnecessary, because a car is parked most of the time. Lenton is cautious: full self-driving has proved much harder than expected and is unlikely to be widely available before 2035, while other transport tipping points are already under way.
+
 ## Sources
 
 - GreenBiz, why the future of long-haul heavy trucking probably includes lots of hydrogen. https://www.greenbiz.com/article/why-future-long-haul-heavy-trucking-probably-includes-lots-hydrogen
@@ -85,3 +99,4 @@ As regulation forces fleets to switch, managing charging is becoming a core skil
 - Automotive World, on the MAN Truck & Bus and McKinsey Center for Future Mobility report, 8 September 2026. https://www.automotiveworld.com/news/man-report-projects-15-35-bev-truck-share-in-eu-by-2030/
 - My Climate Journey podcast, Flipturn and the electrification of trucking. https://podcasts.apple.com/ie/podcast/my-climate-journey/id1462776122
 - The Climate Drive, "Switch from diesel to electric in rail transportation", explained by WBCSD. https://www.theclimatedrive.org/es/action-library/switch-from-diesel-to-electric-in-rail-transportation
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)

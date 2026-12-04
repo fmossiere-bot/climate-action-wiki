@@ -2,9 +2,10 @@
 title: "Forests and Land: Our Most Important Carbon Sink"
 category: solutions
 tags: ["#forest", "#carbon", "#nature"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-11-22
-summary: "Forests absorb roughly 30% of the carbon humans emit each year, making them one of the most important tools we have against climate change. But that role is under serious threat. In 2024, tropical forest loss nearly doubled compared to the previous year, driven by fires, drought and agricultural expansion. Some forests are already becoming net carbon emitters rather than absorbers. Mixed forests outperform monocultures significantly, capturing up to 25% more carbon. The priority is clear: protect what exists first, then restore. Reforestation helps, but it cannot replace primary forests that took centuries to develop. Also covers: Tropical Forest Forever Facility TFFF funding gap, $4 per hectare, Brazil Amazon deforestation down 41 percent, 8 million hectares lost 2024, Indigenous Peoples and local communities 54 percent of intact forests, sociobioeconomy, land defenders killed, $7.3 trillion harmful finance vs $220 billion nature-based solutions, Ireland temperate rainforest, Hometree Wild Atlantic Rainforest Project."
+updated: 2026-12-04
+summary: "Forests absorb roughly 30% of the carbon humans emit each year, making them one of the most important tools we have against climate change. But that role is under serious threat. In 2024, tropical forest loss nearly doubled compared to the previous year, driven by fires, drought and agricultural expansion. Some forests are already becoming net carbon emitters rather than absorbers. Mixed forests outperform monocultures significantly, capturing up to 25% more carbon. The priority is clear: protect what exists first, then restore. Reforestation helps, but it cannot replace primary forests that took centuries to develop. Also covers: Tropical Forest Forever Facility TFFF funding gap, $4 per hectare, Brazil Amazon deforestation down 41 percent, 8 million hectares lost 2024, Indigenous Peoples and local communities 54 percent of intact forests, sociobioeconomy, land defenders killed, $7.3 trillion harmful finance vs $220 billion nature-based solutions, Ireland temperate rainforest, Hometree Wild Atlantic Rainforest Project, Tim Lenton, Positive Tipping Points, TIST tree planting Kenya Tanzania, kujengana, carbon payments for farmers, johads Rajasthan Rajendra Singh, Thailand agroforestry Khao Din, keystone species, valuing nature, biodiversity credits, 20 dollars per tonne to stop Amazon deforestation"
 related:
   - tfff-funding-gap-dw-2026
   - community-forest-economies-wri-2026
@@ -95,6 +96,17 @@ One attempt to change the maths is the Tropical Forest Forever Facility, launche
 ---
 
 Forests are doing essential work for the climate, and that work is being undermined faster than most people realise. Land management is central to climate policy, not a side issue.
+### As a positive tipping point (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, argues that nature and farming can tip for the better too, often from the bottom up ([Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)). His main example is TIST, a programme that began in Tanzania in 1999 and reached farming communities around Mount Kenya in 2004. Groups of 6-12 farmers planted trees on their own land, ran their own seedling nurseries and were paid for the carbon the trees stored. It spread by word of mouth, guided by the Swahili idea of *kujengana*, "to build each other up". Today it has over 40,000 groups, more than 265,000 farmers and over 28 million trees, storing more than 7 million tonnes of carbon, more than the lifetime emissions of over 200,000 Kenyans. Lenton says it tipped because it was affordable, attractive and accessible, and because it worked with nature's own tendency to grow.
+
+<!-- tag: india -->
+In Rajasthan, India, traditional ponds called johads once refilled the groundwater, until logging silted them up. In 1985 Rajendra Singh's NGO, Tarun Bharat Sangh, helped the village of Gopalpura clear one johad, and the nearby well filled again. Once 9 had been repaired, all the wells refilled, and farming and the forest came back. The practice has spread to over 800 villages and more than 5,000 johads.
+
+Thailand's forest cover fell from 53% in 1961 to 29% in 1985, as farmers in provinces such as Nakhon Sawan cut forest for export crops and fell into debt. From 1986, villagers in Khao Din, supported by Save the Children, went back to traditional agroforestry, growing trees and crops together, starting from 8 acres of demonstration plots. Now 40 villages do the same.
+
+Lenton stresses that there is no one-size-fits-all tipping point for nature, but there are reinforcing loops everywhere, including keystone species such as wolves in Yellowstone. He argues that bottom-up projects can only go so far unless the top-down drivers of nature loss, above all demand for beef, are tackled. He also argues nature must be valued properly. Research he cites suggests about $20 per tonne of CO2 removed could stop Amazon deforestation and pay for large-scale regrowth, if the money reaches the people who now profit from clearing. Because nature cannot be replaced, he argues that "biodiversity credits" do not work and that economics needs to change how it counts progress.
+
 # Sources
 - WRI. https://www.wri.org/insights/forest-carbon-sink-shrinking-fires-deforestation
 - The Guardian, 21 May 2025. https://www.theguardian.com/environment/2025/may/21/fires-record-loss-forests-global-heating-agriculture-logging-brazil-bolivia-aoe
@@ -103,3 +115,4 @@ Forests are doing essential work for the climate, and that work is being undermi
 - World Resources Institute, Wanjira Mathai, November 2026. https://www.wri.org/insights/community-led-forest-communities-economy
 - Hometree, Rainforest Fundraiser, November 2026. https://www.hometree.ie/fundraiser
 - Visual Capitalist, Srijaa Chatterjee, 10 June 2026. https://www.visualcapitalist.com/cp/europes-most-forested-countries/
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)

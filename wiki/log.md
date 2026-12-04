@@ -2708,3 +2708,11 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Source: `raw/papers/Datacentre-NS.pdf`
 - Created: `wiki/sources/us-hyperscale-datacentres-electricity-newscientist-2026.md`
 - Updated: `wiki/sectors/digital/ai-data-centre-energy-crisis.md`: new November 2026 section on US hyperscale electricity use and emissions (tagged #us)
+
+## [2026-12-04] ingest | Positive Tipping Points, Part II: Transformation (Tim Lenton)
+- Source: `raw/papers/Positive Tipping Points - Part II - Transformation (all chapters).md`
+- Created: `wiki/sources/lenton-positive-tipping-points-part2-2026.md`, `wiki/concepts/key-ideas/positive-tipping-points.md` (hub; absorbs the positive tipping points and September 2026 Earthshot sections from climate-tipping-points)
+- Updated: `wiki/climate-science/climate-tipping-points.md`: positive tipping material moved to the hub, short pointer paragraph left
+- Updated (one "Tim Lenton" section each): Climate Communications; Climate Politics and Climate Justice; FACTS About Fossil Fuel (Oil and Gaz) Industry; EV Progress; Decarbonising Trucking and Rail Freight; Active Travel and Human-Powered Transport; FACTS about Wind Energy; Renewable on Track to overtake Coal; FACTS about Solar Energy; Electrify Everything; FACTS about Clean & GREEN Hydrogen; Decarbonising Aviation and Shipping; Why Eating Less Meat...; Forests and Land
+- Updated (Go deeper and Sources only): `wiki/myths/its-too-late.md`, `wiki/myths/individual-action-pointless.md`, `wiki/myths/low-carbon-steel-impossible.md`
+- Related only: `wiki/solutions/food/lab-grown-meat.md` (own research, body untouched)

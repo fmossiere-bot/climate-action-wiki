@@ -8,6 +8,7 @@ summary: lab-grown meat, cultured meat, in vitro meat, plant-based meat, bioreac
 related:
   - agriculture-planetary-footprint
   - FACTS about Farming and Food production
+  - positive-tipping-points
 ---
 
 # Summary

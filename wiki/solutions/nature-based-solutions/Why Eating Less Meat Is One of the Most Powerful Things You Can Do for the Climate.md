@@ -1,15 +1,16 @@
 ---
 title: Why Eating Less Meat Is One of the Most Powerful Things You Can Do for the Climate
 category: solutions
-tags:
-  - food
-  - behaviour
-  - meat
+tags: ["#food", "#behaviour", "#meat"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2025-06-01
-updated: 2026-10-28
+updated: 2026-12-04
 summary: |-
   Animal agriculture is a significant source of greenhouse gas emissions. Favoring plant-based foods reduces demand, thereby reducing land clearing, fertilizer use, and greenhouse gas emissions.
   The meat-centric Western diet is on the rise globally. Limiting red meat to 3 portions/week and avoiding overeating reduces emissions and can feed more people, preventing deforestation for new farmland.  Beef produces 5x more emissions then chicken, and 60x more than legumes. Project drawdown solutions
+  Also covers: Tim Lenton, Positive Tipping Points, diets tipping, social norms on meat, peak meat, nudging vegetarian options, alternative proteins, plant-based milk market share, cultured meat ban Italy, meat and dairy lobbying, Denmark fat tax, beef and tropical deforestation, double dividend regrowing forests
+related:
+  - positive-tipping-points
 ---
 
 
@@ -115,6 +116,18 @@ Some practical starting points:
 
 
 
+## As a positive tipping point (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, argues that changing diets is the key to stopping nature loss and the last quarter of greenhouse gas emissions, the part that comes from farming and land use ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). By his figures, about 80% of farmland is used for animals, which provide only 17% of our calories and 38% of our protein. Beef drives over 40% of tropical deforestation, and livestock cause about 15% of global emissions. Unlike building a green hydrogen economy, he notes, this change is in our own hands, because we eat several times a day.
+
+Meat eating is the norm in most cultures, and support for change is low. In the UN's People's Climate Vote of 2020 (1.2 million people), "promote plant-based diets" was the least popular of 18 policies, at 30%. But Lenton argues norms can tip, as they did with smoking, and only need a minority to start. Meat eating has peaked in New Zealand, Canada and Switzerland and is falling in the UK and US, with young people leading the move to flexitarian, vegetarian and vegan diets. What we eat depends a lot on what the people around us eat, and small nudges work: doubling the vegetarian options on a menu raised vegetarian sales by 41-79%.
+
+To win over the majority, Lenton argues, alternative proteins (plant-based, fermented, or grown from animal cells) must be as tasty and easy as meat, and better for health, animals and the planet. He places them earlier on the S-curve than electric cars or renewables, but ahead of green hydrogen. In the US, plant-based products are 15% of the milk market but only about 1.5% of meat. In the UK, plant-based meat and dairy doubled between 2010 and 2019 while meat eating fell 14%.
+
+Incumbents push back hard, in his account. The meat and dairy industry spends 190 times more on lobbying than alternative proteins in the US, and 3 times more in the EU. Between 2014 and 2020, the EU and US spent £33 million of public money on plant-based alternatives against £35 billion on meat and dairy. Italy backed a ban on cultured meat, and Denmark's 2011 fat tax was dropped after 15 months.
+
+If diets tip, Lenton argues, the gains are large. Replacing 20% of beef with microbial protein could halve deforestation, and replacing 50% of animal products could stop it and free over 6.5 million km² of land for forests to regrow.
+
 # Calculating the impact of a plant-rich diet
 These calculations show how Project Drawdown worked out the impact of a better, plant-rich diet as a climate solution.
 
@@ -133,6 +146,4 @@ These calculations show how Project Drawdown worked out the impact of a better, 
 - FAO Food Balances (2025).
 - WWF, Living Planet Report 2024, October 2024. https://www.worldwildlife.org/publications/2024-living-planet-report
 - PNAS, Marco Springmann et al., March 2016. https://www.pnas.org/doi/10.1073/pnas.1523119113
-
-
-
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)

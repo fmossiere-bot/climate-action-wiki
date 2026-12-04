@@ -2,14 +2,16 @@
 title: "Climate Politics and Climate Justice: Who Is Responsible, and Who Pays"
 category: concepts
 tags: ["#diplomacy", "#cop30", "#eu-policy", "#key-ideas", "#ireland"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
-updated: 2026-11-22
-summary: UNFCCC, Paris Agreement, COP27, COP28, loss and damage fund, Nationally Determined Contributions NDCs, CBDR-RC common but differentiated responsibilities, cumulative emissions since 1751, per capita emissions, fair shares, net-zero commitments, climate litigation, Montana youth case, Ecuador tribal land case, polluting elite, Stockholm Environment Institute Oxfam carbon inequality, 3.5% rule social tipping points, France energy efficiency housing rules, Sultan Ahmed Al-Jaber, fossil fuel exporters, extraction-based accounting, Carbon Brief exported CO2 since 1850, Russia Saudi Arabia Australia, COP31, Make Polluters Pay
+updated: 2026-12-04
+summary: UNFCCC, Paris Agreement, COP27, COP28, loss and damage fund, Nationally Determined Contributions NDCs, CBDR-RC common but differentiated responsibilities, cumulative emissions since 1751, per capita emissions, fair shares, net-zero commitments, climate litigation, Montana youth case, Ecuador tribal land case, polluting elite, Stockholm Environment Institute Oxfam carbon inequality, 3.5% rule social tipping points, France energy efficiency housing rules, Sultan Ahmed Al-Jaber, fossil fuel exporters, extraction-based accounting, Carbon Brief exported CO2 since 1850, Russia Saudi Arabia Australia, COP31, Make Polluters Pay, Tim Lenton, Positive Tipping Points, Montreal Protocol vs Kyoto Protocol, Great Smog 1952 Clean Air Act, coalition of first movers, win-win solutions, William Pitt slave trade, C40 Cities, Porto Alegre participatory budgeting, UK Climate Assembly, French Citizens' Convention for Climate
 related:
   - FACTS About Fossil Fuel (Oil and Gaz) Industry
   - Climate Change Isn't Fair
   - co2-exporters-history-carbon-brief-guardian-2026
   - cop31-antalya-outcomes-2026
+  - positive-tipping-points
 ---
 
 # Climate Politics and Climate Justice: Who Is Responsible, and Who Pays
@@ -80,6 +82,19 @@ Under the policy, properties must be rated for energy efficiency from A (best) t
 - Sustained protest by just 3.5% of a population has historically been enough to force a government to change.
 - 1,587 climate court cases were documented between 1986 and 2020, over three-quarters of them in the US.
 
+## Shocks, coalitions and bottom-up governance (Tim Lenton)
+
+Tim Lenton, in *Positive Tipping Points*, asks what makes politics tip ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). One answer is shocks, but he warns they usually work far too late. London's Great Smog of December 1952 killed just under 3,000 people by official counts, and up to 12,000 by later estimates. Public anger led to the Clean Air Act 1956, about a century after coal smoke began choking the city. Waiting for climate shocks to force action is too risky, Lenton argues, because they could push the climate past tipping points that cannot be undone.
+
+A better model, in his view, is the 1987 Montreal Protocol, which phased out the CFCs that were destroying the ozone layer. It worked because few products were involved, because companies such as DuPont saw that making replacements would be more profitable, and because members could trade CFCs only with other members, so once big producers signed, everyone had to. The 1997 Kyoto Protocol tried to get everyone to agree before anyone acted, and Lenton calls it an overwhelming failure. He compares this with William Pitt's argument in 1792 against waiting for every nation to agree before ending the slave trade, which Britain outlawed in 1807.
+
+His wider point is that "the costs and benefits of tackling climate change are not fixed". Because clean technologies are now often cheaper, a small coalition of first movers can start, and falling costs pull others in. This is the logic of the Paris Agreement's national pledges. Lenton accepts there will be losers, such as coal miners, and argues they need safety nets, which sits alongside the point above that no policy is free of losers.
+
+He also points to action from the bottom up. C40 Cities links the mayors of 96 cities. In Porto Alegre, Brazil, participatory budgeting began in 1988 with only 3% of the budget free for investment. Citizens even voted to raise taxes, investment rose to 17% and then 21%, and the idea spread to more than 100 Brazilian cities by 2001.
+
+<!-- tag: uk, france -->
+Citizens' assemblies are growing too, though Lenton notes their limits. The UK Climate Assembly made stronger recommendations than government policy but had no power to change laws. France's Citizens' Convention for Climate had a stronger mandate, but its results were watered down.
+
 ## Sources
 - UNFCCC, "What is the United Nations Framework Convention on Climate Change?". https://unfccc.int/process-and-meetings/what-is-the-united-nations-framework-convention-on-climate-change
 - OECD, Climate Finance Provided and Mobilised by Developed Countries in 2013-2022, May 2024. https://www.oecd.org/en/publications/climate-finance-provided-and-mobilised-by-developed-countries-in-2013-2022_19150727-en.html
@@ -117,3 +132,4 @@ Under the policy, properties must be rated for energy efficiency from A (best) t
 - Science, Damon Centola research on the 25% tipping point. https://www.science.org/doi/10.1126/science.aas8827
 - The Irish Times, on France's new building emissions rules, 1 January 2024. https://www.irishtimes.com/world/europe/2024/01/01/its-a-nightmare-landlords-in-a-bind-as-france-imposes-tough-new-emissions-rules/
 - The Guardian, Fiona Harvey and Simon Evans, 17 November 2026. https://www.theguardian.com/environment/2026/nov/17/russia-saudi-arabia-and-australia-named-as-biggest-co2-exporters-in-history
+- Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)
