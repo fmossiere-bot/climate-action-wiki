@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "note": "Generated from wiki/myths/ by build_claims.py. Do not edit by hand.",
   "verdicts": {
     "false": {
@@ -324,6 +324,10 @@
         },
         {
           "label": "IEA, water use per unit of energy",
+          "url": ""
+        },
+        {
+          "label": "New Scientist, Alison Flood, 2 December 2026. \"Striking aerial shots show impact of mining the elements needed for green tech\" (Tom Hegen, *The Mineral Age*, Hatje Cantz)",
           "url": ""
         }
       ],
@@ -2376,6 +2380,10 @@
         },
         {
           "label": "Our World in Data, Mining and materials per unit energy",
+          "url": ""
+        },
+        {
+          "label": "New Scientist, Alison Flood, 2 December 2026. \"Striking aerial shots show impact of mining the elements needed for green tech\" (Tom Hegen, *The Mineral Age*, Hatje Cantz)",
           "url": ""
         }
       ],
