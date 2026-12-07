@@ -134,9 +134,14 @@
     "slug": "the-ocean-a-key-climate-ally",
     "filename": "biodiversity-land/The Ocean - a key climate ally.md",
     "label": "The Ocean - A key Climate ally",
-    "summary": "About Whales, About Coral Reef, Phytoplankton - an essential part of the food chain, Mangroves, Incredible Adaptations, Vital Ecosystem Services, Oceanic Island and Seamounts, Southern Ocean, Krills, 2030 goal - protect 30% of the ocean, Blue whales, win for both nature and local communities, piangua, sustainable income, ecologically and economically viable, Saltwater Specialists, 'Breathing' Roots, Sturdy Support Systems, Unique Reproduction, Coastal Protection, Biodiversity Hotspots, Natural Water Filters, Carbon Sinks, Importance for Biodiversity, High Endemism, endemic, Apex Predator Dominance, apex predators, Critical Habitat, Coral Reefs, How it is Protected, Marine National Monument, Co-Management, No-Take Policy, National Marine Sanctuary, Cultural Heritage, Scientific Reference Site, Global Conservation Model, How many seamounts are there, over 100,000, Why are they important, Habitat for Deep-Sea Life, Nutrient Upwelling, 'Oases in the Desert', Can they be protected, Marine Protected Areas (MPAs), International Efforts, New Treaties",
+    "summary": "About Whales, About Coral Reef, Phytoplankton - an essential part of the food chain, Mangroves, Incredible Adaptations, Vital Ecosystem Services, Oceanic Island and Seamounts, Southern Ocean, Krills, 2030 goal - protect 30% of the ocean, Blue whales, win for both nature and local communities, piangua, sustainable income, ecologically and economically viable, Saltwater Specialists, 'Breathing' Roots, Sturdy Support Systems, Unique Reproduction, Coastal Protection, Biodiversity Hotspots, Natural Water Filters, Carbon Sinks, Importance for Biodiversity, High Endemism, endemic, Apex Predator Dominance, apex predators, Critical Habitat, Coral Reefs, How it is Protected, Marine National Monument, Co-Management, No-Take Policy, National Marine Sanctuary, Cultural Heritage, Scientific Reference Site, Global Conservation Model, How many seamounts are there, over 100,000, Why are they important, Habitat for Deep-Sea Life, Nutrient Upwelling, 'Oases in the Desert', Can they be protected, Marine Protected Areas (MPAs), International Efforts, New Treaties, Marine Institute Ireland, post-doctoral fellowships, bluefin tuna, seabirds offshore wind",
     "category": "biodiversity-land",
-    "tags": [],
+    "tags": [
+      "ocean",
+      "nature",
+      "research",
+      "biodiversity"
+    ],
     "keywords": [
       "510 million square kilometres",
       "70%",
@@ -303,6 +308,34 @@
       "farms",
       "panels",
       "degraded"
+    ]
+  },
+  {
+    "slug": "the-island-laboratory",
+    "filename": "biodiversity-land/the-island-laboratory.md",
+    "label": "The Island Laboratory",
+    "summary": "Paul Ricard Oceanographic Institute, Île des Embiez, Var, Mediterranean, Paul Ricard, Alain Bombard, marine biology, sustainable aquaculture, fish feed, fish meal, microalgae, zooplankton, artemia brine shrimps, live prey, noble pen shell Pinna nobilis, parasite, Étang de Thau, seahorses Hippocampus guttulatus, endangered species, captive breeding, habitat restoration, dusky grouper",
+    "category": "biodiversity-land",
+    "tags": [
+      "ocean",
+      "biodiversity",
+      "research",
+      "france",
+      "food"
+    ],
+    "keywords": [
+      "editorial summary",
+      "magazine",
+      "issue",
+      "page",
+      "section",
+      "original title",
+      "author",
+      "photo credits",
+      "translated from french",
+      "reading order fixed",
+      "grande nacre",
+      "artémias"
     ]
   },
   {
@@ -2498,6 +2531,34 @@
     ]
   },
   {
+    "slug": "jean-marc-jancovici",
+    "filename": "concepts/key-ideas/jean-marc-jancovici.md",
+    "label": "Jean-Marc Jancovici, the engineer who taught France to count in carbon",
+    "summary": "Jean-Marc Jancovici, Carbone 4, The Shift Project, Bilan Carbone, ADEME, energy and climate, orders of magnitude, sobriety, sobriété, nuclear, degrowth, green growth, Le Monde sans fin, Christophe Blain, Convention citoyenne pour le climat 2019, Gilets Jaunes, 150 citizens, Climat et résilience law, Un commun accord 2026, citizens' assembly, 2027 presidential election, négaWatt, Climate Fresk, Cédric Ringenbach, Faire sa part, flying less, AG Sustainability Workshops",
+    "category": "concepts",
+    "tags": [
+      "energy",
+      "behaviour",
+      "key-ideas",
+      "france",
+      "individual-actions"
+    ],
+    "keywords": [
+      "editorial summary",
+      "bilan carbone",
+      "carbone 4",
+      "the shift project",
+      "haut conseil pour le climat",
+      "\"le monde sans fin\"",
+      "3. think in orders of magnitude",
+      "5. sobriety is not optional",
+      "convention citoyenne pour le climat",
+      "gilets jaunes",
+      "who",
+      "the mission"
+    ]
+  },
+  {
     "slug": "live-good-life-planetary-boundaries",
     "filename": "concepts/key-ideas/live-good-life-planetary-boundaries.md",
     "label": "Can Everyone Live a 'Good Life' Within Planetary Limits? Guimarães as a Working Case",
@@ -2716,7 +2777,7 @@
     "slug": "ireland-climate-change-in-the-irish-mind",
     "filename": "ireland-hub/IRELAND - Climate Change in the Irish Mind.md",
     "label": "Ireland - Climate Change in the Irish Mind",
-    "summary": "Climate Change in the Irish Mind Wave 2 Report, EPA survey, public opinion on climate change, theory of planned behaviour, climate denial, perceived agency, pluralistic ignorance, government climate priorities, trust in scientists, Peritia Research, RedC survey, Irish commuters, climate communication",
+    "summary": "Climate Change in the Irish Mind Wave 2 Report, EPA survey, public opinion on climate change, theory of planned behaviour, climate denial, perceived agency, pluralistic ignorance, government climate priorities, trust in scientists, Peritia Research, RedC survey, Irish commuters, climate communication, people with disabilities, ChangeABLE survey, GAP Ireland, accessibility, Easy Read, inclusive climate action",
     "category": "ireland-hub",
     "tags": [
       "ireland",
@@ -2731,12 +2792,12 @@
       "74%",
       "pluralistic ignorance",
       "61%",
+      "84%",
+      "ireland",
       "irish",
       "respondents",
       "report",
-      "themselves",
-      "behaviour",
-      "ireland"
+      "themselves"
     ]
   },
   {
@@ -3662,13 +3723,13 @@
       "\"so clean energy is fine on water then?\"",
       "two ways to get lithium",
       "direct lithium extraction (dle)",
+      "what it looks like from the air",
       "how fossil fuel plants use water",
       "cooling",
       "recycling closes the loop",
       "what policy needs to do",
       "water",
-      "mining",
-      "uses"
+      "mining"
     ]
   },
   {
@@ -4936,10 +4997,10 @@
       "which minerals get tight, and where",
       "recycling, a decade or more away",
       "public transport still comes first",
+      "the local cost is still real",
       "mining",
       "coal",
-      "solar",
-      "needs"
+      "solar"
     ]
   },
   {
@@ -5869,6 +5930,32 @@
     ]
   },
   {
+    "slug": "jancovici-ai-energy-and-critical-thinking",
+    "filename": "sectors/digital/jancovici-ai-energy-and-critical-thinking.md",
+    "label": "Jancovici on AI: energy cost and the risk to critical thinking",
+    "summary": "Jean-Marc Jancovici, The Shift Project, artificial intelligence, AI energy use, data centres electricity, France electricity comparison, IEA 415 TWh, 13 percent annual growth, 10 GW AI campus, digital 4 percent carbon footprint, ChatGPT query versus Google search energy, video streaming 75 percent internet traffic, social media, cryptocurrencies Bitcoin, cloud storage, frugal AI, electricity quota for data centres, impact studies, critical thinking, education and homework, Emissions Gap 5 percent cut",
+    "category": "sectors",
+    "tags": [
+      "ai",
+      "digital",
+      "energy"
+    ],
+    "keywords": [
+      "editorial summary",
+      "energy",
+      "philosophy",
+      "13% a year growth, tripling in 10 years",
+      "emissions must fall 5% a year for 2°c",
+      "13% of chatgpt queries are erotic",
+      "video = 75% of internet traffic",
+      "more information, so we can choose",
+      "\"frugal ai\"",
+      "an electricity quota for data centres",
+      "year",
+      "electricity"
+    ]
+  },
+  {
     "slug": "clean-electricity-why-it-has-to-come-first",
     "filename": "sectors/energy/Clean Electricity - Why It Has to Come First.md",
     "label": "Clean Electricity: Why It Has to Come First",
@@ -6096,7 +6183,7 @@
     "slug": "facts-about-air-travel",
     "filename": "sectors/transport/Facts about Air Travel.md",
     "label": "Facts about Air Travel",
-    "summary": "aviation emissions, IATA net zero 2050 target, sustainable aviation fuel, SAF production gap, CORSIA, EU ETS, ICAO, Airbus, contrails, radiative forcing, Operation Blue Skies, Shanwick airspace, Google AI contrail forecasting, NATS, air traffic growth, frequent flyer inequality, private jets, corporate travel emissions, carbon offsetting, Dublin Airport expansion, Amsterdam Schiphol, Wynes and Nicholas study",
+    "summary": "aviation emissions, IATA net zero 2050 target, sustainable aviation fuel, SAF production gap, CORSIA, EU ETS, ICAO, Airbus, contrails, radiative forcing, Operation Blue Skies, Shanwick airspace, Google AI contrail forecasting, NATS, air traffic growth, frequent flyer inequality, private jets, corporate travel emissions, carbon offsetting, Dublin Airport expansion, Amsterdam Schiphol, Wynes and Nicholas study, hydrogen aircraft contrails, Chalmers University",
     "category": "sectors",
     "tags": [
       "aviation",
@@ -6581,7 +6668,7 @@
     "slug": "the-rise-of-the-batteries",
     "filename": "solutions/electrification/The rise of the batteries.md",
     "label": "The Rise of Batteries",
-    "summary": "battery sales growth, S-curves, battery cost decline, energy density, battery domino effect, fossil fuel phase-out, lithium-ion batteries, RMI X-Change Batteries report, BNEF forecasts, electric vehicles, stationary storage, shipping and aviation batteries, lithium mining myths",
+    "summary": "battery sales growth, S-curves, battery cost decline, energy density, battery domino effect, fossil fuel phase-out, lithium-ion batteries, RMI X-Change Batteries report, BNEF forecasts, electric vehicles, stationary storage, shipping and aviation batteries, lithium mining myths, battery waste, battery recycling, UNITAR Global Batteries Monitor 2026, PFAS, cobalt, lead",
     "category": "solutions",
     "tags": [
       "battery",
@@ -6598,10 +6685,10 @@
       "stationary grid storage",
       "lithium-air batteries",
       "solid electrolytes",
+      "15.6 million tonnes",
       "batteries",
       "battery",
-      "fossil",
-      "costs"
+      "fossil"
     ]
   },
   {
@@ -7485,7 +7572,7 @@
     "slug": "sustainable-flighs-with-hydrogen",
     "filename": "solutions/renewables/Sustainable FLighs with Hydrogen.md",
     "label": "Sustainable Flights with Hydrogen",
-    "summary": "hydrogen aviation, ZeroAvia, green hydrogen, hydrogen storage logistics, APUS aircraft, Germany, zero-emission flight, hydrogen fuel cells, sustainable aviation fuel, small aircraft, cargo planes",
+    "summary": "hydrogen aviation, ZeroAvia, green hydrogen, hydrogen storage logistics, APUS aircraft, Germany, zero-emission flight, hydrogen fuel cells, sustainable aviation fuel, small aircraft, cargo planes, contrails, hydrogen combustion engines, contrail warming, Chalmers University, Susanne Pettersson, lubricating oil",
     "category": "solutions",
     "tags": [
       "aviation",
@@ -7495,8 +7582,10 @@
     "keywords": [
       "apus",
       "25% more hydrogen",
+      "contrails",
       "hydrogen",
       "aircraft",
+      "planes",
       "flights",
       "aviation",
       "fuel",
@@ -7935,6 +8024,34 @@
     ]
   },
   {
+    "slug": "battery-waste-unitar-newscientist-2026",
+    "filename": "sources/battery-waste-unitar-newscientist-2026.md",
+    "label": "Our discarded batteries contain billions' worth of critical materials (New Scientist, December 2026)",
+    "summary": "battery waste, Global Batteries Monitor 2026, UNITAR, 15.6 million tonnes 2024, 22 million tonnes 2030, 32 billion dollars critical raw materials, lithium 43000 tonnes, cobalt 7.79 billion, lead 11.53 billion, mercury, PFAS forever chemicals binder, battery recycling, battery collection, standardised cell design, sodium-ion batteries, Ruediger Kuehr, Kees Baldé, Minfei Fei, Rumen Tomov, University of Cambridge, COP31 electrification 35% by 2035, electric vehicle batteries, circular economy",
+    "category": "sources",
+    "tags": [
+      "battery",
+      "e-waste",
+      "circularity",
+      "recycle",
+      "ev"
+    ],
+    "keywords": [
+      "source",
+      "15.6 million tonnes",
+      "batteries",
+      "worth",
+      "materials",
+      "battery",
+      "waste",
+      "million",
+      "billion",
+      "unitar",
+      "recycling",
+      "discarded"
+    ]
+  },
+  {
     "slug": "belfast-reusable-cups-belfast-telegraph-2026",
     "filename": "sources/belfast-reusable-cups-belfast-telegraph-2026.md",
     "label": "Belfast reusable cup scheme avoids 30 tonnes of waste and 1.5 million plastic cups (Belfast Telegraph, November 2026)",
@@ -8067,6 +8184,34 @@
       "project",
       "today",
       "novel"
+    ]
+  },
+  {
+    "slug": "changeable-disability-climate-survey-gap-2026",
+    "filename": "sources/changeable-disability-climate-survey-gap-2026.md",
+    "label": "Climate action is for everyone: what people with disabilities told us about climate change (GAP Ireland, December 2026)",
+    "summary": "people with disabilities, inclusive climate action, accessibility, ChangeABLE Out and About for Climate Ability, Erasmus+, GAP Ireland Global Action Plan, Ireland Germany Italy, Easy Read, climate survey 2026, nature matters 84%, climate knowledge, greenhouse effect, recycling, community clean-ups, Tidy Towns, community gardening, tree planting, bees, repair, food and climate, saving energy, extreme weather preparedness, public transport accessibility, support person, climate education",
+    "category": "sources",
+    "tags": [
+      "ireland",
+      "behaviour",
+      "research",
+      "individual-actions",
+      "adaptation"
+    ],
+    "keywords": [
+      "source",
+      "ireland",
+      "disabilities",
+      "survey",
+      "know",
+      "part",
+      "help",
+      "said",
+      "everyone",
+      "https",
+      "take",
+      "easy"
     ]
   },
   {
@@ -9380,6 +9525,33 @@
     ]
   },
   {
+    "slug": "hydrogen-planes-contrails-newscientist-2026",
+    "filename": "sources/hydrogen-planes-contrails-newscientist-2026.md",
+    "label": "Hydrogen planes could avoid contrails as well as CO2 emissions (New Scientist, December 2026)",
+    "summary": "hydrogen aircraft, hydrogen combustion engines, contrails, contrail warming, non-CO2 aviation impacts, ice crystals, water vapour, soot, lubricating oil leakage, aerosols, Susanne Pettersson, Chalmers University of Technology, Gothenburg Sweden, Bauhaus Luftfahrt, Rafael Balderas Xicohténcatl, Julian Callard, RWTH Aachen, Airbus ZEROe, contrail model, 80% less warming per metre, 66% less contrail warming overall, Atmospheric Chemistry and Physics",
+    "category": "sources",
+    "tags": [
+      "aviation",
+      "alternative-fuels",
+      "science",
+      "research"
+    ],
+    "keywords": [
+      "source",
+      "contrails",
+      "hydrogen",
+      "planes",
+      "warming",
+      "pettersson",
+      "engine",
+      "avoid",
+      "well",
+      "scientist",
+      "acp-",
+      "crystals"
+    ]
+  },
+  {
     "slug": "hywind-scotland-robot-reef-survey-2026",
     "filename": "sources/hywind-scotland-robot-reef-survey-2026.md",
     "label": "Robot survey finds 121 forms of life on Hywind Scotland's floating turbines (EcoPortal, August 2026)",
@@ -9996,6 +10168,32 @@
     ]
   },
   {
+    "slug": "marine-institute-postdoc-fellowships-2026",
+    "filename": "sources/marine-institute-postdoc-fellowships-2026.md",
+    "label": "Marine Institute highlights impact of €12.3 million investment in Ireland's future marine research leaders (Irish Tech News, December 2026)",
+    "summary": "Marine Institute Ireland, Post-Doctoral Fellowship Programme, 12.3 million euro, 32 fellowships since 2019, 605 research outputs, Rick Officer, fifth annual symposium 25 November 2026, coastal resilience, nature-based solutions, sustainable aquaculture, shellfish, seaweed farming, bluefin tuna, Arctic coastlines, seabirds offshore wind, drones, artificial intelligence, operational oceanography, machine learning, historic shipwrecks pollution, fisheries management, blue economy, marine spatial planning, Cullen Scholarship, National Marine Research Programme",
+    "category": "sources",
+    "tags": [
+      "ireland",
+      "ocean",
+      "research",
+      "adaptation",
+      "renewables"
+    ],
+    "keywords": [
+      "source",
+      "marine institute",
+      "marine",
+      "programme",
+      "ireland",
+      "institute",
+      "million",
+      "irish",
+      "https",
+      "ocean"
+    ]
+  },
+  {
     "slug": "meta-quits-re100-rte-2026",
     "filename": "sources/meta-quits-re100-rte-2026.md",
     "label": "Meta quits clean energy pledge amid data centre expansion (RTÉ, July 2026)",
@@ -10021,6 +10219,33 @@
       "group",
       "companies",
       "centre"
+    ]
+  },
+  {
+    "slug": "mineral-age-mining-photos-newscientist-2026",
+    "filename": "sources/mineral-age-mining-photos-newscientist-2026.md",
+    "label": "Aerial shots show the impact of mining the elements needed for green tech (New Scientist, December 2026)",
+    "summary": "Tom Hegen, The Mineral Age, Hatje Cantz, aerial photography, mining landscapes, lithium brine, evaporation ponds, Atacama desert Chile, salt flats, water scarcity, cobalt mine Western Australia, mine tailings, processing ponds, lithium-ion batteries, rare earth elements, critical minerals, electric cars, energy transition side effects, a new era of raw materials",
+    "category": "sources",
+    "tags": [
+      "energy-transition",
+      "battery",
+      "nature",
+      "industry"
+    ],
+    "keywords": [
+      "source",
+      "evaporation ponds",
+      "mining",
+      "book",
+      "hegen",
+      "cobalt",
+      "ponds",
+      "water",
+      "elements",
+      "mineral",
+      "lithium",
+      "brine"
     ]
   },
   {
