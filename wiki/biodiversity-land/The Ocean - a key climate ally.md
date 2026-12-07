@@ -1,18 +1,16 @@
 ---
 title: The Ocean - A key Climate ally
 category: biodiversity-land
-tags:
-  - ocean
-  - nature
-  - research
-  - biodiversity
+tags: ["#ocean", "#nature", "#research", "#biodiversity"]
 created: 2025-06-01
-updated: 2026-10-28
-summary: About Whales, About Coral Reef, Phytoplankton - an essential part of the food chain, Mangroves, Incredible Adaptations, Vital Ecosystem Services, Oceanic Island and Seamounts, Southern Ocean, Krills, 2030 goal - protect 30% of the ocean, Blue whales, win for both nature and local communities, piangua, sustainable income, ecologically and economically viable, Saltwater Specialists, 'Breathing' Roots, Sturdy Support Systems, Unique Reproduction, Coastal Protection, Biodiversity Hotspots, Natural Water Filters, Carbon Sinks, Importance for Biodiversity, High Endemism, endemic, Apex Predator Dominance, apex predators, Critical Habitat, Coral Reefs, How it is Protected, Marine National Monument, Co-Management, No-Take Policy, National Marine Sanctuary, Cultural Heritage, Scientific Reference Site, Global Conservation Model, How many seamounts are there, over 100,000, Why are they important, Habitat for Deep-Sea Life, Nutrient Upwelling, 'Oases in the Desert', Can they be protected, Marine Protected Areas (MPAs), International Efforts, New Treaties
+updated: 2026-12-04
+summary: About Whales, About Coral Reef, Phytoplankton - an essential part of the food chain, Mangroves, Incredible Adaptations, Vital Ecosystem Services, Oceanic Island and Seamounts, Southern Ocean, Krills, 2030 goal - protect 30% of the ocean, Blue whales, win for both nature and local communities, piangua, sustainable income, ecologically and economically viable, Saltwater Specialists, 'Breathing' Roots, Sturdy Support Systems, Unique Reproduction, Coastal Protection, Biodiversity Hotspots, Natural Water Filters, Carbon Sinks, Importance for Biodiversity, High Endemism, endemic, Apex Predator Dominance, apex predators, Critical Habitat, Coral Reefs, How it is Protected, Marine National Monument, Co-Management, No-Take Policy, National Marine Sanctuary, Cultural Heritage, Scientific Reference Site, Global Conservation Model, How many seamounts are there, over 100,000, Why are they important, Habitat for Deep-Sea Life, Nutrient Upwelling, 'Oases in the Desert', Can they be protected, Marine Protected Areas (MPAs), International Efforts, New Treaties, Marine Institute Ireland, post-doctoral fellowships, bluefin tuna, seabirds offshore wind
 related:
   - Ocean Based Climate Solutions
   - mangrove-forests-recovery
   - amoc-collapse-carbon
+  - the-island-laboratory
+  - marine-institute-postdoc-fellowships-2026
 ---
 
 
@@ -265,6 +263,11 @@ The UN's third World Ocean Assessment, published on World Oceans Day 2026 and dr
 
 More than a third of the world's population lives within 100km of a coastline. Eleven per cent live on land less than 10 metres above sea level, directly exposed to rising seas.
 
+## Ireland: building marine science at home
+
+<!-- tag: ireland -->
+Protecting the ocean depends on people who can study it. Ireland's Marine Institute has funded 32 post-doctoral fellowships since 2019, worth €12.3 million in total. At its fifth annual symposium in November 2026, 17 fellows presented work on nature-based coastal protection, shellfish and seaweed farming, bluefin tuna in Irish waters, ocean forecasting with machine learning, and AI and drones to monitor seabirds around offshore wind farms. See [Marine Institute post-doctoral fellowships (source summary)](../sources/marine-institute-postdoc-fellowships-2026.md).
+
 # Sources
 - Ocean, a book by David Attenborough
 - [The Guardian](../sources/un-world-ocean-assessment-2026.md)
@@ -279,3 +282,4 @@ More than a third of the world's population lives within 100km of a coastline. E
 - Southern Ocean heat and carbon uptake: Journal of Climate, Frölicher et al., 2015. "Dominance of the Southern Ocean in anthropogenic carbon and heat uptake in CMIP5 models". https://collaborate.princeton.edu/en/publications/dominance-of-the-southern-ocean-in-anthropogenic-carbon-and-heat-/
 - Phytoplankton and half of Earth's photosynthesis: NASA Scientific Visualization Studio. https://svs.gsfc.nasa.gov/10497
 - Inigo Everson's first visit to South Georgia (1964): Swiss Polar Institute profile. https://swisspolar.ch/?p=2515
+- Irish Tech News, 1 December 2026. "Marine Institute highlights impact of €12.3 million investment in Ireland's future marine research leaders". https://irishtechnews.ie/marine-institute-highlights-impact-of-12-3/

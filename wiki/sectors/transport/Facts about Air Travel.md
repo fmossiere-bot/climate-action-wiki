@@ -3,8 +3,8 @@ title: Facts about Air Travel
 category: sectors
 tags: ["#aviation", "#carbon", "#carbon-offset", "#ai", "#transport", "#eu-policy"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: aviation emissions, IATA net zero 2050 target, sustainable aviation fuel, SAF production gap, CORSIA, EU ETS, ICAO, Airbus, contrails, radiative forcing, Operation Blue Skies, Shanwick airspace, Google AI contrail forecasting, NATS, air traffic growth, frequent flyer inequality, private jets, corporate travel emissions, carbon offsetting, Dublin Airport expansion, Amsterdam Schiphol, Wynes and Nicholas study
+updated: 2026-12-04
+summary: aviation emissions, IATA net zero 2050 target, sustainable aviation fuel, SAF production gap, CORSIA, EU ETS, ICAO, Airbus, contrails, radiative forcing, Operation Blue Skies, Shanwick airspace, Google AI contrail forecasting, NATS, air traffic growth, frequent flyer inequality, private jets, corporate travel emissions, carbon offsetting, Dublin Airport expansion, Amsterdam Schiphol, Wynes and Nicholas study, hydrogen aircraft contrails, Chalmers University
 related:
   - Flight Carbon Footprint and Offset Guide
   - Sustainable Aviation Fuel -  A Necessary but Complicated Solution
@@ -106,6 +106,10 @@ The trade-off is small. Re-routing costs about 100kg of extra fuel per aircraft 
 
 Source: [Operation Blue Skies (BBC, source summary)](../../sources/contrails-operation-blue-skies-bbc-2026.md); [Operation Blue Skies (New Scientist, source summary)](../../sources/contrails-operation-blue-skies-newscientist-2026.md)
 
+Future hydrogen planes may help as well. A 2026 modelling study from Chalmers University of Technology in Sweden found that hydrogen engines would form more contrails, but thinner ones that disperse faster. Overall they would cause 66% less contrail-related warming than today's kerosene planes, depending mainly on how well engine oil is kept out of the exhaust. The New Scientist report on the study cites estimates that contrails make up more than half of aviation's climate impact, higher than the third used above; estimates vary widely between studies.
+
+Source: [Hydrogen planes could avoid contrails (New Scientist, source summary)](../../sources/hydrogen-planes-contrails-newscientist-2026.md)
+
 ## Air traffic is growing, and will keep growing
 
 Air travel is only 2 to 3% of global emissions today, but the number of flights may double between 2020 and 2040. Delta's sustainability director Andie Wood put it this way: "We just know as an industry, yes, we're 2% to 3% of global greenhouse gas emissions today, but as other industries start to decarbonize, there's modeling that suggests we would start to have a really big impact on society in terms of as a percentage of greenhouse gas emissions. And so we can't wait for those other technologies to come online."
@@ -186,6 +190,7 @@ Carbon offsetting is part of the net-zero picture, because aviation is unlikely 
 - The Guardian, Gwyn Topham, "Aviation net zero pledge unlikely to be met, IATA admits", 8 June 2026. See [source summary](../../sources/iata-netzero-unlikely-2026.md)
 - BBC, Operation Blue Skies. See [source summary](../../sources/contrails-operation-blue-skies-bbc-2026.md)
 - New Scientist, Operation Blue Skies. See [source summary](../../sources/contrails-operation-blue-skies-newscientist-2026.md)
+- New Scientist, Syris Valentine, 4 December 2026, hydrogen planes and contrails (Pettersson et al., *Atmospheric Chemistry and Physics*, DOI: 10.5194/acp-26-13485-2026). See [source summary](../../sources/hydrogen-planes-contrails-newscientist-2026.md)
 - Climate Action Tracker, Aviation sector. https://climateactiontracker.org/sectors/aviation/
 - Climate Action Tracker, Country action (EU). https://climateactiontracker.org/sectors/aviation/country-action/
 - IATA, via Bloomberg, "European airlines outpace US carriers on green jet fuel", 19 August 2024. https://www.bloomberg.com/news/articles/2024-08-19/european-airlines-outpace-us-carriers-on-green-jet-fuel

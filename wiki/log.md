@@ -2716,3 +2716,49 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Updated (one "Tim Lenton" section each): Climate Communications; Climate Politics and Climate Justice; FACTS About Fossil Fuel (Oil and Gaz) Industry; EV Progress; Decarbonising Trucking and Rail Freight; Active Travel and Human-Powered Transport; FACTS about Wind Energy; Renewable on Track to overtake Coal; FACTS about Solar Energy; Electrify Everything; FACTS about Clean & GREEN Hydrogen; Decarbonising Aviation and Shipping; Why Eating Less Meat...; Forests and Land
 - Updated (Go deeper and Sources only): `wiki/myths/its-too-late.md`, `wiki/myths/individual-action-pointless.md`, `wiki/myths/low-carbon-steel-impossible.md`
 - Related only: `wiki/solutions/food/lab-grown-meat.md` (own research, body untouched)
+
+
+## [2026-12-04] ingest | Our discarded batteries contain billions' worth of critical materials (New Scientist)
+- Source: `raw/papers/Batteries-NS.pdf`
+- Created: `wiki/sources/battery-waste-unitar-newscientist-2026.md`
+- Updated: `wiki/solutions/electrification/The rise of the batteries.md`: new section "When batteries reach the end of their life" (UNITAR battery waste figures, toxic content, recycling barriers)
+
+## [2026-12-04] ingest | Hydrogen planes could avoid contrails as well as CO2 emissions (New Scientist)
+- Source: `raw/papers/Hydrogen-planes-NS.pdf`
+- Created: `wiki/sources/hydrogen-planes-contrails-newscientist-2026.md`
+- Updated: `wiki/solutions/renewables/Sustainable FLighs with Hydrogen.md`: new section "Hydrogen planes and contrails" (Pettersson et al. 2026, 80% / 66% less contrail warming); related: added source page
+- Updated: `wiki/sectors/transport/Facts about Air Travel.md`: paragraph in the Contrails subsection on hydrogen planes, noting the differing estimates of the contrail share
+
+## [2026-12-04] ingest | Striking aerial shots show impact of mining the elements needed for green tech (New Scientist)
+- Source: `raw/papers/Mining-renewable-NS.pdf`
+- Created: `wiki/sources/mineral-age-mining-photos-newscientist-2026.md`
+- Updated: `wiki/myths/renewables-more-mining.md`: Go deeper paragraph "The local cost is still real" (Tom Hegen, The Mineral Age) and Sources line
+- Updated: `wiki/myths/clean-energy-uses-too-much-water.md`: Go deeper paragraph on the Atacama evaporation ponds and Sources line
+
+## [2026-12-04] ingest | Marine Institute highlights impact of €12.3 million investment in Ireland's future marine research leaders
+- Source: `raw/articles/Marine Institute highlights impact of €12.3 million investment in Ireland’s future marine research leaders.md`
+- Created: `wiki/sources/marine-institute-postdoc-fellowships-2026.md`
+- Updated: `wiki/biodiversity-land/The Ocean - a key climate ally.md`: new Ireland-tagged section "Ireland: building marine science at home"; tags converted to one inline line; related: added source page
+
+## [2026-12-04] ingest | Climate action is for everyone: What people with disabilities told us about climate change (GAP Ireland)
+- Source: `raw/articles/Climate action is for everyone What people with disabilities told us about climate change.md`
+- Created: `wiki/sources/changeable-disability-climate-survey-gap-2026.md`
+- Updated: `wiki/ireland-hub/IRELAND - Climate Change in the Irish Mind.md`: new section "People with disabilities: the ChangeABLE survey (2026)"; related: added source page
+
+## [2026-12-04] ingest | Jean-Marc Jancovici, the engineer who taught France to count in carbon
+- Source: `raw/own-research/jean-marc-jancovici.md`
+- Created: `wiki/concepts/key-ideas/jean-marc-jancovici.md` (own research, filed directly, body preserved; Fabien's own editorial summary kept)
+- Related added on: Energy 101 - Technical and Quantitative Basics, high-income-carbon-paradox
+
+## [2026-12-04] ingest | Jancovici on AI: energy cost and the risk to critical thinking
+- Source: `raw/own-research/jancovici-ai-energy-and-critical-thinking.md`
+- Created: `wiki/sectors/digital/jancovici-ai-energy-and-critical-thinking.md` (own research, translation, filed directly; editorial summary added)
+
+## [2026-12-04] ingest | The Island Laboratory
+- Source: `raw/articles/the-island-laboratory.md`
+- Created: `wiki/biodiversity-land/the-island-laboratory.md` (Fabien's translation of Écologie 360 n° 18, filed directly; editorial summary added)
+- Related added on: The Ocean - a key climate ally, cigarette-butts-marine-pollution
+
+## [2026-12-04] ingest | Skipped
+- `raw/papers/Permafrost-NS 2.pdf`: updated copy (12 November) of the Antarctica permafrost article already summarised in `wiki/sources/antarctica-permafrost-co2-newscientist-2026.md`.
+- `raw/infographics/2026-11-24 0709.md`: LinkedIn newsletter clip, no image, not an infographic.

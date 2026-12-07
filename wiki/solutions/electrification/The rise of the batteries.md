@@ -3,8 +3,8 @@ title: The Rise of Batteries
 category: solutions
 tags: ["#battery", "#ev", "#energy-transition", "#phaseout"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: battery sales growth, S-curves, battery cost decline, energy density, battery domino effect, fossil fuel phase-out, lithium-ion batteries, RMI X-Change Batteries report, BNEF forecasts, electric vehicles, stationary storage, shipping and aviation batteries, lithium mining myths
+updated: 2026-12-04
+summary: battery sales growth, S-curves, battery cost decline, energy density, battery domino effect, fossil fuel phase-out, lithium-ion batteries, RMI X-Change Batteries report, BNEF forecasts, electric vehicles, stationary storage, shipping and aviation batteries, lithium mining myths, battery waste, battery recycling, UNITAR Global Batteries Monitor 2026, PFAS, cobalt, lead
 related:
   - EV Progress
   - Decarbonising Trucking and Rail Freight
@@ -68,6 +68,12 @@ There are still big engineering problems to solve, such as protecting the inside
 
 A common objection to batteries is that mining their materials, especially lithium, will end up doing more harm to the climate and environment than carrying on burning fossil fuels. The claim does not hold up. Even after counting the mining and processing, batteries bring a large net cut in lifecycle emissions compared with the fossil fuels they replace. Battery materials can also be recycled again and again, unlike coal, oil or gas, which are burned once and gone. See [Myth: All that mining is worse for the planet than fossil fuels](../../myths/mining-worse-than-oil.md) for a fuller look at this objection.
 
+## When batteries reach the end of their life
+
+More batteries sold means more batteries thrown away. A UN-commissioned report, *The Global Batteries Monitor 2026* from UNITAR, estimates that about **15.6 million tonnes** of batteries (from electric vehicles, portable devices and other transport and machinery uses) were discarded in 2024. That is expected to rise to 22 million tonnes a year by 2030, more than double the 2010 level. The metals inside the 2024 waste were worth around $32 billion, including cobalt worth $7.79 billion, lead worth $11.53 billion and about 43,000 tonnes of lithium worth just over $1 billion. The same waste held toxic materials too: 6.15 million tonnes of lead, 1,000 tonnes of mercury and between 27,000 and 98,000 tonnes of PFAS, the "forever chemicals" used as a binder in lithium-ion batteries.
+
+Because electric cars sold today will be on the road for years, the researchers see the next few years as a window to build collection and recycling and to design batteries whose materials can go into new ones. Recycling is not yet cost-effective for most businesses, partly because cell designs differ so much between factories. Cambridge researchers suggest standard cell designs, colour-coded components, or a wider shift to sodium batteries that use less precious material. The figures are illustrative: recycling is improving and PFAS-free batteries are in development. See [Our discarded batteries contain billions' worth of critical materials (source summary)](../../sources/battery-waste-unitar-newscientist-2026.md).
+
 ## Sources
 
 - RMI, X-Change: Batteries report, and "The Rise of Batteries in Six Charts and Not Too Many Numbers". https://rmi.org/
@@ -77,3 +83,4 @@ A common objection to batteries is that mining their materials, especially lithi
 - Ziegler and Trancik (2021), battery cost and energy density data, 1990-2018
 - Placke et al. (2017), battery sales data, 1991-2014
 - The Carbon Copy podcast, episode on the price of batteries. https://podcasts.apple.com/ie/podcast/the-carbon-copy/id1593203014
+- New Scientist, Shosha Adie, 3 December 2026. "Our discarded batteries contain billions' worth of critical materials", reporting UNITAR, *The Global Batteries Monitor 2026*

@@ -10,6 +10,7 @@ summary: "carbon footprint, high income, environmental values, frequent flying, 
 related:
   - Facts about Air Travel
   - How Countries Can Use Behavior Change to Further Reduce Emissions
+  - jean-marc-jancovici
 ---
 
 ## What is it

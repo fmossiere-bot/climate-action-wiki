@@ -5,7 +5,7 @@ tags: ["#myth"]
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
-updated: 2026-10-28
+updated: 2026-12-04
 cover_image: ""
 summary: clean energy water, 16% critical mineral mines high water stress, copper lithium half from water stressed, Chile lithium 4% water 72% farming, EV 262 m3 China 137 petrol, EV 82% water from electricity, solar wind 5-10x less than gas 10-100x less than coal, cooling nuclear coal gas water, lithium brine triangle Chile Argentina Bolivia, direct lithium extraction, Hannah Ritchie
 claim_id: clean-energy-uses-too-much-water
@@ -81,6 +81,8 @@ Locally, no: some mining regions are being pushed to their water limits. Globall
 
 **Two ways to get lithium.** Hard rock mining, as in Australia, digs it out of the ground, and uses about as much water as other mining. Brine extraction, used in Chile, Argentina and Bolivia (the "lithium triangle"), pumps salty underground water to the surface and leaves it in open pools to evaporate. That loses a lot of water in a region that has very little, and the mining also pollutes water used by local Indigenous communities. The fix is **Direct Lithium Extraction (DLE)**, a chemical process that pulls lithium straight out of brine without evaporating the water. Several companies, including Vulcan Energy, Lilac Solutions and Standard Lithium, are already bringing it to market.
 
+**What it looks like from the air.** Photographer Tom Hegen's 2026 book *The Mineral Age* includes aerial shots of lithium evaporation ponds in Chile's Atacama desert, where brine pumped from under the salt flats turns bright yellow as the lithium concentrates. His point is the same one made here: the extraction relies on water in a region where water is scarce. See the [New Scientist feature on the book (source summary)](../sources/mineral-age-mining-photos-newscientist-2026.md).
+
 **How fossil fuel plants use water.** Coal and gas plants use huge volumes of water for **cooling**. They usually take water from rivers, run it through the plant to absorb heat, then release it warmer than it was. Some plants use closed-loop cooling towers, which use less water but are less efficient. Nuclear plants have similar needs. Solar panels and wind turbines have no cooling loop and use almost no water once built.
 
 **Recycling closes the loop.** Recycling batteries, solar panels and wind turbines sharply cuts the need for new mining, which reduces water demand in exactly the places where water stress is worst. Recycling is growing but isn't mature yet, so this is a real solution 10-20 years away.
@@ -92,3 +94,4 @@ Locally, no: some mining regions are being pushed to their water limits. Globall
 - Hannah Ritchie, *Not the End of the World*, Chatto & Windus, 2024
 - WRI Aqueduct, Water Stress Atlas
 - IEA, water use per unit of energy
+- New Scientist, Alison Flood, 2 December 2026. "Striking aerial shots show impact of mining the elements needed for green tech" (Tom Hegen, *The Mineral Age*, Hatje Cantz)

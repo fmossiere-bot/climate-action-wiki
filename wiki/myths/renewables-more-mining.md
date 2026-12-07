@@ -5,7 +5,7 @@ tags: ["#myth"]
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
-updated: 2026-10-28
+updated: 2026-12-04
 cover_image: ""
 summary: renewables mining, coal 30x more than renewables, 100x more than nuclear, gas 125000 tonnes per TWh, ore concentration copper 0.6%, 25-50 million tonnes minerals for clean tech by 2040, silver efficiency doubled 5 years, fossil fuels ongoing extraction, one-off vs continuous, EV vs petrol lifetime materials, mineral recycling, Hannah Ritchie
 claim_id: renewables-more-mining
@@ -90,8 +90,11 @@ For the car alone, roughly yes. But add up all the mining a petrol car needs ove
 
 **Public transport still comes first.** Even the cleanest EV needs more mining than having no car at all. Public transport, cycling and walking remain the lowest-impact ways to get around, and smaller EVs use less material than bigger ones. This mirrors the [smaller EVs](../sectors/transport/smaller-evs-better.md) argument.
 
+**The local cost is still real.** Lower totals do not mean no damage. Photographer Tom Hegen spent six years photographing mines for his 2026 book *The Mineral Age*: lithium evaporation ponds in Chile's Atacama desert that rely on scarce water, and the red processing ponds and tailings of a cobalt mine in Western Australia. In his words, the transition is essential but "comes with its own environmental and social consequences". Both things are true at once: far less mining overall than fossil fuels, and real harm in specific places that needs managing. See the [New Scientist feature on the book (source summary)](../sources/mineral-age-mining-photos-newscientist-2026.md).
+
 ## Sources
 
 - Hannah Ritchie, *Not the End of the World* (Chatto & Windus, 2024)
 - IEA, mineral intensity of electricity generation
 - Our World in Data, Mining and materials per unit energy
+- New Scientist, Alison Flood, 2 December 2026. "Striking aerial shots show impact of mining the elements needed for green tech" (Tom Hegen, *The Mineral Age*, Hatje Cantz)

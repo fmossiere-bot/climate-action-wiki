@@ -3,10 +3,11 @@ title: Ireland - Climate Change in the Irish Mind
 category: ireland-hub
 tags: ["#ireland", "#behaviour", "#research", "#eco-anxiety"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: Climate Change in the Irish Mind Wave 2 Report, EPA survey, public opinion on climate change, theory of planned behaviour, climate denial, perceived agency, pluralistic ignorance, government climate priorities, trust in scientists, Peritia Research, RedC survey, Irish commuters, climate communication
+updated: 2026-12-04
+summary: Climate Change in the Irish Mind Wave 2 Report, EPA survey, public opinion on climate change, theory of planned behaviour, climate denial, perceived agency, pluralistic ignorance, government climate priorities, trust in scientists, Peritia Research, RedC survey, Irish commuters, climate communication, people with disabilities, ChangeABLE survey, GAP Ireland, accessibility, Easy Read, inclusive climate action
 related:
   - IRELAND Transport Emissions
+  - changeable-disability-climate-survey-gap-2026
 ---
 
 # Ireland - Climate Change in the Irish Mind
@@ -40,8 +41,15 @@ The report sees scientists as well placed to close this gap, since **61%** of re
 
 Two further surveys were flagged alongside the EPA report as related sources worth following. One is Peritia Research's work on trust and climate change across the UK and Ireland. The other is a RedC survey of Irish commuters' attitudes to transport and climate. Both are listed in Sources below for reference. Neither had further detail recorded here at the time of writing.
 
+## People with disabilities: the ChangeABLE survey (2026)
+
+National surveys rarely ask whether climate action is open to everyone. In July and August 2026, GAP Ireland surveyed 32 people with disabilities in Ireland, as part of the EU-funded ChangeABLE project, using an accessible online form and an Easy Read version. It is a small sample, but it shows a similar picture of concern held back by a lack of agency. **84%** said nature matters to them and more than half were worried about climate change, yet 53% did not know what they could do to help.
+
+Many already recycle, save electricity and water, and look after their local area. What holds people back is practical: 79% would like someone to go with them to climate activities, 72% want clear information about what an activity involves, and many find buses and trains inaccessible or unreliable. Many also did not know where to find help during storms. Interest in learning was high, especially about food and climate (87%) and saving energy (83%). See [Climate action is for everyone (GAP Ireland, source summary)](../sources/changeable-disability-climate-survey-gap-2026.md).
+
 ## Sources
 
 - Environmental Protection Agency (EPA) and Dublin City University. "Climate Change in the Irish Mind, Wave 2 Report". https://www.epa.ie/publications/monitoring--assessment/climate-change/climate-change-in-the-irish-mind-wave-2-report-1.php
 - Peritia Research, King's College London Policy Institute. https://www.kcl.ac.uk/policy-institute/assets/peritia-climate-change%E2%80%8B.pdf
 - RedC Research, survey of Irish commuters. https://redcresearch.com/
+- GAP Ireland, 1 December 2026. "Climate action is for everyone: What people with disabilities told us about climate change". https://globalactionplan.ie/blogs/climate-survey-2026/

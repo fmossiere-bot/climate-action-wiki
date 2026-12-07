@@ -172,6 +172,11 @@ Summaries of every ingested source file.
 | [[antarctica-permafrost-co2-newscientist-2026]] | New Scientist (Nov 2026): Taylor Valley soil CO2 rose from 1.7 to 9.5 g/m²/day (2020-2025); up to 76.8 Mt CO2/year across ice-free Antarctica, about Chile's emissions; cause unclear |
 | [[us-hyperscale-datacentres-electricity-newscientist-2026]] | New Scientist / Nature Sustainability (Nov 2026): 403 US hyperscale data centres used ~82 TWh (1.8% of US electricity, up to 99 TWh), 54% from fossil fuels, ~25.7 Mt CO2 a year; 76% of Americans oppose a local data centre |
 | [[lenton-positive-tipping-points-part2-2026]] | Tim Lenton, *Positive Tipping Points* Part II (Transformation, Ch. 7-12): social and technological tipping (suffragettes, horses to cars, 3.5% rule), the Greta effect and supply-side policy, Norway EVs (0.5% to 90% by 2023), UK coal (38% to 0% by Sept 2024), Denmark and UK wind, solar learning rate, green hydrogen cascade and green ammonia "super-leverage point", diets and alternative proteins, TIST and johads |
+| [[battery-waste-unitar-newscientist-2026]] | New Scientist (Dec 2026): UNITAR Global Batteries Monitor 2026: 15.6m tonnes of battery waste in 2024, rising to 22m by 2030; $32bn of materials inside; lead, mercury and PFAS risks; recycling not yet cost-effective |
+| [[hydrogen-planes-contrails-newscientist-2026]] | New Scientist (Dec 2026): Chalmers modelling study: hydrogen planes form more but thinner contrails, 80% less warming per metre, 66% less contrail warming overall; depends on oil leaking into exhaust |
+| [[mineral-age-mining-photos-newscientist-2026]] | New Scientist (Dec 2026): Tom Hegen's aerial photos in *The Mineral Age*: Atacama lithium evaporation ponds and Western Australia cobalt tailings; the local costs of transition mining |
+| [[marine-institute-postdoc-fellowships-2026]] | Irish Tech News (Dec 2026): Marine Institute's €12.3m post-doctoral programme: 32 fellowships since 2019, 605 outputs; 17 projects on coastal resilience, aquaculture, offshore wind seabirds, bluefin tuna |
+| [[changeable-disability-climate-survey-gap-2026]] | GAP Ireland (Dec 2026): ChangeABLE survey of 32 people with disabilities in Ireland: 84% say nature matters, 53% unsure what they can do, 79% want someone to go with them; accessibility barriers |
 
 ---
 
@@ -275,6 +280,7 @@ Funding the transition: investment, risk, green banking.
 | [[Companies and Communities Driving Sustainability]] | Bottom-up sustainability action versus government policy |
 | _Data 360 - September 2025 | Data snapshot: September 2025 |
 | [[positive-tipping-points]] | Hub: Tim Lenton's positive tipping points explained (reinforcing feedback, S-curves, increasing returns, first followers, cascades, super-leverage points, early opportunity signals), the Norway EV and UK coal evidence, one entry for each solution (EVs, wind and solar, coal, hydrogen, shipping, steel, diets, nature, movements, fossil fuel supply), and the September 2026 Earthshot report |
+| [[jean-marc-jancovici]] | (own research) Profile of the French engineer behind Bilan Carbone, Carbone 4 and The Shift Project: his energy-first view of climate, sobriety and nuclear, his indirect link to the 2019 Citizens' Convention (149 proposals), his 2026 citizens' assembly "Un commun accord", his personal recommendations, and where sobriety and the Climate Fresk came from |
 
 ### Behaviour Change (`wiki/concepts/behavior-change/`)
 
@@ -358,6 +364,7 @@ Funding the transition: investment, risk, green banking.
 | The Environmental Impact of Bitcoin | Bitcoin energy use |
 | [[The Environmental Impact of Digital Activities]] | Digital footprint overview |
 | What is JEVONS Paradox | Efficiency gains that increase total use |
+| [[jancovici-ai-energy-and-critical-thinking]] | (own research, translation) Jancovici (The Shift Project) on AI: data centres use about as much electricity as France and grow about 13% a year; frugal AI, an electricity quota for data centres, compulsory impact studies, and the risk to critical thinking |
 
 ### Energy (`wiki/sectors/energy/`)
 
@@ -501,6 +508,7 @@ Funding the transition: investment, risk, green banking.
 | [[Ocean Based Climate Solutions]] | **NEW**: Ocean climate solutions ranked: offshore wind top, coastal wetland protection strong, novel mCDR uncertain, some not recommended |
 | OCEAN - Book Notes | Book notes on ocean ecosystems |
 | [[why-bees-matter]] | **NEW**: Why bees matter: pollinators, food system dependence, rooftop hive myths, what actually helps |
+| [[the-island-laboratory]] | (own research, translation of Écologie 360 n° 18) The Paul Ricard Oceanographic Institute on the Île des Embiez (founded 1966): fish feed with 15-30% microalgae, local live prey instead of imported artemia, breeding the noble pen shell and seahorses, and why restoring habitats comes first |
 
 ---
 

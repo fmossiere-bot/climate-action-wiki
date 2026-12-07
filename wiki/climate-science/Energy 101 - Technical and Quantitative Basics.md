@@ -9,6 +9,7 @@ related:
   - Clean Electricity - Why It Has to Come First
   - FACTS about Solar Energy
   - FACTS about Wind Energy
+  - jean-marc-jancovici
 ---
 
 # Energy 101: Technical and Quantitative Basics

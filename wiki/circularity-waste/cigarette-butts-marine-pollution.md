@@ -8,6 +8,7 @@ updated: 2026-08-03
 summary: cigarette butts, cigarette filters, cellulose acetate microplastics, 137000 butts per second worldwide, 20000 tonnes France, 500 litres water contaminated, 7000 chemical compounds, 12 years breakdown, nicotine tar arsenic lead, marine pollution, ocean litter, coastal cleanup, Ocean Conservancy, Surfrider Foundation Europe filter ban, France AGEC law, Alcome eco-organisme, extended producer responsibility, EU Single-Use Plastics Directive 2019/904, disposable vapes puffs, lithium battery vape waste, polluter pays
 related:
   - record-hot-ocean-el-nino-2026
+  - the-island-laboratory
 ---
 
 # Cigarette Butts and Their Impact on Marine Environments
