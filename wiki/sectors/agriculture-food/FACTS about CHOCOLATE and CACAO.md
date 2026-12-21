@@ -3,12 +3,14 @@ title: FACTS about Chocolate and Cacao
 category: sectors
 tags: ["#food", "#forest", "#biodiversity", "#greenwashing"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: cacao farming, chocolate carbon footprint, chocolate water footprint, cocoa child labour, cocoa farmer income, World Cocoa Foundation, Cocoa Barometer, Ivory Coast, Ghana, deforestation, cacao price surge 2024, El Nino, swollen shoot virus, black pod disease, EUDR, Planet A Foods, ChoViva, cocoa-free chocolate, Tony's Chocolonely, Barry Callebaut, slave-free chocolate, Beyond Good, Madagascar, flavonoids, epicatechin, theobromine
+updated: 2026-12-21
+sources: ["Chocolate Scorecard. https://www.chocolatescorecard.com/", "The Guardian, chocolate industry's failure to crack down on child labour, 20 October 2020. https://www.theguardian.com/global-development/2020/oct/20/chocolate-industry-slammed-for-failure-to-crack-down-on-child-labour", "Voice Network, Cocoa Barometer. https://voicenetwork.cc/cocoa-barometer/", "UCL, why efforts in Côte d'Ivoire and Ghana haven't helped cocoa farmers, June 2021. https://www.ucl.ac.uk/news/2021/jun/opinion-why-efforts-cote-divoire-and-ghana-help-cocoa-farmers-havent-worked", "VOA News, cocoa prices triple in one year as climate change hits crops. https://www.voanews.com/a/cocoa-prices-triple-in-one-year-as-climate-change-hits-crops/7538765.html", "Statista, average cocoa prices worldwide 2014-2025. https://www.statista.com/statistics/675801/average-prices-cocoa-worldwide/", "TechCrunch, Planet A Foods raises $30m for cocoa-free chocolate, 5 December 2024. https://techcrunch.com/2024/12/05/planet-a-foods-nabs-30m-to-make-tons-more-cocoa-free-chocolate/", "The Guardian, Mars, Nestlé and Hershey child slavery lawsuit, 12 February 2021. https://www.theguardian.com/global-development/2021/feb/12/mars-nestle-and-hershey-to-face-landmark-child-slavery-lawsuit-in-us", "Reuters (via Yahoo News), Jonathan Stempel, Hershey, Nestle, other cocoa companies defeat appeal of child slavery lawsuit, 22 July 2025. https://www.yahoo.com/news/hershey-nestle-other-cocoa-companies-162007135.html", "Supreme Court of the United States, Nestlé USA, Inc. v. Doe, 17 June 2021. https://www.supremecourt.gov/opinions/20pdf/19-416_i4dj.pdf", "Slave Free Chocolate, ethical chocolate companies list. https://www.slavefreechocolate.org/ethical-chocolate-companies", "Tony's Open Chain, reporting and policies. https://www.tonysopenchain.com/reporting/policies", "Beyond Good. https://beyondgood.com/", "The Guardian, \"The sweet spot: can chocolate ever be ethical and affordable?\", 21 January 2023. https://www.theguardian.com/environment/2023/jan/21/chocolate-ethical-affordable-fair-trade", "Statista, worldwide cocoa bean production by region. https://www.statista.com/chart/32001/worldwide-cocoa-bean-production-by-region/", "The Guardian, water use in food production. https://www.theguardian.com/news/datablog/2013/jan/10/how-much-water-food-production-waste", "The Guardian, Mark Sweney, 7 December 2026. https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate"]
+summary: cacao farming, chocolate carbon footprint, chocolate water footprint, cocoa child labour, cocoa farmer income, World Cocoa Foundation, Cocoa Barometer, Ivory Coast, Ghana, deforestation, cacao price surge 2024, El Nino, swollen shoot virus, black pod disease, EUDR, Planet A Foods, ChoViva, cocoa-free chocolate, Tony's Chocolonely, Barry Callebaut, slave-free chocolate, Beyond Good, Madagascar, flavonoids, epicatechin, theobromine, Christmas chocolate, shrinkflation, skimpflation, Quality Street, Celebrations, Roses, Terry's Chocolate Orange, Toblerone, ECIU, household food prices
 related:
   - agriculture-planetary-footprint
   - The Environmental Cost of Coffee
   - About Food and Farming
+  - christmas-chocolate-climate-guardian-2026
 ---
 
 # FACTS about Chocolate and Cacao
@@ -49,6 +51,11 @@ The biggest driver is climate change hitting cacao production in West Africa, wh
 
 Taken together, these created a perfect storm in the cacao market.
 
+Shoppers have felt it. Cocoa peaked at almost $11,000 a tonne in January 2025 and has since settled at about half that, but manufacturers passed the cost on through higher prices, smaller products (**shrinkflation**) and recipes with less cocoa or cheaper ingredients ("skimpflation").
+
+<!-- tag: uk -->
+In the UK, research by the Energy and Climate Intelligence Unit (ECIU) found that over five years the price per 100g of Celebrations or Roses has more than doubled, Quality Street is up 73% and Terry's Chocolate Orange up 139%. A box of Celebrations shrank by 23% between 2021 and 2025, from 650g to 500g, and Terry's Chocolate Orange went from 157g to 145g. The manufacturers' own figures show smaller rises, for example Quality Street up about 23% and Terry's up 90% since January 2022. The ECIU's Chris Jaccarini says climate change is "increasingly landing on household budgets" ([Guardian](../../sources/christmas-chocolate-climate-guardian-2026.md)).
+
 ## Ethical and lower-impact alternatives
 
 A few companies are trying different paths. **Planet A Foods**, a food tech start-up based in Munich, [raised $30 million](https://techcrunch.com/2024/12/05/planet-a-foods-nabs-30m-to-make-tons-more-cocoa-free-chocolate/) in Series B funding in December 2024. The money is to scale up ChoViva, a cocoa-free chocolate made from sunflower seeds and oats, from 2,000 to over 15,000 tonnes a year. ChoViva has up to an 80% lower carbon footprint than traditional chocolate and avoids the deforestation and emissions of cocoa farming altogether. It is sold in Germany, Austria and Switzerland, and the company plans to expand into the UK, France and the US, where it intends to open its first production site.
@@ -76,3 +83,4 @@ A few companies are trying different paths. **Planet A Foods**, a food tech star
 - The Guardian, "The sweet spot: can chocolate ever be ethical and affordable?", 21 January 2023. https://www.theguardian.com/environment/2023/jan/21/chocolate-ethical-affordable-fair-trade
 - Statista, worldwide cocoa bean production by region. https://www.statista.com/chart/32001/worldwide-cocoa-bean-production-by-region/
 - The Guardian, water use in food production. https://www.theguardian.com/news/datablog/2013/jan/10/how-much-water-food-production-waste
+- The Guardian, Mark Sweney, 7 December 2026. https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate

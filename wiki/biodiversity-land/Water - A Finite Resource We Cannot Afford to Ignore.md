@@ -1,14 +1,17 @@
 ---
 title: "Water: A Finite Resource We Cannot Afford to Ignore"
 category: biodiversity-land
-tags:
-  - nature
-  - science
-  - adaptation
-  - water
+tags: ["#nature", "#science", "#adaptation", "#water"]
+sources: ["Water Footprint Network, WaterStat database. https://www.waterfootprint.org/en/resources/waterstat/", "The Guardian, Katharine Gammon, 18 December 2026. https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: "Fresh water makes up only 3% of all water on Earth, and we are already withdrawing more than nature can replace. Global demand is projected to grow by 55% by 2050. Most water use is invisible: 87% goes to agriculture, and the food we eat carries a hidden water cost, from 15,000 litres per kilogram of beef to nearly 19,000 for coffee. Climate change is intensifying water stress, while wealthy countries import water scarcity from poorer ones through global trade. The freshwater planetary boundary has already been crossed. In Ireland, the EPA plays a central role in monitoring and protecting water quality, but usage remains above the European average and pressure is growing. Some of the approach taken by the region of La Vendee in France, or companies looking for solutions like Aquatech and Aquaviva to remove salt from the sea water, a solution already in use in Israel for instance."
+updated: 2026-12-21
+summary: "Fresh water makes up only 3% of all water on Earth, and we are already withdrawing more than nature can replace. Global demand is projected to grow by 55% by 2050. Most water use is invisible: 87% goes to agriculture, and the food we eat carries a hidden water cost, from 15,000 litres per kilogram of beef to nearly 19,000 for coffee. Climate change is intensifying water stress, while wealthy countries import water scarcity from poorer ones through global trade. The freshwater planetary boundary has already been crossed. In Ireland, the EPA plays a central role in monitoring and protecting water quality, but usage remains above the European average and pressure is growing. Some of the approach taken by the region of La Vendee in France, or companies looking for solutions like Aquatech and Aquaviva to remove salt from the sea water, a solution already in use in Israel for instance. Also covers: stormwater capture, rainwater harvesting, Los Angeles, groundwater recharge, spreading grounds, El Niño storms, France water withdrawals, drought restrictions, leaking pipes."
+related:
+  - la-stormwater-capture-el-nino-guardian-2026
+  - fresh-water-a-resource-under-pressure
+  - IRELAND Water Usage and Water Management
+  - Glaciers in Retreat -  Facts, Risks, and What Can Be Done
+  - The importance of Wetlands
 ---
 
 
@@ -70,6 +73,18 @@ This matters because changes to the green water cycle affect soil moisture, the 
 Climate change does more than reduce rainfall in some regions. It disrupts the water cycle itself. For each degree Celsius of warming, the atmosphere holds around 7% more water vapour, which makes rainfall heavier in some places and droughts deeper in others.
 
 The communities hit hardest are usually those that did least to cause climate change. The Tana watershed in Ethiopia was long known for plentiful water. Its communities now face shortages, caused by a mix of local population growth, poor infrastructure and global forces entirely outside their control: rising temperatures, shifting rainfall and the demands of international trade.
+
+<!-- tag: france -->
+France shows how this plays out in a rich country. In 2025, more than 40% of its catchment areas had abnormally low water storage compared with the 2002 to 2020 average. Of the 29 billion m³ of fresh water taken each year in mainland France, the largest share (13.1 billion m³) goes to cooling power stations, and 1 litre of drinking water in 5 is lost through leaking pipes ([Fresh Water: A Resource Under Pressure](../eu-hub/fresh-water-a-resource-under-pressure.md)).
+
+---
+
+### Catching the Rain Instead of Losing It
+
+When rain comes in sudden, heavy bursts, much of it runs off hard surfaces and is lost to the sea, often carrying pollution with it. **Stormwater capture** keeps that water on land: basins called spreading grounds let it soak into the ground to refill groundwater, and tanks under parks, rain gardens and rain barrels hold the rest.
+
+<!-- tag: us -->
+Los Angeles has shown what this can do. When a month's rain fell in a single day during El Niño storms in early December 2026, the city captured and stored 3.3 billion gallons (12.5 billion litres), enough to meet the yearly needs of more than 40,000 homes. Its capture capacity has grown by nearly 40% since 2015, to about 89,000 acre-feet a year, paid for largely by a local tax approved by voters in 2018 that raises about $285m a year. Experts say the best results come from combining large engineered projects with many small ones, which also bring shade, wildlife and cooler streets ([The Guardian](../sources/la-stormwater-capture-el-nino-guardian-2026.md)).
 
 ---
 
@@ -135,6 +150,8 @@ At policy level, the priority is to treat water as a global commons rather than 
 
 # Sources
 - Water Footprint Network, WaterStat database. https://www.waterfootprint.org/en/resources/waterstat/
+- The Guardian, Katharine Gammon, 18 December 2026. https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water
+- Écologie 360, n° 18, November-December 2026, "L'eau douce : une ressource sous pression", infographic by Datagora (translated by Fabien Mossière)
 
 ---
 ---

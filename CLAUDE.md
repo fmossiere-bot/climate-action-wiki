@@ -30,8 +30,12 @@ raw/                    → Source files. Never modify anything here.
                           Each one is normally a PAIR: the downloaded image
                           (e.g. 1793066411058.jpeg) and a Web Clipper note
                           (e.g. "2026-10-27 1021.md") holding the post URL
-                          and post text. See "Infographic template" and the
-                          Ingest steps for how to pair and file them.
+                          and post text. Fabien may also save an image on
+                          its own, with the creator named in the filename
+                          (e.g. "EPA_Nature&Biodiversity.jpg"). Notes may
+                          also embed their image as ![[file.jpg]] (Pinterest
+                          clips). See "Infographic template" and the Ingest
+                          steps for how to pair and file them.
 
 wiki/                   → Everything here is written and maintained by you.
   index.md              → Master catalog of all wiki pages
@@ -380,8 +384,18 @@ Maximum 7 bullets.
 - Never name or quote commenters.
 - `## What it shows` and `## Key figures` headings are read by the build script. 
   Keep them exactly as written.
-- Default creator, when the note or image gives nothing else: Antonio Vizcaya 
-  Abdo, https://www.linkedin.com/in/antoniovizcaya/
+- Crediting, in this order: (1) the creator named in the clipped note; 
+  (2) the creator printed on the image (logo, name, web address); (3) the 
+  creator hinted at by the image filename (e.g. "EPA_..." means the 
+  Environmental Protection Agency, Ireland's EPA unless the image says 
+  otherwise), confirmed against the image where possible. For `credit_url`, 
+  use the creator's official site or profile, only if verified.
+- Credit Antonio Vizcaya Abdo (https://www.linkedin.com/in/antoniovizcaya/) 
+  only when his name or branding is on the image or in the note. Never use 
+  him as a fallback for an unknown creator.
+- If no creator can be found by any of the above, do not create the page: 
+  list the image in the ingest report instead. A pin or re-share (Pinterest, 
+  a reposting account) is not the creator.
 - For Fabien's own infographics, set `origin: own`, `credit: "The Uptake"`, and 
   leave `source_post` empty.
 
@@ -632,9 +646,12 @@ When asked to ingest new files:
         on that first. Otherwise match on creation time (the note is 
         usually saved within a few minutes of the image), and confirm by 
         checking the note text and the image are about the same thing. 
-        An image with no note is fine (use the default creator). Anything 
-        you cannot pair with confidence goes in the ingest report, not 
-        a guess.
+        A note that embeds its image as `![[file.jpg]]` is paired with that 
+        file (Obsidian may have saved it outside raw/infographics/, e.g. 
+        the vault root). An image with no note is fine: credit it following 
+        the crediting order in the Infographic template guardrails, and 
+        leave `source_post` empty. Anything you cannot pair or credit with 
+        confidence goes in the ingest report, not a guess.
      2. Pick a short kebab-case slug from the infographic's headline.
      3. Convert the image (never move or edit the raw file):
         `cwebp -q 85 -resize 1600 0 <raw image> -o wiki/infographics/images/<slug>.webp`

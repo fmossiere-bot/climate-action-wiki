@@ -2,10 +2,10 @@
 title: "Forests and Land: Our Most Important Carbon Sink"
 category: solutions
 tags: ["#forest", "#carbon", "#nature"]
-sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12", "The Guardian, Severin Carrell, 18 December 2026. https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland", "Carbon Brief, Orla Dwyer, 18 December 2026. https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests"]
 created: 2026-06-01
-updated: 2026-12-04
-summary: "Forests absorb roughly 30% of the carbon humans emit each year, making them one of the most important tools we have against climate change. But that role is under serious threat. In 2024, tropical forest loss nearly doubled compared to the previous year, driven by fires, drought and agricultural expansion. Some forests are already becoming net carbon emitters rather than absorbers. Mixed forests outperform monocultures significantly, capturing up to 25% more carbon. The priority is clear: protect what exists first, then restore. Reforestation helps, but it cannot replace primary forests that took centuries to develop. Also covers: Tropical Forest Forever Facility TFFF funding gap, $4 per hectare, Brazil Amazon deforestation down 41 percent, 8 million hectares lost 2024, Indigenous Peoples and local communities 54 percent of intact forests, sociobioeconomy, land defenders killed, $7.3 trillion harmful finance vs $220 billion nature-based solutions, Ireland temperate rainforest, Hometree Wild Atlantic Rainforest Project, Tim Lenton, Positive Tipping Points, TIST tree planting Kenya Tanzania, kujengana, carbon payments for farmers, johads Rajasthan Rajendra Singh, Thailand agroforestry Khao Din, keystone species, valuing nature, biodiversity credits, 20 dollars per tonne to stop Amazon deforestation"
+updated: 2026-12-21
+summary: "Forests absorb roughly 30% of the carbon humans emit each year, making them one of the most important tools we have against climate change. But that role is under serious threat. In 2024, tropical forest loss nearly doubled compared to the previous year, driven by fires, drought and agricultural expansion. Some forests are already becoming net carbon emitters rather than absorbers. Mixed forests outperform monocultures significantly, capturing up to 25% more carbon. The priority is clear: protect what exists first, then restore. Reforestation helps, but it cannot replace primary forests that took centuries to develop. Also covers: Tropical Forest Forever Facility TFFF funding gap, $4 per hectare, Brazil Amazon deforestation down 41 percent, 8 million hectares lost 2024, Indigenous Peoples and local communities 54 percent of intact forests, sociobioeconomy, land defenders killed, $7.3 trillion harmful finance vs $220 billion nature-based solutions, Ireland temperate rainforest, Hometree Wild Atlantic Rainforest Project, Tim Lenton, Positive Tipping Points, TIST tree planting Kenya Tanzania, kujengana, carbon payments for farmers, johads Rajasthan Rajendra Singh, Thailand agroforestry Khao Din, keystone species, valuing nature, biodiversity credits, 20 dollars per tonne to stop Amazon deforestation, Scotland rewilding Scottish Wildlife Trust Ullapool 23,210 hectares deer overgrazing peatland, Democratic Republic of the Congo DRC 2035 NDC Congo basin rainforest oil blocks logging moratorium"
 related:
   - tfff-funding-gap-dw-2026
   - community-forest-economies-wri-2026
@@ -83,6 +83,9 @@ More forest area does not automatically mean healthier forests, though. The Euro
 <!-- tag: ireland -->
 Ireland also has a rare kind of forest that few people know about: **temperate rainforest**, which only grows where rain falls on more than 200 days a year. It once covered much of the west of Ireland. Today less than 2% of the country is native woodland, and only fragments of this rainforest remain. The charity Hometree is working with farmers and landowners to restore 4,000 acres along the west coast, as the first phase of a ten-year plan covering 57,500 acres ([Hometree](../sources/hometree-rainforest-fundraiser-2026.md)).
 
+<!-- tag: uk -->
+Scotland shows what large-scale restoration can look like. In December 2026 the Scottish Wildlife Trust was given three Highland estates near Ullapool, valued at £40m, by the financier Alex Gerko. With a neighbouring estate it already owns, it will run them as one rewilding reserve of **23,210 hectares**, close to the size of Edinburgh and the UK's second largest rewilding project. The trust plans to plant at least 1,000 hectares of new woodland and restore 3,500 hectares of peatland. The main obstacle is deer: there are so many that young trees are eaten before they can grow, so a heavy cull has begun. The trust also agreed not to sell carbon credits from the land to buyers who simply want to offset their emissions ([Guardian](../sources/scotland-rewilding-gerko-guardian-2026.md)).
+
 ---
 
 ### Who protects forests, and who pays for it
@@ -92,6 +95,8 @@ Over 8 million hectares of forest of all kinds were lost worldwide in 2024, and 
 Much of what remains is looked after by the people who live in it. Indigenous Peoples and local communities hold or manage lands with **54% of the world's remaining intact forests**, and these lands often lose less forest than land run by governments or companies. That work carries real danger: at least 124 land and environmental defenders were killed worldwide in 2025, 26 of them in Brazil. Money still flows the wrong way. UNEP estimates that $7.3 trillion went into activities harming nature in 2023, against $220 billion for nature-based solutions, more than 30 to 1 ([WRI](../sources/community-forest-economies-wri-2026.md)).
 
 One attempt to change the maths is the Tropical Forest Forever Facility, launched at [COP30](../legislation-policy/COP30.md). It would pay countries $4 a year for every hectare of tropical forest they keep standing, checked by satellite, with at least 20% going to Indigenous peoples and local communities. By November 2026 it had $7.9 billion of the $10 billion in starting capital it needs by the end of the year ([DW](../sources/tfff-funding-gap-dw-2026.md)).
+
+The Democratic Republic of the Congo (DRC) shows how hard this is in practice. It holds 60% of the Congo basin rainforest, the world's second largest tropical rainforest, and more than 90% of its emissions come from land use and forest loss. Its new climate plan for 2035, submitted at COP31, pledges a **21% cut** against a business-as-usual scenario, mostly by slowing deforestation. Experts say the target is no more ambitious than the last one, that it is unclear how much depends on foreign money, and that auctioning oil blocks in peatlands works against it ([Carbon Brief](../sources/drc-2035-ndc-forests-carbonbrief-2026.md)).
 
 ---
 
@@ -115,4 +120,6 @@ Lenton stresses that there is no one-size-fits-all tipping point for nature, but
 - World Resources Institute, Wanjira Mathai, November 2026. https://www.wri.org/insights/community-led-forest-communities-economy
 - Hometree, Rainforest Fundraiser, November 2026. https://www.hometree.ie/fundraiser
 - Visual Capitalist, Srijaa Chatterjee, 10 June 2026. https://www.visualcapitalist.com/cp/europes-most-forested-countries/
+- The Guardian, Severin Carrell, 18 December 2026. https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland
+- Carbon Brief, Orla Dwyer, 18 December 2026. https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests
 - Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../sources/lenton-positive-tipping-points-part2-2026.md)

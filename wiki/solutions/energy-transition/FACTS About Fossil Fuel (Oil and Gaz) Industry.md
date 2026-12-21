@@ -2,15 +2,16 @@
 title: "FACTS About the Fossil Fuel (Oil and Gas) Industry"
 category: solutions
 tags: ["#fossil-fuels", "#phaseout", "#finance", "#greenwashing", "#energy-transition"]
-sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12", "New Scientist, Alec Luhn, December 2026"]
 created: 2026-06-01
-updated: 2026-12-04
-summary: fossil fuel industry, denial and disinformation, ExxonMobil, TotalEnergies, tobacco industry parallel, Big Oil Reality Check 2022, BP, Chevron, Eni, Repsol, Shell, fossil fuel subsidies, IMF, World Bank, Ajay Banga, bank financing, InfluenceMap, Rainforest Action Network, stranded assets, Carbon Tracker, transition risk, Fossil Fuel Non-Proliferation Treaty, climate justice, Michael Mann, greenwashing, BP shareholder rebellion April 2026, Albert Manifold, Meg O'Neill, Legal General Investment Management, Follow This, Tim Lenton, Positive Tipping Points, restricting fossil fuel supply, supply-side policy, damping feedback, local resistance cancelled projects, Keystone XL, killing of activists, UK protest laws, abolition of the slave trade sugar boycott, phase down vs phase out, $7 trillion fossil fuel subsidies 2022, stranded oil
+updated: 2026-12-21
+summary: fossil fuel industry, denial and disinformation, ExxonMobil, TotalEnergies, tobacco industry parallel, Big Oil Reality Check 2022, BP, Chevron, Eni, Repsol, Shell, fossil fuel subsidies, IMF, World Bank, Ajay Banga, bank financing, InfluenceMap, Rainforest Action Network, stranded assets, Carbon Tracker, transition risk, Fossil Fuel Non-Proliferation Treaty, climate justice, Michael Mann, greenwashing, BP shareholder rebellion April 2026, Albert Manifold, Meg O'Neill, Legal General Investment Management, Follow This, Tim Lenton, Positive Tipping Points, restricting fossil fuel supply, supply-side policy, damping feedback, local resistance cancelled projects, Keystone XL, killing of activists, UK protest laws, abolition of the slave trade sugar boycott, phase down vs phase out, $7 trillion fossil fuel subsidies 2022, stranded oil, methane leaks, fugitive emissions, flaring and venting, Near-Zero Intensity Methane Marketplace NZIMM, King Charles III Windsor Castle, EU methane intensity regulation 2029
 related:
   - Climate Politics and Climate Justice
   - Renewable on Track to overtake Coal
   - climate-finance/bp-shareholder-rebellion-2026
   - positive-tipping-points
+  - methane-marketplace-windsor-newscientist-2026
 ---
 
 # FACTS About the Fossil Fuel (Oil and Gas) Industry
@@ -66,6 +67,18 @@ Carbon Tracker's main finding is that these streams of rent, investment and prof
 
 Separate research suggests that in a net-zero transition, half the world's fossil fuel assets could be worthless by 2036, with early movers into renewables profiting while slow movers suffer. Fitch Ratings has warned that stranded assets could lower whole countries' credit ratings. Loan markets have already started penalising coal, and analysts describe gas as "the new stranded asset," with around $100 billion of investment at risk. A separate Finance Watch report found dozens of banks together exposed to some $1.35 trillion in fossil fuel assets that could lose most of their value in the move to net zero.
 
+## Methane leaks: a cheap fix still waiting
+
+Methane, the main component of natural gas, has caused almost a third of global warming, and 35% of that comes from producing oil, gas and coal. Most of it is **fugitive**: gas leaking from pipelines, escaping from flares that do not burn it all, or vented on purpose. About three-quarters of these emissions could be stopped by maintaining fields and refineries properly and sealing abandoned wells and coal mines, and the saved gas can be sold. Even so, the sector's methane emissions remain near record highs, and satellites show companies often leak more than they report.
+
+In December 2026, King Charles III hosted oil companies, producer countries and financiers at Windsor Castle to push a **Near-Zero Intensity Methane Marketplace (NZIMM)**, proposed by the UK and 10 other countries at COP30. It would track how much methane leaked in producing each company's oil and gas, so buyers could choose cleaner supplies and pay a premium for them. It is voluntary and has no timeline yet, and the energy crunch has left many governments more worried about fuel prices than leaks ([New Scientist, 2026](../../sources/methane-marketplace-windsor-newscientist-2026.md)).
+
+<!-- tag: us -->
+The US has loosened its regulations on methane leaks ([New Scientist, 2026](../../sources/methane-marketplace-windsor-newscientist-2026.md)).
+
+<!-- tag: eu -->
+The EU has delayed its methane intensity regulation by two years. From 2029, suppliers and buyers will have to report how much methane leaked while producing the fossil fuels imported into Europe ([New Scientist, 2026](../../sources/methane-marketplace-windsor-newscientist-2026.md)).
+
 ## Summary findings
 
 - Exxon was researching the link between fossil fuels and climate change internally in the 1980s, and TotalEnergies knew as far back as 1971 (The Guardian; BBC).
@@ -119,3 +132,4 @@ On subsidies, Lenton gives a more recent figure than the IMF estimate above: a r
 - Oil Change International, "Big Oil Reality Check 2022" press release, 24 May 2022. https://oilchange.org/big-oil-reality-check-2022
 - UNFCCC, "COP28 Agreement Signals Beginning of the End of the Fossil Fuel Era", 13 December 2023. https://unfccc.int/news/cop28-agreement-signals-beginning-of-the-end-of-the-fossil-fuel-era
 - Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)
+- New Scientist, Alec Luhn, December 2026. "Will new incentives finally force oil and gas producers to plug methane leaks?"

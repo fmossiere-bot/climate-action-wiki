@@ -7,6 +7,9 @@ updated: 2026-10-28
 summary: cement, clinker, Portland cement, fly ash, ground bottle glass, industrial waste, volcanic ash, limestone, aluminosilicate clay, calcium oxide, kiln emissions, Project Drawdown, carbon footprint reduction, building materials, construction industry, cement market share
 related:
   - Cement and Concrete - A Hidden Climate Problem
+  - the-unstoppable-rise-of-low-carbon-cement
+  - plasma-cement-microwave-anthropocene-2026
+  - concrete-industry-environmental-impact
 ---
 
 # Alternative Cement: Project Drawdown 32

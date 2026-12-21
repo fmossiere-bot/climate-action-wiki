@@ -2,10 +2,10 @@
 title: EV Progress
 category: solutions
 tags: ["#ev", "#transport", "#electrification"]
-sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
+sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12", "Christian Gollier and François-Xavier Oliveau, Décarboner plus, dépenser moins, Écologie & Solutions, October 2026. https://ecologie-solutions.fr"]
 created: 2026-06-01
-updated: 2026-12-04
-summary: electric vehicle sales, EV adoption, Europe EV sales slowdown, US EV growth, China EV market share, EV fleet size, CO2 avoided by EVs, coal plant equivalence, Tim Lenton, Positive Tipping Points, Norway EV tipping point, Morten Harket A-ha, total cost of ownership parity, purchase price parity China, BYD, Dieselgate Volkswagen, ZEV mandates, battery learning rate 20 percent, electric two and three wheelers, India electric rickshaws, Kenya electric motorbikes
+updated: 2026-12-21
+summary: electric vehicle sales, EV adoption, Europe EV sales slowdown, US EV growth, China EV market share, EV fleet size, CO2 avoided by EVs, coal plant equivalence, Tim Lenton, Positive Tipping Points, Norway EV tipping point, Morten Harket A-ha, total cost of ownership parity, purchase price parity China, BYD, Dieselgate Volkswagen, ZEV mandates, battery learning rate 20 percent, electric two and three wheelers, India electric rickshaws, Kenya electric motorbikes, abatement cost, cost per tonne of CO2 avoided, high-mileage drivers, Christian Gollier, EV leasing
 related:
   - smaller-evs-better
   - The rise of the batteries
@@ -43,6 +43,11 @@ The bigger picture is simple. Lithium-ion battery prices have fallen ten-fold in
 
 *Source: [Cédric Philibert IFRI interview (source)](../../sources/philibert-ev-ifri-interview-2026.md).*
 
+## Is an electric car good value for the climate? (France)
+<!-- tag: france -->
+
+A 2026 report by the economists Christian Gollier and François-Xavier Oliveau for the think tank Écologie & Solutions compared the cost of cutting carbon in different ways. When a petrol car reaches the end of its life, replacing it with an electric one rather than another petrol car costs about €900 more over the car's lifetime for someone driving 13,000 km a year, once fuel savings are counted. Thanks to France's low-carbon electricity, that switch avoids 17.5 tonnes of CO2, so each tonne costs about €50, one of the cheapest cuts in their whole list. For a driver covering half the distance, the cost rises to €900 per tonne, because the extra purchase price is spread over fewer kilometres. The authors conclude that public help should go first to people who drive a lot, for example through lease-to-own schemes, since regular drivers covering 30 to 40 km a day produce most car emissions ([Décarboner plus, dépenser moins](../../sources/decarboner-plus-depenser-moins-gollier-oliveau-2026.md)).
+
 ## As a positive tipping point (Tim Lenton)
 
 Tim Lenton, in *Positive Tipping Points*, uses electric cars as his main example of a technology tipping ([Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)). In Norway it started with activists. From 1989, Morten Harket, singer of the band A-ha, and a small group of campaigners drove an imported electric car around Oslo refusing to pay road tolls, letting it be impounded and auctioned again and again. Policy followed: no road tolls and no import tax (1996), no 25% VAT (2001), bus lanes (2005), and free ferries and public charging (2009).
@@ -65,3 +70,4 @@ In India, where over 70% of vehicles are two wheelers, electric two wheelers ros
 - Ecologie360, issue #10, 2025
 - Cédric Philibert interview, IFRI, 2026. See the [source summary](../../sources/philibert-ev-ifri-interview-2026.md)
 - Tim Lenton, *Positive Tipping Points*, 2024. Part II: "Transformation" (Chapters 7-12). [Part II summary](../../sources/lenton-positive-tipping-points-part2-2026.md)
+- Christian Gollier and François-Xavier Oliveau, Décarboner plus, dépenser moins, Écologie & Solutions, October 2026. [Source summary](../../sources/decarboner-plus-depenser-moins-gollier-oliveau-2026.md)

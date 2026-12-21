@@ -1,16 +1,19 @@
 ---
 title: The Environmental Impact of the Fashion Industry
 category: circularity-waste
-tags:
-  - "#fashion"
-  - "#circularity"
-  - "#plastic"
-  - "#eu-policy"
+tags: ["#fashion", "#circularity", "#plastic", "#eu-policy"]
 sources:
   - https://earth.org/fast-fashions-detrimental-effect-on-the-environment/,https://theroundup.org/textile-waste-statistics/,https://www.newscientist.com/article/2436303-three-bright-ideas-that-could-fix-fashions-environmental-problems/,https://www.1083.fr/,EU Ecodesign for Sustainable Products Regulation (ESPR), Deutsche Welle, 19 July 2026,The Guardian, "Puffer jackets", Petra Stock, 25 July 2026
+  - Écologie 360, E.B., November-December 2026, page 49, Réutiliser à l'infini la fibre textile (translated by Fabien Mossière)
 created: 2026-06-01
-updated: 2026-10-28
-summary: The fashion industry accounts for around 8-10% of global emissions (UN estimate, 2019) and is the second-largest consumer of water worldwide. Most of its harm comes from pesticide-heavy cotton farming, toxic dyeing, fossil-fuel-based synthetic fibres, and production waste, with 87% of materials ending up incinerated or in landfill. Companies like Unspun, Solena, Pact and 1083 show that on-demand weaving, biodegradable fibres, waste-based leather and local, low-impact manufacturing are already possible. From July 2026, the EU bans large companies from destroying unsold clothing, though the rule addresses waste rather than the deeper problem of overproduction itself.
+updated: 2026-12-21
+summary: The fashion industry accounts for around 8-10% of global emissions (UN estimate, 2019) and is the second-largest consumer of water worldwide. Most of its harm comes from pesticide-heavy cotton farming, toxic dyeing, fossil-fuel-based synthetic fibres, and production waste, with 87% of materials ending up incinerated or in landfill. Companies like Unspun, Solena, Pact and 1083 show that on-demand weaving, biodegradable fibres, waste-based leather and local, low-impact manufacturing are already possible. From July 2026, the EU bans large companies from destroying unsold clothing, though the rule addresses waste rather than the deeper problem of overproduction itself. Reju, Technip Energies, polyester textile-to-textile recycling, 1% of PET textile waste recycled.
+related:
+  - reusing-textile-fibre-endlessly
+  - The Rewearable -  Circular Fashion
+  - seaqual-ocean-plastic-fashion
+  - plastic-mass-balance-greenwashing
+  - What is the Circular Economy
 ---
 ## 1. Where the impact comes from
 
@@ -50,6 +53,8 @@ Not all of the industry is moving the same way. A few companies show what change
 - **Solena** uses computer-aided protein design to create new biodegradable fibres. The aim is to combine the comfort of natural materials with the toughness of synthetic ones, without using fossil fuels or livestock.
 - **Pact** makes a leather alternative called Oval from collagen recovered from fish waste instead of livestock. Its estimated footprint is about 3 kg CO2 equivalent per square metre, against roughly 110 kg for conventional cow-skin leather.
 - **1083**, a French jeans maker, makes everything in France to cut transport emissions. It buys cotton from Tanzania, where irrigation relies mostly on natural rainfall, and fades its denim with ozone instead of chemical washes. It has also designed a pair of jeans meant to be recycled indefinitely, backed by a refundable deposit.
+<!-- tag: cool-companies, france -->
+- **Reju**, a subsidiary of the French engineering group Technip Energies, recycles used polyester clothes into new fibre at industrial scale, with half the CO2 emissions of new polyester. After a demonstrator plant in Frankfurt, it is building a factory at Chemelot in the Netherlands, backed by 135 million euros of Dutch funding, and plans another in Lacq, France. Only 1% of polyester textile waste is recycled each year, according to Technip Energies ([Reusing Textile Fibre Endlessly](reusing-textile-fibre-endlessly.md)).
 
 None of these examples solves the industry's problems on its own. They do show that alternative materials and ways of making clothes are technically possible today.
 
