@@ -426,7 +426,7 @@ Maximum 7 bullets.
   #recycle #phaseout #coalition #diplomacy #sport #agriculture 
   #digital #energy #buildings #industry #transport #carbon-removal #electrification
   #energy-efficiency #energy-transition #nature-based-solutions #renewables #company-evaluations
-  #key-ideas #myth #individual-actions
+  #key-ideas #myth #individual-actions #water #nuclear
 
   ## Cross-cutting
   #ireland #cop30 #fossil-fuels #greenwashing #eu-policy
