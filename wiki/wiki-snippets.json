@@ -237,9 +237,9 @@
       "1,200 tonnes of carbon per hectare",
       "national strategy",
       "ecosystems",
+      "water",
       "open",
       "forests",
-      "water",
       "cerrado",
       "amazon",
       "grasslands",
@@ -1053,7 +1053,8 @@
       "industry",
       "nature",
       "greenwashing",
-      "coalition"
+      "coalition",
+      "water"
     ],
     "keywords": [
       "copper and zinc mine",
@@ -1959,8 +1960,8 @@
       "biochar",
       "https",
       "google",
-      "power",
       "nuclear",
+      "power",
       "data",
       "google's",
       "demand",
@@ -2739,7 +2740,8 @@
       "behaviour",
       "key-ideas",
       "france",
-      "individual-actions"
+      "individual-actions",
+      "nuclear"
     ],
     "keywords": [
       "editorial summary",
@@ -2879,7 +2881,8 @@
       "adaptation",
       "agriculture",
       "energy",
-      "nature"
+      "nature",
+      "water"
     ],
     "keywords": [
       "editorial summary",
@@ -3345,7 +3348,8 @@
       "ireland",
       "nature",
       "adaptation",
-      "agriculture"
+      "agriculture",
+      "water"
     ],
     "keywords": [
       "make existing pressures worse",
@@ -4056,7 +4060,8 @@
     "summary": "clean energy water, 16% critical mineral mines high water stress, copper lithium half from water stressed, Chile lithium 4% water 72% farming, EV 262 m3 China 137 petrol, EV 82% water from electricity, solar wind 5-10x less than gas 10-100x less than coal, cooling nuclear coal gas water, lithium brine triangle Chile Argentina Bolivia, direct lithium extraction, Hannah Ritchie",
     "category": "myths",
     "tags": [
-      "myth"
+      "myth",
+      "water"
     ],
     "keywords": [
       "16% of critical mineral mines",
@@ -5143,7 +5148,8 @@
     "summary": "nuclear build time, Hinkley Point C 14 years, Flamanville 17 years, 600 plants since 1950, 80% under 10 years, 20% under 5 years, average 6 to 8 years, China South Korea 5 to 7 years, US EU plants over 30 years old, standardised design, small modular reactors SMR, Google data centres nuclear, Hannah Ritchie",
     "category": "myths",
     "tags": [
-      "myth"
+      "myth",
+      "nuclear"
     ],
     "keywords": [
       "hinkley point c",
@@ -5167,7 +5173,8 @@
     "summary": "nuclear safety, deaths per TWh, coal 25 to 33 nuclear 0.1 solar wind 0.1, fossil fuels 4 to 8 million deaths per year air pollution, Chernobyl 300 to 500 deaths, Fukushima 2314 deaths mostly evacuation, Three Mile Island zero deaths, perception gap, headline events vs quiet daily harm, Hannah Ritchie",
     "category": "myths",
     "tags": [
-      "myth"
+      "myth",
+      "nuclear"
     ],
     "keywords": [
       "more than 99% fewer deaths than coal",
@@ -5191,7 +5198,8 @@
     "summary": "nuclear cost, US 1960s $1000 per kW, Vogtle $6000 per kW, South Korea £2.24 per MW, US £10.23 per MW, UK £9.42 per MW, five-fold cost gap, delays labour costs 80%, regulation changes, standardised design, small modular reactors, running cost low, firm backup for wind solar, Hannah Ritchie",
     "category": "myths",
     "tags": [
-      "myth"
+      "myth",
+      "nuclear"
     ],
     "keywords": [
       "vogtle 3 and 4",
@@ -5215,7 +5223,8 @@
     "summary": "nuclear waste, low intermediate high level, 96% recyclable France Japan Russia China, zero deaths from waste storage, three types of waste, deep geological storage, Finland Onkalo 430m 100000 years, US Yucca Mountain failed, coal ash more radioactive, 29000 cubic metres HLW, football pitch 5 metres high, 100000 years storage, Hannah Ritchie",
     "category": "myths",
     "tags": [
-      "myth"
+      "myth",
+      "nuclear"
     ],
     "keywords": [
       "high-level waste",
@@ -6045,8 +6054,8 @@
       "bitcoin",
       "cryptocurrency",
       "electricity",
-      "crypto",
       "water",
+      "crypto",
       "financial",
       "around"
     ]
@@ -7286,7 +7295,8 @@
     "tags": [
       "building-industry",
       "energy-efficiency",
-      "nature"
+      "nature",
+      "water"
     ],
     "keywords": [
       "low-flow fixtures",
@@ -7605,8 +7615,8 @@
       "conventional",
       "euros",
       "already",
-      "plant-based",
-      "actually"
+      "water",
+      "plant-based"
     ]
   },
   {
@@ -7903,7 +7913,7 @@
     "summary": "nuclear power capacity 2040 forecasts, EPR pressurised water reactors, SMR small modular reactors, PMR, France electricity mix, Dominique Vignon, nuclear carbon footprint, nuclear waste storage, nuclear security, Radiant micro-reactor, Doug Bernauer, ADVANCE Act, Breakthrough Energy, Bill Gates, fission, next-gen nuclear, Wyoming nuclear plant, energy security, net-zero 2050",
     "category": "solutions",
     "tags": [
-      "renewables",
+      "france",
       "nuclear",
       "energy-transition",
       "energy"
