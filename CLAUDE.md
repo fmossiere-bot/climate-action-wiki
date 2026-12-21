@@ -709,7 +709,7 @@ Fields (all optional; a file with no brief is ingested as usual):
 | `wiki_tags` | Starting tags. You may add more (within the 6-tag limit) but say why in the report. |
 | `skip` | Parts of the source to leave out. |
 | `new_page` | `yes` to create a dedicated page, `no` to update existing pages only. |
-| `notes` | Anything else Fabien wants you to know. |
+| `notes` | Anything else Fabien wants you to know. The Web Clipper adds this field to every clip. A note starting with "Private:" is his own reminder: ignore it. |
 
 Rules:
 - Brief fields never go into a wiki page's frontmatter or body.
