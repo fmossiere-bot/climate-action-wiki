@@ -177,6 +177,25 @@ Summaries of every ingested source file.
 | [[mineral-age-mining-photos-newscientist-2026]] | New Scientist (Dec 2026): Tom Hegen's aerial photos in *The Mineral Age*: Atacama lithium evaporation ponds and Western Australia cobalt tailings; the local costs of transition mining |
 | [[marine-institute-postdoc-fellowships-2026]] | Irish Tech News (Dec 2026): Marine Institute's €12.3m post-doctoral programme: 32 fellowships since 2019, 605 outputs; 17 projects on coastal resilience, aquaculture, offshore wind seabirds, bluefin tuna |
 | [[changeable-disability-climate-survey-gap-2026]] | GAP Ireland (Dec 2026): ChangeABLE survey of 32 people with disabilities in Ireland: 84% say nature matters, 53% unsure what they can do, 79% want someone to go with them; accessibility barriers |
+| [[copernicus-november-2026-2c-month]] | Copernicus (Dec 2026): November 2026 was the first month on record above 2°C over pre-industrial levels (2.05°C), with El Niño adding to long-term warming |
+| [[extreme-year-2026-review-newscientist]] | New Scientist (Dec 2026): 2026 year in review: record heat in the US, UK and Europe, Indonesian haze, a weak Indian monsoon, California coastal flooding, effects running into 2027 |
+| [[la-stormwater-capture-el-nino-guardian-2026]] | Guardian (Dec 2026): Los Angeles captured 3.3bn gallons of El Niño stormwater thanks to years of investment in stormwater capture |
+| [[cop31-ai-adaptation-skills-conversation-2026]] | The Conversation (Nov 2026): how AI can help adaptation planning, and the skills gap among the people who must use it |
+| [[florida-mangroves-home-values-anthropocene-2026]] | Anthropocene (Dec 2026): PNAS study: Florida mangroves add about $18bn to home values, including about $14bn in avoided storm damage |
+| [[ship-sulphur-cuts-warming-newscientist-2026]] | New Scientist (Dec 2026): IMO 2020 sulphur cuts may have unmasked up to three times more warming than first estimated (Smith et al., Exeter) |
+| [[scotland-rewilding-gerko-guardian-2026]] | Guardian (Dec 2026): a £40m land gift creates a 23,210-hectare rewilding reserve in Scotland: woodland, peatland, deer cull, no carbon offsetting |
+| [[cop15-deal-dead-in-water-guardian-2026]] | Guardian (Oct 2026): four years after the Kunming-Montreal deal, is it dead in the water? The UK on track for 3 of 23 targets |
+| [[drc-2035-ndc-forests-carbonbrief-2026]] | Carbon Brief (Dec 2026): the DRC's 2035 pledge: 21% cut against business-as-usual, land use over 90% of emissions, oil blocks in peatlands |
+| [[christmas-chocolate-climate-guardian-2026]] | Guardian (Dec 2026): climate-hit cocoa harvests mean shrinking tubs and higher prices for Christmas chocolate (ECIU figures) |
+| [[plasma-cement-microwave-anthropocene-2026]] | Anthropocene (Dec 2026): Berkeley researchers make cement clinker in seconds with electric microwave plasma instead of fossil-fired kilns |
+| [[goldman-sachs-sustainable-finance-reuters-2026]] | Reuters (Dec 2026): Goldman Sachs reaches its $750bn sustainable finance target four years early and eyes $1 trillion |
+| [[unfccc-net-zero-recognition-eri-2026]] | Exponential Roadmap Initiative (2026): eleven companies join the UNFCCC Net-zero Recognition Framework |
+| [[evolve-irish-smes-thinkbusiness-2026]] | ThinkBusiness (Dec 2026): Evolve programme helps 80 Irish SMEs measure and cut carbon emissions |
+| [[methane-marketplace-windsor-newscientist-2026]] | New Scientist (Dec 2026): King Charles hosts a push for a near-zero methane marketplace to reward oil and gas produced without leaks |
+| [[openai-un-complaint-clientearth-leitmotiv-2026]] | ClientEarth and Leitmotiv (Dec 2026): UN human rights complaint against OpenAI over undisclosed climate impact; emissions estimate is Leitmotiv's own modelling |
+| [[saudi-2034-climate-world-cup-guardian-2026]] | Guardian opinion (Dec 2026): Saudi Arabia 2034 as the "Climate World Cup": Aramco Stadium, 50°C heat, COP31 links |
+| [[europe-negotiators-walk-away-forbes-2026]] | Forbes (Dec 2026): why EU negotiators were willing to walk away at COP31, and the failed EU ETS revision in Brussels |
+| [[decarboner-plus-depenser-moins-gollier-oliveau-2026]] | Gollier and Oliveau, *Décarboner plus, dépenser moins* (Oct 2026): ranking French climate measures by cost per tonne of CO2 avoided |
 
 ---
 
@@ -322,6 +341,7 @@ Funding the transition: investment, risk, green banking.
 | [[FACTS about Farming and Food production]] | Farming's GHG, land, water and feed-conversion footprint |
 | [[agriculture-planetary-footprint]] | Agriculture as the single largest planetary disruptor: land use, water, biodiversity, emissions |
 | [[lab-grown-meat]] | Lab-grown and plant-based meat: science, promises, costs, and why it won't solve the problem soon |
+| [[innovafeed-the-choice-of-flies]] | **NEW** (own research, translation of Écologie 360): Innovafeed farms black soldier flies for fish and animal feed; carbon savings are the company's own figures |
 | [[solar-foods-electro-agriculture]] | **NEW**: Solar foods and electro-agriculture: making food directly from renewable electricity, water, CO2 and nitrogen. Gas fermentation (Solar Foods / Solein, Calysta, Unibio); acetate-based microbes and plants (Jinkerson, Boom, Nolux); Savor's syngas-to-fat; why vertical farming fails but electro-ag could decouple food from land |
 | [[pet-food-climate-impact]] | **NEW**: Pet food and climate: the overlooked slice of the agricultural footprint. Peer-reviewed PLOS One study finds plant-based dog food meets nutritional needs with iodine + vitamin B supplementation. Cats are different (obligate carnivores): do not generalise |
 | [[beef-and-climate-change]] | Six-question WRI framing: methane + land-use change, 20× vs beans, 50 cal/day target reconciles feeding 10bn people with keeping forests |
@@ -333,6 +353,7 @@ Funding the transition: investment, risk, green banking.
 | [[Some Positive stories of Farming adaptation]] | Solar irrigation in Tanzania and chemical-free farming in France |
 | The Environmental impact of COFFEE | Coffee's environmental footprint |
 | The Power of Meat 2024 | Meat industry emissions data |
+| [[going-vegetarian]] | **NEW** (own research, translation of Écologie 360): going vegetarian, good or bad idea? Livestock over 14% of emissions; flexitarian eating halves a plate's footprint |
 
 ### Buildings (`wiki/sectors/buildings/`)
 
@@ -509,6 +530,7 @@ Funding the transition: investment, risk, green banking.
 | OCEAN - Book Notes | Book notes on ocean ecosystems |
 | [[why-bees-matter]] | **NEW**: Why bees matter: pollinators, food system dependence, rooftop hive myths, what actually helps |
 | [[the-island-laboratory]] | (own research, translation of Écologie 360 n° 18) The Paul Ricard Oceanographic Institute on the Île des Embiez (founded 1966): fish feed with 15-30% microalgae, local live prey instead of imported artemia, breeding the noble pen shell and seahorses, and why restoring habitats comes first |
+| [[the-twilight-of-a-glacier]] | **NEW** (own research, translation of Écologie 360): the slow death of the Stanley Plateau glacier in the Rwenzori mountains (Uganda and DR Congo), 90% lost in a century |
 
 ---
 
@@ -537,6 +559,7 @@ Funding the transition: investment, risk, green banking.
 | [[cigarette-butts-marine-pollution]] | **NEW**: Cigarette butts as marine pollution: 137,000 dropped per second worldwide; 20,000 t/yr in France; cellulose acetate microplastics + 7,000 chemicals per butt; 500 L water contaminated; France's AGEC/Alcome scheme, EU SUP Directive, Surfrider filter-ban call, disposable vapes as new waste stream |
 | The Rewearable - Circular Fashion ACTION GUIDE | Circular fashion guide |
 | Waste to Energy - Project Drawdown 58 | Waste-to-energy systems |
+| [[reusing-textile-fibre-endlessly]] | **NEW** (own research, translation of Écologie 360): endless textile fibre recycling, including Reju's polyester regeneration |
 
 ---
 
@@ -599,6 +622,10 @@ Content about the European Union and its member states. Same logic as the Irelan
 | [[france-urban-transport]] | **NEW**: France: how cities are changing urban transport. Câble C1 Val-de-Marne (Dec 2025), free public transit (Dunkerque, Montpellier), 200+ on-demand transport areas; Cour des comptes finds free transit shifts walkers/cyclists not drivers; national CO2/pkm table |
 | [[vineyards-adapting-fast]] | **NEW**: France: vineyards adapting fast: agroforestry (Château Cheval Blanc 2,000 trees), agrivoltaics (Sun'Agri AI panels cut watering 12-34%), new Vifa grape varieties (Plaimont testing 39 varieties, foreign imports now in regional AOCs), northward expansion (Pas-de-Calais, Brittany, Normandy) |
 | [[france-battery-industry]] | **NEW**: France: Battery Valley in Hauts-de-France (ACC, Verkor, AESC, ProLogium), the production ramp challenge, 6-7 projects left of 50, raw-material dependence on China, École de la batterie target 10-20k trained by 2030 vs CATL's 30k R&D engineers |
+| [[fresh-water-a-resource-under-pressure]] | **NEW** (own research, translation of Écologie 360): France's fresh water under pressure: uses, droughts, agriculture and energy |
+| [[how-to-decarbonise-quickly-and-at-lower-cost]] | **NEW** (own research, translation of Écologie 360): the Gollier and Oliveau report on decarbonising France faster and more cheaply |
+| [[the-unstoppable-rise-of-low-carbon-cement]] | **NEW** (own research, translation of Écologie 360): Hoffmann Green and clinker-free cement in France |
+| [[what-the-french-really-want-from-ecology]] | **NEW** (own research, translation of Écologie 360 n° 18): Ifop survey of what French people want from environmental policy |
 
 ---
 
@@ -684,6 +711,9 @@ One page per infographic, with full credit to the creator. Also generate the inf
 | Page | Description |
 |------|-------------|
 | [[patagonia-circular-economy]] | **NEW**: Antonio Vizcaya Abdo (LinkedIn, Oct 2026): Patagonia's nine-stage circularity approach. 212,000 items resold and 174,799 repaired in FY25; 85-90% of its products still lack an end-of-life solution (company's own figures) |
+| [[concrete-industry-environmental-impact]] | **NEW**: Progressive Pathway (Pinterest): concrete's lifecycle and impact: 8% of global emissions, 4 billion tonnes of cement a year, 90% of emissions from clinker, demand up 48% by 2050 |
+| [[epa-ireland-environment-and-health]] | **NEW**: Ireland's EPA (undated, mid-2010s figures): environment and health. WHO: up to 25% of disease from environmental hazards; Ireland: about 200 radon deaths and 40 carbon monoxide deaths a year, 97% of bathing waters meet EU standards; five household steps |
+| [[epa-ireland-nature-and-biodiversity]] | **NEW**: Ireland's EPA (undated, mid-2010s figures): nature and biodiversity. 30% of Irish bee species threatened, 46% of listed species and 9% of habitats in favourable status, corn bunting extinct; four things you can do |
 
 ---
 

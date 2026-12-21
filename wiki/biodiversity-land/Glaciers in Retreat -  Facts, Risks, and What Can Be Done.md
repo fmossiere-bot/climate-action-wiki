@@ -20,6 +20,7 @@ related:
   - swiss-glaciers-19-percent-glamos-guardian-2026
   - alps-glaciers-record-loss-newscientist-2026
   - cryosphere-overshoot-glaciers-rte-2026
+  - the-twilight-of-a-glacier
 ---
 
 

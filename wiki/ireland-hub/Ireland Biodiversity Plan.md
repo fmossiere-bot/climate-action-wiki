@@ -10,6 +10,7 @@ related:
   - igbc-building-with-nature-case-studies-2026
   - Water - A Finite Resource We Cannot Afford to Ignore
   - cop17-biodiversity-yerevan-2026
+  - epa-ireland-nature-and-biodiversity
 ---
 
 # Ireland Biodiversity Plan

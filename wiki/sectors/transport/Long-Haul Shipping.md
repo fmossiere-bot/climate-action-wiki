@@ -3,8 +3,8 @@ title: Long-Haul Shipping
 category: sectors
 tags: ["#shipping", "#carbon", "#alternative-fuels", "#transport"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: maritime shipping emissions, electric cargo ships, battery electric ships, hydrogen shipping, wind-powered cargo ships, green ammonia, nitrogen cycle, International Maritime Organization, IMO carbon intensity targets, onboard carbon capture, Seabound, sailing cargo ships, fossil fuel tonnage, hard-to-decarbonise sectors
+updated: 2026-12-21
+summary: maritime shipping emissions, electric cargo ships, battery electric ships, hydrogen shipping, wind-powered cargo ships, green ammonia, nitrogen cycle, International Maritime Organization, IMO carbon intensity targets, onboard carbon capture, Seabound, sailing cargo ships, fossil fuel tonnage, hard-to-decarbonise sectors, IMO 2020 sulphur cap, sulphate aerosols, ship tracks, unmasked warming, air pollution deaths
 related:
   - Facts about Energy for Transport
   - Decarbonising Aviation and Shipping
@@ -38,6 +38,10 @@ For long-haul routes, where batteries are not yet practical, several options are
 
 The industry itself calls shipping a "hard-to-decarbonise" sector. The International Maritime Organization (IMO) aims to cut the carbon intensity of international shipping (the emissions for each unit of cargo moved over each unit of distance) by 40% by 2030, compared with 2008. Governments have also agreed to cut shipping's total emissions by at least 20%, and ideally 30%, by 2030, according to [the Guardian](https://www.theguardian.com/environment/2023/jul/07/shipping-emissions-levy-delayed-but-goals-for-greenhouse-gas-cuts-agreed).
 
+## Cleaner air, and a hidden side effect
+
+Ships do not only emit CO2. Until 2020 they burned fuel rich in sulphur, which pollutes the air but also forms tiny particles that reflect sunlight and brighten clouds, slightly cooling the planet. In 2020 the IMO cut the sulphur allowed in ship fuel by 80%, removing an estimated 8 million tonnes of sulphur emissions and saving more than 100,000 lives a year. The catch is that some hidden warming was unmasked. A 2026 study from the University of Exeter suggests this effect may be up to three times larger than first estimated (0.3 rather than 0.1 watts per square metre), though other scientists question parts of the result. The lesson is to keep the cleaner air and cut other warming gases, especially methane, faster ([New Scientist](../../sources/ship-sulphur-cuts-warming-newscientist-2026.md)).
+
 ## Carbon capture on ships
 
 A start-up called [Seabound](https://www.seabound.co/) is developing carbon capture equipment that sits on board cargo ships, and says it can capture up to 95% of the CO2 a ship emits. The system uses containers filled with a solid material that traps carbon. The captured CO2 is unloaded and treated on shore. This is still an early-stage technology, not a proven solution for the whole industry.
@@ -68,3 +72,4 @@ In 2024, the largest sailing cargo ship in the world completed its first voyage 
 - CleanTechnica, "Peak Oil, Coal Demand Means Peak Shipping Demand Too" (2021). http://cleantechnica.com/2021/12/22/peak-oil-coal-demand-means-peak-shipping-demand-too/
 - Seabound. https://www.seabound.co/
 - New Scientist, "World's largest sailing cargo ship makes first transatlantic voyage". https://www.newscientist.com/article/2445620-worlds-largest-sailing-cargo-ship-makes-first-transatlantic-voyage/
+- New Scientist, Syris Valentine, December 2026. "Cleaning up ships' pollution caused even more warming than we thought". Study: Smith et al., Atmospheric Chemistry and Physics, DOI: 10.5194/acp-26-17187-2026

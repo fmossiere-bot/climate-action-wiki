@@ -1,14 +1,7 @@
 ---
 title: "What COP31 decided: the outcomes of the Antalya climate talks"
 category: legislation-policy
-tags:
-  - "#diplomacy"
-  - "#fossil-fuels"
-  - "#finance"
-  - "#adaptation"
-  - "#electrification"
-  - "#carbon-removal"
-  - cop31
+tags: ["#diplomacy", "#fossil-fuels", "#finance", "#adaptation", "#electrification", "#carbon-removal"]
 sources:
   - Carbon Brief, DeBriefed, Daisy Dunne and Josh Gabbatiss, 20 November 2026. https://www.carbonbrief.org/debriefed-20-november-2026-deal-distant-fossil-fuel-fractions-coalitions-seek-progress
   - Carbon Brief, Simon Evans, 22 November 2026. https://connect.carbonbrief.org/t/experts-is-there-a-precedent-for-events-at-cop31/216
@@ -31,10 +24,12 @@ sources:
   - Covering Climate Now, 12 November 2026. https://coveringclimatenow.org/from-us-story/afps-new-climate-litigation-desk-leads-the-way/
   - The Guardian, Paul MacInnes, 17 November 2026. https://www.theguardian.com/football/2026/nov/17/fifa-accused-climate-record-failure-aramco-deal-tournament-expansion
   - DW, Jeannette Cwienk, 13 November 2026. https://www.dw.com/en/could-lack-of-money-sink-tfff-rainforest-fund-before-it-even-launches/a-79878673
+  - Forbes, Ingmar Rentzhog, 20 December 2026. https://www.forbes.com/sites/we-dont-have-time/2026/12/20/why-europes-climate-negotiators-are-willing-to-walk-away/
+  - The Guardian, Barney Ronay, 12 December 2026. https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-21
 cover_image: ""
-summary: COP31 outcomes Antalya Türkiye 9-22 November 2026, longest COP ever, Antalya Pact cover decision rejected, no consensus, Murat Kurum, Chris Bowen, dual presidency Türkiye Australia, transition away from fossil fuels UAE Consensus recalled in its entirety, Saudi Arabia Russia Arab Group, progressive coalition 130 countries, EU Panama Norway UK Vanuatu Marshall Islands Belize objections, Darragh O'Brien Ireland, carbon capture CCUS gigatonne scale 2.5 gigatonnes, 700 CCUS lobbyists, 35 by 35 electrification China Australia joint statement, just transition mechanism Belém-Antalya deferred to 2027, loss and damage fund $2.8bn requests $342m, tripling adaptation finance $120bn baseline 2019, NCQG $300bn, Adaptation Fund board, mitigation work programme blocked, 1.5C overshoot dialogue, Pacific Resilience Facility, Santa Marta TAFF Tuvalu Ireland 2027 roadmaps 25 countries, Colombia withdraws, Antalya AI Pledge nine countries, CAAD disinformation survey, COP32 Addis Ababa Ethiopia, Copenhagen The Hague precedent
+summary: COP31 outcomes Antalya Türkiye 9-22 November 2026, longest COP ever, Antalya Pact cover decision rejected, no consensus, Murat Kurum, Chris Bowen, dual presidency Türkiye Australia, transition away from fossil fuels UAE Consensus recalled in its entirety, Saudi Arabia Russia Arab Group, progressive coalition 130 countries, EU Panama Norway UK Vanuatu Marshall Islands Belize objections, Darragh O'Brien Ireland, carbon capture CCUS gigatonne scale 2.5 gigatonnes, 700 CCUS lobbyists, 35 by 35 electrification China Australia joint statement, just transition mechanism Belém-Antalya deferred to 2027, loss and damage fund $2.8bn requests $342m, tripling adaptation finance $120bn baseline 2019, NCQG $300bn, Adaptation Fund board, mitigation work programme blocked, 1.5C overshoot dialogue, Pacific Resilience Facility, Santa Marta TAFF Tuvalu Ireland 2027 roadmaps 25 countries, Colombia withdraws, Antalya AI Pledge nine countries, CAAD disinformation survey, COP32 Addis Ababa Ethiopia, Copenhagen The Hague precedent, at least 32 countries rejected, Prince Abdulaziz bin Salman, EU ETS revision Brussels 12 December 2026, Italy Poland, Sweden Germany Netherlands Denmark Finland, Emma Ytterell
 related:
   - cop31-antalya-2026
   - COP30
@@ -76,9 +71,9 @@ At COP28 in Dubai in 2023, every country agreed to "transition away from fossil 
 
 The second draft replaced fossil fuels with an "irreversible global transition towards low greenhouse gas emissions and climate resilience". The final drafts tried a compromise: they opened by "recalling the UAE Consensus in its entirety", a reference to the Dubai deal that includes the transition away, without saying the words. Under UN drafting rules, "recalls" restates what exists and creates no new obligation (We Don't Have Time live blog). Mohamed Adow of Power Shift Africa counted that the third draft "recognises" the crisis 40 times and "recalls" past decisions 15 times, but "decides" to act only five times.
 
-Saudi Arabia was the leading objector to any fossil fuel wording, with the Arab Group behind it, according to insiders and analysts (We Don't Have Time live blog). Bowen said some parties had "insisted if it was mentioned, they would veto". "I would have been happy with transition away from fossil fuels being in the text, but that was not going to get support," he told reporters (The Guardian).
+Saudi Arabia was the leading objector to any fossil fuel wording, with the Arab Group behind it, according to insiders and analysts (We Don't Have Time live blog). Bowen said some parties had "insisted if it was mentioned, they would veto". "I would have been happy with transition away from fossil fuels being in the text, but that was not going to get support," he told reporters (The Guardian). After the summit, the Saudi energy minister, Prince Abdulaziz bin Salman, publicly rejected claims that the kingdom had tried to derail the talks ([The Guardian, Barney Ronay](../sources/saudi-2034-climate-world-cup-guardian-2026.md)).
 
-On the other side, the camp grew over the final week. On Friday 20 November, 23 countries, fronted by the Dutch climate minister Stientje van Veldhoven, demanded the wording be restored. On Saturday evening, 30 to 40 countries led by the UK's Miatta Fahnbulleh walked together into the presidency offices. By then the EU said about 130 countries backed a fossil fuel mention, and the Guardian describes a loose "progressive coalition" of about 130 parties (We Don't Have Time live blog; The Guardian). Those three figures describe different moments, not a contradiction: a press conference, a delegation, and a wider list of supporters.
+On the other side, the camp grew over the final week. On Friday 20 November, 23 countries, fronted by the Dutch climate minister Stientje van Veldhoven, demanded the wording be restored. On Saturday evening, 30 to 40 countries led by the UK's Miatta Fahnbulleh walked together into the presidency offices. By then the EU said about 130 countries backed a fossil fuel mention, and the Guardian describes a loose "progressive coalition" of about 130 parties (We Don't Have Time live blog; The Guardian). Those three figures describe different moments, not a contradiction: a press conference, a delegation, and a wider list of supporters. When the pact came to the floor, at least 32 countries rejected it, including all 27 EU member states, Panama and the Marshall Islands ([Forbes](../sources/europe-negotiators-walk-away-forbes-2026.md)).
 
 Most of the 130 did not object on the final day. The Guardian's Fiona Harvey notes that for many developing countries finance mattered more than fossil fuel wording. India, speaking for the Like-Minded Developing Countries, neither accepted nor rejected the text, and China said it would accept it despite concerns "to keep the process moving forward" (We Don't Have Time live blog).
 
@@ -183,6 +178,9 @@ Ireland also takes on a leading role outside the UN talks. With Tuvalu, it forma
 <!-- tag: eu -->
 For the EU, Antalya leaves two open questions. Its stand on fossil fuels drew praise, but its position on adaptation finance drew anger from the Global South, and its carbon border tax is becoming a rallying point for a broader coalition of critics, according to Chatham House's Pelin Zorlu (We Don't Have Time live blog). Both will be central at COP32.
 
+<!-- tag: eu -->
+The same firmness showed up 20 days later in Brussels. EU environment ministers, chaired by O'Brien under Ireland's EU presidency, failed on 12 December to agree on a slower cut in the supply of carbon permits under the EU emissions trading system from 2031, a change that by one estimate would have allowed about 2.4 billion extra permits. Italy and Poland wanted more leeway for industry, while Sweden, Germany, the Netherlands, Denmark and Finland, all of which had demanded fossil fuel wording in Antalya, refused to weaken the rules further. With no deal, the permit supply keeps shrinking on its current schedule until talks resume in 2027. Ingmar Rentzhog of We Don't Have Time reads both meetings as a sign that countries pushing for faster action are now readier to walk away than to make a last concession ([Forbes](../sources/europe-negotiators-walk-away-forbes-2026.md)).
+
 ## Sources
 
 - Carbon Brief, DeBriefed, Daisy Dunne and Josh Gabbatiss, 20 November 2026. https://www.carbonbrief.org/debriefed-20-november-2026-deal-distant-fossil-fuel-fractions-coalitions-seek-progress
@@ -206,3 +204,5 @@ For the EU, Antalya leaves two open questions. Its stand on fossil fuels drew pr
 - Covering Climate Now, 12 November 2026. https://coveringclimatenow.org/from-us-story/afps-new-climate-litigation-desk-leads-the-way/
 - The Guardian, Paul MacInnes, 17 November 2026. https://www.theguardian.com/football/2026/nov/17/fifa-accused-climate-record-failure-aramco-deal-tournament-expansion
 - DW, Jeannette Cwienk, 13 November 2026. https://www.dw.com/en/could-lack-of-money-sink-tfff-rainforest-fund-before-it-even-launches/a-79878673
+- Forbes, Ingmar Rentzhog, "Why Europe's Climate Negotiators Are Willing To Walk Away", 20 December 2026. https://www.forbes.com/sites/we-dont-have-time/2026/12/20/why-europes-climate-negotiators-are-willing-to-walk-away/
+- The Guardian, Barney Ronay, "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising", 12 December 2026. https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis

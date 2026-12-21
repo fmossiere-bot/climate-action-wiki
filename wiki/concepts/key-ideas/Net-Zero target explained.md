@@ -1,14 +1,17 @@
 ---
 title: Net-Zero Target Explained
 category: concepts
-tags: ["#key-ideas", "#carbon", "#science", "#energy-transition"]
+tags: ["#key-ideas", "#carbon", "#science", "#energy-transition", "#greenwashing"]
+sources: ["UN, What is net zero?", "Oxford Net Zero", "UNEP Emissions Gap Report", "Carbon Brief", "Global Carbon Project", "IEA Net Zero Roadmap", "Exponential Roadmap Initiative, We Don't Have Time, December 2026. https://app.wedonthavetime.org/posts/fd0c0052-5f43-49bf-a238-3411fadb1653"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: net zero, carbon neutral, climate neutral, GHG neutral, IPCC 1.5C pathway, 2050 target, 45% emissions cut by 2030, carbon budget, carbon sinks, ocean and forest sinks, durable net zero, thermal equilibrium, radiative equilibrium, atmospheric CO2 concentration, ppm to gigatonnes conversion, IEA Net Zero Roadmap, UNEP Emissions Gap Report
+updated: 2026-12-21
+summary: net zero, carbon neutral, climate neutral, GHG neutral, IPCC 1.5C pathway, 2050 target, 45% emissions cut by 2030, carbon budget, carbon sinks, ocean and forest sinks, durable net zero, thermal equilibrium, radiative equilibrium, atmospheric CO2 concentration, ppm to gigatonnes conversion, IEA Net Zero Roadmap, UNEP Emissions Gap Report, corporate net-zero claims, UNFCCC Net-zero Recognition Framework, NAZCA portal, Exponential Roadmap Initiative, transition plans
 related:
   - Emission Gap Report 2024 - UNEP
   - Carbon Offsets
   - Net-Zero Buildings
+  - unfccc-net-zero-recognition-eri-2026
+  - SBTI - sbti-science-based-targets
 ---
 
 # Net-Zero Target Explained
@@ -27,6 +30,9 @@ The milestone on the way to net zero is a **45% cut in global greenhouse gas emi
 Getting to net zero means decarbonising most sectors, energy above all, while building up the ability to take carbon out of the atmosphere. The aim is to balance the carbon flowing into the atmosphere with the carbon flowing out, through a mix of emissions cuts and carbon removals.
 
 To keep global temperatures stable over the long term, the world needs to go further, to what is called **durable net zero**. Ordinary net zero only counts carbon moving in and out of the atmosphere. Durable net zero also requires the net human-caused flows between the rocks of the Earth's crust (the lithosphere), the atmosphere, and life on land and in the ocean to add up to zero. That means deeper emissions cuts and more carbon removal again. The International Energy Agency's updated *Net Zero Roadmap* sets out the milestones each part of the energy system needs to reach on the way.
+
+## Checking company net-zero claims
+Many companies now say they will reach net zero, but a pledge on its own proves little. In 2026 UN Climate Change launched a voluntary **Net-zero Recognition Framework** that recognises companies at five levels: public commitments, transition plans, demonstrated progress, interim targets achieved and net zero achieved. Signing up is not enough: each level needs supporting evidence, published through the UN's NAZCA portal. Eleven companies, including Scania, Oatly, Polestar and Telia, joined through the Exponential Roadmap Initiative, one of eight initial initiatives in the scheme ([Eleven companies join the UNFCCC Net-zero Recognition Framework](../../sources/unfccc-net-zero-recognition-eri-2026.md)).
 
 ## Are we on track?
 No. The UN Environment Programme's *Emissions Gap Report* finds the world is still far off course. New pledges, and stronger enforcement of the ones already made, will not close the gap on their own. (See [Emission Gap Report 2024 - UNEP](Emission%20Gap%20Report%202024%20-%20UNEP.md) for the latest assessment of how far behind we are.)
@@ -56,3 +62,4 @@ Scientists know how much further the concentration can rise before it causes a g
 - Global Carbon Project, "Global Carbon Budget 2022". https://essd.copernicus.org/articles/14/4811/2022/
 - IEA, "An updated roadmap to net zero emissions by 2050", World Energy Outlook 2022. https://www.iea.org/reports/world-energy-outlook-2022/an-updated-roadmap-to-net-zero-emissions-by-2050
 - Indicators of Global Climate Change 2024, Piers Forster et al., June 2025 (via PreventionWeb). https://www.preventionweb.net/quick/95338
+- Exponential Roadmap Initiative, "Eleven companies join new UNFCCC Net-zero framework through the Exponential Roadmap Initiative", We Don't Have Time, December 2026. https://app.wedonthavetime.org/posts/fd0c0052-5f43-49bf-a238-3411fadb1653

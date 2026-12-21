@@ -1,12 +1,17 @@
 ---
 title: "Climate Adaptation and Resilience: Why It Matters and What Is at Stake"
 category: climate-adaptation
-tags:
-  - adaptation
-  - science
+tags: ["#adaptation", "#science"]
+sources: ["The Conversation, Robin Cox, 11 November 2026. https://theconversation.com/cop31-how-ai-can-help-us-adapt-to-climate-change-294050"]
 created: 2026-06-01
-updated: 2026-10-28
-summary: "Climate change is already reshaping the world we live in, and reducing emissions alone is not enough. Alongside mitigation, societies must adapt to impacts that are now unavoidable. This article explores two key concepts: adaptation, which refers to the concrete actions taken in response to climate risks, and resilience, which describes the capacity of a system to absorb and recover from shocks. Resilience is never universal. It depends on who is affected, what type of stress is involved, and over what timeframe. Building resilience for today's risks can sometimes create new vulnerabilities tomorrow. Food systems illustrate this challenge particularly well. Responsible for up to 37% of global greenhouse gas emissions, and increasingly threatened by drought, heat, and extreme weather, food systems sit at the heart of the climate adaptation challenge. Crop yields are already falling, hunger is rising again after decades of progress, and the most exposed regions, particularly in South and Southeast Asia and Sub-Saharan Africa, have the fewest resources to respond."
+updated: 2026-12-21
+summary: "Climate change is already reshaping the world we live in, and reducing emissions alone is not enough. Alongside mitigation, societies must adapt to impacts that are now unavoidable. This article explores two key concepts: adaptation, which refers to the concrete actions taken in response to climate risks, and resilience, which describes the capacity of a system to absorb and recover from shocks. Resilience is never universal. It depends on who is affected, what type of stress is involved, and over what timeframe. Building resilience for today's risks can sometimes create new vulnerabilities tomorrow. Food systems illustrate this challenge particularly well. Responsible for up to 37% of global greenhouse gas emissions, and increasingly threatened by drought, heat, and extreme weather, food systems sit at the heart of the climate adaptation challenge. Crop yields are already falling, hunger is rising again after decades of progress, and the most exposed regions, particularly in South and Southeast Asia and Sub-Saharan Africa, have the fewest resources to respond. Also covers: artificial intelligence for adaptation, AI flood-risk modelling, AI weather forecasting, AI literacy, adaptation workforce skills, COP31 Antalya AI Pledge, Canada National Adaptation Strategy."
+related:
+  - cop31-ai-adaptation-skills-conversation-2026
+  - Local Impact and Extreme Events Attribution
+  - la-stormwater-capture-el-nino-guardian-2026
+  - Ireland Climate Adaptation
+  - climate-change-and-health
 ---
 Climate change is already here. Carbon dioxide in the atmosphere is at record levels, and changing weather patterns can be seen everywhere. Floods are more frequent, droughts last longer, and heatwaves break records season after season.
 
@@ -102,7 +107,16 @@ There are real trade-offs. Expanding farmland to grow more food increases emissi
 One form of adaptation deserves more recognition: migration. When drought or flooding means people can no longer make a living from their land, they move. This is an understandable human response to a harder situation, rather than a failure of policy, and any serious adaptation plan needs to recognise it and plan for it.
 
 ---
+
+## 5. AI and the People Who Plan Adaptation
+
+Artificial intelligence is increasingly used to understand climate risk: to sharpen weather forecasts, to model which streets and homes a flood will reach, and to support infrastructure planning. COP31 in Antalya launched an Antalya AI Pledge to encourage this. Robin Cox of Royal Roads University in Canada argues that the tools are the easier part. Better information does not automatically lead to better decisions, and choosing between a sea wall, restored wetlands, limits on building or moving people away involves livelihoods, nature, rights and values that no model can settle ([The Conversation](../sources/cop31-ai-adaptation-skills-conversation-2026.md)).
+
+What planners, engineers and emergency managers need, he says, is enough AI literacy to ask how a result was produced, spot gaps and biases in the data, and know when to call in specialists, alongside long-standing skills such as systems thinking, collaboration and ethical leadership. The need is real: a 2023 national survey found many Canadian professionals did not feel equipped to use adaptation tools, and Canada's National Adaptation Strategy aims for 70% of relevant professionals to have these skills by 2027 ([The Conversation](../sources/cop31-ai-adaptation-skills-conversation-2026.md)).
+
+---
 # Sources
 _IPCC Special Report on Climate Change and Land (Chapter 5), IPCC Working Group II Report, UN State of Food Security and Nutrition in the World (2021), UNFCCC, CGIAR Actions to Transform Food Systems under Climate Change._
 
 - UN DESA, "Slight decrease in global hunger as inequalities widen, UN report reveals" (SOFI 2025), July 2025. https://social.desa.un.org/sdn/slight-decrease-in-global-hunger-as-inequalities-widen-un-report-reveals-0
+- The Conversation, Robin Cox, 11 November 2026. "COP31: How AI can help us adapt to climate change". https://theconversation.com/cop31-how-ai-can-help-us-adapt-to-climate-change-294050

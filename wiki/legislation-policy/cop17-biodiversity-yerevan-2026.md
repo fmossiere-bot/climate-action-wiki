@@ -7,10 +7,11 @@ sources:
   - Écologie 360 n°17 (Christophe Doré)
   - Convention on Biological Diversity, cbd.int
   - IPBES Nexus Assessment (2024)
+  - The Guardian, Patrick Greenfield, 19 October 2026. https://www.theguardian.com/environment/2026/oct/19/can-countries-deliver-on-a-deal-to-save-the-worlds-plants-and-animals
   - COP17 Armenia, LinkedIn post, November 2026. https://www.linkedin.com/posts/a-new-chapter-in-the-history-of-global-ugcPost-7523056869700059136-SdlW/
 created: 2026-09-18
-updated: 2026-11-22
-summary: COP17 Biodiversity Yerevan Armenia 19-30 October 2026 Taking Action for Nature, Kunming-Montreal Global Biodiversity Framework 23 targets, 30x30 protect 30 percent land sea Target 3, restore 30 percent Target 2, pesticides fertilisers Target 7, harmful subsidies $500 billion Target 18, nature finance $200 billion Target 19, Cali Fund digital genetic data, COP16 Cali 2024 Rome 2025, NBSAPs national plans Seventh National Reports 125 of 196, IPBES Nexus Assessment 71 response options, Rio Conventions climate desertification COP31, EU Nature Restoration Law 2026, Ireland 4th National Biodiversity Action Plan, Aichi targets failure, halfway point 2022-2030, Article 8(j) Subsidiary Body rules of procedure adopted, Indigenous Peoples and local communities, traditional knowledge
+updated: 2026-12-21
+summary: COP17 Biodiversity Yerevan Armenia 19-30 October 2026 Taking Action for Nature, Kunming-Montreal Global Biodiversity Framework 23 targets, 30x30 protect 30 percent land sea Target 3, restore 30 percent Target 2, pesticides fertilisers Target 7, harmful subsidies $500 billion Target 18, nature finance $200 billion Target 19, Cali Fund digital genetic data, COP16 Cali 2024 Rome 2025, NBSAPs national plans Seventh National Reports 125 of 196, IPBES Nexus Assessment 71 response options, Rio Conventions climate desertification COP31, EU Nature Restoration Law 2026, Ireland 4th National Biodiversity Action Plan, Aichi targets failure, halfway point 2022-2030, Article 8(j) Subsidiary Body rules of procedure adopted, Indigenous Peoples and local communities, traditional knowledge, UK 3 of 23 targets, River Wensum chalk rivers, Darwin Initiative cuts, biodiversity net gain, bottom trawling, Netherlands nitrogen protests
 related:
   - ipbes-nexus-assessment-2024
   - cop31-antalya-2026
@@ -134,6 +135,9 @@ The summit opened on 19 October 2026 with low expectations. By 23 October, the p
 
 > **US retreat.** Patrick Greenfield (Guardian) notes that USAID provided **~12.1% of global biodiversity funding between 2015 and 2022** (OECD); "almost all of that has gone" under Trump's second term, hitting anti-rhino-poaching in East Africa and anti-illegal-fishing in the Galápagos. See [Four years after COP15 source](../sources/cop15-targets-slipping-guardian-2026.md).
 
+<!-- tag: uk -->
+> **The UK at home.** The UK was one of the loudest voices for ambition in Montreal, but it is on track to meet just **3 of the 23 targets** by 2030. Since then it has weakened biodiversity net gain rules in England, rejected a full ban on bottom trawling in marine protected areas, designated no new sites of special scientific interest since 2023, and removed at least 89 countries from its Darwin Initiative nature fund. The government points to £7bn for nature recovery and climate resilience, and about £1.5bn of its renewed climate aid expected to go to nature. Craig Bennett of The Wildlife Trusts calls lecturing other countries without a plan at home "a form of neocolonialism". See [Is the deal dead in the water? source](../sources/cop15-deal-dead-in-water-guardian-2026.md).
+
 > **Yerevan Declaration** (16 October 2026, first-ever Leaders' Summit): linked nature, climate and land. **14 decisions adopted on 23 October**: invasive species, public awareness, gender, biosafety. Astrid Schomaker (CBD executive secretary): *"If you hear there is no finance, please do not believe it."* The money exists; it is going to the wrong places.
 
 **Still open**: the money (biggest fight), Cali Fund design, harmful subsidies (Target 18), soil, pollution, habitat connectivity, Indigenous peoples' new body. **Ministers arrive 27-28 October**. The target package is the **Yerevan Pathway**: a plan to put the targets back on track for the last four years. **Final deal expected 30 October**.
@@ -148,4 +152,5 @@ For the full narrative overview and detailed numbers, see [Halfway to 2030: COP1
 - CBD, Kunming-Montreal Global Biodiversity Framework. https://www.cbd.int/gbf
 - IPBES, Nexus Assessment: biodiversity, water, food and health (December 2024). https://www.ipbes.net/nexus-assessment
 - UNDP, CBD 'Biodiversity' COP17. https://www.undp.org/nature/events/cbd-cop17
+- The Guardian, Patrick Greenfield, 19 October 2026. https://www.theguardian.com/environment/2026/oct/19/can-countries-deliver-on-a-deal-to-save-the-worlds-plants-and-animals
 - EESC, The EESC at the UN CBD COP17. https://www.eesc.europa.eu/en/agenda/our-events/events/eesc-un-convention-biological-diversity-cop17-0

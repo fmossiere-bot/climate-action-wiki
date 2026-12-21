@@ -3,8 +3,9 @@ title: Paris Agreement - NDC - Where Are We 10 Years Later?
 category: legislation-policy
 tags: ["#cop30", "#diplomacy", "#adaptation", "#ireland"]
 created: 2026-06-01
-updated: 2026-11-22
-summary: Nationally Determined Contributions, NDCs, Paris Agreement 10th anniversary, COP30, emissions gap, global mutirao, AOSIS, Like-Minded Developing Countries, LMDCs, China NDC, India NDC, United States withdrawal, agriculture and food systems, blue NDC challenge, ocean climate action, Paris Performance Ranking, University of Liege, Degroof Petercam, Austria, Germany, Ireland adaptation ranking, 1.5C target, 2026 NDC Synthesis Report, 127 new NDCs 154 Parties, 6 percent cut by 2035, Biennial Transparency Reports, National Adaptation Plans, USD 100 billion goal, USD 1.9 trillion climate finance
+updated: 2026-12-21
+sources: ["Climate Watch, NDC Tracker. https://www.climatewatchdata.org/ndc-tracker", "UNFCCC, The direction of travel. https://unfccc.int/news/the-direction-of-travel-improving-every-year-but-we-need-to-urgently-pick-up-the-pace-un-climate", "DPAM, Paris Performance Ranking. https://www.dpaminvestments.com/retail/fr/en/paris-performance-ranking", "UN Climate Change News, 27 October 2026. https://unfccc.int/news/un-climate-change-reports-show-paris-agreement-supporting-whole-of-economy-approaches-but-progress", "Carbon Brief, Orla Dwyer, 18 December 2026. https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests"]
+summary: Nationally Determined Contributions, NDCs, Paris Agreement 10th anniversary, COP30, emissions gap, global mutirao, AOSIS, Like-Minded Developing Countries, LMDCs, China NDC, India NDC, United States withdrawal, agriculture and food systems, blue NDC challenge, ocean climate action, Paris Performance Ranking, University of Liege, Degroof Petercam, Austria, Germany, Ireland adaptation ranking, 1.5C target, 2026 NDC Synthesis Report, 127 new NDCs 154 Parties, 6 percent cut by 2035, Biennial Transparency Reports, National Adaptation Plans, USD 100 billion goal, USD 1.9 trillion climate finance, Democratic Republic of the Congo DRC 2035 NDC, business-as-usual baseline, conditional and unconditional targets, forest-based pledges
 related:
   - COP30
   - Emission Gap Report 2024 - UNEP
@@ -43,6 +44,8 @@ An early draft of the "global mutirao" text included an option for annual NDC di
 
 A review found that **93% of new NDCs** included at least one measure on agriculture or food systems. One assessment rated the NDCs of Brazil and New Zealand as "weak" in this area, and those of Somalia and Switzerland as "very strong". On oceans, more than 90% of new NDCs from coastal and island countries included ocean-based climate action. Brazil and France had earlier launched the "blue NDC challenge" to encourage countries to build ocean measures into their pledges.
 
+Many developing countries measure their pledges against a **business-as-usual** scenario, meaning what their emissions would be with no new policies, rather than against today's levels. That makes the numbers hard to compare. The Democratic Republic of the Congo's 2035 NDC, submitted at COP31, is an example: it pledges a 21% cut against business-as-usual, around 700 million tonnes of CO2 in total, mostly by reducing deforestation. A forest governance researcher notes that this aims to "slow emissions growth, not to reduce emissions", and that it repeats the 21% already pledged for 2030. Parts of such pledges are often "conditional" on climate finance from richer countries, and the DRC's plan gives two different answers on how much of its target depends on that money ([Carbon Brief](../sources/drc-2035-ndc-forests-carbonbrief-2026.md)).
+
 Overall, the NDC picture reflects a political reality. Most countries accept the need to line up with 1.5°C, but they have not been able to agree on a binding system to speed up and enforce those commitments.
 
 ## A country ranking on Paris Agreement performance
@@ -77,3 +80,4 @@ NDCs are the climate plans that countries draw up under the Paris Agreement, set
 - UNFCCC, "The direction of travel: improving every year, but we need to urgently pick up the pace". https://unfccc.int/news/the-direction-of-travel-improving-every-year-but-we-need-to-urgently-pick-up-the-pace-un-climate
 - DPAM, Paris Performance Ranking. https://www.dpaminvestments.com/retail/fr/en/paris-performance-ranking
 - UN Climate Change News, 27 October 2026. https://unfccc.int/news/un-climate-change-reports-show-paris-agreement-supporting-whole-of-economy-approaches-but-progress
+- Carbon Brief, Orla Dwyer, 18 December 2026. https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests

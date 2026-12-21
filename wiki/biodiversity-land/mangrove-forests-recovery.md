@@ -1,16 +1,16 @@
 ---
 title: Mangrove Forests Recovery
 category: biodiversity-land
-tags:
-  - ocean
-  - biodiversity
-  - nature
-  - carbon
-  - adaptation
+tags: ["#ocean", "#biodiversity", "#nature", "#carbon", "#adaptation"]
+sources: ["BBC News, Matt McGrath and Esme Stallard, 5 June 2026. https://www.bbc.com/news/articles/cn4pk07npvvo", "Anthropocene Magazine, Sarah DeWeerdt, 15 December 2026. https://www.anthropocenemagazine.org/2026/12/mangroves-are-quietly-propping-up-floridas-housing-market-to-the-tune-of-18-billion/"]
 created: 2026-06-06
-updated: 2026-10-28
-summary: mangroves, mangrove forests, coastal ecosystems, carbon storage, blue carbon, coastal protection, storm surge, tsunami, Indonesia, Myanmar, Niger Delta, Africa, deforestation, fish farms, aquaculture, habitat restoration, natural regeneration, Landsat satellite, closed canopy, net gain, oil pollution, tropical cyclones, biodiversity, marine nursery, carbon sink
+updated: 2026-12-21
+summary: mangroves, mangrove forests, coastal ecosystems, carbon storage, blue carbon, coastal protection, storm surge, tsunami, Indonesia, Myanmar, Niger Delta, Africa, deforestation, fish farms, aquaculture, habitat restoration, natural regeneration, Landsat satellite, closed canopy, net gain, oil pollution, tropical cyclones, biodiversity, marine nursery, carbon sink, Florida, house prices, private value of nature, avoided flood damage, public-private partnerships, conservation finance
 related:
+  - florida-mangroves-home-values-anthropocene-2026
+  - artificial-reefs-coastal-protection
+  - The importance of Wetlands
+  - Ocean Based Climate Solutions
   - Ireland Climate Adaptation
 ---
 
@@ -40,6 +40,11 @@ The recovery is uneven. West and Central Africa are still hotspots of destructio
 
 Some of the new growth comes with a caveat. In Brazil, new mangroves have spread along rivers carrying nutrient-rich sediment. Part of that nutrient load comes from deforestation and mining upstream, so some of the gains for mangroves reflect damage elsewhere.
 
+## What mangroves are worth to homeowners
+
+<!-- tag: us -->
+A 2026 study in *Proceedings of the National Academy of Sciences* put a price on the storm protection mangroves give to homes in seven Florida counties. Counted as flood damage avoided, it is worth about **$14 billion** today, rising to $17 billion under the sea level and storm surge conditions expected by 2050. Measured by how house prices behave after storms, mangroves add $18 billion to home values, because buyers also pay to avoid disruption and worry. In Pinellas County that boost equals 7.3% of total housing value. The authors, including economist Galina Hale of UC Santa Cruz, argue that homeowners who benefit should help pay for protecting and restoring mangroves, for example through public-private partnerships ([Anthropocene](../sources/florida-mangroves-home-values-anthropocene-2026.md)).
+
 ## Key facts
 
 - Mangroves store up to **5× more carbon per hectare** than forests on land.
@@ -52,3 +57,4 @@ Some of the new growth comes with a caveat. In Brazil, new mangroves have spread
 
 ## Sources
 - BBC News, Matt McGrath and Esme Stallard, 5 June 2026. https://www.bbc.com/news/articles/cn4pk07npvvo
+- Anthropocene Magazine, Sarah DeWeerdt, 15 December 2026. https://www.anthropocenemagazine.org/2026/12/mangroves-are-quietly-propping-up-floridas-housing-market-to-the-tune-of-18-billion/ (study: Liu T. et al., PNAS, 2026. https://www.pnas.org/doi/10.1073/pnas.2611407123)

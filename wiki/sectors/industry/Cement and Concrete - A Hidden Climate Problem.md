@@ -1,18 +1,17 @@
 ---
 title: "Cement and Concrete: A Hidden Climate Problem"
 category: sectors
-tags:
-  - building-industry
-  - carbon
-  - science
+tags: ["#building-industry", "#carbon", "#science", "#industry"]
+sources: ["Global Cement and Concrete Association (GCCA)", "Chatham House", "World Resources Institute (2023)", "Project Drawdown", "Carbon Brief", "MIT Climate Portal", "The Guardian", "Écologie 360", "Climate Capitalism, Akshat Rathi", "Anthropocene Magazine, Anthropocene Team, 10 December 2026. https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/"]
 created: 2025-06-01
-updated: 2026-10-28
-summary: |-
-  Concrete, Demand and Production of Concrete is increasing, Summary of the Most important FACTS, Cement manufacturing, Its main component, is responsible for most of those emissions, How does cement produce CO2, Goal: A greener industry with 20% reduction, Mitigation: There are ways to cut down on those emissions, Companies in the Space taking action, What is Carbon - Negative Concrete | NewScientist, In General, usage of Green Cement is increasing, Project Drawdown 32, Climate Capitalism Book passage on the Cement Industry, How about Leverage Wood construction instead of Concrete, Other Indirect impact of the Cement Industry, The deadly Sand War: Extract from Class 13 of TERRA.DO, Respiratory problems, The 'Urban Island' effect that concrete exacerbates, majority comes from the Cement, 3-7%, Cement, QUOTES FROM ARTICLE, Promising. Concrete is the most used material on Earth after water, and its production accounts for around 8% of global greenhouse gas emissions. The core problem is cement, its main ingredient: making it releases CO2 as a direct result of a chemical process, not just from the energy used. This makes it very hard to decarbonise.
-  Demand is still growing, driven largely by urbanisation in Asia, and the sector is currently off-track on its climate targets.
-  There are real solutions available, including replacing clinker with alternative materials, new low-carbon cement technologies, and carbon capture. But progress is slow, margins are thin, and large-scale adoption has not happened yet.
-  Timber is a promising alternative for construction, but it only works if the wood is sustainably sourced and properly protected.
-  Without stronger carbon pricing and clearer procurement standards, the gap between where the industry is and where it needs to be will remain difficult to close.
+updated: 2026-12-21
+summary: concrete, cement, clinker, 8% of global emissions, 4 billion tonnes cement, 10 billion tonnes concrete, 660 kg CO2 per tonne, process emissions, limestone calcination, kiln, urban heat island, sand extraction, air quality, GCCA 2030 targets, clinker substitution, fly ash, GGBS slag, LC3 calcined clay, Seratech olivine, carbon capture and storage, Heidelberg Materials Brevik, Longship, Ecocem, Brimstone, CarbonBuilt, Fortera, microwave plasma clinker, recycled concrete, UC Berkeley, Hoffmann Green Cement, clinker-free cement, timber construction, China, India
+related:
+  - concrete-industry-environmental-impact
+  - plasma-cement-microwave-anthropocene-2026
+  - the-unstoppable-rise-of-low-carbon-cement
+  - Alternative Cement - Project Drawdown 32
+  - low-carbon-cement-impossible
 ---
 
 Concrete is the most used material on Earth after water, and making it accounts for around 8% of global greenhouse gas emissions. Most of the problem lies with cement, its main ingredient. Making cement releases CO2 through a chemical reaction, on top of the emissions from the energy it uses. That makes it very hard to decarbonise.
@@ -99,6 +98,11 @@ There is no single solution. Progress will most likely come from combining sever
 
 CCS is expensive, uses a lot of energy, and has a mixed track record in other sectors. For cement, though, it is currently the most advanced technology for the share of emissions that swapping materials alone cannot remove.
 
+**Electric heating and recycled cement** could tackle both sources of emissions at once. In December 2026, researchers at the University of California, Berkeley, reported in *Nature* that they had made clinker in a microwave oven in about 20 seconds, instead of about an hour in a kiln. Short carbon fibres in the mix create a plasma that heats it locally to 2,400 °C. Part of the limestone is replaced by hardened cement paste from recycled concrete, and with renewable electricity the method could cut emissions by about 90%. The lab cement performed as well as ordinary Portland cement, but so far the team makes only grams at a time, with a 100-kilogram reactor built to scale up ([Electric plasma cooked cement in seconds](../../sources/plasma-cement-microwave-anthropocene-2026.md)).
+
+<!-- tag: cool-companies, france -->
+**Cement with no clinker at all** is already on sale in France. Hoffmann Green Cement, in the Vendée, activates industrial by-products, clay and crushed shells without heat, and says its cement gives off about 200 kg of CO2 per tonne against 800 to 900 kg for classic cement. Its roughly 50,000 tonnes sold in 2025 are still only about 0.3% of the French market ([The Unstoppable Rise of Low-Carbon Cement](../../eu-hub/the-unstoppable-rise-of-low-carbon-cement.md)).
+
 **Low-carbon cement start-ups** are also making progress. Dublin-based Ecocem is developing a technology called ACT that aims to cut cement's carbon intensity by up to 70% using widely available low-carbon materials, while working with existing cement plants. In the United States, companies such as Brimstone, CarbonBuilt and Fortera are bringing to market methods that either remove process emissions or capture CO2 during production and lock it into minerals.
 
 ---
@@ -123,3 +127,6 @@ A higher carbon price would help close the cost gap between conventional and low
 
 # Sources
 Global Cement and Concrete Association (GCCA), Chatham House, World Resources Institute (2023), Project Drawdown, Carbon Brief, MIT Climate Portal, The Guardian, Ecologie 360, Climate Capitalism (Akshat Rathi)._
+
+- Anthropocene Magazine, Anthropocene Team, 10 December 2026. "Electric plasma cooked cement in seconds. Cement's carbon problem may never be the same." https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/
+- Infographic: Progressive Pathway, "The Concrete Industry and its environmental impact". https://ie.pinterest.com/pin/512988213825221929/

@@ -2,13 +2,16 @@
 title: "The Economics of Climate Change and Carbon Pricing"
 category: concepts
 tags: ["#carbon", "#finance", "#key-ideas", "#energy-transition"]
+sources: ["World Bank, State and Trends of Carbon Pricing 2022", "Resources for the Future", "Carbon Brief", "Climate Impact Lab", "UNEP, Hidden assets, September 2026", "Christian Gollier and François-Xavier Oliveau, Décarboner plus, dépenser moins, Écologie & Solutions, October 2026. https://ecologie-solutions.fr", "Forbes, Ingmar Rentzhog, 20 December 2026. https://www.forbes.com/sites/we-dont-have-time/2026/12/20/why-europes-climate-negotiators-are-willing-to-walk-away/"]
 created: 2026-06-01
-updated: 2026-11-22
-summary: environmental economics, GDP, human wellbeing, unpaid labour, social capital, ecological economics, market failure, tragedy of the commons, exploitation mindset, carbon pricing, carbon markets, carbon taxes, EU ETS Emissions Trading System, World Bank State and Trends of Carbon Pricing, Social Cost of Carbon SCC, Integrated Assessment Models, Climate Impact Lab, Gilets Jaunes protests, carbon leakage, equity and justice in carbon pricing, UNEP Hidden assets 2026, air pollution co-benefits, benefit-cost ratio 15 to 1, internal rate of return 60%, PM2.5 premature deaths, cost of delay $1.5 trillion a year, methane, clean cooking
+updated: 2026-12-21
+summary: environmental economics, GDP, human wellbeing, unpaid labour, social capital, ecological economics, market failure, tragedy of the commons, exploitation mindset, carbon pricing, carbon markets, carbon taxes, EU ETS Emissions Trading System, World Bank State and Trends of Carbon Pricing, Social Cost of Carbon SCC, Integrated Assessment Models, Climate Impact Lab, Gilets Jaunes protests, carbon leakage, equity and justice in carbon pricing, UNEP Hidden assets 2026, air pollution co-benefits, benefit-cost ratio 15 to 1, internal rate of return 60%, PM2.5 premature deaths, cost of delay $1.5 trillion a year, methane, clean cooking, abatement cost, cost per tonne avoided, Christian Gollier, France carbon value Quinet 256 euros, MaPrimeRénov, heat pumps, electric cars, UK shadow price of carbon, Sweden carbon tax, EU ETS revision December 2026
 related:
+  - decarboner-plus-depenser-moins-gollier-oliveau-2026
   - Carbon Offsets
-  - FACTS on EVERYTHING - Under the Sky we Make
+  - europe-negotiators-walk-away-forbes-2026
   - unep-hidden-assets-climate-clean-air-2026
+  - FACTS on EVERYTHING - Under the Sky we Make
 ---
 
 # The Economics of Climate Change and Carbon Pricing
@@ -39,6 +42,9 @@ The World Bank's *State and Trends of Carbon Pricing* report gives the clearest 
 ### Case study: the EU Emissions Trading System (EU ETS)
 The EU ETS is the largest carbon trading system in the world, run as a cap-and-trade market (a limit on total emissions, with permits that companies can buy and sell). It has struggled with too many permits in circulation, prices that have often been too low to change behaviour, and continuing questions about how much it has actually cut emissions.
 
+<!-- tag: eu -->
+The system also shows how hard it is to keep a carbon price on course. Heavy industry needs a permit for every tonne of CO2 it emits, and the EU issues fewer permits each year, which makes the old, dirty way of making steel steadily more expensive. In July 2026, the European Commission proposed cutting the supply more slowly from 2031, which by one estimate would allow about 2.4 billion extra permits. EU environment ministers failed to agree on the change on 12 December 2026: Italy and Poland wanted more leeway for factories, while Sweden, Germany, the Netherlands, Denmark and Finland refused to weaken it further. For now, the permit supply keeps shrinking on the existing schedule, and talks resume in 2027 ([Forbes](../../sources/europe-negotiators-walk-away-forbes-2026.md)).
+
 ## Why carbon pricing keeps falling short
 For all its popularity, a review of existing schemes found that carbon pricing and carbon trading have had very little real effect on emissions, mainly because prices are too low. One estimate suggests a carbon price would need to be between **$135 and $5,500 per tonne of CO2** by 2030, and between $690 and $31,100 per tonne by 2100, to reflect the real cost of the damage. Those figures are far above anything in place anywhere in the world.
 
@@ -48,6 +54,13 @@ Carbon pricing also faces steady political pressure. Countries and regions that 
 The **Social Cost of Carbon (SCC)** tries to turn the damage done by one extra tonne of CO2-equivalent into a single money figure. That way, the cost of carrying on emitting can be compared directly with the cost of cutting emissions. The SCC has serious limits. The Integrated Assessment Models (IAMs) it usually relies on have basic flaws, and most experts think current SCC figures greatly underestimate the real damage.
 
 The **Climate Impact Lab** takes a different approach, using data from real-world observations instead of the standard IAM framework. Based on this model, some research puts the SCC at $185 per tonne, roughly triple the figure recommended before. That lines up closely with the Resources for the Future estimate of the "right" carbon price mentioned above.
+
+## Abatement costs: which cuts give the most for the money
+<!-- tag: france -->
+
+Carbon prices and the Social Cost of Carbon tell you what a tonne of CO2 is worth. The other half of the sum is what it costs to avoid one. Economists call this the **abatement cost**: the net cost to society of an action, counting savings and side benefits, divided by the tonnes of CO2 it avoids. In an October 2026 report for the French think tank Écologie & Solutions, the economist Christian Gollier and François-Xavier Oliveau worked this out for more than 20 actions in France and found an enormous spread. Grid batteries came out at minus €120 per tonne, meaning they save money as well as carbon. An electric car replacing a petrol car and driven 13,000 km a year cost about €50 per tonne, and a heat pump replacing an oil boiler about €90. At the other end, insulation funded by France's MaPrimeRénov' grant came to €1,800 per tonne in gas-heated homes and €9,900 in electrically heated ones, and a 110 km/h motorway limit €3,100, mostly because of the value placed on lost travel time.
+
+France has had an official carbon value since 2008, now €256 per tonne and rising to €300 in 2030, which could serve as a cut-off: actions below it are worth doing for the climate, actions far above it are expensive ways to cut carbon. The authors point out that France barely uses it, while the UK applies a shadow carbon price of £273 per tonne in its policy appraisals. They propose that every new climate subsidy, rule or ban publish its cost per tonne before Parliament votes on it. They also stress that cost is not the only test, since health, fairness and comfort matter too, and that today's expensive options can become cheap as technology improves ([Décarboner plus, dépenser moins](../../sources/decarboner-plus-depenser-moins-gollier-oliveau-2026.md); see also Fabien's translation, [How to Decarbonise Quickly and at Lower Cost](../../eu-hub/how-to-decarbonise-quickly-and-at-lower-cost.md)).
 
 ## The hidden health dividend
 
@@ -62,6 +75,7 @@ Most climate economics weighs today's costs against climate damage avoided decad
 - The Climate Impact Lab's estimate of the Social Cost of Carbon, based on real-world data, is around $185 per tonne, roughly triple earlier recommendations.
 - The EU ETS, the world's largest carbon market, has struggled with too many permits and prices that stay low.
 - France's Gilets Jaunes protests show the political risk of carbon taxes that ignore who pays.
+- In France, the cost of avoiding a tonne of CO2 ranges from minus €120 for grid batteries and €50 for a well-used electric car to €9,900 for insulating electrically heated homes ([Décarboner plus, dépenser moins](../../sources/decarboner-plus-depenser-moins-gollier-oliveau-2026.md)).
 
 ## Sources
 - World Bank, State and Trends of Carbon Pricing 2022. https://openknowledge.worldbank.org/handle/10986/37455
@@ -70,3 +84,5 @@ Most climate economics weighs today's costs against climate damage avoided decad
 - Carbon Brief, Q&A on the social cost of carbon. https://www.carbonbrief.org/qa-social-cost-carbon/
 - Climate Impact Lab, social cost of carbon research. https://impactlab.org/research-area/social-cost/
 - United Nations Environment Programme, Hidden assets: The economic and health case for climate and clean air action, September 2026. https://wedocs.unep.org/handle/20.500.11822/49870
+- Christian Gollier and François-Xavier Oliveau, Décarboner plus, dépenser moins, Écologie & Solutions, October 2026. https://ecologie-solutions.fr
+- Forbes, Ingmar Rentzhog, "Why Europe's Climate Negotiators Are Willing To Walk Away", 20 December 2026. https://www.forbes.com/sites/we-dont-have-time/2026/12/20/why-europes-climate-negotiators-are-willing-to-walk-away/

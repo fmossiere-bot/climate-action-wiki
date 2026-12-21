@@ -1,13 +1,17 @@
 ---
 title: "Climate and Finance: Why Money Is at the Heart of the Climate Crisis"
 category: climate-finance
-tags:
-  - finance
-  - esg
-  - greenwashing
+tags: ["#finance", "#esg", "#greenwashing"]
+sources: ["McKinsey", "IPCC AR6 Working Group III", "Climate Policy Initiative, Global Landscape of Climate Finance", "Project Drawdown, Saving for the Planet", "Banking on Climate Chaos 2021 and 2025", "Reuters, 10 December 2026. https://www.investing.com/news/stock-market-news/goldman-sachs-hits-green-finance-target-four-years-early-eyes-1-trillion-5079615"]
 created: 2023-11-01
-updated: 2026-10-28
-summary: "Finance sits at the heart of the climate crisis, yet it rarely gets the attention it deserves in public debate. Addressing climate change at the scale required will cost trillions of dollars every year, and neither governments nor private investors are currently deploying capital fast enough. At the same time, the world's largest banks and financial institutions continue to direct enormous sums toward fossil fuels, often while publicly committing to net zero. This article explores the full landscape of climate finance: how public and private money flows today, where the gaps are, and where progress is being made. It covers key instruments including green bonds, ESG investing, debt-for-climate swaps, and venture capital, alongside their limitations and the persistent problem of greenwashing. It also looks at what individuals can do, because personal banking and investment choices have a more direct climate impact than most people realise. Finance can be a powerful lever for climate action. Whether it becomes one depends on the choices made by governments, institutions, and ordinary people alike."
+updated: 2026-12-21
+summary: "Finance sits at the heart of the climate crisis, yet it rarely gets the attention it deserves in public debate. Addressing climate change at the scale required will cost trillions of dollars every year, and neither governments nor private investors are currently deploying capital fast enough. At the same time, the world's largest banks and financial institutions continue to direct enormous sums toward fossil fuels, often while publicly committing to net zero. This article explores the full landscape of climate finance: how public and private money flows today, where the gaps are, and where progress is being made. It covers key instruments including green bonds, ESG investing, debt-for-climate swaps, and venture capital, alongside their limitations and the persistent problem of greenwashing. It also looks at what individuals can do, because personal banking and investment choices have a more direct climate impact than most people realise. Finance can be a powerful lever for climate action. Whether it becomes one depends on the choices made by governments, institutions, and ordinary people alike. Keywords: Goldman Sachs $750 billion sustainable finance target, HSBC climate targets, anti-ESG backlash, green bonds, debt-for-climate swaps, Green Climate Fund, climate tech venture capital, bitcoin energy use, greener bank."
+related:
+  - fossil-fuel-banking
+  - goldman-sachs-sustainable-finance-reuters-2026
+  - Is your Bank Is Funding Climate Change. Here Is What You Can Do About It.
+  - Climate Change and Financial Risk - What Is at Stake
+  - What is ESG?
 ---
 ## Is Finance the Problem, the Solution, or Both?
 
@@ -101,6 +105,11 @@ The most basic is that ESG ratings were mostly designed to measure risk to the c
 
 There are no consistent standards either. Rating agencies use different methods, which makes it very hard to compare companies or funds. This has produced some well-known oddities. In 2022, Tesla was removed from the S&P ESG index over concerns about workplace conditions and racial discrimination, not for environmental reasons. At the same time, Exxon stayed on the index and another oil company was added.
 
+### Sustainable finance targets: Goldman Sachs
+
+<!-- tag: company-evaluations, us -->
+Some banks now set targets for how much "sustainable finance" they provide. In December 2026, Goldman Sachs said it had hit its $750 billion target four years early, with nearly 90% of that financing, investing and advisory work wholly or partly climate-related. It expects to pass $1 trillion in the coming years but has set no new formal target, while other banks such as HSBC have pushed back climate goals amid the political backlash against green investing in the US. Such totals are worth reading with care: "sustainable finance" is a broad label, and it says nothing about how much the same bank still lends to fossil fuels ([Goldman Sachs hits green finance target four years early](../sources/goldman-sachs-sustainable-finance-reuters-2026.md); see also [Fossil Fuel Banking](fossil-fuel-banking.md)).
+
 ### Greenwashing
 
 Closely linked to ESG is **greenwashing**: environmental claims that are misleading or not backed by evidence. Regulators are starting to act. The European Union has passed laws aimed at greenwashing in investment products. In the United Kingdom, HSBC had adverts banned for misleading climate claims. In Germany, Deutsche Bank's asset management arm faced legal challenges over similar issues. In the United States, the SEC set up a Climate and ESG Enforcement Task Force, and BNY Mellon paid a 1.5 million dollar fine for misleading ESG claims.
@@ -146,3 +155,5 @@ The challenge is large, but so is the amount of capital in the world. The money 
 ---
 # Sources
 _ McKinsey, IPCC AR6 Working Group III; World Bank; Climate Policy Initiative, Global Landscape of Climate Finance; International Monetary Fund; Oxfam; Project Drawdown, Saving for the Planet; PwC Climate Tech Report 2021; HolonIQ Climate Tech VC 2022; Climate Bonds Initiative; Banking on Climate Chaos 2021 and 2025; Bloomberg Intelligence, ESG assets may hit $53 trillion by 2025, 2021 (https://www.bloomberg.com/professional/insights/markets/esg-assets-may-hit-53-trillion-by-2025-a-third-of-global-aum); Green Climate Fund, About GCF (https://www.greenclimate.fund/about); Sierra Club, Banking on Climate Chaos 2021 press release, March 2021 (https://sierraclub.org/press-releases/2021/03/new-report-world-s-60-largest-banks-have-poured-38-trillion-fossil-fuels); Cambridge Centre for Alternative Finance Bitcoin Electricity Consumption Index._
+
+- Reuters, via Investing.com, 10 December 2026. "Goldman Sachs hits green finance target four years early, eyes $1 trillion". https://www.investing.com/news/stock-market-news/goldman-sachs-hits-green-finance-target-four-years-early-eyes-1-trillion-5079615

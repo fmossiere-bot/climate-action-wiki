@@ -2762,3 +2762,154 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 ## [2026-12-04] ingest | Skipped
 - `raw/papers/Permafrost-NS 2.pdf`: updated copy (12 November) of the Antarctica permafrost article already summarised in `wiki/sources/antarctica-permafrost-co2-newscientist-2026.md`.
 - `raw/infographics/2026-11-24 0709.md`: LinkedIn newsletter clip, no image, not an infographic.
+
+## [2026-12-21] ingest | Copernicus: November 2026 is the first month on record above 2°C
+- Source: `raw/articles/Copernicus November 2026 is the first month on record to exceed 2°C above pre-industrial levels.md`
+- Created: `wiki/sources/copernicus-november-2026-2c-month.md`
+- Updated: `wiki/climate-science/record-hot-ocean-el-nino-2026.md` (new "December 2026 update" subsection); `wiki/climate-science/Global Impact of Climate Change.md` (November 2026 at 2.05°C)
+
+## [2026-12-21] ingest | Intense heat and rolling catastrophes became increasingly normal in 2026 (New Scientist)
+- Source: `raw/articles/Intense heat and rolling catastrophes became increasingly normal in 2026.md`
+- Created: `wiki/sources/extreme-year-2026-review-newscientist.md`
+- Updated: `wiki/climate-science/record-hot-ocean-el-nino-2026.md` (year-review paragraph)
+- Note: New Scientist gives at least 5,600 deaths for the Langtang Lirung collapse; the Glaciers page (RTÉ, November) says more than 1,400 dead and 5,000 missing. Not reconciled, for Fabien to decide.
+
+## [2026-12-21] ingest | How LA turned monster El Niño storms into a 3.3bn gallon water surplus (The Guardian)
+- Source: `raw/articles/How LA turned monster El Niño storms into a 3.3bn gallon water surplus.md`
+- Created: `wiki/sources/la-stormwater-capture-el-nino-guardian-2026.md`
+- Updated: `wiki/biodiversity-land/Water - A Finite Resource We Cannot Afford to Ignore.md` (new section "Catching the Rain Instead of Losing It", tags converted inline); `wiki/climate-science/record-hot-ocean-el-nino-2026.md` (LA paragraph)
+
+## [2026-12-21] ingest | COP31: How AI can help us adapt to climate change (The Conversation)
+- Source: `raw/articles/COP31 How AI can help us adapt to climate change.md`
+- Created: `wiki/sources/cop31-ai-adaptation-skills-conversation-2026.md`
+- Updated: `wiki/climate-adaptation/Adaptation and Resilience.md` (new section "5. AI and the People Who Plan Adaptation", tags converted inline)
+
+## [2026-12-21] ingest | Mangroves are quietly propping up Florida's housing market to the tune of $18 billion (Anthropocene)
+- Source: `raw/articles/Mangroves are quietly propping up Florida's housing market to the tune of $18 billion.md`
+- Created: `wiki/sources/florida-mangroves-home-values-anthropocene-2026.md`
+- Updated: `wiki/biodiversity-land/mangrove-forests-recovery.md` (new section "What mangroves are worth to homeowners")
+
+## [2026-12-21] ingest | Cleaning up ships' pollution caused even more warming than we thought (New Scientist)
+- Source: `raw/papers/NS-Shipping-Dec2026.pdf`
+- Created: `wiki/sources/ship-sulphur-cuts-warming-newscientist-2026.md`
+- Updated: `wiki/sectors/transport/Long-Haul Shipping.md` (new section "Cleaner air, and a hidden side effect"); `wiki/climate-science/record-hot-ocean-el-nino-2026.md` (sulphate umbrella paragraph)
+
+## [2026-12-21] ingest | The Twilight of a Glacier (Écologie 360, translated by Fabien)
+- Source: `raw/articles/the-twilight-of-a-glacier.md`
+- Created: `wiki/biodiversity-land/the-twilight-of-a-glacier.md` (translation filed directly, body preserved, editorial summary added)
+- Related added on: Glaciers in Retreat
+
+## [2026-12-21] ingest | Fresh Water: A Resource Under Pressure (Écologie 360, translated by Fabien)
+- Source: `raw/articles/fresh-water-a-resource-under-pressure.md`
+- Created: `wiki/eu-hub/fresh-water-a-resource-under-pressure.md` (translation filed directly, body preserved, editorial summary added)
+
+## [2026-12-21] ingest | Billionaire's £40m land gift paves way for vast rewilding reserve in Scotland (Guardian)
+- Source: `raw/articles/Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland.md`
+- Created: `wiki/sources/scotland-rewilding-gerko-guardian-2026.md`
+- Updated: `wiki/biodiversity-land/Forests and Land - Our Most Important Carbon Sink.md` (Scotland paragraph)
+
+## [2026-12-21] ingest | Four years ago countries made a historic deal to save nature. Is it dead in the water? (Guardian)
+- Source: `raw/articles/Four years ago countries made a historic deal to save nature. Is it dead in the water?.md`
+- Created: `wiki/sources/cop15-deal-dead-in-water-guardian-2026.md`
+- Updated: `wiki/legislation-policy/cop17-biodiversity-yerevan-2026.md` ("The UK at home" block)
+
+## [2026-12-21] ingest | What the Democratic Republic of the Congo's 2035 climate pledge means for forests (Carbon Brief)
+- Source: `raw/articles/What the Democratic Republic of the Congo’s 2035 climate pledge means for forests.md`
+- Created: `wiki/sources/drc-2035-ndc-forests-carbonbrief-2026.md`
+- Updated: `wiki/biodiversity-land/Forests and Land - Our Most Important Carbon Sink.md` (DRC paragraph); `wiki/legislation-policy/Paris Agreement - NDC - where are we 10 years later?.md` (business-as-usual baselines, DRC example)
+
+## [2026-12-21] ingest | Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate (Guardian)
+- Source: `raw/articles/Shrinking tubs, higher prices the climate crisis is the Grinch for Christmas chocolate.md`
+- Created: `wiki/sources/christmas-chocolate-climate-guardian-2026.md`
+- Updated: `wiki/sectors/agriculture-food/FACTS about CHOCOLATE and CACAO.md` (shrinkflation and UK price figures)
+
+## [2026-12-21] ingest | Going Vegetarian? (Écologie 360, translated by Fabien)
+- Source: `raw/articles/going-vegetarian.md`
+- Created: `wiki/sectors/agriculture-food/going-vegetarian.md` (translation filed directly, editorial summary added)
+
+## [2026-12-21] ingest | Innovafeed, the Choice of Flies (Écologie 360, translated by Fabien)
+- Source: `raw/articles/innovafeed-the-choice-of-flies.md`
+- Created: `wiki/solutions/food/innovafeed-the-choice-of-flies.md` (translation filed directly, editorial summary added)
+
+## [2026-12-21] ingest | Electric plasma cooked cement in seconds (Anthropocene Magazine)
+- Source: `raw/articles/Electric plasma cooked cement in seconds. Cement’s carbon problem may never be the same..md`
+- Created: `wiki/sources/plasma-cement-microwave-anthropocene-2026.md`
+- Updated: `wiki/sectors/industry/Cement and Concrete - A Hidden Climate Problem.md` (plasma clinker paragraph, Hoffmann paragraph, tags inline, related added)
+
+## [2026-12-21] ingest | The Unstoppable Rise of Low-Carbon Cement (Écologie 360, translated by Fabien)
+- Source: `raw/articles/the-unstoppable-rise-of-low-carbon-cement.md`
+- Created: `wiki/eu-hub/the-unstoppable-rise-of-low-carbon-cement.md` (translation filed directly, editorial summary added)
+- Related added on: Alternative Cement - Project Drawdown 32
+
+## [2026-12-21] ingest | Infographic: The Concrete Industry and its environmental impact (Progressive Pathway)
+- Source: `raw/infographics/2026-12-21 1201.md` + image `d6e1de9db09b146effdf7300b1a6531c.jpg` (saved in the repo root, not in raw/)
+- Created: `wiki/infographics/concrete-industry-environmental-impact.md`, `wiki/infographics/images/concrete-industry-environmental-impact.webp`
+- Creator permission to republish not yet confirmed.
+
+## [2026-12-21] ingest | Reusing Textile Fibre Endlessly (Écologie 360, translated by Fabien)
+- Source: `raw/articles/reusing-textile-fibre-endlessly.md`
+- Created: `wiki/circularity-waste/reusing-textile-fibre-endlessly.md` (translation filed directly, editorial summary added)
+- Updated: `wiki/circularity-waste/The Environmental Impact of the FASHION industry.md` (Reju bullet, tags inline)
+
+## [2026-12-21] ingest | Goldman Sachs hits green finance target four years early (Reuters)
+- Source: `raw/articles/Goldman Sachs hits green finance target four years early, eyes $1 trillion By Reuters.md`
+- Created: `wiki/sources/goldman-sachs-sustainable-finance-reuters-2026.md`
+- Updated: `wiki/climate-finance/Climate and Finance - Why Money Is at the Heart of the Climate Crisis.md` (Goldman Sachs subsection)
+
+## [2026-12-21] ingest | Eleven companies join UNFCCC Net-zero Recognition Framework via Exponential Roadmap Initiative
+- Source: `raw/articles/Eleven companies join new UNFCCC Net-zero framework through the Exponential Roadmap Initiative.md`
+- Created: `wiki/sources/unfccc-net-zero-recognition-eri-2026.md`
+- Updated: `wiki/concepts/key-ideas/Net-Zero target explained.md` (new section "Checking company net-zero claims")
+
+## [2026-12-21] ingest | Evolve sees 80 Irish SMEs cut carbon emissions (ThinkBusiness)
+- Source: `raw/articles/Evolve sees 80 Irish SMEs cut carbon emissions.md`
+- Created: `wiki/sources/evolve-irish-smes-thinkbusiness-2026.md`
+- Updated: `wiki/standards-labels/What is VSME - Voluntary Sustainability Reporting.md` (Irish example section)
+
+## [2026-12-21] ingest | Will new incentives finally force oil and gas producers to plug methane leaks? (New Scientist)
+- Source: `raw/papers/NS-NewIncentives-Dec2026.pdf`
+- Created: `wiki/sources/methane-marketplace-windsor-newscientist-2026.md`
+- Updated: `wiki/solutions/energy-transition/FACTS About Fossil Fuel (Oil and Gaz) Industry.md` (new section "Methane leaks: a cheap fix still waiting")
+
+## [2026-12-21] ingest | OpenAI faces UN human rights complaint over climate impact (ClientEarth and Leitmotiv)
+- Source: `raw/articles/Publication Leading AI company OpenAI faces legal action over climate impact.md`
+- Created: `wiki/sources/openai-un-complaint-clientearth-leitmotiv-2026.md`
+- Updated: `wiki/sectors/digital/ai-data-centre-energy-crisis.md`; `wiki/sectors/digital/AI Emissions and Corporate Responsibility.md` (plus a broken Jevons Paradox link repaired)
+
+## [2026-12-21] ingest | Saudi Arabia 2034 will be the Climate World Cup (The Guardian)
+- Source: `raw/articles/Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising.md`
+- Created: `wiki/sources/saudi-2034-climate-world-cup-guardian-2026.md`
+- Updated: `wiki/sectors/Environmental Impact of football world cups.md` (subsection "2034: the 'Climate World Cup'")
+
+## [2026-12-21] ingest | Why Europe's climate negotiators are willing to walk away (Forbes)
+- Source: `raw/articles/Why Europe’s Climate Negotiators Are Willing To Walk Away.md`
+- Created: `wiki/sources/europe-negotiators-walk-away-forbes-2026.md`
+- Updated: `wiki/legislation-policy/cop31-antalya-outcomes-2026.md` (32-country count, Saudi denial, failed EU ETS revision; tags inline, non-standard #cop31 dropped); `wiki/concepts/key-ideas/The Economics of Climate Change and Carbon Pricing.md` (EU ETS paragraph)
+
+## [2026-12-21] ingest | Décarboner plus, dépenser moins (Gollier and Oliveau, Écologie & Solutions, October 2026)
+- Source: `raw/papers/261021_E&S_rapport-01_web-pap(1).pdf`
+- Created: `wiki/sources/decarboner-plus-depenser-moins-gollier-oliveau-2026.md`
+- Updated: `wiki/concepts/key-ideas/The Economics of Climate Change and Carbon Pricing.md` (new section "Abatement costs"); `wiki/solutions/electrification/EV Progress.md` (France cost-per-tonne section)
+
+## [2026-12-21] ingest | How to Decarbonise Quickly and at Lower Cost (Écologie 360, translated by Fabien)
+- Source: `raw/articles/how-to-decarbonise-quickly-and-at-lower-cost.md`
+- Created: `wiki/eu-hub/how-to-decarbonise-quickly-and-at-lower-cost.md` (translation filed directly, editorial summary added)
+
+## [2026-12-21] ingest | What the French Really Want from Ecology (Écologie 360, translated by Fabien)
+- Source: `raw/articles/what-the-french-really-want-from-ecology.md`
+- Created: `wiki/eu-hub/what-the-french-really-want-from-ecology.md` (translation filed directly, editorial summary added)
+
+## [2026-12-21] ingest | Skipped
+- `raw/articles/PANDORA, Trustworthy AI for the Internet of Things?.md`: Horizon Europe project on trustworthy AI for industry; no meaningful climate content.
+- `raw/articles/Fifa accused of climate ‘record of failure’ due to Aramco deal and tournament expansion 1.md`: duplicate of the FIFA article already ingested.
+- `raw/own-research/a Ben&Jerry Story.md`: empty note (frontmatter only).
+- `raw/infographics/2026-12-21 1204.md`, `2026-12-21 1205.md`, `2026-12-21 1205 1.md`: Pinterest clips with no image file.
+
+## [2026-12-21] ingest | Infographics: Ireland's Environment, Environment and Health / Nature and Biodiversity (EPA Ireland)
+- Sources: `raw/infographics/EPA-Environment&Health.jpg`, `raw/infographics/EPA_Nature&Biodiversity.jpg` (standalone images, creator taken from the filename and confirmed by the EPA logo on each image; no clipped note, so source_post is empty)
+- Created: `wiki/infographics/epa-ireland-environment-and-health.md`, `wiki/infographics/epa-ireland-nature-and-biodiversity.md`, plus their .webp images
+- Related added on: Ireland Biodiversity Plan
+- Note: both images are undated and use mid-2010s figures (2012 WHO data, 2020 biodiversity target); the pages say so. EPA permission to republish not yet confirmed.
+
+## [2026-12-21] schema | Infographic crediting rules
+- `CLAUDE.md`: standalone images allowed with the creator named in the filename; Pinterest-style `![[file.jpg]]` notes paired with their image; Antonio Vizcaya Abdo no longer used as a fallback creator; images with no findable creator are reported, not published.

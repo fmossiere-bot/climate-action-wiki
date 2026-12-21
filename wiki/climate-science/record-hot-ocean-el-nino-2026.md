@@ -2,10 +2,10 @@
 title: "A Record-Hot Ocean, Rising Seas, and the 2026 El Niño"
 category: climate-science
 tags: ["#science", "#ocean", "#adaptation", "#key-ideas", "#coalition"]
-sources: ["Forbes, Ingmar Rentzhog, 9 July 2026. https://www.forbes.com/sites/we-dont-have-time/2026/07/09/why-a-record-hot-ocean-is-supercharging-the-el-nio-effect/"]
+sources: ["Forbes, Ingmar Rentzhog, 9 July 2026. https://www.forbes.com/sites/we-dont-have-time/2026/07/09/why-a-record-hot-ocean-is-supercharging-the-el-nio-effect/", "Copernicus Climate Change Service, 10 December 2026. https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels", "New Scientist, Madeleine Cuff, 15 December 2026. https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/", "The Guardian, Katharine Gammon, 18 December 2026. https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water", "New Scientist, Syris Valentine, December 2026. DOI: 10.5194/acp-26-17187-2026"]
 created: 2026-07-13
-updated: 2026-11-22
-summary: ocean heat content, El Niño 2026, NOAA declaration, WMO outlook, Copernicus Marine 21C record, marine heatwaves 82% of ocean, Mediterranean marine heatwave, 12 Hiroshima bombs per second, Nature Communications deep ocean 40-80% extreme El Niños, Carlo Buontempo uncharted territory, fourth global coral bleaching, IPCC coral 70-90% at 1.5C and over 99% at 2C, Peru anchoveta collapse, High Seas Treaty January 2026, Ocean Observatories Initiative Trump reversal, ship-tracks sulphur 2020 rule, blue carbon, Daniel Swain atmospheric rivers, methane short-lived pollutants, clean energy 2-to-1 investment, record El Niño Niño3.4 September 2026, 4C December peak, strongest in a millennium, 2027 forecast 1.74C, WFP 49 million acute hunger, India monsoon deficit, Atlantic hurricanes suppressed Pacific cyclone record
+updated: 2026-12-21
+summary: ocean heat content, El Niño 2026, NOAA declaration, WMO outlook, Copernicus Marine 21C record, marine heatwaves 82% of ocean, Mediterranean marine heatwave, 12 Hiroshima bombs per second, Nature Communications deep ocean 40-80% extreme El Niños, Carlo Buontempo uncharted territory, fourth global coral bleaching, IPCC coral 70-90% at 1.5C and over 99% at 2C, Peru anchoveta collapse, High Seas Treaty January 2026, Ocean Observatories Initiative Trump reversal, ship-tracks sulphur 2020 rule, blue carbon, Daniel Swain atmospheric rivers, methane short-lived pollutants, clean energy 2-to-1 investment, record El Niño Niño3.4 September 2026, 4C December peak, strongest in a millennium, 2027 forecast 1.74C, WFP 49 million acute hunger, India monsoon deficit, Atlantic hurricanes suppressed Pacific cyclone record, November 2026 first month above 2C, Niño 3.4 30.02C, record sea surface anomaly 20.92C, Indonesia wildfire haze, California coastal flooding, Los Angeles stormwater capture 3.3 billion gallons, IMO 2020 forcing 0.3 W/m2
 related:
   - amoc-collapse-carbon
   - amoc-monitoring-guardian-2026
@@ -44,6 +44,15 @@ The climate scientist Daniel Swain has written that California's winter of 2026�
 The forecasts turned out to be conservative. In September 2026 the daily sea temperature anomaly in the "Niño3.4" region of the Pacific, the standard yardstick for El Niño, broke the record set in November 2015 and has stayed above it every day since. By 18 October it stood around 3.5°C above the 1996-2025 average. An average of 656 forecasts from 14 models now points to a peak of around **4°C in December**, more than 1°C above the previous record, and tree-ring and coral evidence suggests it could be the strongest El Niño in a millennium ([Carbon Brief](../sources/state-of-the-climate-2026-carbonbrief.md)).
 
 The predicted effects are showing up. The Atlantic hurricane season was suppressed while the Pacific saw a record number of tropical cyclones. India's monsoon ended with 12.6% less rain than normal, the driest in 11 years ([Carbon Brief](../sources/state-of-the-climate-2026-carbonbrief.md)). The World Food Programme warns the event could push 49 million more people into acute hunger ([Kite Insights](../sources/kite-insights-cop31-preview-2026.md)), and WHO has opened a graded emergency response to its health effects ([Lancet Countdown 2026](../sources/lancet-countdown-2026-who.md)). As expected, the biggest effect on global temperature comes next year: Carbon Brief projects 2027 at about 1.74°C above pre-industrial levels, with a 96% chance of being the warmest year on record.
+
+### December 2026 update: the first month above 2°C
+
+The El Niño's heat has now reached the global thermometer. **November 2026 was the first month on record more than 2°C above pre-industrial levels**, at 2.05°C, according to Copernicus. It was also the largest monthly anomaly ever recorded, beating the previous record (September 2023) by 0.23°C. Daily global temperatures were at or above 2°C on 15 days, including 12 in a row. The Niño 3.4 region of the Pacific averaged 30.02°C in November, 3.21°C above normal and higher than any earlier very strong El Niño, and the sea surface outside the polar regions reached a November record of 20.92°C. Carlo Buontempo of Copernicus stresses that one month above 2°C does not mean the Paris Agreement's long-term threshold has been crossed, but calls it "a stark preview of where our climate is heading" ([Copernicus](../sources/copernicus-november-2026-2c-month.md)).
+
+Looking back on the year, New Scientist describes how the El Niño, classed as the strongest in history by September, came on top of a record hot northern summer. In the autumn it fed drought and wildfire haze in Indonesia, a monsoon 13% below average in India in September and October, and by November high sea levels were sweeping houses away on the California coast. Scientists expect its effects to carry well into 2027 ([New Scientist](../sources/extreme-year-2026-review-newscientist.md)).
+
+<!-- tag: us -->
+El Niño's heavy rain can also be put to use. When a month's rain fell on Los Angeles in a single day in early December, the city captured and stored 3.3 billion gallons (12.5 billion litres) of stormwater in underground basins and spreading grounds, enough for more than 40,000 homes for a year, thanks to years of investment in stormwater capture ([The Guardian](../sources/la-stormwater-capture-el-nino-guardian-2026.md)).
 
 ## The deeper link: hotter ocean, stronger El Niños
 
@@ -97,6 +106,8 @@ The second story is about monitoring. In May 2026 the US National Science Founda
 There is a real complication inside the simple answer of "stop burning fossil fuels". Burning fossil fuels releases **sulphate particles** that reflect sunlight and cool the planet. The IPCC estimates that this "dirty umbrella" has been hiding around 0.4°C of warming. When we clean up the air, which we must do because sulphate pollution kills millions of people a year, some of that hidden heat comes through.
 
 The ocean has already felt this. In 2020 a new rule cut sulphur in ship fuel by about 80%. NASA satellites then saw the bright "ship tracks" over busy shipping lanes drop sharply, and some studies suggest the sudden loss of those particles may have contributed to the faster ocean warming behind the 2023 records.
+
+A December 2026 study suggests the effect may be bigger than first thought. Climate models usually treat sulphate particles from all sources the same way. When researchers at the University of Exeter made the simulated ship particles smaller, closer to real measurements, the warming effect of the 2020 rule rose from 0.1 to 0.3 watts per square metre, which would mean it removed nearly a third of all the aerosol cooling estimated by the IPCC. Other scientists dispute parts of the result, and the team plans to test it with other models ([New Scientist](../sources/ship-sulphur-cuts-warming-newscientist-2026.md)).
 
 The answer is not to keep the air dirty. Cleaning it makes fast cuts to methane more urgent, so that we do not remove the umbrella faster than we turn down the heat underneath. Cutting methane and other short-lived climate pollutants could avoid up to **~0.5°C of warming** by mid-century.
 
@@ -156,3 +167,7 @@ Pickerell is plain about what is now locked in: "deep ocean warming and interior
 - UN Environment Programme, Emissions Gap Report, 2025. https://www.unep.org/resources/emissions-gap-report-2025
 - IEA, World Energy Outlook, 2025
 - Carbon Brief, Zeke Hausfather, 3 November 2026. https://www.carbonbrief.org/state-of-the-climate-2026-likely-to-tie-with-2024-as-the-warmest-year-on-record
+- Copernicus Climate Change Service (C3S), 10 December 2026. https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels
+- New Scientist, Madeleine Cuff, 15 December 2026. https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/
+- The Guardian, Katharine Gammon, 18 December 2026. https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water
+- New Scientist, Syris Valentine, December 2026. "Cleaning up ships' pollution caused even more warming than we thought". Study: Smith et al., Atmospheric Chemistry and Physics, DOI: 10.5194/acp-26-17187-2026
