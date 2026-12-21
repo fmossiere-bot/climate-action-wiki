@@ -621,7 +621,9 @@ When asked to ingest new files:
 1. Check raw/articles/, raw/papers/, raw/own-research/, raw/myths/ and 
    raw/infographics/ for any files not yet listed in wiki/log.md
    Then read any **ingest brief** for each file (see "Ingest briefs" 
-   below) before deciding anything about it.
+   below) before deciding anything about it, and follow "Review before 
+   writing" below: no wiki page is written until Fabien has approved the 
+   proposal for that file.
 2. For each new file:
    - If it is in raw/own-research/: file directly into the right wiki 
      category, add frontmatter, tags and wikilinks. Add a short 
@@ -722,12 +724,31 @@ Rules:
 - In the ingest report, list for each briefed file what was done for each 
   field, and the result of every `check`.
 
-### Plan first
-If Fabien asks to "plan the ingest", do step 1, then stop and write a 
-plan instead of changing anything: for each new file, the pages you would 
-create or update, the tags, the paragraph tags you expect to add, and 
-anything doubtful or worth checking. Wait for his approval or changes, 
-then carry out the ingest as approved.
+### Review before writing (default for every ingest)
+Every ingest is reviewed with Fabien before anything is written.
+
+1. **Find** the new files (step 1 of Ingest) and read their briefs.
+2. **One agent per new file, read-only.** Launch one subagent per source 
+   (in parallel). Each one reads the source, its brief and the relevant 
+   wiki pages, and returns a proposal. It writes nothing. The proposal:
+   - Title and a 2-3 sentence summary of what the source says
+   - Importance: high / medium / low, with one line on why
+   - Pages: new pages to create, existing pages to update (and what goes 
+     into each)
+   - Page tags, and the paragraph tags it expects to add
+   - Key figures it would use, with where each comes from
+   - Doubts and checks: contradictions with existing pages, figures to 
+     verify, anything the brief asked to check and the result
+   - Whether to skip it (duplicate, no climate content, empty clip)
+3. **Review in chat.** Present the proposals to Fabien, grouped by theme, 
+   one short block per file, most important first. He confirms or changes 
+   tags, pages, emphasis and importance. Do not write anything until he 
+   has answered. For a large batch, he may approve several at once 
+   ("all fine except 3 and 7").
+4. **Write** only what he approved. Two writers never edit the same wiki 
+   page at once: if approved files touch the same page, write them in 
+   turn. Then update index.md and log.md, run the checks (em-dashes, 
+   tags, links, `related:`), and commit on main.
 
 ### Query
 When I ask a question:
