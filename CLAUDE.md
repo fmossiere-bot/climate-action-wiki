@@ -620,6 +620,8 @@ Format: ["Publication name. URL"]
 When asked to ingest new files:
 1. Check raw/articles/, raw/papers/, raw/own-research/, raw/myths/ and 
    raw/infographics/ for any files not yet listed in wiki/log.md
+   Then read any **ingest brief** for each file (see "Ingest briefs" 
+   below) before deciding anything about it.
 2. For each new file:
    - If it is in raw/own-research/: file directly into the right wiki 
      category, add frontmatter, tags and wikilinks. Add a short 
@@ -683,6 +685,49 @@ image on Unsplash (unsplash.com). If a clearly relevant
 image exists, add the direct image URL to the frontmatter 
 as cover_image. If nothing relevant exists, leave 
 cover_image blank. Never force an irrelevant image.
+
+### Ingest briefs
+Fabien can guide an ingest by adding optional properties to a raw note. 
+They are instructions from him, so they take priority over your own 
+judgement on where content goes and how it is tagged.
+
+Where the brief lives:
+- Markdown notes (articles, own-research, myths, clipped notes): in the 
+  note's own frontmatter.
+- PDFs and images: in a separate note with the same name and a `.md` 
+  extension, next to the file (e.g. `Datacentre-NS.pdf` and 
+  `Datacentre-NS.md`). That note is a brief, not a source: do not ingest 
+  it on its own and do not list it as skipped.
+
+Fields (all optional; a file with no brief is ingested as usual):
+
+| Field | Meaning |
+|---|---|
+| `update` | Existing wiki page(s) to add the content to, by title or filename. Do these first. |
+| `focus` | The points that matter most. Give them the space; other points get a line at most. |
+| `check` | Extra checking to do: find the primary source, compare with existing pages, look for a more recent figure. Report the result in the ingest report. |
+| `wiki_tags` | Starting tags. You may add more (within the 6-tag limit) but say why in the report. |
+| `skip` | Parts of the source to leave out. |
+| `new_page` | `yes` to create a dedicated page, `no` to update existing pages only. |
+| `notes` | Anything else Fabien wants you to know. |
+
+Rules:
+- Brief fields never go into a wiki page's frontmatter or body.
+- For raw/own-research, the brief guides category, tags, links and 
+  `related:` only. The body is still preserved exactly; anything a 
+  `check` turns up goes in the ingest report, not into Fabien's text.
+- If a brief asks for something the rules here forbid (a non-standard tag, 
+  editing raw/, more than 6 tags), follow the rules and say so in the 
+  report.
+- In the ingest report, list for each briefed file what was done for each 
+  field, and the result of every `check`.
+
+### Plan first
+If Fabien asks to "plan the ingest", do step 1, then stop and write a 
+plan instead of changing anything: for each new file, the pages you would 
+create or update, the tags, the paragraph tags you expect to add, and 
+anything doubtful or worth checking. Wait for his approval or changes, 
+then carry out the ingest as approved.
 
 ### Query
 When I ask a question:
