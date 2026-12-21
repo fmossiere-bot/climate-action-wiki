@@ -60,7 +60,7 @@
     "filename": "biodiversity-land/Forests and Land - Our Most Important Carbon Sink.md",
     "label": "Forests and Land: Our Most Important Carbon Sink",
     "summary": "Forests absorb roughly 30% of the carbon humans emit each year, making them one of the most important tools we have against climate change. But that role is under serious threat. In 2024, tropical forest loss nearly doubled compared to the previous year, driven by fires, drought and agricultural expansion. Some forests are already becoming net carbon emitters rather than absorbers. Mixed forests outperform monocultures significantly, capturing up to 25% more carbon. The priority is clear: protect what exists first, then restore. Reforestation helps, but it cannot replace primary forests that took centuries to develop. Also covers: Tropical Forest Forever Facility TFFF funding gap, $4 per hectare, Brazil Amazon deforestation down 41 percent, 8 million hectares lost 2024, Indigenous Peoples and local communities 54 percent of intact forests, sociobioeconomy, land defenders killed, $7.3 trillion harmful finance vs $220 billion nature-based solutions, Ireland temperate rainforest, Hometree Wild Atlantic Rainforest Project, Tim Lenton, Positive Tipping Points, TIST tree planting Kenya Tanzania, kujengana, carbon payments for farmers, johads Rajasthan Rajendra Singh, Thailand agroforestry Khao Din, keystone species, valuing nature, biodiversity credits, 20 dollars per tonne to stop Amazon deforestation, Scotland rewilding Scottish Wildlife Trust Ullapool 23,210 hectares deer overgrazing peatland, Democratic Republic of the Congo DRC 2035 NDC Congo basin rainforest oil blocks logging moratorium",
-    "category": "solutions",
+    "category": "biodiversity-land",
     "tags": [
       "forest",
       "carbon",
@@ -114,7 +114,13 @@
     "label": "Ocean Based Climate Solutions",
     "summary": "ocean climate solutions, offshore wind, coastal wetlands, salt marshes, seagrasses, mangroves, seaweed, marine carbon removal, mCDR, ocean alkalinity enhancement, ocean fertilisation, artificial upwelling, overfishing, seafloor protection, aquaculture, Project Drawdown, 30x30, ocean funding, carbon sequestration, blue carbon, nature-based solutions",
     "category": "biodiversity-land",
-    "tags": [],
+    "tags": [
+      "ocean",
+      "renewables",
+      "nature-based-solutions",
+      "carbon-removal",
+      "seaweed"
+    ],
     "keywords": [
       "ocean-based climate solutions",
       "offshore wind",
@@ -382,7 +388,12 @@
     "label": "Why Everyone Keeps Talking About Bees",
     "summary": "bees, pollinators, honeybees, solitary bees, bumblebees, wild bees, bee decline, pollination, food system, almonds, urban beehives, habitat loss, wildflower meadows, EU Pollinators Initiative, Nature Restoration Regulation, insects, buzz pollination, mason bee, fig wasp, hoverfly, bat pollination, bee hotels, rooftop hives, corporate sustainability, biodiversity loss. What about Ireland Pollinator plan, what is ireland implmeenting to support pollinators, and what is dun laoghaire plan",
     "category": "biodiversity-land",
-    "tags": [],
+    "tags": [
+      "biodiversity",
+      "food",
+      "nature",
+      "science"
+    ],
     "keywords": [
       "flies",
       "bats",
@@ -404,7 +415,13 @@
     "label": "Divert your food waste from landfill by implementing a home compost system",
     "summary": "|-",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "circularity",
+      "food",
+      "france",
+      "korea",
+      "nature-based-solutions"
+    ],
     "keywords": [
       "impact",
       "co-benefits",
@@ -426,7 +443,11 @@
     "label": "About Food Waste",
     "summary": "Global Food System are responsible for 34% of Global Total GHG, Agriculture and associated Land -Use is responsible for 24% of Global Total GHG, 1/3 of all Food produced goes to Waste, Composting as a solution, Composting in Ireland, Composting at Home, CO2-e impact of HouseHold food Waste, 1) How much food waste to assume, 2) Climate impact of the wasted food itself (production → retail → home), 3) Extra impact from _not composting_ (i.e., putting it in the residual bin), Bottom line per average household (Ireland), Quick “per-kg” rules of thumb, How to tailor to _your_ home, ~162 kg of food waste per person per year (2023), ~2.74 people, ~444 kg food waste per household per year, ~3.07 kg CO₂e per kg of food, Annual embodied impact, 1.36 t CO₂e per household, 1.11–1.73 t CO₂e/yr, energy-from-waste (incineration) or landfill, worst-case, Landfill (food+garden), ~592 kg CO₂e per tonne, Composting (food+garden), ~54 kg CO₂e per tonne, Annual penalty for not composting, 0.24 t CO₂e per household, smaller, Total climate opportunity, ~1.6 t CO₂e per year per household, Prevent 1 kg of food waste, ~3.07 kg CO₂e, If you still waste it, but compost instead of landfill, ~0.54 kg CO₂e per kg, Embodied impact, Not-composting penalty",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "food",
+      "circularity",
+      "methane"
+    ],
     "keywords": [
       "38.7%",
       "food",
@@ -448,7 +469,10 @@
     "label": "E-Waste: The Fastest-Growing Waste Stream in the World category",
     "summary": "What are E-Waste, How much E-Waste do we generate, What is driving that increase, What about Recycling, The Global Flow of Uncontrolled E-Waste, An EU e-waste target, COMPANIES, Source",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "e-waste",
+      "circularity"
+    ],
     "keywords": [
       "rising consumption",
       "short product lifecycles",
@@ -470,7 +494,11 @@
     "label": "Plastic Pollution: Scale, Impact and Emerging Solutions",
     "summary": "Global plastic production has grown from 2 million tonnes in 1950 to around 460 million tonnes in 2019, with only around 9% ever recycled. An estimated 10 to 12 million tonnes enter the ocean each year, and plastic-related chemicals are now linked to hundreds of thousands of deaths worldwide. A 2023 UNEP roadmap suggests an 80% cut in pollution is possible by 2040 through reduction, reuse and recycling reform, but a global treaty remains stalled amid heavy industry lobbying. Meanwhile, companies such as Notpla, Novoloop, The Ocean Cleanup and Ireland's Trifol Resources are developing practical alternatives and cleanup technologies.",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "plastic",
+      "circularity",
+      "recycle"
+    ],
     "keywords": [
       "1 million plastic bottles",
       "five trillion plastic bags",
@@ -492,7 +520,10 @@
     "label": "Glass vs Plastic: Which Is Actually Better?",
     "summary": "Health Impacts, Environmental Impacts, Environmental Impact: A Closer Look, Glass: Recyclable but Resource-Intensive, Plastic: Lightweight but Persistent, Key Environmental Considerations, Microplastic Contamination: The Invisible Threat, Recyclability and Reusability: Closing the Loop, Glass: A Champion of Circularity, Plastic: A Recycling Maze, Reusability: Extending the Life Cycle, Health Implications: A Tale of Two Chemistries, Glass: Inert and Safe, Plastic: A Chemical Cocktail, Key Health Considerations, Energy Consumption and Carbon Footprint: A Life Cycle Perspective, Glass: High Energy Demands, Plastic: Fossil Fuel Reliance, Conclusion: Making Informed Choices, Glass, Plastic, Pros, Cons, Conclusion",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "plastic",
+      "circularity"
+    ],
     "keywords": [
       "choose glass",
       "avoid single-use glass",
@@ -513,8 +544,13 @@
     "filename": "circularity-waste/How we decorate and furnish our House matters.md",
     "label": "How We Decorate and Furnish Our House Matters",
     "summary": "> 6.6% of the household Carbon Footprint is linked to the furniture, painting and so on that we use inside our houses. When we think about our carbon footprint at home, we usually focus on heating, electricity, or the car. But a less obvious part of it comes from what is actually inside our homes: the furniture, the paint on the walls, the floor under our feet, the cushions and curtains around us. All of these products need to be made, transported, and eventually thrown away, and each of those steps has an environmental cost.",
-    "category": "concepts",
-    "tags": [],
+    "category": "circularity-waste",
+    "tags": [
+      "building-industry",
+      "circularity",
+      "france",
+      "carbon"
+    ],
     "keywords": [
       "$1.86 billion in 2023",
       "home",
@@ -536,7 +572,11 @@
     "label": "Our Pets environmental impact and how to mitigate it",
     "summary": "Carbon 'PawPrint' of having a pet, Food, Is Vegetarian Food a good option for Pets, What is the impact of Meat in Pet Food overall Carbon Footprint, The Circular Economy and Blue Waste Upcycling - HARLEY & MARLEY, Renewable Infrastructure and Biodiversity Reserves: Go Native, Conclusions and Recommendations",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "circularity",
+      "food",
+      "carbon"
+    ],
     "keywords": [
       "uk numbers",
       "did you know?",
@@ -558,7 +598,11 @@
     "label": "Recycling remain an important action to take",
     "summary": "",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "plastic",
+      "recycle",
+      "circularity"
+    ],
     "keywords": [
       "waste",
       "recycling",
@@ -576,7 +620,13 @@
     "label": "Shoes and the Environment: A Hidden Cost Hiding in Plain Sight",
     "summary": "Eco- Sneakers with no Plastic, Ethical and Eco-Friendly runners are in demand, How Eco-Friendly are Flip flops. Shoes require multiple layers and materials, usually coming from various places, and not always in a fair way. This is changing slowly, and more and more brands or emerging brands are putting this new card forward.Shoes are one of the most environmentally complex products we own. The footwear industry produces nearly 24 billion pairs a year, accounts for 1.4% of global carbon emissions, and sends 95% of used shoes to landfill. Materials like leather, synthetic rubber and petroleum-based plastics make most footwear nearly impossible to recycle. A small but growing number of brands are changing this, including Veja, Ubac, Circle Sportswear and MOEA, each taking a different approach to materials, supply chain transparency and end of life. Flip flops alone account for 3 billion pairs produced annually and 10% of beach plastic. Durability and transparency are the best guides for better choices.",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "fashion",
+      "circularity",
+      "france",
+      "portugal",
+      "spain"
+    ],
     "keywords": [
       "23.9 billion pairs of shoes in 2024",
       "leather",
@@ -625,7 +675,10 @@
     "label": "The Rewearable: Circular Fashion",
     "summary": "“Fast fashion isn’t free. Someone, somewhere is paying.” – Lucy Siegle, A Primer on Circular Fashion, Actions to Make Your Fashion More Circular, Circular Fashion Resources, Information, Repair Resources, Online Shopping, Clothing Rental, Brands, Dive Deeper",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "fashion",
+      "circularity"
+    ],
     "keywords": [
       "linear",
       "fashion",
@@ -647,7 +700,9 @@
     "label": "The Circular Economy: A Different Way of Thinking About Stuff",
     "summary": "The circular economy offers an alternative to the linear model of take, make, dispose, keeping products and materials in use for as long as possible. It is a central pillar of the EU's climate strategy, yet progress has been slow. The EU's circularity rate stood at just 12.2% in 2024, against a 2030 target of 24%. New legislation, including the Right to Repair Directive, rules on textile and food waste, and the forthcoming Circular Economy Act, is pushing the transition forward. But financing gaps, uneven progress across member states, and persistent reliance on linear models mean the hard work is still ahead.",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "circularity"
+    ],
     "keywords": [
       "eliminate waste and pollution",
       "keep products and materials in use",
@@ -753,7 +808,13 @@
     "label": "Seaqual: Turning Ocean Plastic into Fashion",
     "summary": "Seaqual, marine plastic, upcycled plastic, ocean plastic, recycled polyester, rPET, fishing nets, polyamide, circular fashion, LCA, life cycle assessment, Spain, Mediterranean, Antex, Textil Santanderina, Ecoalf, supply chain, DNA tracer, GRS, Oeko-Tex, textile-to-textile, chemical recycling, microplastics, blue economy, seabed, fishermen, take-back, circular economy, fashion industry",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "ocean",
+      "plastic",
+      "fashion",
+      "circularity",
+      "research"
+    ],
     "keywords": [
       "beaches and coastline\n- 1%",
       "94%",
@@ -854,7 +915,11 @@
     "label": "Home Cooling During Heatwaves",
     "summary": "Types of cooling, from greenest to most energy-intensive, Can AC be green, 22% of British homes, 4 million UK homes, 4.87kg CO2 over a summer, 15–31p/day, £5/day, as effective as AC, 3 units of cooling per unit of electricity, £2,500 grant, Passive cooling, Electric fans, Air-to-air heat pumps, Fixed split-system AC, Portable plug-in AC, Pair with solar panels, Use a home battery, Check grid carbon intensity, Pre-cool rooms",
     "category": "climate-adaptation",
-    "tags": [],
+    "tags": [
+      "household",
+      "energy",
+      "adaptation"
+    ],
     "keywords": [
       "22% of british homes",
       "4 million uk homes",
@@ -876,7 +941,13 @@
     "label": "Mauritius: an island facing its challenges",
     "summary": "Mauritius Indian Ocean small island state, François Sarano Longitude 181 sperm whales 40 individuals 25 remaining Red List IUCN, overtourism Flic en Flac Tamarin lagoon, Murali Krishna Appandi Savetheblu, 3.2 million tourists 2033 target 1.4 million current 1.2 million population, 20% GDP 13.5% jobs 37% exports 34% emissions, Sydney Pierre former tourism minister, World Bank 4% GDP drop by 2050, 11.3 billion dollars 9.8 billion euros infrastructure, 80% coral dead, sea level 4.5mm per year, 82% fossil fuels 17.6% renewables 60% target 2030, 42% electricity air conditioning, water shortage 60% runoff 10% groundwater, AFD French Development Agency 200 million euros, Mare Chicose landfill 95% waste 5% recycled sorting at source 2027, Oberoi Beach Resort zero plastic Be.eau bagasse bottles, Phoenix Beverages Group Mauritius Glass Gallery Polypet Recyclers PET",
     "category": "climate-adaptation",
-    "tags": [],
+    "tags": [
+      "adaptation",
+      "ocean",
+      "biodiversity",
+      "circularity",
+      "overtourism"
+    ],
     "keywords": [
       "gap check",
       "glass deposit and recycling",
@@ -898,7 +969,10 @@
     "label": "Climate Change and Financial Risk: What Is at Stake",
     "summary": "Climate change is not only an environmental crisis. It is a financial one. The World Economic Forum ranks climate-related failures among the top global risks of the next decade, and the numbers back that up. The Swiss Re Institute estimates the global economy could lose up to 18% of GDP by 2050 if warming continues unchecked. Climate risk takes two main forms: physical risk, from the direct damage caused by floods, droughts, and extreme weather, and transition risk, from the financial disruption that occurs as economies move away from fossil fuels. Both are already materialising. Insured losses from natural disasters reached 115 billion dollars in 2022, well above the ten-year average. Meanwhile, trillions of dollars in fossil fuel assets face the prospect of losing their value as clean energy becomes cheaper and climate policy tightens. Despite this, the world's 60 largest banks provided 673 billion dollars in fossil fuel financing in 2022 alone. This article examines both types of risk, the sectors most exposed, and the organisations working to bring greater transparency and accountability to climate risk in finance.",
     "category": "climate-finance",
-    "tags": [],
+    "tags": [
+      "finance",
+      "esg"
+    ],
     "keywords": [
       "physical risk",
       "transition risk",
@@ -946,7 +1020,13 @@
     "label": "Is your Bank Funding Climate Change? Here Is What You Can Do About It.",
     "summary": "Most people trying to reduce their climate impact think about flights, diet, or energy use at home. But one of the most powerful actions available is one that almost nobody talks about: choosing where to bank. Banks use your deposits to fund loans and investments across the economy, and a significant share of that money flows to fossil fuel companies and other carbon-intensive industries. Research by Project Drawdown shows that every 1,000 euros held in a carbon-intensive bank generates roughly the same emissions as a one-way flight from New York to Seattle, every year. Switching to a greener bank could reduce the climate impact of your personal banking by up to 76%. It is a one-time action that requires no ongoing effort and no financial sacrifice. This article explains how the banking and climate connection works, what to look for in a greener bank, and where to find independent tools to help you make the switch.",
     "category": "climate-finance",
-    "tags": [],
+    "tags": [
+      "finance",
+      "fossil-fuels",
+      "uk",
+      "us",
+      "france"
+    ],
     "keywords": [
       "did you know?",
       "for some, the figure reaches 30%",
@@ -1103,7 +1183,10 @@
     "label": "The Ozone Layer: How a Global Problem Was Nearly Solved, and Why It Still Needs Watching",
     "summary": "On a Positive Note, OZONE Layer Damaging, China",
     "category": "climate-science",
-    "tags": [],
+    "tags": [
+      "science",
+      "aerosols"
+    ],
     "keywords": [
       "cfcs",
       "montreal protocol",
@@ -1177,7 +1260,10 @@
     "label": "What the Latest IPCC Report Tells Us: Ten Findings That Matter",
     "summary": "n March 2023, the Intergovernmental Panel on Climate Change published the final part of its Sixth Assessment Report, the most authoritative scientific review of climate change ever produced. Drawing on the work of more than 780 scientists, its conclusions are unambiguous: the situation is worse than previously assessed, and the window for meaningful action is closing fast. The planet has already warmed by 1.1 degrees Celsius, and the impacts on people and ecosystems are more severe and widespread than earlier models predicted. Staying within 1.5 degrees of warming requires global emissions to peak before 2025 and fall by 43% by 2030. That means a rapid phase-out of fossil fuels, deep cuts across all sectors of the economy, and significant deployment of carbon removal. It also requires a dramatic increase in climate finance, particularly for adaptation in developing countries, which currently receive a fraction of what they need. And it requires recognising that without deliberate action, climate change will deepen existing inequalities, hitting the poorest communities hardest despite their having contributed least to the problem.",
     "category": "climate-science",
-    "tags": [],
+    "tags": [
+      "science",
+      "research"
+    ],
     "keywords": [
       "degrees",
       "already",
@@ -1273,7 +1359,10 @@
     "label": "Mental Models for Climate Solutions",
     "summary": "Climate solutions are not just a technical question. They are also a question of how we think. This article introduces four mental models that shape how experts and decision-makers evaluate and compare solutions: a cost and impact framework, the growth versus degrowth debate, a systems approach that looks at multiple problems together, and a reflective lens that asks not just what to do but how to do it well. Understanding these models, and their blind spots, is essential before deciding where to invest time, money or policy attention.",
     "category": "climate-science",
-    "tags": [],
+    "tags": [
+      "science",
+      "behaviour"
+    ],
     "keywords": [
       "project drawdown",
       "the marginal abatement cost (mac) curve",
@@ -1398,7 +1487,12 @@
     "label": "AMOC Collapse and Carbon Release",
     "summary": "AMOC, Atlantic Meridional Overturning Circulation, Gulf Stream, ocean current, collapse, Southern Ocean, carbon release, CO2, tipping point, Greenland meltwater, irreversible, sea level rise, Antarctic ice sheet, European winters, monsoons, 640 billion tonnes, Potsdam Institute, Johan Rockstrom, Da Nian, ocean circulation, climate feedback, deep water, plankton carbon, AMOC monitoring, defunding, NASA, NOAA, NSF, OceanEye, Trump budget cuts, 10x faster, Ocean Observatories Initiative, Penny Holliday, Femke de Jong, Sjoerd Groeskamp",
     "category": "climate-science",
-    "tags": [],
+    "tags": [
+      "ocean",
+      "science",
+      "carbon",
+      "adaptation"
+    ],
     "keywords": [
       "up to 10 times faster",
       "€25 million per year",
@@ -1530,7 +1624,12 @@
     "label": "Wildfires as a Climate Feedback",
     "summary": "wildfires, climate feedback, Europe fires 2025, Arctic fires, boreal forest, peat, ancient carbon, black carbon, soot, carbon emissions, Portugal, Spain, Scandinavia, Arctic heatwave, marine heatwave, Mediterranean, soil combustion, peatland, carbon sink, climate models underestimate, Greenland fires, Quebec boreal, Northwest Territories, fire regime, biomass burning, albedo, ice melt, European wildfire emissions record, UK heatwave 2026, red warning, Derbyshire wildfire, 35°C, temperate country, June 2026, Met Office, record heat, European heatwave 40°C, Germany, Poland",
     "category": "climate-science",
-    "tags": [],
+    "tags": [
+      "science",
+      "carbon",
+      "adaptation",
+      "biodiversity"
+    ],
     "keywords": [
       "climate feedback loop",
       "30°c inside the arctic circle",
@@ -1552,7 +1651,10 @@
     "label": "Carbon Footprint Calculators: A Practical Guide",
     "summary": "Benchmarks by country, Production vs consumption: an important distinction, Where do individual emissions actually come from, The main carbon footprint calculators, ⭐ ClimateHero _(recommended)_, Carbon Footprint Ltd, WWF Footprint Calculator, SEAI, Sustainable Energy Authority of Ireland, 🎬 Watch: What is a Carbon Footprint? (Illustrated), Data Sources, tonnes of CO₂ equivalent (CO₂e), A word of warning on origins, 2004 by BP, underestimate the impact of flying, The target, 2 tonnes per person per year, production-based, Consumption-based figures, transport, Food, Flying, climatehero.me, carbonfootprint.com/individuals.html, footprint.wwf.org.uk, seai.ie, Our World in Data, Eurostat, SEAI, CSO Ireland",
     "category": "concepts",
-    "tags": [],
+    "tags": [
+      "behaviour",
+      "carbon"
+    ],
     "keywords": [
       "tonnes of co₂ equivalent (co₂e)",
       "a word of warning on origins",
@@ -1599,7 +1701,10 @@
     "label": "Talking about Climate Change - Climate Advocacy",
     "summary": "Never doubt that a small group of thoughtful, committed, citizens can change the world. Indeed, it is the only thing that ever has.' - Margaret Mead, The Need for Conversations, Leading by Example, Taking action and being a positive role model are crucial to ensuring our conversations about climate change are more than just words. When we embody the change we want to see, our actions lend weight to our words, making them far more persuasive, More Science is Not the Answer, Knowing Your Audience, Using the Right Words, Changing how we talk about climate change can make a big difference. Using clear, positive language can inspire action and support for policies to address the crisis urgently. Instead of focusing on sacrifice, we should highlight the opportunities for better health and well-being in a world moving beyond fossil fuels. Avoid scientific jargon and misleading terms. For example, 'natural disasters' are often influenced by human actions, making them not entirely natural. Clear communication can help shift perceptions and motivate collective action towards a sustainable future, Susan Joy Hassol shares an illustrative list in her article The Right Words Are Crucial to Solving Climate Change, Ignore the Outliers, Focus your efforts on the majority open to taking action, rather than trying to convert the dismissive few. Campaigns often target extremes, but targeting the middle 50% under the proverbial curve is where our efforts can make the biggest difference. Engaging the willing majority can build the political will and community support needed for meaningful climate action, Communicating Solutions, Highlighting solutions is as important as identifying problems. Focusing only on problems can overwhelm people, making them disengage. Amanda Ripley highlights the need for hope, agency, and dignity in climate coverage in her article in the Washington Post. Most stories miss discussing solutions, leaving audiences feeling powerless. Highlighting positive steps and celebrating small victories can inspire action. It's important to balance fear with actionable hope and not to overemphasize sacrifice, Showcase exciting aspects of climate action, like the benefits of electric vehicles, induction cooking, and vegetarian diets. The dropping prices of renewable energy and projected exponential adoption curves paint an enabling picture of the future. , As critical as climatic tipping points are to the escalating crisis, positive social and economic tipping points to respond to it are underway and within our control. Encourage participation in grassroots efforts and local initiatives to demonstrate the many ways individuals can contribute to climate change mitigation, Guiding Children Through Climate Conversations, Calling out ‘Greenwashing’, Misinformation, Checklist for Conversations, Talking about climate change can lead to real change. Here's how to make those conversations count, Weekly Action Plan, Dive Deeper, How to Fix News Media, This article explores strategies for improving news media to better engage and inform the public",
     "category": "concepts",
-    "tags": [],
+    "tags": [
+      "behaviour",
+      "communication"
+    ],
     "keywords": [
       "10% to 30%",
       "share your story",
@@ -1621,7 +1726,11 @@
     "label": "Why Knowing Is Not Enough: How Our Brains Get in the Way of Climate Action",
     "summary": "|-",
     "category": "concepts",
-    "tags": [],
+    "tags": [
+      "behaviour",
+      "science",
+      "communication"
+    ],
     "keywords": [
       "hyperbolic discounting",
       "limited concern for future generations",
@@ -1946,7 +2055,13 @@
     "label": "The Ben & Jerry's Story",
     "summary": "Ben and Jerry's, Ben Cohen, Jerry Greenfield, Unilever, Magnum Ice Cream Company, Free Ben and Jerry's campaign, independent board of directors, social mission, B Corporation, steward ownership, dairy emissions, non-dairy ice cream, Caring Dairy programme, greenwashing, corporate activism, occupied West Bank, Palestine, Gaza, boycott, shareholder capitalism, Vermont, Pillsbury Doughboy campaign, values-led business",
     "category": "concepts",
-    "tags": [],
+    "tags": [
+      "company-evaluations",
+      "cool-companies",
+      "greenwashing",
+      "food",
+      "agriculture"
+    ],
     "keywords": [
       "editorial summary",
       "jerry's",
@@ -2193,7 +2308,10 @@
     "label": "Climate Wins in 2025",
     "summary": " China's clean energy grew to 10% of GDP in 2024, Emissions from global construction sector stop rising, EU 2040 CO2 target likely to settle at 90%, Ireland exits coal, Europe’s 6th country to do so, UN report finds global deforestation is declining, China: CO2 emissions flat or falling for 18 months, US: Texas solar overtakes coal",
     "category": "concepts",
-    "tags": [],
+    "tags": [
+      "science",
+      "coalition"
+    ],
     "keywords": [
       "- 💚",
       "## 07 - july\n- 💚",
@@ -2952,7 +3070,11 @@
     "label": "Heating Ireland: A Sector Behind on Climate Targets",
     "summary": "Some of the Key Findings, Energy Used for Heating Buildings in Ireland, District heating potential, Prominence of heat pumps, Electricity, Natural Gas, Coal and Peat, Renewables. Heating is one of Ireland's most overlooked climate problems. It accounts for nearly a quarter of all national greenhouse gas emissions, it is still dominated by oil and fossil fuels, and emissions from the sector have actually been rising since 2014. The SEAI National Heat Study, commissioned by the Sustainable Energy Authority of Ireland, provides the most comprehensive analysis to date of what it will take to decarbonise heating by 2050. The findings are clear: current policy is not enough, and the pace of change needs to accelerate significantly.",
     "category": "ireland-hub",
-    "tags": [],
+    "tags": [
+      "ireland",
+      "adaptation",
+      "science"
+    ],
     "keywords": [
       "13% since 2014",
       "oil",
@@ -3406,7 +3528,7 @@
     "filename": "legislation-policy/Corporate Climate Action - Where Businesses Stand.md",
     "label": "Corporate Climate Action: Where Businesses Stand",
     "summary": "Class Structure, Key Terms, What is net-zero, What are scope 1, 2, and 3 emissions, Science-Based Targets, Other Terms, Greenwashing, Why Take Action: Risks and Opportunities, Financial Risks and Opportunities, Technology Risks: Cement Case Study, Market Risk: Changing Customer Demands, Reputational Risk: Climate Talent, Acute Physical Risks, Chronic Physical Risks, Care, Opportunities, Sometimes you just need data, Case Studies in Sustainable Business Model Innovation, On the Ground: Status of Corporate Climate Action, Corporations and Climate: A History, A Rising Tide of Pledges & Targets, But Scope 3 Emissions Missing, Do Pledges Have Teeth, The Same Data, One Year Later, The Gap Between Pledges and Commitments, Blind Spots, A Tipping Point or Mirage, Case Study of Going Green: Microsoft, Microsoft and Scope 3 emissions, BEST PRACTICES, So, What To Do, Set science-based targets, Make a Plan to Zero, Measure to Discover What Matters, Addressing Scope 1 and 2 Emissions, Internal Carbon Pricing, Good Carbon Removal, Action happens collectively, Key Takeaways, Ambition, Action, Advocacy, Accountability, ABSOLUTE ZERO, CLIMATE NEUTRAL, CARBON NEUTRAL, 1.5 C ALIGNED, SCIENCE-BASED / PARIS-ALIGNED, OFFSETTING, INSETTING, Offsets, Renewable Energy Credits, Forest carbon offsets, Transition Risks, Physical Risks, Talent risk, Schneider Electric, Yara, Fairphone, scope 1 and scope 2 emissions, Accountability), (Ambition), (Advocacy), (Accountability), Advocacy), Focus on rapid, deep emission cuts, Set near- and long-term targets, No net-zero claims until long-term targets are met, Go beyond the value chain, Bonus, ambition, action, advocacy, 1. Find Your Champions, 2. Educate, 3. Evolve, Tesco OpenClimat Climate Supplier Programme, supplier emissions data sharing, supermarkets scope 3",
-    "category": "legislation",
+    "category": "legislation-policy",
     "tags": [
       "esg",
       "science"
@@ -3538,8 +3660,13 @@
     "filename": "legislation-policy/The Ocean Under Pressure, and the First Ocean COP in 2027.md",
     "label": "The Ocean Under Pressure, and the First Ocean COP in 2027",
     "summary": "The ocean covers 71% of the planet, absorbing 25% of human CO2 emissions and 90% of excess climate heat, while producing half the world's oxygen and supporting 3 billion people who depend on marine resources. This system is under growing strain from warming, acidification, plastic pollution and overfishing. Two developments mark a shift in international response: the BBNJ agreement protecting biodiversity in international waters enters into force in 2026, and the first dedicated Ocean COP will take place in early 2027. A related target is protecting 30% of the ocean through marine protected areas by 2030, though implementation still faces significant challenges.",
-    "category": "legislation",
-    "tags": [],
+    "category": "legislation-policy",
+    "tags": [
+      "adaptation",
+      "ocean",
+      "biodiversity",
+      "science"
+    ],
     "keywords": [
       "1°c",
       "9 and 14 million tonnes of plastic",
@@ -3719,7 +3846,13 @@
     "label": "COP31 in Antalya: dates, structure and main topics",
     "summary": "COP31 Antalya Turkiye 9-20 November 2026, Murat Kurum President-Designate, Chris Bowen Australia President of Negotiations, Pacific Pre-COP Fiji, shared host arrangement first time, implementation COP, ten priorities electrification 35 percent by 2035, zero waste methane 50 percent reduction, buildings 25 percent energy intensity cut, circular materials 15 percent, climate education 2035, food security ocean seas health, Rio synergies, Climate Implementation Bridge, NDCs national climate plans, $300 billion climate finance $1.3 trillion aspiration, adaptation finance tripling, fossil fuel transition, just transition mechanism, thematic days, Global Climate Action Agenda six axes, Türkiye 2053 net zero, Australia coal gas exporter, Istanbul Climate Finance Summit",
     "category": "legislation-policy",
-    "tags": [],
+    "tags": [
+      "diplomacy",
+      "finance",
+      "coalition",
+      "adaptation",
+      "cop31"
+    ],
     "keywords": [
       "türkiye",
       "australia",
@@ -3770,7 +3903,13 @@
     "label": "Halfway to 2030: what the biodiversity COP17 in Armenia is about",
     "summary": "COP17 Yerevan biodiversity Armenia 19-30 October 2026, Kunming-Montreal Global Biodiversity Framework 23 targets 2030, 196 parties CBD 1992 Rio, 10000 delegates Taking Action for Nature, Guterres State of Biodiversity Action, 90 percent countries targets 60 percent plans 70 percent reports 83 percent aligned, 22 of 23 targets off track, 30x30 land 18-19 percent sea 23 percent protected, Cali Fund $1 billion target $7085 raised big pharma free-riding, 175x shareholder dividends, Ireland Christopher O'Sullivan Nature Restoration Law first EU plan Fintan Kelly Jane Stout Trinity, Teresa Ribera Jessika Roswall nature credits, Armenia Amulsar gold mine Garni Greenpeace, Yerevan Declaration 14 decisions, Yerevan Pathway, Robert Kim 14 year old, $1.7-3.2 trillion fossil subsidies, €30 harm €1 protect, 73 percent wildlife decline 1 million species extinction",
     "category": "legislation-policy",
-    "tags": [],
+    "tags": [
+      "biodiversity",
+      "nature",
+      "finance",
+      "ireland",
+      "cop17"
+    ],
     "keywords": [
       "convention on biological diversity (cbd)",
       "1992",
@@ -4582,8 +4721,13 @@
     "filename": "myths/heatwave-myths-hawkins.md",
     "label": "12 Heatwave myths",
     "summary": "heatwave myths kit, Ed Hawkins University of Reading climate stripes, Guy Callendar 1938 steam engineer 0.3C, 1850s physics 1890s quantification, El Niño vs climate change, Earth orbit timescales cooler path 18th century, 1976 UK heatwave 32C 250 extra deaths 2 degrees cooler, attribution studies amplification, 125000 years ice core CO2 record, elderly children heart disease diabetes hospital workers vulnerable, UK homes winter not summer no shutters AC Mediterranean, 2003 European heatwave 40000-70000 deaths warning systems, CO2 plant food harvests suffering, net zero human choice, concede first correct second",
-    "category": "climate-science",
-    "tags": [],
+    "category": "myths",
+    "tags": [
+      "science",
+      "adaptation",
+      "uk",
+      "myth"
+    ],
     "keywords": [
       "say this",
       "attribution studies",
@@ -5425,7 +5569,11 @@
     "label": "Environmental Impact of the Paris Olympics",
     "summary": "Carbon Footprint Slashed, Per-Visitor Impact, The Reuse Strategy, Sources of Emissions, Renewable Energy Grid, Low-Impact Dining, Context vs. Other Sports - Paris Olympics Carbon footprint",
     "category": "sectors",
-    "tags": [],
+    "tags": [
+      "sport",
+      "carbon",
+      "science"
+    ],
     "keywords": [
       "carbon budget",
       "carbon footprint cut",
@@ -5662,7 +5810,11 @@
     "label": "The Environmental Cost of Coffee",
     "summary": "Coffee is one of the most consumed drinks in the world, and its environmental footprint is larger than most people realise. Global coffee consumption **has been increasing steadily for almost 30 years**. With a daily average consumption of 2.7 cups of coffee per person, coffee is now Canada’s most popular drink. It is estimated that **around 2.25 billion cups of coffee are consumed daily worldwide**.The problems run from the farm to the cup: water use, greenhouse gas emissions, deforestation, and now a growing vulnerability to climate change that threatens production in key regions. The good news is that small changes in how you brew and consume coffee can make a real difference.Coffee production is becoming more difficult as a result of Climate Change, Impact on Water resources, Impact on GHG, What do I drink, What was used for the study, What about Moka Pot coffee, The Nestle LCA for Nespresso Capsules, Key differences with the study above, Other Research",
     "category": "sectors",
-    "tags": [],
+    "tags": [
+      "food",
+      "carbon",
+      "forest"
+    ],
     "keywords": [
       "2.25 billion cups",
       "130 to 140 litres of water",
@@ -5878,7 +6030,12 @@
     "label": "Cryptocurrency and the Environment",
     "summary": "cryptocurrency, bitcoin, proof-of-work, crypto mining, energy use, carbon footprint, water footprint, e-waste, Kazakhstan, China ban, Venezuela, quantum computing, D-Wave, Advantage2, Quip blockchain, Postquant Labs, quantum proof-of-work, optimisation, energy efficiency, quantum-safe, blockchain encryption, ASIC waste, mining hardware, fossil fuels, renewable energy, IMF, global emissions",
     "category": "sectors",
-    "tags": [],
+    "tags": [
+      "ai",
+      "digital",
+      "finance",
+      "carbon"
+    ],
     "keywords": [
       "over 10,000 active cryptocurrencies",
       "kazakhstan",
@@ -6066,7 +6223,11 @@
     "label": "The Environmental Impact of Bitcoin",
     "summary": "|-",
     "category": "sectors",
-    "tags": [],
+    "tags": [
+      "ai",
+      "carbon",
+      "science"
+    ],
     "keywords": [
       "16,000 litres of water",
       "200 million tonnes of co2",
@@ -6116,7 +6277,14 @@
     "label": "Underwater Data Centres powered by offshore winds  in China",
     "summary": "underwater data centre powered by offshore wind energy, UDC, China, offshore wind, seawater cooling, freshwater, land use, Shanghai, Lin-gang, China Communications Construction, Tsinghua University, 192 server racks, 24 MW capacity, heat exchange, data centre innovation, AI infrastructure, marine environment, ecological impact, copper pipe cooling, energy efficiency",
     "category": "sectors",
-    "tags": [],
+    "tags": [
+      "ai",
+      "ocean",
+      "science",
+      "cool-companies",
+      "china",
+      "renewables"
+    ],
     "keywords": [
       "underwater data centre (udc)",
       "95% of the electricity",
@@ -6143,7 +6311,7 @@
       "ireland",
       "carbon",
       "energy",
-      "united-kingdom"
+      "uk"
     ],
     "keywords": [
       "22% of ireland's electricity in 2025",
@@ -6192,7 +6360,14 @@
     "label": "Clean Electricity: Why It Has to Come First",
     "summary": "|-",
     "category": "sectors",
-    "tags": [],
+    "tags": [
+      "science",
+      "phaseout",
+      "fossil-fuels",
+      "renewables",
+      "energy-transition",
+      "electrification"
+    ],
     "keywords": [
       "solar",
       "wind",
@@ -6213,8 +6388,12 @@
     "filename": "sectors/energy/Waste to Energy -Why Burning Rubbish Might Not a Climate Solution**.md",
     "label": "Waste to Energy: Why Burning Rubbish Might Not a Climate Solution",
     "summary": "Waste to energy plants burn waste to generate electricity and heat. The concept seems practical, but Project Drawdown rates it as \"not recommended\" as a climate solution. Incineration produces greenhouse gas emissions, is less efficient than most alternatives, and creates a structural dependency on waste production that runs counter to circular economy principles. Some EU countries already import waste to keep their plants running. Air pollution and environmental justice concerns add to the problems. Pyrolysis and gasification, which convert waste using heat without direct combustion, perform significantly better. Incineration may have a residual role for hazardous waste, but it is not a credible path to emissions reduction.",
-    "category": "circularity-waste",
-    "tags": [],
+    "category": "sectors",
+    "tags": [
+      "methane",
+      "carbon",
+      "circularity"
+    ],
     "keywords": [
       "instead of cutting waste at source",
       "waste",
@@ -6234,7 +6413,10 @@
     "label": "What is Jevons Paradox",
     "summary": "1. The Core Tension: Efficiency vs. Scale, 2. The Data Center 'Land Grab', 3. The Rebound Effect, 4. Expert Quotes & Context, GPU and model efficiency, The Hardware Loop, The Software Loop, DeepSeek, omnipresent, Hyper-growth vs. De-carbonization, 100 GW by 2027, The 'Firm Power' Problem, Nuclear Energy, Natural Gas, The Direct Rebound, The Indirect Rebound, The Green Transition Irony, Satya Nadella (Microsoft CEO), Jensen Huang (Nvidia CEO)",
     "category": "sectors",
-    "tags": [],
+    "tags": [
+      "ai",
+      "behaviour"
+    ],
     "keywords": [
       "gpu and model efficiency",
       "the hardware loop",
@@ -6531,7 +6713,11 @@
     "label": "The Environmental Impact of Car Tyres",
     "summary": "How about the impact of your tyres, Environmental Impact, CO2-e Impact, Update on Michelin Sustainability Goals, Resource Consumption, Energy Use and Emissions, Pollution, Waste and Disposal Issues, Tyre Burning, Microplastics and Particulate Emissions, Water Runoff, Innovation and Sustainability Efforts, Manufacturing Emissions, Raw Material Extraction, Transport Emissions, End-of-Life Emissions, Lifecycle Emissions, Innovations to Reduce CO2",
     "category": "sectors",
-    "tags": [],
+    "tags": [
+      "carbon",
+      "science",
+      "transport"
+    ],
     "keywords": [
       "1.2 billion",
       "92.6%",
@@ -6580,8 +6766,12 @@
     "filename": "solutions/Landfill Methane Capture.md",
     "label": "Landfill Methane to energy conversion",
     "summary": "|-",
-    "category": "circularity-waste",
-    "tags": [],
+    "category": "solutions",
+    "tags": [
+      "methane",
+      "circularity",
+      "carbon"
+    ],
     "keywords": [
       "methane",
       "landfill",
@@ -6598,7 +6788,11 @@
     "label": "Carbon Removal: Companies to Watch",
     "summary": "Technologie - Carbon removal is a growing field, but it is still far from the scale needed to make a real difference. This article looks at four examples of companies and research projects working on it, using very different approaches. Terra Fertilis uses biochar to store carbon in soil while improving its health. Silicate, an Irish start-up, spreads cement dust on farmland to trigger natural mineral absorption of CO2. Heirloom Carbon pulls CO2 directly from the air using processed limestone. A separate research team is developing an electrically charged mist to capture carbon from power plant emissions. Each approach has promise, and each has limits.",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "carbon",
+      "carbon-removal",
+      "cool-companies"
+    ],
     "keywords": [
       "biochar",
       "soil",
@@ -6646,7 +6840,12 @@
     "label": "Jet Fuel from Captured CO2",
     "summary": "|-",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "aviation",
+      "alternative-fuels",
+      "carbon",
+      "carbon-removal"
+    ],
     "keywords": [
       "fuel",
       "hydrogen",
@@ -6662,7 +6861,12 @@
     "label": "Methane Digesters - Turning Farm Waste into Energy and Fertiliser",
     "summary": "methane digester, anaerobic digester, biogas, dairy farming, manure, methane emissions, agricultural emissions, California, Low Carbon Fuel Standard, perverse incentives, ammonia, pollution swapping, leaks, herd size, Project Drawdown, Rebecca Larson, Brent Kim, EU digesters, biogas fuel, fertiliser, digestate, electricity generation, livestock emissions",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "methane",
+      "carbon",
+      "food",
+      "agriculture"
+    ],
     "keywords": [
       "biogas",
       "digestate",
@@ -6684,7 +6888,11 @@
     "label": "Methane from Landfills: A Bacteria-Based Solution",
     "summary": "|-",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "methane",
+      "carbon",
+      "science"
+    ],
     "keywords": [
       "methane",
       "landfill",
@@ -6703,7 +6911,12 @@
     "label": "Ocean-Based Carbon Removal: The Potential of Marine Algae",
     "summary": "The ocean has absorbed roughly one third of all human CO2 emissions since the industrial revolution. It is one of the planet's most important carbon sinks, and researchers are increasingly looking at how marine ecosystems, particularly seaweed and kelp, could be actively used to remove more carbon from the atmosphere. Sugar kelp, offshore wind multi-use, Aarhus University, Denmark, nitrogen phosphorus removal, agrivoltaics-style co-location.",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "ocean",
+      "carbon",
+      "seaweed",
+      "carbon-removal"
+    ],
     "keywords": [
       "sugar kelp",
       "unlikely to be a major climate solution",
@@ -6884,7 +7097,11 @@
     "label": "Sustainable Aviation Fuel: A Necessary but Complicated Solution",
     "summary": "sustainable aviation fuel, SAF, aviation decarbonisation, hydrothermal liquefaction, HTL, food waste, biofuel, feedstock, HEFA, cooking oil, corn ethanol, synthetic fuel, e-fuel, solar SAF, Synhelion, blending, ASTM, EU ReFuelEU, UK SAF mandate, land use, lifecycle analysis, negative carbon emissions, University of Illinois, Yuanhui Zhang, Nature Sustainability, carbon footprint, aviation emissions",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "aviation",
+      "alternative-fuels",
+      "carbon"
+    ],
     "keywords": [
       "2.5% of global co2 emissions",
       "70%",
@@ -7014,7 +7231,11 @@
     "label": "Cool Roofs: A Simple Idea with a Surprisingly Large Impact",
     "summary": "|-",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "building-industry",
+      "adaptation",
+      "carbon"
+    ],
     "keywords": [
       "urban heat island effect",
       "more than 44 billion tonnes of co2",
@@ -7300,7 +7521,9 @@
     "label": "Lagom Chef: Turning \"Eat The Food You Buy\" Into a Movement Against Food Waste",
     "summary": "|-",
     "category": "",
-    "tags": [],
+    "tags": [
+      "food"
+    ],
     "keywords": [
       "food",
       "waste",
@@ -7322,7 +7545,9 @@
     "label": "A tasty chocolate alternative towards more sustainable food",
     "summary": "",
     "category": "",
-    "tags": [],
+    "tags": [
+      "food"
+    ],
     "keywords": [
       "food"
     ]
@@ -7361,7 +7586,7 @@
     "filename": "solutions/food/lab-grown-meat.md",
     "label": "Lab-Grown Meat - Revolution or Distant Promise?",
     "summary": "lab-grown meat, cultured meat, in vitro meat, plant-based meat, bioreactor, cellular agriculture, meat emissions, livestock emissions, agricultural land use, water footprint, antimicrobial resistance, food innovation, meat alternatives, investment decline, food security, Singapore, UK, US, Israel, Mark Post, energy-intensive production, food system transformation",
-    "category": "sectors",
+    "category": "solutions",
     "tags": [
       "food",
       "methane",
@@ -7418,7 +7643,14 @@
     "label": "Corporations can contribute significantly to Ireland’s and Irish farmers’ efforts to enhance biodiversity in grasslands through several impactful approaches",
     "summary": "Corporations can contribute significantly to Ireland’s and Irish farmers’ efforts to enhance biodiversity in through several impactful approaches like funding nature-positive farming, corporate biodiversity strategy, partnering with farmers and conservative groups, educating and advocating, Implementing Biodiversity-Friendly Land Management Practices and supporting Pollinator-Friendly Actions",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "nature",
+      "carbon",
+      "ireland",
+      "nature-based-solutions",
+      "biodiversity",
+      "corporate-action"
+    ],
     "keywords": [
       "biodiversity",
       "farmers",
@@ -7440,7 +7672,12 @@
     "label": "Grazing Management as a Nature-Based Climate Solution: What the Science Really Says",
     "summary": "Managed grazing covers approaches like rotational grazing and reduced stocking density that aim to improve soil health and store more carbon in grassland soils. Because livestock grazing covers roughly 25% of all land on Earth, better management of that land has real climate potential. Project Drawdown recognises this, but currently places both alternative grazing and reduced grazing intensity in a \"Keep Watching\" category. Evidence of consistent soil carbon gains is limited, results vary significantly by climate and soil type, and methane from livestock remains an unresolved issue. Managed grazing is a useful tool, but not a standalone climate solution.",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "carbon",
+      "nature",
+      "nature-based-solutions",
+      "agriculture"
+    ],
     "keywords": [
       "managed grazing",
       "alternative grazing",
@@ -7462,7 +7699,13 @@
     "label": "The Importance of Grassland",
     "summary": "The Unsung Heroes: Why Grasslands Matter (Globally and in Ireland), An Underrated Ecosystem, What does that mean in the context of Ireland, What are the potential benefits of planting hedgerows and trees in Irish grasslands, Corporations can contribute significantly to Ireland’s and Irish farmers’ efforts to enhance biodiversity in grasslands through several impactful approaches, up to 34% of the world's terrestrial carbon, ninety percent stored underground, third of Key Biodiversity Areas, 90 plant species per square meter, 1 billion people worldwide depend on grasslands, US$20.8 trillion in economic value annually, biodiversity strategies, Raising awareness, biodiversity-friendly practices, 1. Carbon Sequestration and Climate Mitigation, 2. Biodiversity Enhancement, 3. Soil and Water Quality Improvement, 4. Agricultural Benefits, 5. Cultural and Landscape Value, 6. Human Wellbeing, 3. Partnering with Farmers and Conservation Groups, 4. Raising Awareness and Building Capacity, 6. Supporting Pollinator-Friendly Actions",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "nature",
+      "carbon",
+      "ireland",
+      "nature-based-solutions",
+      "biodiversity"
+    ],
     "keywords": [
       "ecological importance beyond carbon",
       "grasslands",
@@ -7484,7 +7727,14 @@
     "label": "The Importance of Hedgerows",
     "summary": "Hedgerows are a powerful nature-based solution, storing carbon, supporting biodiversity, improving water quality, and protecting farmland. The EU Biodiversity Strategy and CAP 2023–27 target at least 10% of agricultural land under landscape features including hedgerows, as part of broader climate goals. In Ireland, around 689,000 km of hedgerows exist but are declining, with the Climate Action Plan 2024 targeting 40,000 km of new planting. France faces similar pressure, having lost over 40% of its hedgerows since the 1970s. Its 2023 Hedgerow Pact aims for a net gain of 50,000 km by 2030.",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "nature",
+      "carbon",
+      "ireland",
+      "nature-based-solutions",
+      "biodiversity",
+      "france"
+    ],
     "keywords": [
       "biodiversity strategy for 2030",
       "common agricultural policy (cap) 2023–27",
@@ -7536,8 +7786,7 @@
     "category": "solutions",
     "tags": [
       "food",
-      "behaviour",
-      "meat"
+      "behaviour"
     ],
     "keywords": [
       "12 gt co₂-equivalent per year",
@@ -7865,7 +8114,12 @@
     "label": "WillowWarm Briquettes - Carbon neutral alternative for your firepits?",
     "summary": "Sustainability Commitment, ACCREDITATIONS, SOCIAL Search Perplexity, How does it compare to others, without additives or binders. WillowWarm is an Irish company selling biomass briquettes made from willow grown and processed in Ireland. Available in local shops around the country, the product markets itself as carbon neutral. It is worth looking at what that actually means in practice, and whether the claims hold up.",
     "category": "solutions",
-    "tags": [],
+    "tags": [
+      "ireland",
+      "alternative-fuels",
+      "carbon",
+      "biomass"
+    ],
     "keywords": [
       "short rotation coppice willow",
       "fuel",
@@ -8023,7 +8277,7 @@
     "filename": "sources/amoc-collapse-carbon-newscientist-2026.md",
     "label": "Collapse of key ocean current may release billions of tonnes of carbon",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -8044,7 +8298,7 @@
     "filename": "sources/amoc-monitoring-guardian-2026.md",
     "label": "amoc-monitoring-guardian-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -8116,7 +8370,7 @@
     "filename": "sources/arctic-fires-ancient-carbon-2026.md",
     "label": "Arctic fires are releasing carbon stored for thousands of years",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -8244,7 +8498,7 @@
     "filename": "sources/banking-on-climate-chaos-2025.md",
     "label": "World's largest banks pledged $906bn to fossil fuel companies in 'unfathomable' increase in 2025",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -8344,8 +8598,8 @@
     ]
   },
   {
-    "slug": "bp-shareholder-rebellion-2026",
-    "filename": "sources/bp-shareholder-rebellion-2026.md",
+    "slug": "bp-shareholder-rebellion-guardian-2026",
+    "filename": "sources/bp-shareholder-rebellion-guardian-2026.md",
     "label": "BP board suffers triple climate rebellion from shareholders (Guardian, April 2026)",
     "summary": "BP AGM April 2026, Albert Manifold chair, Meg O'Neill CEO, Bernard Looney legacy, shareholder rebellion, climate reporting rollback, Follow This resolution, Legal General Investment Management LGIM, Glass Lewis, ISS proxy advisers, ACCR Australasian Centre for Corporate Responsibility, in-person AGM online-only, Mark van Baal, Nick Mazan, oil and gas expansion, capital discipline, shareholder rights, first-female oil major CEO",
     "category": "sources",
@@ -8563,7 +8817,7 @@
     "filename": "sources/climate-litigation-wins-2025.md",
     "label": "Greenwashing, illegality and false claims: 13 climate litigation wins in 2025",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -8585,7 +8839,7 @@
     "filename": "sources/climate-nobel-prize-ecosia-2025.md",
     "label": "climate-nobel-prize-ecosia-2025",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -8629,7 +8883,7 @@
     "filename": "sources/coffeeangel-biodiversity-credits.md",
     "label": "Coffeeangel: Brewing a Better Future with Biodiversity",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -8651,7 +8905,7 @@
     "filename": "sources/colombia-santa-marta-fossil-fuel-talks-2026.md",
     "label": "colombia-santa-marta-fossil-fuel-talks-2026",
     "summary": "What the source covers, Key facts reported, Context provided, Wiki pages created or updated from this source, Original file, Published, Authors, ~60 countries, more than 50% of global GDP, Absentees, Almost half, roadmaps, Colombia, France, new scientific panel, Second conference, Tuvalu, Ireland",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -9023,7 +9277,7 @@
     "filename": "sources/crypto-quantum-newscientist-2026.md",
     "label": "crypto-quantum-newscientist-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -9100,7 +9354,7 @@
     "filename": "sources/drawdown-ocean-climate-solutions-2026.md",
     "label": "What floats and what sinks when it comes to ocean-based climate solutions?",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -9177,7 +9431,7 @@
     "filename": "sources/dublin-water-supply-shannon-2026.md",
     "label": "dublin-water-supply-shannon-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -9418,7 +9672,7 @@
     "filename": "sources/europe-forested-countries-2026.md",
     "label": "europe-forested-countries-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -9495,7 +9749,7 @@
     "filename": "sources/europe-wildfires-2025-newscientist.md",
     "label": "Extreme weather in 2025 drove record wildfire emissions in Europe",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -9571,7 +9825,7 @@
     "filename": "sources/f1-sustainability-bbc-2026.md",
     "label": "f1-sustainability-bbc-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -9723,7 +9977,7 @@
     "filename": "sources/food-waste-saf-illinois-2026.md",
     "label": "food-waste-saf-illinois-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -10147,7 +10401,7 @@
     "filename": "sources/iata-netzero-unlikely-2026.md",
     "label": "Airline industry chiefs say 2050 net zero goal now unlikely",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -10194,7 +10448,7 @@
     "filename": "sources/indirect-greenhouse-gases-newscientist-2026.md",
     "label": "indirect-greenhouse-gases-newscientist-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -10216,7 +10470,7 @@
     "filename": "sources/infantino-private-jet-bbc-2026.md",
     "label": "infantino-private-jet-bbc-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -10318,7 +10572,7 @@
     "filename": "sources/ireland-datacentre-boom-2026.md",
     "label": "ireland-datacentre-boom-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -10395,7 +10649,7 @@
     "filename": "sources/ireland-transport-ccac-2026.md",
     "label": "ireland-transport-ccac-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -10417,7 +10671,7 @@
     "filename": "sources/ireland-water-quality-epa-2026.md",
     "label": "ireland-water-quality-epa-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -10713,7 +10967,7 @@
     "filename": "sources/manure-digesters-newscientist-2026.md",
     "label": "manure-digesters-newscientist-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -11334,7 +11588,7 @@
     "filename": "sources/sbti-net-zero-rules-2026.md",
     "label": "sbti-net-zero-rules-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -11518,7 +11772,7 @@
     "filename": "sources/sitka-spruce-greenwashing-ireland-2026.md",
     "label": "Wildlife experts call for 'misleading' timber industry book to be removed from schools",
     "summary": "What this source covers, Main arguments, Wiki pages informed by this source, Morgan Sindall Construction, Society of Irish Foresters, Irish Timber Council, SEEFA, Michael Healy-Rae, ecological dead zones, bogs that would store far more carbon if left intact, Department of Education, greenwashing in education, commercial Sitka plantations, biodiversity/native woodland",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -11650,7 +11904,7 @@
     "filename": "sources/solar-peatland-newscientist-2026.md",
     "label": "solar-peatland-newscientist-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -11996,7 +12250,7 @@
     "filename": "sources/uk-air-conditioning-green-2026.md",
     "label": "Should I get air conditioning in the UK – and can it be green?",
     "summary": "What this source covers, Key facts and figures, Main arguments, Wiki pages informed by this source, 4 million UK homes, 22% of British homes, 4.87kg CO2, £5/day, 15–31p/day, 3 units of cooling for every 1 unit of electricity, £2,500 grant",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -12144,7 +12398,7 @@
     "filename": "sources/uk-heatwave-june-2026-guardian.md",
     "label": "uk-heatwave-june-2026-guardian",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -12221,7 +12475,7 @@
     "filename": "sources/un-world-ocean-assessment-2026.md",
     "label": "Severe' stress on oceans as rate of sea level rise doubles in 10 years, UN warns",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -12435,7 +12689,7 @@
     "filename": "sources/wealthy-biggest-emitters-newscientist.md",
     "label": "Wealthy people with environmental ideals are the biggest emitters",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -12535,7 +12789,7 @@
     "filename": "sources/world-cup-heat-outrage-optimism-2026.md",
     "label": "Extreme Heat Breaks: The Climate Story Behind the 2026 World Cup",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -12554,7 +12808,7 @@
     "filename": "sources/world-cup-heat-reuters-2026.md",
     "label": "Volatile summer weather threatens to turn World Cup into test of heat",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -12598,7 +12852,7 @@
     "filename": "sources/world-cup-most-polluting-wdht-2026.md",
     "label": "world-cup-most-polluting-wdht-2026",
     "summary": "",
-    "category": "",
+    "category": "sources",
     "tags": [],
     "keywords": [
       "source",
@@ -12728,8 +12982,10 @@
     "filename": "standards-labels/7 Principles to Sustainability Reporting.md",
     "label": "7 Principles to Sustainability Reporting",
     "summary": "|-",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "esg"
+    ],
     "keywords": [
       "88% of institutional investors",
       "materiality",
@@ -12750,8 +13006,11 @@
     "filename": "standards-labels/B Corp Certification.md",
     "label": "B Corp Certification: What It Is, How It Works, and Why It Matters",
     "summary": "B Corp certification is awarded by B Lab, a global non-profit, to companies that meet verified standards across governance, workers, community, environment, and customers. Companies must score at least 80 out of 200 on the B Impact Assessment, pass a verification review, and embed stakeholder accountability into their legal structure. Certification must be renewed every three years. Over 10,800 companies across 102 countries are now certified, including global brands such as Patagonia and Innocent Drinks. In Ireland, the movement has grown rapidly since its first certification in 2018, with over 90 companies now certified and state funding available to support the process through Enterprise Ireland.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "esg",
+      "cool-companies"
+    ],
     "keywords": [
       "1. what is b corp?",
       "verified standards",
@@ -12772,8 +13031,13 @@
     "filename": "standards-labels/Ecobalyse is a new eco-score for Food and Fashion.md",
     "label": "Ecobalyse: France's Environmental Score for Products",
     "summary": "Ecobalyse is a free, open-source tool developed by the French government to calculate the environmental impact of products sold in France. It uses life cycle assessment methodology across 16 indicators, including carbon emissions, water use, and microplastic pollution, to produce a single \"environmental cost\" score. Currently focused on clothing and food, it is the official reference tool under France's 2021 Climate and Resilience Law. From October 2026, any third party can publish a score on behalf of a brand that has not calculated its own. The tool is also being watched at European level as a potential model for EU-wide textile labelling by 2030.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "fashion",
+      "food",
+      "esg",
+      "france"
+    ],
     "keywords": [
       "1. what is ecobalyse?",
       "2. what does it measure?",
@@ -12794,8 +13058,10 @@
     "filename": "standards-labels/Ecovadis.md",
     "label": "EcoVadis: A Sustainability Rating for Your Supply Chain",
     "summary": "What is Ecovadis, Ecovadis certifications, The Process, Medals, The Subscriptions, EcoVadis methodology. EcoVadis is a sustainability rating platform used by companies worldwide to assess and improve ESG performance across their supply chains. It covers four areas: environment, labour rights, ethics, and sustainable procurement. Companies complete a questionnaire, submit supporting documents, and receive a score out of 100 reviewed by EcoVadis analysts. High-performing companies are awarded a Bronze, Silver, Gold, or Platinum medal, reflecting their position relative to others in the database. The rating is not a product certification, but a measure of management quality. It is widely required by large buyers as part of supplier qualification, making it a practical standard for supply chain due diligence.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "esg"
+    ],
     "keywords": [
       "1. what is ecovadis?",
       "2. who is it for?",
@@ -12816,8 +13082,12 @@
     "filename": "standards-labels/FSC Standard for Forest Certification.md",
     "label": "FSC Certification: What the Label on Your Forest Products Actually Means",
     "summary": "The Forest Stewardship Council (FSC) is the world's most recognised forest certification standard, covering timber, paper, bamboo and other forest-derived products. Founded in 1993, it sets requirements across environmental, social and economic dimensions, verified by independent auditors. The FSC label signals that a forest or product has met a structured set of responsible management criteria. However, it has real limits: mixed-source products may contain uncertified material, manufacturing impacts are not covered, and enforcement has been inconsistent in high-risk regions. Alternatives exist, notably PEFC, though generally considered less stringent. FSC 100% remains the most reliable label when full traceability matters.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "forest",
+      "nature",
+      "esg"
+    ],
     "keywords": [
       "forest stewardship council",
       "10 core principles",
@@ -12838,8 +13108,11 @@
     "filename": "standards-labels/Gold Standard.md",
     "label": " The Gold Standard: what it is, what it certifies, and why it is debated",
     "summary": "The Gold Standard is a carbon credit certification scheme founded in 2003 by WWF, run by a non-profit foundation in Geneva. It certifies projects such as renewable energy, clean cookstoves, forestry, and water access, requiring proof of additionality and measurable contributions to at least three UN Sustainable Development Goals. From 2026, its rules have tightened to align with the Paris Agreement. It is widely seen as one of the more rigorous carbon standards, though independent research has flagged over-crediting in some cookstove projects and additionality concerns in older renewable energy projects. Buyers should check individual projects rather than assume uniform quality.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "carbon-offset",
+      "esg"
+    ],
     "keywords": [
       "gold standard foundation",
       "additionality",
@@ -12860,7 +13133,7 @@
     "filename": "standards-labels/SBTI - sbti-science-based-targets.md",
     "label": "SBTi: Science Based Targets initiative",
     "summary": "SBTi, Science Based Targets initiative, corporate net zero, decarbonisation, environmental credits, SAF credits, carbon removal, direct air capture, reforestation, PPA, power purchase agreement, hourly matching, annual matching, hard-to-abate emissions, best-efforts framework, David Kennedy, corporate climate targets, scope 1 scope 2 scope 3, supply chain, net zero standard V2, Ongoing Emissions Responsibility OER, Beyond Value Chain Mitigation BVCM, Category A Category B, 2035 mandatory carbon removal, $80 per tonne Leadership, $20 per tonne Engaged, five-year cycles, annual reporting, nature-based solutions removals 90%, durable removals",
-    "category": "standards",
+    "category": "standards-labels",
     "tags": [
       "esg",
       "carbon",
@@ -12888,8 +13161,10 @@
     "filename": "standards-labels/Sustainability reporting standards.md",
     "label": "Which Reporting Standard? a region-by-region guide",
     "summary": "Sustainability reporting is split between mandatory regional rules and voluntary global standards. The EU's CSRD remains the most comprehensive mandatory regime, though its scope was sharply narrowed in 2026 to companies with over 1,000 employees and €450 million turnover. In the US, the federal SEC climate rule is being rescinded, leaving California's SB 253 and SB 261 as the main mandatory drivers. Elsewhere, over 30 jurisdictions have adopted ISSB-based standards. GRI remains the most widely used voluntary framework, CDP the leading disclosure and scoring platform, and TNFD an emerging nature-focused counterpart to climate reporting, now formally mapped against the EU's own standards.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "esg"
+    ],
     "keywords": [
       "gri (global reporting initiative)",
       "cdp",
@@ -12910,8 +13185,12 @@
     "filename": "standards-labels/The Carbon Disclosure Project (CPD).md",
     "label": "The Carbon Disclosure Project (CDP)",
     "summary": "CDP is a UK-based non-profit that runs the world's largest environmental disclosure system, covering climate change, forests, and water security. Companies, cities, states, and regions report annual data through a standardised questionnaire and receive a score from D- to A. In 2025, over 22,000 companies and more than 1,000 cities and regions disclosed. The 2026 cycle added a new Oceans module and an SME leadership pathway. Belfast is the only city on the island of Ireland with an A rating. CDP measures disclosure quality and management maturity rather than absolute environmental performance, so scores should be read with that distinction in mind.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "esg",
+      "carbon",
+      "finance"
+    ],
     "keywords": [
       "climate change",
       "forests",
@@ -12932,8 +13211,11 @@
     "filename": "standards-labels/The MSC Blue Label - What It Means and Why It Matters.md",
     "label": "The MSC Blue Label: What It Means and Why It Matters",
     "summary": "The Marine Stewardship Council (MSC) is a non-profit that certifies wild seafood fisheries against a set of environmental sustainability standards covering fish stock health, ecosystem impact, and fisheries management. Its distinctive blue label appears on over 20,000 products worldwide. Certification is carried out by independent third-party auditors, not the MSC itself, and involves scoring across 28 performance indicators. Fisheries are audited annually and must recertify every five years. The MSC label does not cover social conditions or carbon footprint, and has faced some criticism over conflicts of interest. It remains the most widely recognised and adopted standard for sustainable wild-catch seafood globally.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "esg",
+      "ireland"
+    ],
     "keywords": [
       "1. what is the msc?",
       "fishing practices",
@@ -12954,8 +13236,12 @@
     "filename": "standards-labels/What is  TNFD?.md",
     "label": "The TNFD: What It Is, Who Joined, and What Comes Next",
     "summary": "The Taskforce on Nature-related Financial Disclosures (TNFD) was created to help companies and financial institutions identify and report on risks related to nature, including biodiversity loss, water stress, and deforestation. Published in 2023, its framework covers governance, strategy, risk management, and targets. Adoption grew rapidly, with over 700 companies representing 9.4 trillion dollars in market value signing on across 54 countries. In November 2025, the TNFD announced it will close by 2026 and transfer responsibility for nature reporting to the International Sustainability Standards Board (ISSB). In April 2026 the ISSB chose a non-mandatory practice statement instead of a standard, and published a draft for consultation in October 2026. Nature disclosure is becoming mainstream corporate reporting.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "esg",
+      "nature",
+      "finance"
+    ],
     "keywords": [
       "1. what is the tnfd?",
       "2. who has adopted it?",
@@ -12976,7 +13262,7 @@
     "filename": "standards-labels/What is ISSB?.md",
     "label": "What is ISSB?",
     "summary": "ISSB, International Sustainability Standards Board, What the ISSB does, Why the ISSB matters for investors, 1. ISSB = Standards, 2. ESG = Conceptual umbrella, 3. How they relate, Early adopters / moving toward adoption, International Sustainability Standards Board (ISSB), IFRS Foundation, global baseline of sustainability disclosure standards, climate-first, financial reporting, comparability, into financial statements, decision-usefulness, How does ISSB compare to “ESG”, mandatory or semi-mandatory reporting requirements, investor materiality, broad investment framework, formalized, consistent rulebook, information infrastructure for ESG, interpret, 🌍 Who is using ISSB standards, Large multinational companies, Global investors and asset managers, mandatory TCFD-aligned disclosures",
-    "category": "standards",
+    "category": "standards-labels",
     "tags": [
       "esg",
       "finance"
@@ -13001,8 +13287,12 @@
     "filename": "standards-labels/What is SDR?.md",
     "label": "UK SDR: what the Sustainability Disclosure Requirements are, and who they actually apply to",
     "summary": "The UK's Sustainability Disclosure Requirements (SDR) are the FCA's framework to reduce greenwashing in investment products. A broad anti-greenwashing rule applies to all FCA-regulated firms, while four voluntary labels and entity-level sustainability reports apply mainly to asset managers, phased in between 2024 and December 2026 depending on firm size. SDR does not yet extend to non-financial companies: mandatory reporting for listed companies against UK Sustainability Reporting Standards is proposed from January 2027, and rules for private companies are still under consultation. The FCA's February 2026 review found improving but still inconsistent compliance with labelling criteria.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "esg",
+      "finance",
+      "uk"
+    ],
     "keywords": [
       "the anti-greenwashing rule",
       "a voluntary labelling system",
@@ -13023,7 +13313,7 @@
     "filename": "standards-labels/What is VSME - Voluntary Sustainability Reporting.md",
     "label": "What is VSME - Voluntary Sustainability Reporting",
     "summary": "What is VSME, Who Does It Apply To, What About Smaller Businesses (Micro-Undertakings), Why Should an SME Voluntarily Adopt It, What Does the Framework Entail, Timelines, REFERENCE, VSME Standard, EFRAG, micro-, small-, and medium-sized enterprises, investors, banks, and larger corporate clients, Basic Module, Comprehensive Module, environmental factors, social factors, governance factors, proportionate yet consistent, guidance and technical definitions, not admitted to trading on a regulated market, Category, Balance Sheet Total, Net Turnover, Avg. Number of Employees, Micro, Small, Medium, Target Approach, only the Basic Module, Omission Flexibility, no direct legal authority, Supply Chain Pressures, Access to Capital, Competitive Growth, General Information (B1–B2), Environmental Metrics (B3–B7), Social Metrics (B8–B10), Governance Metrics (B11), Value Chain Carbon, Climate Risks (C4), Human Rights (C6–C7), Sector Exclusions & Diversity (C8–C9), Standard Publication, December 2024, The Second Year of Reporting, Gender Pay Gap Threshold adjustment, 100 employees starting on June 7, 2031, Final Draft Submission, Official Recommendation (July 2025), official Commission Recommendation, Delegated Act Process (2026), voluntary, Ireland, Evolve Future Ready SMEs, Business in the Community Ireland, carbon literacy, supply chain SMEs",
-    "category": "standards",
+    "category": "standards-labels",
     "tags": [
       "esg",
       "eu-policy"
@@ -13048,8 +13338,11 @@
     "filename": "standards-labels/What is the EPD?.md",
     "label": "Environmental Product Declarations (EPDs)",
     "summary": "An Environmental Product Declaration (EPD) is a standardised, independently verified document that reports a product's environmental impact across its life cycle, based on a Life Cycle Assessment under ISO 14040/14044. Governed by ISO 14025, and by EN 15804 for construction products, EPDs are issued by programme operators such as EPD International, IBU, and BRE, many coordinated through ECO Platform in Europe. EPDs do not declare a product \"good\" or \"bad\"; they provide comparable data for informed decision-making. Growth has been rapid, with over 18,000 valid EPDs in the International EPD System alone, and EU regulation is set to make this kind of data close to mandatory for construction products.",
-    "category": "standards",
-    "tags": [],
+    "category": "standards-labels",
+    "tags": [
+      "esg",
+      "building-industry"
+    ],
     "keywords": [
       "it follows fixed rules",
       "it is independently verified",
