@@ -3,7 +3,7 @@ title: "Glaciers in Retreat: Facts, Risks, and What Can Be Done"
 category: biodiversity-land
 tags: ["#science", "#nature", "#adaptation", "#water"]
 created: 2025-09-01
-updated: 2026-11-22
+updated: 2026-12-21
 summary: |-
   Le Mont-Blanc, Is 2025 the year of the Glacier, Protecting them is still possible, why glacier matters, gl;aciers and fresh water impact,There are around **192,870 glaciers** in the world. (Counts vary between scientific inventories. The UN and the World Meteorological Organisation cite more than 275,000.)
   - Mountain glaciers cover about **664,000 square kilometres**, which is roughly 1.2 times the size of France. This figure does not include the much larger polar ice caps.
@@ -14,7 +14,7 @@ summary: |-
   - If the Antarctic ice sheet disappeared, sea level would rise by about **58 metres**.
   - Sea level is currently rising at about **4 to 6 millimetres per year**.
   Also covers: mountains as water towers 55-60 percent of global freshwater flows, Yerevan Platform on Mountains and Related Freshwater Ecosystems COP17, only 19 percent of mountain areas protected, 1.2 billion people, Bishkek +25 Global Mountain Summit 2027.
-  Also covers: Overshoot and the Cryosphere report, State of the Cryosphere 2026 The Cost of Overshoot, James Kirkham, safe temperature for ice 1C, sea level rise 2 to 9 metres, permafrost carbon, Nepal glacier collapse August 2026 1,400 dead
+  Also covers: Overshoot and the Cryosphere report, State of the Cryosphere 2026 The Cost of Overshoot, James Kirkham, safe temperature for ice 1C, sea level rise 2 to 9 metres, permafrost carbon, Nepal Langtang Lirung glacier collapse August 2026 at least 5,600 dead
 related:
   - yerevan-platform-mountains-unep-2026
   - swiss-glaciers-19-percent-glamos-guardian-2026
@@ -153,7 +153,7 @@ Just before COP31, two scientific reports looked at what passing 1.5°C means fo
 
 The reports say today's warming of about 1.37°C is already "unsafe" for the Arctic, Antarctic and mountain glaciers, and that a truly safe temperature for the Earth's ice is closer to **1°C** or below. Even if warming stayed under 1.5°C, long-term sea level rise could reach 2 to 9 metres. If warming exceeded 2.8°C into the next century, seas could rise by up to 5 centimetres a year by 2150, against about 0.45 centimetres a year today, and thawing permafrost could release as much CO2 each year as the United States ([RTÉ](../sources/cryosphere-overshoot-glaciers-rte-2026.md)).
 
-The human cost is already visible. Nepali glacier researcher Gunjan Silwal called the mountain and glacier collapse of August 2026, which killed more than 1,400 people and left more than 5,000 missing, "only a foretaste". On current trends the report expects landslides and floods to become more frequent, followed by droughts as shrinking snowpack sends less water downstream, which "can be expected to drive large-scale downstream population displacement". Bringing warming back below 1.5°C could let some glaciers partly regrow, but recovery could take "decades to centuries", according to oceanographer Matthew England of the University of New South Wales. Kirkham's conclusion: "Every extra fraction of a degree and every year spent in overshoot means more devastating impacts" ([RTÉ](../sources/cryosphere-overshoot-glaciers-rte-2026.md)).
+The human cost is already visible. Nepali glacier researcher Gunjan Silwal called the mountain and glacier collapse of 26 August 2026 "only a foretaste". The collapse, near the Langtang Lirung peak on the border between Nepal and Tibet, sent a flood of ice, water and rock down a river valley. In early November more than 1,400 people were known to have died and more than 5,000 were still missing ([RTÉ](../sources/cryosphere-overshoot-glaciers-rte-2026.md)); by December the death toll stood at **at least 5,600** ([New Scientist](../sources/extreme-year-2026-review-newscientist.md)). On current trends the report expects landslides and floods to become more frequent, followed by droughts as shrinking snowpack sends less water downstream, which "can be expected to drive large-scale downstream population displacement". Bringing warming back below 1.5°C could let some glaciers partly regrow, but recovery could take "decades to centuries", according to oceanographer Matthew England of the University of New South Wales. Kirkham's conclusion: "Every extra fraction of a degree and every year spent in overshoot means more devastating impacts" ([RTÉ](../sources/cryosphere-overshoot-glaciers-rte-2026.md)).
 
 ## Protecting glaciers
 
@@ -180,4 +180,5 @@ Public support is strong. According to a Eurobarometer survey, **85% of European
 - GLAMOS 2026 annual report: Guardian, Ajit Niranjan, 1 October 2026. "'Explosion of melt rates': 20% of Swiss glaciers lost in five years". Primary source: https://www.glamos.ch/en/#/A10g-05
 - June 2026 Pine Island Glacier attribution: Phys.org / King's College London / British Antarctic Survey, 28 June 2026. https://phys.org/news/2026-06-human-driven-retreat-antarctica-fastest.html (peer-reviewed in *The Cryosphere*, Bradley et al. 2026)
 - Cryosphere overshoot reports: RTÉ News, Colman O'Sullivan, 2 November 2026. https://www.rte.ie/news/world/2026/1102/1597677-un-climate-ice/
+- Nepal glacier collapse death toll: New Scientist, "Intense heat and rolling catastrophes became increasingly normal in 2026", December 2026. https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/
 - Yerevan Platform on Mountains: UN Environment Programme press release, 28 October 2026. https://www.unep.org/en/news-and-stories/press-release/armenia-partnership-unep-launches-global-initiative-drive-action

@@ -2913,3 +2913,6 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 
 ## [2026-12-21] schema | Infographic crediting rules
 - `CLAUDE.md`: standalone images allowed with the creator named in the filename; Pinterest-style `![[file.jpg]]` notes paired with their image; Antonio Vizcaya Abdo no longer used as a fallback creator; images with no findable creator are reported, not published.
+
+## [2026-12-21] update | Nepal glacier collapse death toll
+- Updated: `wiki/biodiversity-land/Glaciers in Retreat -  Facts, Risks, and What Can Be Done.md`: the August 2026 Langtang Lirung collapse now gives both figures with their dates: more than 1,400 dead and 5,000 missing in early November (RTÉ), at least 5,600 dead by December (New Scientist). New Scientist added to Sources.
