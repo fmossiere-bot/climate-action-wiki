@@ -15,6 +15,7 @@ related:
 
 In May 2026, China switched on the world's first commercial **underwater data centre (UDC)**, off the coast of Shanghai. It was built by a subsidiary of China Communications Construction and runs mainly on offshore wind. It is a new way of dealing with the land, water and energy problems that ordinary data centres create.
 
+<!-- tag: water -->
 The facility holds 192 server racks across four levels and sits on the seabed in the Lin-gang Special Area. It uses the surrounding sea to carry away heat, so it needs no freshwater for cooling at all.
 
 ## Why it matters

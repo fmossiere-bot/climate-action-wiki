@@ -52,6 +52,7 @@ Geothermal energy draws heat from the earth and is a reliable source of clean po
 
 **Nuclear**
 
+<!-- tag: nuclear -->
 Nuclear produces very low-carbon electricity at scale and provides steady, reliable power around the clock (known as baseload). Its drawbacks are high construction costs, long build times, waste management and public acceptance. All commercial nuclear power today uses fission. Fusion is still a long-term research goal with no date for commercial use.
 
 **Hydropower**

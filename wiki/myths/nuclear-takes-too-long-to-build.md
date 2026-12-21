@@ -1,7 +1,7 @@
 ---
 title: "Myth: nuclear power takes too long to build to matter for the climate"
 category: myths
-tags: ["#myth"]
+tags: ["#myth", "#nuclear"]
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - IEA, nuclear plant age and construction data

@@ -61,6 +61,7 @@ A system can cope very well with one kind of stress and be completely unprepared
 
 ### Resilience over what timeframe?
 
+<!-- tag: water -->
 Building resilience to today's risks can sometimes create new weaknesses later. In parts of Australia, farmers cleared native deep-rooted plants and irrigated their land to deal with water shortages. This raised the water table and eased soil problems in dry periods. But it also left those farms more exposed to heavy rain. Now that rainfall patterns have changed, the strategy that once protected them has become a problem. Short-term resilience can weaken the ability to adapt in the long run.
 
 So a clear framing is always needed. Any serious discussion of resilience should say which system it means, what kind of stress, from whose point of view, and over what timeframe. Without that, the idea becomes too vague to be useful.

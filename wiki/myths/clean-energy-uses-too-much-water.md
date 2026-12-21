@@ -1,7 +1,7 @@
 ---
 title: "Myth: clean energy uses too much water to be sustainable"
 category: myths
-tags: ["#myth"]
+tags: ["#myth", "#water"]
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30

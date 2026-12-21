@@ -21,6 +21,7 @@ Cacao turns up in far more of our food than the chocolate bar most of us picture
 
 ## Carbon and water footprints
 
+<!-- tag: water -->
 Chocolate's carbon footprint is smaller than its reputation suggests. A typical 40g chocolate bar has a lower carbon footprint than a 250g punnet of strawberries. Water is the bigger worry. Making a 100g chocolate bar takes around 1,700 litres of water, much of it in places where water is already scarce.
 
 ## The ethical problem

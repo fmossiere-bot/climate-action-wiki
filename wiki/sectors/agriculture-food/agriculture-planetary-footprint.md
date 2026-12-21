@@ -29,6 +29,7 @@ Because farming is so big, it is the main cause of almost every major environmen
 Farming has taken **more land and driven more species to extinction** than any other human activity in history, more than logging, mining, urban sprawl or climate change. Whole landscapes have all but disappeared. The prairies of North America and Brazil's Atlantic rainforest are now almost entirely farmland. The cerrado (a vast tropical savanna) in South America, forests in West Africa and peatlands in Indonesia are still being cleared at alarming rates, mainly for pasture and for soya to feed animals.
 
 ## Freshwater Depletion
+<!-- tag: water -->
 
 Farming accounts for **70% of global freshwater use**, roughly 2,800 km³ a year. That is enough to fill the Grand Canyon two-thirds full. In many regions this level of extraction cannot last. The Colorado River now rarely reaches the sea. The Aral Sea, once one of the world's largest inland bodies of water, has almost completely vanished after the rivers feeding it were diverted to grow cotton. Water tables are falling across major food-growing regions, from India to the US High Plains.
 

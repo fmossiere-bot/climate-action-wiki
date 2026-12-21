@@ -1,7 +1,7 @@
 ---
 title: Facts about Nuclear Energy
 category: solutions
-tags: ["#renewables", "#nuclear", "#energy-transition", "#energy"]
+tags: ["#france", "#nuclear", "#energy-transition", "#energy"]
 created: 2026-06-01
 updated: 2026-10-28
 summary: nuclear power capacity 2040 forecasts, EPR pressurised water reactors, SMR small modular reactors, PMR, France electricity mix, Dominique Vignon, nuclear carbon footprint, nuclear waste storage, nuclear security, Radiant micro-reactor, Doug Bernauer, ADVANCE Act, Breakthrough Energy, Bill Gates, fission, next-gen nuclear, Wyoming nuclear plant, energy security, net-zero 2050

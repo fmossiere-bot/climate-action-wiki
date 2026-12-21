@@ -13,6 +13,7 @@ related:
 # Some Positive Stories of Farming Adaptation
 
 ## Solar power doubled mango production, and farmers' incomes, in Chamwino, Tanzania
+<!-- tag: water -->
 
 Chamwino is a dry region of Tanzania where a reliable water supply is hard to find. There, solar-powered water pumps have replaced diesel ones, making the water supply steadier and more dependable while cutting both costs and environmental harm. In 2019, the [World Resources Institute](https://www.wri.org/insights/solar-pumps-mango-production-chamwino-tanzania) teamed up with Tanzania's Traditional Energy Development Organization (TaTEDO) to find places where small, local renewable energy systems could support farming. Through this work, the local farming cooperative (AMCOS) received money and technical help to install solar pumps able to water 80 hectares (200 acres), plus a drip irrigation system covering another 10 hectares (25 acres).
 

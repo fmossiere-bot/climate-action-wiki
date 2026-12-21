@@ -71,6 +71,7 @@ Not quite. The first 70 to 80% of a power system can be covered by solar and win
 
 **Where the transition is now.** Global sales of new petrol and diesel cars peaked in 2017. In 2022, renewables supplied 92% of new global electricity demand. Analysts expect coal, oil and gas to each reach their global peak within about five years of that. This is what the transition looks like in progress: curves gradually crossing rather than a switch being flipped.
 
+<!-- tag: nuclear -->
 **One caveat.** Closing existing nuclear plants early, as Germany and Japan did, generally sets the transition back. New renewables then replace nuclear instead of fossil fuels, so total emissions don't fall as much. Keeping existing low-carbon plants running while building new renewables is a much faster path.
 
 ## Sources

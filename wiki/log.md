@@ -2924,3 +2924,9 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Renamed `wiki/sources/bp-shareholder-rebellion-2026.md` to `bp-shareholder-rebellion-guardian-2026.md` to end a duplicate slug with the climate-finance page.
 - Checked: no page body changed, no `updated:`/`created:` changed, wiki-snippets now has 33 pages without tags (was 101), no duplicate slugs, no Counter Claims card changed category.
 - Still non-standard tags, left for Fabien: #water, #degrowth, #communication, #cop17, #cop31, #nuclear, #biomass, #sdg, #korea, #corporate-action, #household, #overtourism.
+
+## [2026-12-21] maintenance | #nuclear and #water tags
+- `tags-vocabulary.json`: new topic entries `nuclear` and `water` (with question aliases; no bare "water" alias, so sea water, vapour and flood questions are not narrowed).
+- Page tags: #nuclear on the 4 nuclear myths and the Jancovici profile; FACTS about NUCLEAR energy swapped #renewables for #france. #water on IRELAND Water Usage, the clean-energy-water myth, Ariana mine, Low-Flow Fixtures, and Fresh Water: A Resource Under Pressure.
+- Section and paragraph tags (`<!-- tag: ... -->`): nuclear on 5 passages (GOOGLE Emissions, Clean Electricity, 3 myths); water on 8 sections and 15 paragraphs (data centres, agriculture, drought case studies, hedgerows, AI, crypto, coffee, chocolate, beef, rice, johads, COP17 mountains, and others).
+- No page text or dates changed. Own-research bodies left untouched.

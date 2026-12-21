@@ -101,10 +101,12 @@ Early correspondence from Bitcoin's pseudonymous creator Satoshi Nakamoto, now i
 
 Carbon gets most of the attention, but cryptocurrency mining also has large water and waste footprints that are rarely discussed.
 
+<!-- tag: water -->
 Water first. Mining hardware gives off heat all the time, and cooling it takes water, both at the mining sites and at the thermal power plants supplying the electricity. Research published in Cell Reports Sustainability estimated that Bitcoin mining alone used over 1,600 gigalitres of water in 2021, rising to an estimated 2,237 gigalitres by 2023. A single Bitcoin transaction uses on average around 16,000 litres of water, roughly enough to fill a garden swimming pool.
 
 Then waste. Mining relies on specialised chips called ASICs, which stop being profitable quickly as competition on the network grows. The average mining chip is replaced after around 1.3 years. It still works, but it is too slow to make money. Research published in Resources, Conservation, and Recycling estimated that this creates around 30,700 tonnes of e-waste a year, comparable to all the personal computing waste the Netherlands produces each year.
 
+<!-- tag: water -->
 > 16,000 litres: the estimated average water use per single Bitcoin transaction, according to research in Cell Reports Sustainability
 
 E-waste is a real problem. Many of the materials in mining hardware, such as lead, cadmium and lithium, are toxic. Less than 20% of global e-waste is currently recycled, and mining hardware is mostly built for a single purpose, so few parts can be reused.

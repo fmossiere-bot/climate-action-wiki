@@ -59,6 +59,7 @@ Countries agreed how the new permanent body for Indigenous peoples, created at C
 <!-- tag: eu, china -->
 On nature markets, the EU launched a "Friends of Credits for Nature and Biodiversity" group, and China announced a pilot nature market in Sichuan. Peru, sceptical that offsets protect anything that would not have been protected anyway, won a study on whether biodiversity credits and offsets add real value ([Carbon Brief](../sources/cop17-key-outcomes-carbonbrief-2026.md)).
 
+<!-- tag: water -->
 The Armenian presidency also launched the Yerevan Platform on Mountains and Related Freshwater Ecosystems with UNEP. Mountains supply 55-60% of the world's yearly freshwater flows and support around 1.2 billion people, yet only 19% of mountain areas are protected ([UNEP](../sources/yerevan-platform-mountains-unep-2026.md)).
 
 ## Key facts

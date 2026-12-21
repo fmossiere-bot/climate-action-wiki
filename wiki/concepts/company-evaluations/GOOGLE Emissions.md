@@ -20,6 +20,7 @@ Google's plan to shrink its climate footprint is at risk because its new artific
 **Data centre energy demand more broadly:** the International Energy Agency estimates that the electricity used by data centres could double from 2022 levels to 1,000 terawatt-hours (TWh) by 2026, about as much as the whole of Japan uses. According to calculations by the research firm SemiAnalysis, AI could push data centres to 4.5% of global energy generation by 2030.
 
 ## Turning to nuclear power
+<!-- tag: nuclear -->
 
 With demand rising this fast, most large tech companies, Google included, are now looking to nuclear power. In May 2025 the nuclear developer Elementl Power announced an agreement with Google to develop three sites for advanced reactors. Google will put in early-stage development money for the three projects, each expected to generate at least 600 megawatts. It is one more example of a tech giant teaming up with the nuclear industry to power its data centres.
 

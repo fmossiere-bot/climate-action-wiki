@@ -323,6 +323,44 @@
         "corporate",
         "corporation"
       ]
+    },
+    "nuclear": {
+      "kind": "topic",
+      "aliases": [
+        "nuclear",
+        "nuclear power",
+        "nuclear energy",
+        "nuclear plant",
+        "nuclear plants",
+        "reactor",
+        "reactors",
+        "smr",
+        "smrs",
+        "small modular reactor",
+        "small modular reactors",
+        "uranium"
+      ]
+    },
+    "water": {
+      "kind": "topic",
+      "aliases": [
+        "drought",
+        "droughts",
+        "groundwater",
+        "aquifer",
+        "aquifers",
+        "drinking water",
+        "fresh water",
+        "freshwater",
+        "water scarcity",
+        "water shortage",
+        "water shortages",
+        "water supply",
+        "irrigation",
+        "wastewater",
+        "water quality",
+        "hosepipe ban"
+      ]
     }
   }
 }

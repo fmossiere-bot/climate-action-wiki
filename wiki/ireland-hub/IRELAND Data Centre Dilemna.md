@@ -43,6 +43,7 @@ Around the world, where data centres are built is a climate problem in its own r
 Access to power has also become the main factor in choosing a site. In major hubs it can now take four years or more to extend power lines to a new site, so developers increasingly pick locations where power lines already exist, whether or not the location makes sense otherwise. Ireland's cool climate and European location are real advantages here, but they do not remove the underlying pressure on the grid and on where to build.
 
 ## The hidden water cost
+<!-- tag: water -->
 
 At a global level, worries about AI's water use are often brushed aside, with some reason. A single AI query uses only around 2 millilitres of water, so it would take roughly 8,000 prompts a day to raise one person's water footprint by just 1%, and AI's water use is tiny compared with farming. But unlike electricity, water cannot simply be sent across borders, so the real risk is local. Data centres are increasingly built in areas short of water, such as Arizona and the Thames Valley, where a single large facility can strain a whole river catchment and compete directly with drinking water and farming.
 

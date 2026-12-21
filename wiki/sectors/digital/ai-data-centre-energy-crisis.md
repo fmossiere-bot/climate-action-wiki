@@ -75,7 +75,7 @@ The heat comes from the **cooling systems** that keep AI chips and tightly packe
 - Globally: nearly **7,000 of 8,808 data centres** are built in places poorly suited to their climate.
 
 ## UK data centres and water: 'fatally flawed' government forecasts
-<!-- tag: uk -->
+<!-- tag: uk, water -->
 
 In July 2026, **Water UK**, the trade body for water companies in Britain and Northern Ireland, sent written evidence to MPs calling the government's water forecasts "fatally flawed" because they explicitly leave out datacentre demand. The trade body put it this way: *"There appears to be an assumption that the country will always have enough water for its economic needs. Nothing could be further from the truth."*
 
@@ -107,6 +107,7 @@ Meta is not alone. Microsoft signed a deal with Chevron to supply gas-generated 
 *Source: [Meta RE100 exit (source summary)](../../sources/meta-quits-re100-rte-2026.md); RTÉ News, 25 July 2026.*
 
 ## July 2026: the chemistry of "waterless" cooling, PFAS in the pipes
+<!-- tag: water -->
 
 Datacentre cooling has been discussed almost entirely as a trade-off between water and heat. In July 2026, a Guardian investigation added a third issue: **the chemicals used in the alternative**.
 

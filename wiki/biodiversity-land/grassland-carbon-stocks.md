@@ -24,6 +24,7 @@ A 2026 policy brief in *PLANTS, PEOPLE, PLANET* by Franciele Peixoto, Amy Zanne,
 
 ## Why it matters
 
+<!-- tag: water -->
 If climate money flows to forests while ignoring landscapes that hold even more carbon, a large share of nature's carbon store goes unprotected. Water makes the point sharper. Open ecosystems let rain soak into the ground and refill the groundwater that rivers, and forests like the Amazon, depend on. So forests and grasslands are not rivals. They belong to the same water system, and damaging one harms the other.
 
 ## The Cerrado as a specific case

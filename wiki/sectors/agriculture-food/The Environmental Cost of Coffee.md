@@ -32,6 +32,7 @@ Coffee goes through many stages before it reaches your cup: growing, harvesting,
 
 > Growing the coffee accounts for the largest share of emissions, roughly 30 to 80% of the total depending on how it is produced. **Fertiliser** is the biggest single source of emissions on the farm. Nitrogen fertilisers, which take large amounts of natural gas to make, are a major contributor.
 
+<!-- tag: water -->
 Water use is another big concern. The Water Footprint Network puts the global average water footprint of a single 125ml cup of coffee at 140 litres, more than a 16-minute shower uses. Most coffee is grown in regions that are already **short of water**, and rising global demand is putting local supplies under more pressure. Processing coffee also produces wastewater that can pollute rivers and harm the life in them if it is not handled properly.
 
 International shipping is responsible for around 15% of the greenhouse gases linked to coffee, and exporting adds a further 6 to 11% to total CO2 emissions.

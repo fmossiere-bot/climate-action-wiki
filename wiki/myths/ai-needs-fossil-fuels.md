@@ -76,6 +76,7 @@ That isn't where the leverage is. Next to driving, flying, heating a home or wha
 
 Recent examples include Meta contracting 10 gas plants for its Hyperion data centre in Louisiana, and Microsoft signing a deal with Chevron for gas at a West Texas site. Google has been linked to similar partnerships. Meta has since **withdrawn from RE100**, a group of companies committed to clean electricity, because it can no longer meet its round-the-clock (24/7) clean energy criteria.
 
+<!-- tag: nuclear -->
 **The nuclear angle.** Big Tech is investing in nuclear too: Amazon, Microsoft and Google have all placed bets. Building new reactors is slow, so the quickest route is reopening existing plants, which is what Microsoft is doing at Three Mile Island. This may be the most useful thing the AI money is funding, but on its own it won't come fast enough.
 
 **AI as a climate tool.** Hannah Ritchie also lists ways AI could help: finding hidden deposits of the minerals clean energy needs, balancing electricity grids that carry more variable renewables, and forecasting weather more accurately to help plan renewables and adaptation. Whether these gains outweigh the extra emissions from running AI is an open question. The answer depends on how AI is powered.

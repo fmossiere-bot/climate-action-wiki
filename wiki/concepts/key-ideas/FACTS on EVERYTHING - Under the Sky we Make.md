@@ -111,6 +111,7 @@ Livestock causes most of the harm in today's food system. A large 2018 study in 
 
 Farming is the main driver of the loss of wildlife. Humans are causing extinctions **1,000 times faster** than the natural background rate, up to 1 million species are now threatened, and expanding farmland causes 80% of global deforestation. Most deforestation in the Amazon is to feed animals, either directly as pasture or indirectly by growing soy for animal feed.
 
+<!-- tag: water -->
 On water, **87% of the water people consume worldwide goes to irrigated farming**. That is 22 times more than all the households of 7.8 billion people put together. The US Geological Survey shows all of Earth's surface fresh water, from lakes and rivers, as a single bubble just 35 miles across. That is effectively all the fresh water we have. See [IRELAND Water Usage and Water Management](../../ireland-hub/IRELAND%20Water%20Usage%20and%20Water%20Management.md) for an example from one country.
 
 Industrial farming also harms health directly. Unhealthy diets caused more than **11 million deaths in 2017**, making them the biggest single risk factor for death. Giving livestock antibiotics routinely, to make them grow faster and prevent disease, adds to antibiotic resistance. The average American eats roughly twice the protein needed for good health.

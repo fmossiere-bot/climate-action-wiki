@@ -31,6 +31,7 @@ Parts of the central Sahara are already too hot for people to survive there for 
 
 ## Water and Food Impacts
 
+<!-- tag: water -->
 Worldwide, roughly 17% more freshwater is taken out than natural systems can replace. China draws about 22% more than its natural replenishment rate, and India around 52% more. This overdraft cannot be paid back, and demand is expected to keep growing, by around 55% by 2050. Roughly a quarter of humanity already faces water shortages every year ([Ireland Water Usage and Water Management](../ireland-hub/IRELAND%20Water%20Usage%20and%20Water%20Management.md) gives a country-level example).
 
 Rising CO2 is also linked to falling nutrient levels in major cereal crops, including wheat. This side of food security gets far less attention than harvest sizes.

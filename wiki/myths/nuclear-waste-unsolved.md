@@ -1,7 +1,7 @@
 ---
 title: "Myth: nuclear waste is an unsolved problem"
 category: myths
-tags: ["#myth"]
+tags: ["#myth", "#nuclear"]
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - International Atomic Energy Agency

@@ -41,6 +41,7 @@ In France alone, **meat consumption jumped by 50% over the past 50 years**. And 
 
 Livestock farming currently occupies three quarters of the world's agricultural land. That includes both the space needed to raise animals and the land used to grow their feed. It is an enormous footprint for a single part of our diet.
 
+<!-- tag: water -->
 Then there is water. Producing one kilo of beef requires between 500 and 700 litres of water. In regions already dealing with drought and water stress, that is a significant burden.
 
 And beyond land and water, there is the climate impact. **Livestock farming is responsible for around 12% of global greenhouse gas emissions**. To put that in perspective, that is nearly five times the emissions from the entire aviation sector.

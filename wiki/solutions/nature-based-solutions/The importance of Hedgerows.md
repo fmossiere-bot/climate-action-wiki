@@ -28,6 +28,7 @@ Planting hedgerows and trees in Irish grasslands brings benefits for the environ
 - A single mature tree can support hundreds of species, a big boost for local wildlife
 
 ### 3. Soil and water quality
+<!-- tag: water -->
 
 - The roots of hedgerows and trees hold soil in place, which reduces erosion and stops soil washing into streams and rivers
 - They help filter out pollutants and excess nutrients, improving water quality in nearby rivers and aquifers (underground water stores)

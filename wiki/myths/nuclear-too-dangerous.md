@@ -1,7 +1,7 @@
 ---
 title: "Myth: nuclear power is too dangerous"
 category: myths
-tags: ["#myth"]
+tags: ["#myth", "#nuclear"]
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Markandya & Wilkinson (2007), deaths per TWh

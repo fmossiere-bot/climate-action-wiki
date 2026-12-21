@@ -66,10 +66,12 @@ The toll is already real. An estimated 62,000 heat-related deaths occurred acros
 Delhi has broken heatwave records, reaching 49.9°C, and there is growing concern that conditions are nearing the limit of what the human body can bear. With 2°C of warming, Delhi could face 31 to 90 days a year above 45°C. Taking heat and humidity together, large parts of India, Pakistan and Nepal already have several days a year when wet-bulb temperatures come close to the 31-35°C danger zone.
 
 ### Sicily and Southern Italy: Crops or Tourism
+<!-- tag: water -->
 
 Sicily and southern Italy are going through some of their worst droughts in decades, made worse by higher temperatures cutting already scarce rainfall. Faced with a hard choice between farming and tourism, the authorities have put tourism first. As Salvatore Cocina, head of Sicily's civil protection agency, put it: "we are forced to sacrifice the damage to agriculture, but we have to try not to damage tourism because it would be even worse." Water has been rationed to essential services, and some small hotels have had to take rooms off the market. There is a further twist: media coverage of the shortages risks scaring tourists away, adding to the economic damage the restrictions were meant to limit. Sardinia faces a similar situation. The Italian government has pledged around €12 billion (roughly $13 billion) for water infrastructure, though experts doubt it will arrive quickly.
 
 ### Catalunya: An Aggressive Response to Water Scarcity
+<!-- tag: water -->
 
 In Catalunya, 80% of the region's roughly 6 million residents depend on the Ter-Llobregat river basin, and the region has brought in some of the toughest water restrictions in the area. Reservoir levels fell below 16% in February before recovering to around 25% by May after heavy rain. Back in 2008, the authorities had to spend €500 million shipping drinking water to Barcelona by boat. Current rules cap daily use at 230 litres per person, with a further cut to 160 litres possible if things get worse. Industrial water use has been cut by 25%, cattle farming by 50% and agriculture by 80%, and wine production is expected to fall by around 30% as a result. Guests in luxury hotels in the region use roughly five times as much water as an average resident, which campaigners have called "the injustice in the use of water."
 

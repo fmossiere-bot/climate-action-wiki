@@ -25,6 +25,7 @@ Rice's global footprint is large but concentrated in one part of the world. Euro
 
 ## Water, soil and air impacts
 
+<!-- tag: water -->
 Rice also needs a lot of water. Irrigated rice takes 34 to 43% of the world's irrigation water, or about 24 to 30% of all the freshwater people draw on, which makes water shortages worse in regions that are already dry. Keeping fields flooded all the time can drain nutrients from the soil and make it less fertile over the years. Burning rice straw after the harvest, still common in many regions, releases pollutants that harm air quality and people's health.
 
 ## Reducing methane from rice farming

@@ -45,6 +45,7 @@ Here is roughly how much land each source uses per unit of electricity, in squar
 | Solar (ground, silicon) | 19 |
 | Hydropower | 33 |
 
+<!-- tag: nuclear -->
 - Nuclear is the most land-efficient way to make electricity.
 - Rooftop solar uses almost no new land, because it sits on buildings that already exist.
 - **Coal uses more land** than most solar farms once its mines and ash dumps are counted.
