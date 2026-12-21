@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-29",
+  "updated": "2026-12-21",
   "note": "Generated from wiki/infographics/ by build_infographics.py. Do not edit by hand.",
   "topics": [
     {
@@ -40,6 +40,115 @@
     }
   ],
   "infographics": [
+    {
+      "id": "epa-ireland-nature-and-biodiversity",
+      "title": "Ireland's environment: nature and biodiversity",
+      "caption": "Ireland has internationally important habitats, such as limestone pavements, turloughs and peatlands, and seas rich in whales and dolphins, but much of its wildlife is in trouble: under half of listed species and fewer than one in ten listed habitats are in good condition. Habitat loss, pollution, poisoning, overgrazing and invasive species are the main pressures. The graphic is undated and refers to a commitment to halt biodiversity loss by 2020, a deadline that has since passed, so the figures are a mid-2010s snapshot.",
+      "figures": [
+        "30% of Irish bee species are threatened (Irish Red List).",
+        "15% of Irish water beetle, butterfly, dragonfly and damselfly species are threatened.",
+        "5% of Ireland's total species diversity has been Red Listed to date.",
+        "46% of listed species and 9% of listed habitats have favourable status.",
+        "The corn bunting is now extinct in Ireland; alien invasive species such as the zebra mussel are on the increase.",
+        "Globally, species are being lost up to 1,000 times faster than the natural rate, mainly because of human activity.",
+        "What you can do: protect sensitive habitats when building, avoid picking wild plants or disturbing wildlife, keep to paths in bogs and on hillsides, put litter in bins."
+      ],
+      "image_url": "https://raw.githubusercontent.com/fmossiere-bot/climate-action-wiki/refs/heads/main/wiki/infographics/images/epa-ireland-nature-and-biodiversity.webp",
+      "alt": "A colourful round infographic from Ireland's Environmental Protection Agency on nature and biodiversity. Coloured bars show Irish Red List figures and the share of species and habitats in favourable status, above a landscape of farmland, town and sea with notes on threats, and four things you can do at the bottom.",
+      "credit": {
+        "name": "Environmental Protection Agency (EPA), Ireland",
+        "url": "https://www.epa.ie/"
+      },
+      "source_post": "",
+      "data_source": "National Biodiversity Data Centre and the National Parks & Wildlife Service",
+      "origin": "external",
+      "topic": "nature",
+      "tags": [
+        "ireland",
+        "biodiversity",
+        "nature",
+        "individual-actions"
+      ],
+      "related": [
+        "Ireland Biodiversity Plan",
+        "invasive-species-ireland",
+        "why-bees-matter"
+      ],
+      "wiki": "infographics/epa-ireland-nature-and-biodiversity.md",
+      "created": "2026-12-21"
+    },
+    {
+      "id": "epa-ireland-environment-and-health",
+      "title": "Ireland's environment: environment and health",
+      "caption": "A healthy environment is a matter of public health: polluted air and water, radon and carbon monoxide cause real deaths in Ireland every year, while clean bathing waters and time outdoors keep people well. The graphic ends with five simple steps households can take, from not burning rubbish in the back garden to testing private wells. It is undated, and its figures come from the mid-2010s (the air pollution estimate refers to 2012), so treat the numbers as a snapshot rather than the latest data.",
+      "figures": [
+        "The WHO estimates that environmental hazards are responsible for up to 25% of disease worldwide.",
+        "1 in 8 of all deaths in the world in 2012 resulted from air pollution (WHO).",
+        "About 200 people in Ireland die from radon-linked lung cancer each year.",
+        "About 40 deaths a year are caused by carbon monoxide poisoning in the home.",
+        "97% of Ireland's designated bathing areas meet EU environment and health standards.",
+        "Ireland's air quality remains among the best in Europe.",
+        "What you can do: don't burn rubbish in the back garden, keep your septic tank working, dispose of medicines properly (not down the toilet), test a private well regularly, use smokeless coal."
+      ],
+      "image_url": "https://raw.githubusercontent.com/fmossiere-bot/climate-action-wiki/refs/heads/main/wiki/infographics/images/epa-ireland-environment-and-health.webp",
+      "alt": "A colourful round infographic from Ireland's Environmental Protection Agency on environment and health. Circles give WHO estimates on disease and air pollution deaths and Irish figures on radon, carbon monoxide, bathing water and air quality, around a central question mark listing five things you can do.",
+      "credit": {
+        "name": "Environmental Protection Agency (EPA), Ireland",
+        "url": "https://www.epa.ie/"
+      },
+      "source_post": "",
+      "data_source": "World Health Organization estimates; Environmental Protection Agency, Ireland",
+      "origin": "external",
+      "topic": "ireland",
+      "tags": [
+        "ireland",
+        "science",
+        "individual-actions"
+      ],
+      "related": [],
+      "wiki": "infographics/epa-ireland-environment-and-health.md",
+      "created": "2026-12-21"
+    },
+    {
+      "id": "concrete-industry-environmental-impact",
+      "title": "The concrete industry and its environmental impact",
+      "caption": "Concrete gives off CO2 at every stage of its life, but most of it comes from making cement, and above all from clinker, cement's key ingredient. The graphic puts the industry at about 8% of global greenhouse gas emissions, more than aviation and shipping combined, and adds three side effects: heavy water use in drought-hit regions, the hunt for sand, and hotter cities. It ends with the ways to cut emissions, while noting that even in the best scenario more than 0.8 Gt of emissions would remain in 2050. It is undated, so some figures may have moved on.",
+      "figures": [
+        "Concrete production is responsible for about 8% of global greenhouse gas emissions, more than the airline and shipping industries combined.",
+        "More than 10 billion tonnes of concrete and 4 billion tonnes of cement are produced every year; concrete is the second most used material on Earth after water.",
+        "90% of cement's emissions come from making clinker, and each tonne of cement releases between 0.6 and 0.9 tonnes of CO2.",
+        "China produces more than 50% of the world's cement, and used more between 2011 and 2013 than the US did in the whole 20th century.",
+        "Global cement demand is expected to grow by 48% by 2050, with India driving much of the growth.",
+        "75% of concrete production happens in regions already suffering from drought.",
+        "The industry target is a 20% cut in emissions per tonne of cement by 2030; even in the best scenario (B2DS), more than 0.8 Gt would remain by 2050."
+      ],
+      "image_url": "https://raw.githubusercontent.com/fmossiere-bot/climate-action-wiki/refs/heads/main/wiki/infographics/images/concrete-industry-environmental-impact.webp",
+      "alt": "A long green and white infographic. At the top, the six life-cycle stages of concrete, from mining raw materials to end of life, each releasing CO2. Below, a central 8% of greenhouse gas emissions figure surrounded by key numbers on production, China, clinker and demand growth, three circled issues (water, sand, urban heat islands), and a final section on cutting emissions per tonne of cement by 20% by 2030.",
+      "credit": {
+        "name": "Progressive Pathway",
+        "url": ""
+      },
+      "source_post": "https://ie.pinterest.com/pin/512988213825221929/",
+      "data_source": "Carbon Brief, MIT Climate Pod, Research assessment Europe on better cement production, The Guardian, Chatham House Report, GCCA, McKinsey & Company",
+      "origin": "external",
+      "topic": "materials",
+      "tags": [
+        "building-industry",
+        "industry",
+        "carbon",
+        "china",
+        "india"
+      ],
+      "related": [
+        "Cement and Concrete - A Hidden Climate Problem",
+        "plasma-cement-microwave-anthropocene-2026",
+        "the-unstoppable-rise-of-low-carbon-cement",
+        "Alternative Cement - Project Drawdown 32",
+        "low-carbon-cement-impossible"
+      ],
+      "wiki": "infographics/concrete-industry-environmental-impact.md",
+      "created": "2026-12-21"
+    },
     {
       "id": "patagonia-circular-economy",
       "title": "Patagonia's circular economy: how it keeps gear in use for longer",
