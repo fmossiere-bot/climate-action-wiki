@@ -1,5 +1,6 @@
 ---
 name: climate-nobel-prize-ecosia-2025
+category: sources
 description: Good Good Good article (Dec 2025) on Ecosia's campaign to create a Nobel Prize for Climate and Planetary Health, with a €1m endowment pledge
 metadata:
   type: reference

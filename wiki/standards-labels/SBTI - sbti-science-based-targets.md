@@ -1,6 +1,6 @@
 ---
 title: "SBTi: Science Based Targets initiative"
-category: standards
+category: standards-labels
 tags: ["#esg", "#carbon", "#carbon-offset", "#greenwashing", "#company-evaluations"]
 sources: ["Wall Street Journal, Yusuf Khan, 11 June 2026. https://www.wsj.com/pro/sustainable-business/climate-standard-setter-sbti-sets-new-rules-for-companies-seeking-net-zero-43a38733", "Earthly blog, Faith Sayo, 23 July 2026. https://earthly.org/blog/what-sbti-corporate-net-zero-standard-v2-means-for-business-carbon-credit-strategy"]
 created: 2026-06-15

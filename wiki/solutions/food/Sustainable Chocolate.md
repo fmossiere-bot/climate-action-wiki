@@ -6,9 +6,7 @@ published: 2026-06-01
 created: 2026-06-05
 updated: 2026-10-28
 description: reinventing chocolate through fermentation - a Team For the Planet Star gets 3rd place with tasty and more sustainable food
-tags:
-  - food
-  - food-systems
+tags: ["#food"]
 ---
 Reinventing chocolate through fermentation
 

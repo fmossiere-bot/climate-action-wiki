@@ -1,6 +1,7 @@
 ---
 name: ireland-datacentre-boom-2026
-description: Irish Independent (Jun 2026): 107 data centres now operating in Ireland with €18.5bn invested; EirGrid forecasts 31% of national electricity by 2034; new CRU rules require 80% renewables and energy neutrality after six years
+category: sources
+description: "Irish Independent (Jun 2026): 107 data centres now operating in Ireland with €18.5bn invested; EirGrid forecasts 31% of national electricity by 2034; new CRU rules require 80% renewables and energy neutrality after six years"
 metadata:
   type: reference
 ---

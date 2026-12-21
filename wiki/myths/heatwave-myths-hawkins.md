@@ -1,11 +1,7 @@
 ---
 title: 12 Heatwave myths
-category: climate-science
-tags:
-  - "#science"
-  - "#adaptation"
-  - "#uk"
-  - "#myth"
+category: myths
+tags: ["#science", "#adaptation", "#uk", "#myth"]
 sources:
   - raw/articles/The 13 biggest myths about heatwaves – and how to bust them.md
   - Guardian, Jonathan Watts, 11 July 2026

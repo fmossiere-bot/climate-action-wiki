@@ -2,10 +2,7 @@
 title: Environmental Impact of the Paris Olympics
 category: sectors
 updated: 2026-10-28
-tags:
-  - sport
-  - carbon
-  - science
+tags: ["#sport", "#carbon", "#science"]
 summary: Carbon Footprint Slashed, Per-Visitor Impact, The Reuse Strategy, Sources of Emissions, Renewable Energy Grid, Low-Impact Dining, Context vs. Other Sports - Paris Olympics Carbon footprint
 ---
 

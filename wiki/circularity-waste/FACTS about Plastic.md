@@ -1,10 +1,7 @@
 ---
 title: "Plastic Pollution: Scale, Impact and Emerging Solutions"
 category: circularity-waste
-tags:
-  - plastic
-  - circularity
-  - recycle
+tags: ["#plastic", "#circularity", "#recycle"]
 created: 2026-06-01
 updated: 2026-10-28
 summary: Global plastic production has grown from 2 million tonnes in 1950 to around 460 million tonnes in 2019, with only around 9% ever recycled. An estimated 10 to 12 million tonnes enter the ocean each year, and plastic-related chemicals are now linked to hundreds of thousands of deaths worldwide. A 2023 UNEP roadmap suggests an 80% cut in pollution is possible by 2040 through reduction, reuse and recycling reform, but a global treaty remains stalled amid heavy industry lobbying. Meanwhile, companies such as Notpla, Novoloop, The Ocean Cleanup and Ireland's Trifol Resources are developing practical alternatives and cleanup technologies.

@@ -1,7 +1,7 @@
 ---
 title: "Source: Mangrove forests are healing after decades of human destruction"
 category: sources
-tags: [ocean, biodiversity, nature, carbon, adaptation]
+tags: ["#ocean", "#biodiversity", "#nature", "#carbon", "#adaptation"]
 created: 2026-06-06
 updated: 2026-10-28
 related:

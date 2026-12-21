@@ -1,13 +1,7 @@
 ---
 title: The Importance of Hedgerows
 category: solutions
-tags:
-  - nature
-  - carbon
-  - ireland
-  - nature-based-solutions
-  - biodiversity
-  - france
+tags: ["#nature", "#carbon", "#ireland", "#nature-based-solutions", "#biodiversity", "#france"]
 created: 2025-09-01
 updated: 2026-10-28
 summary: Hedgerows are a powerful nature-based solution, storing carbon, supporting biodiversity, improving water quality, and protecting farmland. The EU Biodiversity Strategy and CAP 2023–27 target at least 10% of agricultural land under landscape features including hedgerows, as part of broader climate goals. In Ireland, around 689,000 km of hedgerows exist but are declining, with the Climate Action Plan 2024 targeting 40,000 km of new planting. France faces similar pressure, having lost over 40% of its hedgerows since the 1970s. Its 2023 Hedgerow Pact aims for a net gain of 50,000 km by 2030.

@@ -1,9 +1,7 @@
 ---
 title: " The Gold Standard: what it is, what it certifies, and why it is debated"
-category: standards
-tags:
-  - carbon-offset
-  - esg
+category: standards-labels
+tags: ["#carbon-offset", "#esg"]
 created: 2026-06-01
 updated: 2026-10-28
 summary: The Gold Standard is a carbon credit certification scheme founded in 2003 by WWF, run by a non-profit foundation in Geneva. It certifies projects such as renewable energy, clean cookstoves, forestry, and water access, requiring proof of additionality and measurable contributions to at least three UN Sustainable Development Goals. From 2026, its rules have tightened to align with the Paris Agreement. It is widely seen as one of the more rigorous carbon standards, though independent research has flagged over-crediting in some cookstove projects and additionality concerns in older renewable energy projects. Buyers should check individual projects rather than assume uniform quality.

@@ -1,6 +1,7 @@
 ---
 name: crypto-quantum-newscientist-2026
-description: New Scientist (Jun 2026): D-Wave quantum computer mines experimental Quip cryptocurrency 100× more energy-efficiently than conventional machines, winning 92% of blocks it competes for
+category: sources
+description: "New Scientist (Jun 2026): D-Wave quantum computer mines experimental Quip cryptocurrency 100× more energy-efficiently than conventional machines, winning 92% of blocks it competes for"
 metadata:
   type: reference
 updated: 2026-10-28

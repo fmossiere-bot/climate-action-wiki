@@ -1,10 +1,7 @@
 ---
 title: "What the Latest IPCC Report Tells Us: Ten Findings That Matter"
 category: climate-science
-tags:
-  - science
-  - research
-  - climate-change
+tags: ["#science", "#research"]
 created: 2023-11-01
 updated: 2026-10-28
 summary: "n March 2023, the Intergovernmental Panel on Climate Change published the final part of its Sixth Assessment Report, the most authoritative scientific review of climate change ever produced. Drawing on the work of more than 780 scientists, its conclusions are unambiguous: the situation is worse than previously assessed, and the window for meaningful action is closing fast. The planet has already warmed by 1.1 degrees Celsius, and the impacts on people and ecosystems are more severe and widespread than earlier models predicted. Staying within 1.5 degrees of warming requires global emissions to peak before 2025 and fall by 43% by 2030. That means a rapid phase-out of fossil fuels, deep cuts across all sectors of the economy, and significant deployment of carbon removal. It also requires a dramatic increase in climate finance, particularly for adaptation in developing countries, which currently receive a fraction of what they need. And it requires recognising that without deliberate action, climate change will deepen existing inequalities, hitting the poorest communities hardest despite their having contributed least to the problem."

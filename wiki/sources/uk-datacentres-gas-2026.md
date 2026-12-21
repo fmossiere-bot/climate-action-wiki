@@ -1,7 +1,7 @@
 ---
 title: "Source: More than 100 UK datacentres plan to burn gas to generate electricity"
 category: sources
-tags: [ai, fossil-fuels, carbon, science]
+tags: ["#ai", "#fossil-fuels", "#carbon", "#science"]
 created: 2026-06-06
 updated: 2026-10-28
 related:

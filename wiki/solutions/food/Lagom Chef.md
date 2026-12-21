@@ -6,9 +6,7 @@ published: 2026-06-01
 created: 2026-06-05
 updated: 2026-10-28
 description:
-tags:
-  - food
-  - food-systems
+tags: ["#food"]
 summary: |-
   Food waste is one of the less visible but most significant parts of the climate problem. Around 30 percent of all food produced globally is wasted each year, according to WRAP, the UK based resource and waste charity. At the same time, food loss and waste are responsible for 8 to 10 percent of global greenhouse gas emissions, roughly five times the emissions from the entire aviation sector, according to figures from the UN and the IPCC. This waste happens while hundreds of millions of people worldwide still face hunger or food insecurity.
 

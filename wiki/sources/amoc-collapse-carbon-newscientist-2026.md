@@ -1,5 +1,6 @@
 ---
 title: "Collapse of key ocean current may release billions of tonnes of carbon"
+category: sources
 description: "New Scientist article (Alec Luhn, Apr 2026): new modelling finds AMOC collapse could release up to 640 billion tonnes of CO₂ from the Southern Ocean, adding 0.2°C of warming on top of other impacts"
 metadata:
   type: source

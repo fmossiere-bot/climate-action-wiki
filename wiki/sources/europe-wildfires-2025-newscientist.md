@@ -1,5 +1,6 @@
 ---
 title: "Extreme weather in 2025 drove record wildfire emissions in Europe"
+category: sources
 description: "New Scientist article (Alec Luhn, Apr 2026): Europe's fastest-warming continent saw record wildfires in 2025, 47 million tonnes of carbon emitted, heatwave hit 30°C inside the Arctic circle, Portugal and Spain fires made 40× more likely by climate change"
 metadata:
   type: source

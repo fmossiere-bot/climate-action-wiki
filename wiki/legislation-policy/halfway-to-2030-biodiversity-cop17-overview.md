@@ -1,12 +1,7 @@
 ---
 title: "Halfway to 2030: what the biodiversity COP17 in Armenia is about"
 category: legislation-policy
-tags:
-  - "#biodiversity"
-  - "#nature"
-  - "#finance"
-  - "#ireland"
-  - COP17
+tags: ["#biodiversity", "#nature", "#finance", "#ireland", "#cop17"]
 sources:
   - raw/own-research/Halfway to 2030, what the biodiversity COP17 in Armenia is about.md
 created: 2026-10-26

@@ -1,10 +1,7 @@
 ---
 title: "The Ozone Layer: How a Global Problem Was Nearly Solved, and Why It Still Needs Watching"
 category: climate-science
-tags:
-  - science
-  - aerosols
-  - climate-change
+tags: ["#science", "#aerosols"]
 created: 2024-06-01
 updated: 2026-10-28
 summary: On a Positive Note, OZONE Layer Damaging, China

@@ -1,5 +1,6 @@
 ---
 title: "Volatile summer weather threatens to turn World Cup into test of heat"
+category: sources
 description: "Reuters article (Jun 2026): heat risk analysis for the 2026 World Cup, wet-bulb temperatures, Climate Central research, physiological impacts on players, safety protocols"
 metadata:
   type: source

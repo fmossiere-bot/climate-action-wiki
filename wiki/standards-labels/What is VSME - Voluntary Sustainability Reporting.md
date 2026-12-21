@@ -1,6 +1,6 @@
 ---
 title: What is VSME - Voluntary Sustainability Reporting
-category: standards
+category: standards-labels
 tags: ["#esg", "#eu-policy"]
 sources: ["EFRAG, VSME Standard, December 2024", "European Commission Recommendation, 30 July 2025", "ThinkBusiness, 14 December 2026. https://www.thinkbusiness.ie/articles/evolve-bank-of-ireland-esb-sse-airtricity-sme-sustainability/"]
 created: 2026-06-01

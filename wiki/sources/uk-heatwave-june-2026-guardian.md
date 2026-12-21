@@ -1,6 +1,7 @@
 ---
 name: uk-heatwave-june-2026-guardian
-description: Guardian opinion column (Jun 2026): UK's first-ever three consecutive red heat warnings in June 2026, wildfires in Derbyshire, European heatwave up to 40°C, alongside political denial at a fossil-fuel-backed conference
+category: sources
+description: "Guardian opinion column (Jun 2026): UK's first-ever three consecutive red heat warnings in June 2026, wildfires in Derbyshire, European heatwave up to 40°C, alongside political denial at a fossil-fuel-backed conference"
 metadata:
   type: reference
 updated: 2026-10-28

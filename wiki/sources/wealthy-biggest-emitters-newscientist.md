@@ -1,5 +1,6 @@
 ---
 title: "Wealthy people with environmental ideals are the biggest emitters"
+category: sources
 description: "New Scientist article (Alec Luhn): study of 5,000 people across 6 countries finds high-income environmentalists have larger footprints than high-income peers, mainly due to frequent flying. Policy change, not attitude change, is the conclusion."
 metadata:
   type: source

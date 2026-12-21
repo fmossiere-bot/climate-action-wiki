@@ -1,6 +1,6 @@
 ---
 title: "Corporate Climate Action: Where Businesses Stand"
-category: legislation
+category: legislation-policy
 tags: ["#esg", "#science"]
 created: 2026-06-01
 updated: 2026-11-22

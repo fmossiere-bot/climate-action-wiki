@@ -1,6 +1,7 @@
 ---
 name: indirect-greenhouse-gases-newscientist-2026
-description: New Scientist (Jun 2026): carbon monoxide, VOCs and black carbon, "forgotten" indirect greenhouse gases, have caused 15% of all warming since pre-industrial times and are absent from climate policies
+category: sources
+description: "New Scientist (Jun 2026): carbon monoxide, VOCs and black carbon, \"forgotten\" indirect greenhouse gases, have caused 15% of all warming since pre-industrial times and are absent from climate policies"
 metadata:
   type: reference
 updated: 2026-10-28

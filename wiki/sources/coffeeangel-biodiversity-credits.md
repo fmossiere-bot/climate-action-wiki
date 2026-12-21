@@ -1,5 +1,6 @@
 ---
 title: "Coffeeangel: Brewing a Better Future with Biodiversity"
+category: sources
 description: "Coffeeangel website page describing their partnership with Dunsany Nature Reserve and Bionua, committing 5% of profits to Nature Capital Credits, with ISO-verified carbon and biodiversity monitoring"
 metadata:
   type: source

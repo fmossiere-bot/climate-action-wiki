@@ -1,5 +1,6 @@
 ---
 title: "Greenwashing, illegality and false claims: 13 climate litigation wins in 2025"
+category: sources
 description: "Guardian article (Dec 2025): 13 landmark climate litigation victories in 2025, including Rosebank oilfield ruled illegal, TotalEnergies greenwashing conviction in France, JBS and Tyson meat greenwashing settlements, Norwegian oilfields declared unlawful, and international court advisory opinions on the human right to a healthy climate"
 metadata:
   type: source

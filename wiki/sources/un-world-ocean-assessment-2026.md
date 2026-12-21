@@ -1,5 +1,6 @@
 ---
 title: "'Severe' stress on oceans as rate of sea level rise doubles in 10 years, UN warns"
+category: sources
 description: "Guardian article (Jun 2026) on the UN's third World Ocean Assessment: sea level rise accelerating, 90% of excess heat absorbed, 52m tonnes of plastic entering ocean annually, governance fragmented"
 metadata:
   type: source

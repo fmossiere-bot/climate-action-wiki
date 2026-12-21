@@ -1,11 +1,7 @@
 ---
 title: The Ocean Under Pressure, and the First Ocean COP in 2027
-category: legislation
-tags:
-  - "#adaptation"
-  - ocean
-  - marine-biodiversity
-  - climate-science
+category: legislation-policy
+tags: ["#adaptation", "#ocean", "#biodiversity", "#science"]
 created: 2026-06-01
 updated: 2026-10-28
 summary: "The ocean covers 71% of the planet, absorbing 25% of human CO2 emissions and 90% of excess climate heat, while producing half the world's oxygen and supporting 3 billion people who depend on marine resources. This system is under growing strain from warming, acidification, plastic pollution and overfishing. Two developments mark a shift in international response: the BBNJ agreement protecting biodiversity in international waters enters into force in 2026, and the first dedicated Ocean COP will take place in early 2027. A related target is protecting 30% of the ocean through marine protected areas by 2030, though implementation still faces significant challenges."

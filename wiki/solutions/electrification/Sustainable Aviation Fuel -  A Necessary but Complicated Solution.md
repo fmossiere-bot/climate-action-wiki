@@ -1,11 +1,7 @@
 ---
 title: "Sustainable Aviation Fuel: A Necessary but Complicated Solution"
 category: solutions
-tags:
-  - aviation
-  - alternative-fuels
-  - carbon
-  - biofuels
+tags: ["#aviation", "#alternative-fuels", "#carbon"]
 created: 2024-06-01
 updated: 2026-10-28
 summary: "sustainable aviation fuel, SAF, aviation decarbonisation, hydrothermal liquefaction, HTL, food waste, biofuel, feedstock, HEFA, cooking oil, corn ethanol, synthetic fuel, e-fuel, solar SAF, Synhelion, blending, ASTM, EU ReFuelEU, UK SAF mandate, land use, lifecycle analysis, negative carbon emissions, University of Illinois, Yuanhui Zhang, Nature Sustainability, carbon footprint, aviation emissions"

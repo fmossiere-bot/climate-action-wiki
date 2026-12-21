@@ -1,6 +1,7 @@
 ---
 name: dublin-water-supply-shannon-2026
-description: RTÉ (Jun 2026): Greater Dublin water demand is on a "knife edge", Uisce Éireann tells Oireachtas committee the Shannon diversion project is essential for up to 50% of Ireland's population
+category: sources
+description: "RTÉ (Jun 2026): Greater Dublin water demand is on a \"knife edge\", Uisce Éireann tells Oireachtas committee the Shannon diversion project is essential for up to 50% of Ireland's population"
 metadata:
   type: reference
 updated: 2026-10-28

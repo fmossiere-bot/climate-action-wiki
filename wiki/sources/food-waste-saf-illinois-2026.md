@@ -1,6 +1,7 @@
 ---
 name: food-waste-saf-illinois-2026
-description: TechXplore/Nature Sustainability (Jun 2026): University of Illinois study converts food waste into jet-grade SAF via hydrothermal liquefaction and simpler distillation refining; 50-50 blend meets ASTM standards; negative carbon emissions achieved
+category: sources
+description: "TechXplore/Nature Sustainability (Jun 2026): University of Illinois study converts food waste into jet-grade SAF via hydrothermal liquefaction and simpler distillation refining; 50-50 blend meets ASTM standards; negative carbon emissions achieved"
 metadata:
   type: reference
 updated: 2026-10-28

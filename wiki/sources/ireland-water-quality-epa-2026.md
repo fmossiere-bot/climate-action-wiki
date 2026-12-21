@@ -1,6 +1,7 @@
 ---
 name: ireland-water-quality-epa-2026
-description: RTÉ News (Jun 2026): EPA annual water quality indicators show no improvement in 2025, excess nutrients from agriculture and wastewater remain the main problems
+category: sources
+description: "RTÉ News (Jun 2026): EPA annual water quality indicators show no improvement in 2025, excess nutrients from agriculture and wastewater remain the main problems"
 metadata:
   type: reference
 updated: 2026-10-28

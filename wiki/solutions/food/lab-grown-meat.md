@@ -1,7 +1,7 @@
 ---
 title: Lab-Grown Meat - Revolution or Distant Promise?
-category: sectors
-tags: [food, methane, carbon, science, research]
+category: solutions
+tags: ["#food", "#methane", "#carbon", "#science", "#research"]
 created: 2026-06-06
 updated: 2026-06-06
 summary: lab-grown meat, cultured meat, in vitro meat, plant-based meat, bioreactor, cellular agriculture, meat emissions, livestock emissions, agricultural land use, water footprint, antimicrobial resistance, food innovation, meat alternatives, investment decline, food security, Singapore, UK, US, Israel, Mark Post, energy-intensive production, food system transformation

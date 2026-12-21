@@ -1,5 +1,6 @@
 ---
 title: "Airline industry chiefs say 2050 net zero goal now unlikely"
+category: sources
 description: "Guardian article (Jun 2026): IATA boss Willie Walsh admits aviation's 2050 net zero pledge will probably not be met, SAF is drastically behind target, CORSIA undermined"
 metadata:
   type: source

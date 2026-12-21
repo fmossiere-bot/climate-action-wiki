@@ -1,13 +1,7 @@
 ---
 title: Corporations can contribute significantly to Ireland’s and Irish farmers’ efforts to enhance biodiversity in grasslands through several impactful approaches
 category: solutions
-tags:
-  - nature
-  - carbon
-  - ireland
-  - nature-based-solutions
-  - biodiversity
-  - corporate-action
+tags: ["#nature", "#carbon", "#ireland", "#nature-based-solutions", "#biodiversity", "#corporate-action"]
 created: 2025-09-01
 updated: 2026-10-28
 summary: Corporations can contribute significantly to Ireland’s and Irish farmers’ efforts to enhance biodiversity in through several impactful approaches like funding nature-positive farming, corporate biodiversity strategy, partnering with farmers and conservative groups, educating and advocating, Implementing Biodiversity-Friendly Land Management Practices and supporting Pollinator-Friendly Actions

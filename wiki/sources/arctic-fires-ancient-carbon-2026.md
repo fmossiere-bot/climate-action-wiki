@@ -1,5 +1,6 @@
 ---
 title: "Arctic fires are releasing carbon stored for thousands of years"
+category: sources
 description: "New Scientist article (Michael Le Page, May 2026): soil core study shows Arctic and boreal wildfires are burning carbon up to 5,000 years old, climate models underestimate wildfire emissions because they assume only recent plant growth burns"
 metadata:
   type: source

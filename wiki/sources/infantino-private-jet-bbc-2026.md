@@ -1,6 +1,7 @@
 ---
 name: infantino-private-jet-bbc-2026
-description: BBC Verify (Jun 2026): FIFA president Infantino took 27 private jet flights totalling 31,000+ miles in 16 days at the 2026 World Cup, producing ~516 tonnes CO₂e, equivalent to 78 people's annual emissions
+category: sources
+description: "BBC Verify (Jun 2026): FIFA president Infantino took 27 private jet flights totalling 31,000+ miles in 16 days at the 2026 World Cup, producing ~516 tonnes CO₂e, equivalent to 78 people's annual emissions"
 metadata:
   type: reference
 updated: 2026-10-28

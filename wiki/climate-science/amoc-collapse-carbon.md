@@ -1,11 +1,7 @@
 ---
 title: AMOC Collapse and Carbon Release
 category: climate-science
-tags:
-  - "#ocean"
-  - "#science"
-  - "#carbon"
-  - "#adaptation"
+tags: ["#ocean", "#science", "#carbon", "#adaptation"]
 sources:
   - "New Scientist, Alec Luhn, 13 April 2026, Nature Communications Earth & Environment, DOI: 10.1038/s43247-026-03427-w"
   - "The Guardian, Holliday, de Jong, Groeskamp, 14 June 2026. https://www.theguardian.com/commentisfree/2026/jun/14/amoc-collapse-europe-climate"

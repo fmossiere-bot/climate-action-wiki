@@ -1,5 +1,6 @@
 ---
 title: "Extreme Heat Breaks: The Climate Story Behind the 2026 World Cup"
+category: sources
 description: "Outrage+Optimism podcast transcript (Jun 2026): mandatory hydration breaks at the World Cup as visible climate adaptation, heat impacts on athletes, transport failures, and the boycott Trump's World Cup movement"
 metadata:
   type: source

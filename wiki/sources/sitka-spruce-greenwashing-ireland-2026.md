@@ -1,5 +1,6 @@
 ---
 title: "Wildlife experts call for 'misleading' timber industry book to be removed from schools"
+category: sources
 type: source-summary
 original-source: "The Irish Times"
 url: "https://www.irishtimes.com/environment/2026/04/22/wildlife-experts-call-for-misleading-timber-industry-book-to-be-removed-from-schools/"

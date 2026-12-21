@@ -1,5 +1,6 @@
 ---
 title: "World's largest banks pledged $906bn to fossil fuel companies in 'unfathomable' increase in 2025"
+category: sources
 description: "Guardian article (Jun 2026): Banking on Climate Chaos report finds 65 largest banks committed $906bn to fossil fuels in 2025, up 8% on 2024; JPMorgan Chase leads at $58bn; Net-Zero Banking Alliance collapsed; dirty dozen responsible for 40% of all industry funding"
 metadata:
   type: source

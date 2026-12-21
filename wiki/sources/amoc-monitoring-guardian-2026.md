@@ -1,5 +1,6 @@
 ---
 name: amoc-monitoring-guardian-2026
+category: sources
 description: Guardian commentary (Jun 2026) by three oceanographers warning that AMOC monitoring is being defunded just as collapse risks grow, EU and UK urged to step up
 metadata:
   type: reference

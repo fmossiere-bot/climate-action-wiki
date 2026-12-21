@@ -1,10 +1,7 @@
 ---
 title: "Why Knowing Is Not Enough: How Our Brains Get in the Way of Climate Action"
 category: concepts
-tags:
-  - behaviour
-  - science
-  - communication
+tags: ["#behaviour", "#science", "#communication"]
 created: 2026-06-01
 updated: 2026-10-28
 summary: |-

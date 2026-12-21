@@ -1,6 +1,7 @@
 ---
 name: solar-peatland-newscientist-2026
-description: New Scientist (Jun 2026): solar farm on rewetted peatland in Germany boosts bird biodiversity while generating clean energy, but solar on drained peat can emit more carbon than it saves
+category: sources
+description: "New Scientist (Jun 2026): solar farm on rewetted peatland in Germany boosts bird biodiversity while generating clean energy, but solar on drained peat can emit more carbon than it saves"
 metadata:
   type: reference
 ---

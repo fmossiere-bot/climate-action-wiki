@@ -1,5 +1,6 @@
 ---
 name: colombia-santa-marta-fossil-fuel-talks-2026
+category: sources
 description: Guardian article (April 30, 2026) covering the Santa Marta conference where ~60 countries agreed on voluntary fossil fuel phaseout roadmaps
 metadata:
   type: source

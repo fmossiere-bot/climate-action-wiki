@@ -59,7 +59,7 @@ Summaries of every ingested source file.
 | [[ariana-mine-eko-petition-2026]] | Ekō petition (Jun 2026): Santander asked to use its influence to stop the Ariana mining project: reframes the "transition minerals" defence |
 | [[wri-beef-6-questions-2022]] | WRI (updated Mar 2022): six-question explainer on beef and climate: 20× land/GHG vs beans, 50 cal/day target for high-consuming countries, silvopasture and feed additives |
 | [[dw-oil-nations-taff-2026]] | DW (Jun 2026): Bonn intersessional: TAFF coalition ("Transition Away From Fossil Fuels") gains momentum; Africa negotiators push back; adaptation finance baseline dispute |
-| [[bp-shareholder-rebellion-2026]] | Guardian (Apr 2026): BP's first AGM under new leadership: triple shareholder revolt against climate-reporting rollback, online-only AGMs, and chair re-election |
+| [[bp-shareholder-rebellion-guardian-2026]] | Guardian (Apr 2026): BP's first AGM under new leadership: triple shareholder revolt against climate-reporting rollback, online-only AGMs, and chair re-election |
 | [[wood-based-resin-oulu-2026]] | New Atlas / U. Oulu (Mar 2026): bio-based wood-derived resin outperforms fossil polyester by 76% on tensile strength; chemically recyclable epoxy composites for wind blades, boats, aircraft |
 | [[eat-lancet-2025-carbonbrief]] | Carbon Brief (Oct 2025): EAT-Lancet 2025 planetary health diet: cuts non-CO2 agri-emissions 15–34%, saves India-sized land, prevents 15m deaths/year; richest 30% cause 70% of food-system pressures |
 | [[dublin-sea-rise-emissions-2026]] | Irish Independent (Jan 2026): Dublin Bay sea level rising 7–8 mm/yr (2× global); planned retreat entering the conversation; data centres = 46% of south county Dublin emissions; SDCC calls for national ban |

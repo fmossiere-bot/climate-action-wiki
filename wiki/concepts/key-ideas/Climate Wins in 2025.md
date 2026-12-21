@@ -1,9 +1,7 @@
 ---
 title: Climate Wins in 2025
 category: concepts
-tags:
-  - science
-  - coalition
+tags: ["#science", "#coalition"]
 created: 2026-06-01
 updated: 2026-10-28
 summary: " China's clean energy grew to 10% of GDP in 2024, Emissions from global construction sector stop rising, EU 2040 CO2 target likely to settle at 90%, Ireland exits coal, Europe’s 6th country to do so, UN report finds global deforestation is declining, China: CO2 emissions flat or falling for 18 months, US: Texas solar overtakes coal"

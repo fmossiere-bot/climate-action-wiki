@@ -2916,3 +2916,11 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 
 ## [2026-12-21] update | Nepal glacier collapse death toll
 - Updated: `wiki/biodiversity-land/Glaciers in Retreat -  Facts, Risks, and What Can Be Done.md`: the August 2026 Langtang Lirung collapse now gives both figures with their dates: more than 1,400 dead and 5,000 missing in early November (RTÉ), at least 5,600 dead by December (New Scientist). New Scientist added to Sources.
+
+## [2026-12-21] maintenance | Frontmatter clean-up (no content or dates changed)
+- Repaired 13 unreadable frontmatters (unquoted colons): seaqual-ocean-plastic-fashion and 12 source pages.
+- Tags on 81 pages: multi-line lists put on one line, missing `#` added, variants mapped (united-kingdom/united-states to #uk/#us, carbon-footprint to #carbon, food-systems/meat to #food, waste/composting/waste-management to #circularity, biofuels to #alternative-fuels, climate-science/climate-change to #science, marine-biodiversity to #biodiversity), duplicates removed, max 6 (Underwater Data Centres page lost #wind-energy).
+- Categories on 55 pages: `standards` to `standards-labels` (15), `legislation` to `legislation-policy` (2), `category: sources` added to 32 source pages, and 6 pages set to their folder (Waste to Energy, How we decorate, Landfill Methane Capture, lab-grown-meat, Forests and Land, heatwave-myths-hawkins). The two `solutions/food/` pages were left without a category so the Food tile on wiki.the-uptake.com stays.
+- Renamed `wiki/sources/bp-shareholder-rebellion-2026.md` to `bp-shareholder-rebellion-guardian-2026.md` to end a duplicate slug with the climate-finance page.
+- Checked: no page body changed, no `updated:`/`created:` changed, wiki-snippets now has 33 pages without tags (was 101), no duplicate slugs, no Counter Claims card changed category.
+- Still non-standard tags, left for Fabien: #water, #degrowth, #communication, #cop17, #cop31, #nuclear, #biomass, #sdg, #korea, #corporate-action, #household, #overtourism.

@@ -1,5 +1,6 @@
 ---
 title: "What floats and what sinks when it comes to ocean-based climate solutions?"
+category: sources
 description: "Project Drawdown article (Jun 2026): ranking ocean-based climate solutions by impact and readiness, offshore wind top, coastal wetland protection strong, novel mCDR uncertain, some not recommended"
 metadata:
   type: source

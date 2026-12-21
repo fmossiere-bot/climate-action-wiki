@@ -1,5 +1,6 @@
 ---
 name: world-cup-most-polluting-wdht-2026
+category: sources
 description: We Don't Have Time article (Jun 2026) on FIFA's contradictions, Saudi Aramco sponsorship, sportswashing, and why the 2026 World Cup could be the most polluting ever
 metadata:
   type: reference

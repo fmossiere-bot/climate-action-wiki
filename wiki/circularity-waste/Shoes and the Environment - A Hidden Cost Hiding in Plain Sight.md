@@ -1,12 +1,7 @@
 ---
 title: "Shoes and the Environment: A Hidden Cost Hiding in Plain Sight"
 category: circularity-waste
-tags:
-  - fashion
-  - circularity
-  - france
-  - portugal
-  - spain
+tags: ["#fashion", "#circularity", "#france", "#portugal", "#spain"]
 created: 2025-06-01
 updated: 2026-10-28
 summary: Eco- Sneakers with no Plastic, Ethical and Eco-Friendly runners are in demand, How Eco-Friendly are Flip flops. Shoes require multiple layers and materials, usually coming from various places, and not always in a fair way. This is changing slowly, and more and more brands or emerging brands are putting this new card forward.Shoes are one of the most environmentally complex products we own. The footwear industry produces nearly 24 billion pairs a year, accounts for 1.4% of global carbon emissions, and sends 95% of used shoes to landfill. Materials like leather, synthetic rubber and petroleum-based plastics make most footwear nearly impossible to recycle. A small but growing number of brands are changing this, including Veja, Ubac, Circle Sportswear and MOEA, each taking a different approach to materials, supply chain transparency and end of life. Flip flops alone account for 3 billion pairs produced annually and 10% of beach plastic. Durability and transparency are the best guides for better choices.

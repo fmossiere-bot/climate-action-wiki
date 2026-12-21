@@ -1,7 +1,7 @@
 ---
 title: "Source: World's first underwater data center powered by wind is now online"
 category: sources
-tags: [ai, ocean, science, cool-companies]
+tags: ["#ai", "#ocean", "#science", "#cool-companies"]
 created: 2026-06-06
 updated: 2026-10-28
 related:

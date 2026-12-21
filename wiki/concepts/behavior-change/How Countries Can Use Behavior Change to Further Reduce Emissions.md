@@ -1,7 +1,7 @@
 ---
 title: How Countries Can Use Behaviour Change to Reduce Emissions
 category: concepts
-tags: [behaviour, science]
+tags: ["#behaviour", "#science"]
 created: 2026-06-01
 updated: 2026-10-28
 summary: "2) Impactful Sectors Like Air Travel and Food Are Often Overlooked, 3) Climate Plans Should Rely on More Tools to Drive Behavior Change, Enhanced information, Incentives and disincentives, Improving the decision-making context"

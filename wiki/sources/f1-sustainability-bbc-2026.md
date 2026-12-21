@@ -1,6 +1,7 @@
 ---
 name: f1-sustainability-bbc-2026
-description: BBC Sport (Jun 2026): Formula 1 reports 35% carbon reduction from 2018 baseline; on track for net zero by 2030 via freight shifts, SAF, and calendar rationalisation
+category: sources
+description: "BBC Sport (Jun 2026): Formula 1 reports 35% carbon reduction from 2018 baseline; on track for net zero by 2030 via freight shifts, SAF, and calendar rationalisation"
 metadata:
   type: reference
 updated: 2026-10-28

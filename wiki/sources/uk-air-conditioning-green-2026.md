@@ -1,5 +1,6 @@
 ---
 title: "Should I get air conditioning in the UK – and can it be green?"
+category: sources
 type: source-summary
 original-source: "The Guardian"
 url: "https://www.theguardian.com/environment/2026/may/28/air-conditioning-uk-homes-heatwave"

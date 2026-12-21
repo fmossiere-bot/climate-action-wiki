@@ -1,6 +1,7 @@
 ---
 name: europe-forested-countries-2026
-description: Visual Capitalist (Jun 2026): Europe's most forested countries ranked by World Bank data, Finland leads at ~73%; Ireland and Iceland at the bottom; forest area growing but resilience under pressure
+category: sources
+description: "Visual Capitalist (Jun 2026): Europe's most forested countries ranked by World Bank data, Finland leads at ~73%; Ireland and Iceland at the bottom; forest area growing but resilience under pressure"
 metadata:
   type: reference
 updated: 2026-10-28

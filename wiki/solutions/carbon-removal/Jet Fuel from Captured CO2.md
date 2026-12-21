@@ -1,11 +1,7 @@
 ---
 title: Jet Fuel from Captured CO2
 category: solutions
-tags:
-  - aviation
-  - alternative-fuels
-  - carbon
-  - carbon-removal
+tags: ["#aviation", "#alternative-fuels", "#carbon", "#carbon-removal"]
 created: 2026-06-01
 updated: 2026-10-28
 summary: |-

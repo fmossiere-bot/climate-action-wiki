@@ -1,10 +1,7 @@
 ---
 title: The Carbon Disclosure Project (CDP)
-category: standards
-tags:
-  - esg
-  - carbon
-  - finance
+category: standards-labels
+tags: ["#esg", "#carbon", "#finance"]
 created: 2026-06-01
 updated: 2026-10-28
 summary: CDP is a UK-based non-profit that runs the world's largest environmental disclosure system, covering climate change, forests, and water security. Companies, cities, states, and regions report annual data through a standardised questionnaire and receive a score from D- to A. In 2025, over 22,000 companies and more than 1,000 cities and regions disclosed. The 2026 cycle added a new Oceans module and an SME leadership pathway. Belfast is the only city on the island of Ireland with an A rating. CDP measures disclosure quality and management maturity rather than absolute environmental performance, so scores should be read with that distinction in mind.

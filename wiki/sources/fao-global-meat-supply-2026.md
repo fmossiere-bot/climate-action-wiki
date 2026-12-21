@@ -1,7 +1,7 @@
 ---
 title: "Source: Average person eats six times more chicken than in 1961, UN report finds"
 category: sources
-tags: [food, methane, carbon, science, research]
+tags: ["#food", "#methane", "#carbon", "#science", "#research"]
 created: 2026-06-06
 updated: 2026-10-28
 related:

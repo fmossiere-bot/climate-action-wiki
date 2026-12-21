@@ -406,9 +406,8 @@ Maximum 7 bullets.
   tags: ["#fossil-fuels", "#energy"], not tags: [#fossil-fuels, #energy]
 - Tags MUST be written inline on one line, as above. build_snippets.py reads
   only the tags: line itself, so a multi-line YAML list silently produces an
-  empty tag list and the page becomes invisible to tag-based retrieval. Around
-  82 existing pages are already in that state and should be converted when
-  touched.
+  empty tag list and the page becomes invisible to tag-based retrieval. All
+  existing pages were converted on 2026-12-21; keep it that way.
 - First choice: always pick from the standard tags list below
 - Second choice: if no standard tag fits, you may create a new one 
   but only if the topic is clearly significant and likely to appear 

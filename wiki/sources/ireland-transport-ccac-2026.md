@@ -1,6 +1,7 @@
 ---
 name: ireland-transport-ccac-2026
-description: RTÉ News (Jun 2026): Ireland's Climate Change Advisory Council warns fossil fuel dependence in transport leaves country exposed to repeated price shocks
+category: sources
+description: "RTÉ News (Jun 2026): Ireland's Climate Change Advisory Council warns fossil fuel dependence in transport leaves country exposed to repeated price shocks"
 metadata:
   type: reference
 ---

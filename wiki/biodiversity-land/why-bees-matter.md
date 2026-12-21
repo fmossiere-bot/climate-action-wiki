@@ -1,11 +1,7 @@
 ---
 title: Why Everyone Keeps Talking About Bees
 category: biodiversity-land
-tags:
-  - biodiversity
-  - food
-  - nature
-  - science
+tags: ["#biodiversity", "#food", "#nature", "#science"]
 created: 2026-06-06
 updated: 2026-10-28
 summary: bees, pollinators, honeybees, solitary bees, bumblebees, wild bees, bee decline, pollination, food system, almonds, urban beehives, habitat loss, wildflower meadows, EU Pollinators Initiative, Nature Restoration Regulation, insects, buzz pollination, mason bee, fig wasp, hoverfly, bat pollination, bee hotels, rooftop hives, corporate sustainability, biodiversity loss. What about Ireland Pollinator plan, what is ireland implmeenting to support pollinators, and what is dun laoghaire plan

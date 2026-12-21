@@ -1,7 +1,7 @@
 ---
 title: "Source: Officials hugely underestimated impact of AI datacentres on UK carbon emissions"
 category: sources
-tags: [ai, carbon, science, fossil-fuels]
+tags: ["#ai", "#carbon", "#science", "#fossil-fuels"]
 created: 2026-06-06
 updated: 2026-10-28
 related:

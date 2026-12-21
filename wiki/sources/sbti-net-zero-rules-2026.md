@@ -1,5 +1,6 @@
 ---
 name: sbti-net-zero-rules-2026
+category: sources
 description: WSJ article (Jun 2026) on SBTi's updated corporate net-zero rulebook, environmental credits and carbon removals now allowed, shifting to a "best-efforts" framework
 metadata:
   type: reference

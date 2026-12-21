@@ -1,5 +1,6 @@
 ---
 name: manure-digesters-newscientist-2026
+category: sources
 description: New Scientist analysis (Apr 2026) on whether manure digesters on dairy farms actually reduce emissions, promising but complex, with leaks, perverse incentives, and pollution swapping
 metadata:
   type: reference

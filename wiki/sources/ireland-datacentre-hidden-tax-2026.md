@@ -1,7 +1,7 @@
 ---
 title: "Source: 'Hidden datacentre tax' costing Irish households millions, report says"
 category: sources
-tags: [ireland, ai, fossil-fuels, carbon, finance]
+tags: ["#ireland", "#ai", "#fossil-fuels", "#carbon", "#finance"]
 created: 2026-06-06
 updated: 2026-10-28
 related:

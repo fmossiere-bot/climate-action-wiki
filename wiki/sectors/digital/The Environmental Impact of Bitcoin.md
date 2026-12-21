@@ -1,10 +1,7 @@
 ---
 title: The Environmental Impact of Bitcoin
 category: sectors
-tags:
-  - ai
-  - carbon
-  - science
+tags: ["#ai", "#carbon", "#science"]
 created: 2024-06-01
 updated: 2026-10-28
 summary: |-

@@ -1,14 +1,7 @@
 ---
 title: Underwater Data Centres powered by offshore winds  in China
 category: sectors
-tags:
-  - ai
-  - ocean
-  - science
-  - cool-companies
-  - china
-  - renewables
-  - wind-energy
+tags: ["#ai", "#ocean", "#science", "#cool-companies", "#china", "#renewables"]
 created: 2026-06-06
 updated: 2026-10-28
 summary: underwater data centre powered by offshore wind energy, UDC, China, offshore wind, seawater cooling, freshwater, land use, Shanghai, Lin-gang, China Communications Construction, Tsinghua University, 192 server racks, 24 MW capacity, heat exchange, data centre innovation, AI infrastructure, marine environment, ecological impact, copper pipe cooling, energy efficiency
