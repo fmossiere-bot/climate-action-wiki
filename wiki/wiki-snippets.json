@@ -59,7 +59,7 @@
     "slug": "forests-and-land-our-most-important-carbon-sink",
     "filename": "biodiversity-land/Forests and Land - Our Most Important Carbon Sink.md",
     "label": "Forests and Land: Our Most Important Carbon Sink",
-    "summary": "Forests absorb roughly 30% of the carbon humans emit each year, making them one of the most important tools we have against climate change. But that role is under serious threat. In 2024, tropical forest loss nearly doubled compared to the previous year, driven by fires, drought and agricultural expansion. Some forests are already becoming net carbon emitters rather than absorbers. Mixed forests outperform monocultures significantly, capturing up to 25% more carbon. The priority is clear: protect what exists first, then restore. Reforestation helps, but it cannot replace primary forests that took centuries to develop. Also covers: Tropical Forest Forever Facility TFFF funding gap, $4 per hectare, Brazil Amazon deforestation down 41 percent, 8 million hectares lost 2024, Indigenous Peoples and local communities 54 percent of intact forests, sociobioeconomy, land defenders killed, $7.3 trillion harmful finance vs $220 billion nature-based solutions, Ireland temperate rainforest, Hometree Wild Atlantic Rainforest Project, Tim Lenton, Positive Tipping Points, TIST tree planting Kenya Tanzania, kujengana, carbon payments for farmers, johads Rajasthan Rajendra Singh, Thailand agroforestry Khao Din, keystone species, valuing nature, biodiversity credits, 20 dollars per tonne to stop Amazon deforestation",
+    "summary": "Forests absorb roughly 30% of the carbon humans emit each year, making them one of the most important tools we have against climate change. But that role is under serious threat. In 2024, tropical forest loss nearly doubled compared to the previous year, driven by fires, drought and agricultural expansion. Some forests are already becoming net carbon emitters rather than absorbers. Mixed forests outperform monocultures significantly, capturing up to 25% more carbon. The priority is clear: protect what exists first, then restore. Reforestation helps, but it cannot replace primary forests that took centuries to develop. Also covers: Tropical Forest Forever Facility TFFF funding gap, $4 per hectare, Brazil Amazon deforestation down 41 percent, 8 million hectares lost 2024, Indigenous Peoples and local communities 54 percent of intact forests, sociobioeconomy, land defenders killed, $7.3 trillion harmful finance vs $220 billion nature-based solutions, Ireland temperate rainforest, Hometree Wild Atlantic Rainforest Project, Tim Lenton, Positive Tipping Points, TIST tree planting Kenya Tanzania, kujengana, carbon payments for farmers, johads Rajasthan Rajendra Singh, Thailand agroforestry Khao Din, keystone species, valuing nature, biodiversity credits, 20 dollars per tonne to stop Amazon deforestation, Scotland rewilding Scottish Wildlife Trust Ullapool 23,210 hectares deer overgrazing peatland, Democratic Republic of the Congo DRC 2035 NDC Congo basin rainforest oil blocks logging moratorium",
     "category": "solutions",
     "tags": [
       "forest",
@@ -78,7 +78,7 @@
       "primary forests",
       "73%",
       "temperate rainforest",
-      "forests"
+      "23,210 hectares"
     ]
   },
   {
@@ -189,12 +189,18 @@
     "slug": "water-a-finite-resource-we-cannot-afford-to-ignore",
     "filename": "biodiversity-land/Water - A Finite Resource We Cannot Afford to Ignore.md",
     "label": "Water: A Finite Resource We Cannot Afford to Ignore",
-    "summary": "Fresh water makes up only 3% of all water on Earth, and we are already withdrawing more than nature can replace. Global demand is projected to grow by 55% by 2050. Most water use is invisible: 87% goes to agriculture, and the food we eat carries a hidden water cost, from 15,000 litres per kilogram of beef to nearly 19,000 for coffee. Climate change is intensifying water stress, while wealthy countries import water scarcity from poorer ones through global trade. The freshwater planetary boundary has already been crossed. In Ireland, the EPA plays a central role in monitoring and protecting water quality, but usage remains above the European average and pressure is growing. Some of the approach taken by the region of La Vendee in France, or companies looking for solutions like Aquatech and Aquaviva to remove salt from the sea water, a solution already in use in Israel for instance.",
+    "summary": "Fresh water makes up only 3% of all water on Earth, and we are already withdrawing more than nature can replace. Global demand is projected to grow by 55% by 2050. Most water use is invisible: 87% goes to agriculture, and the food we eat carries a hidden water cost, from 15,000 litres per kilogram of beef to nearly 19,000 for coffee. Climate change is intensifying water stress, while wealthy countries import water scarcity from poorer ones through global trade. The freshwater planetary boundary has already been crossed. In Ireland, the EPA plays a central role in monitoring and protecting water quality, but usage remains above the European average and pressure is growing. Some of the approach taken by the region of La Vendee in France, or companies looking for solutions like Aquatech and Aquaviva to remove salt from the sea water, a solution already in use in Israel for instance. Also covers: stormwater capture, rainwater harvesting, Los Angeles, groundwater recharge, spreading grounds, El Niño storms, France water withdrawals, drought restrictions, leaking pipes.",
     "category": "biodiversity-land",
-    "tags": [],
+    "tags": [
+      "nature",
+      "science",
+      "adaptation",
+      "water"
+    ],
     "keywords": [
       "blue water",
       "green water",
+      "stormwater capture",
       "virtual water",
       ">  \n>",
       "some simple actions you can take",
@@ -202,9 +208,8 @@
       "around",
       "litres",
       "fresh",
-      "countries",
-      "takes",
-      "https"
+      "https",
+      "countries"
     ]
   },
   {
@@ -239,13 +244,20 @@
     "slug": "mangrove-forests-recovery",
     "filename": "biodiversity-land/mangrove-forests-recovery.md",
     "label": "Mangrove Forests Recovery",
-    "summary": "mangroves, mangrove forests, coastal ecosystems, carbon storage, blue carbon, coastal protection, storm surge, tsunami, Indonesia, Myanmar, Niger Delta, Africa, deforestation, fish farms, aquaculture, habitat restoration, natural regeneration, Landsat satellite, closed canopy, net gain, oil pollution, tropical cyclones, biodiversity, marine nursery, carbon sink",
+    "summary": "mangroves, mangrove forests, coastal ecosystems, carbon storage, blue carbon, coastal protection, storm surge, tsunami, Indonesia, Myanmar, Niger Delta, Africa, deforestation, fish farms, aquaculture, habitat restoration, natural regeneration, Landsat satellite, closed canopy, net gain, oil pollution, tropical cyclones, biodiversity, marine nursery, carbon sink, Florida, house prices, private value of nature, avoided flood damage, public-private partnerships, conservation finance",
     "category": "biodiversity-land",
-    "tags": [],
+    "tags": [
+      "ocean",
+      "biodiversity",
+      "nature",
+      "carbon",
+      "adaptation"
+    ],
     "keywords": [
       "mangrove forests",
       "natural regeneration",
       "closed-canopy mangroves",
+      "$14 billion",
       "5× more carbon per hectare",
       "12,000+ sq km",
       "gains more than it loses",
@@ -253,8 +265,7 @@
       "niger delta",
       "mangroves",
       "since",
-      "forests",
-      "recovery"
+      "forests"
     ]
   },
   {
@@ -336,6 +347,33 @@
       "reading order fixed",
       "grande nacre",
       "artémias"
+    ]
+  },
+  {
+    "slug": "the-twilight-of-a-glacier",
+    "filename": "biodiversity-land/the-twilight-of-a-glacier.md",
+    "label": "The Twilight of a Glacier",
+    "summary": "Rwenzori mountains, Uganda, Democratic Republic of the Congo, Africa, Stanley Plateau glacier, Margherita Peak 5,109 metres, sources of the Nile, glacier retreat, 90% ice loss in a century, gone by 2035, Project Pressure, Kilimanjaro, Mount Kenya, Nyamwamba river floods, wetlands as sponges, alpine plants, Kilembe copper mine waste, Kasese district, displacement, WWF, bamboo on river banks, tree cutting, population growth, Langtang Lirung Nepal glacier collapse",
+    "category": "biodiversity-land",
+    "tags": [
+      "adaptation",
+      "science",
+      "nature",
+      "biodiversity"
+    ],
+    "keywords": [
+      "editorial summary",
+      "magazine",
+      "section",
+      "original title",
+      "text",
+      "photos",
+      "issue and pages",
+      "translated from french",
+      "small screenshots",
+      "260 hectares",
+      "8.4 hectares",
+      "\"in ten years\""
     ]
   },
   {
@@ -558,9 +596,14 @@
     "slug": "the-environmental-impact-of-the-fashion-industry",
     "filename": "circularity-waste/The Environmental Impact of the FASHION industry.md",
     "label": "The Environmental Impact of the Fashion Industry",
-    "summary": "The fashion industry accounts for around 8-10% of global emissions (UN estimate, 2019) and is the second-largest consumer of water worldwide. Most of its harm comes from pesticide-heavy cotton farming, toxic dyeing, fossil-fuel-based synthetic fibres, and production waste, with 87% of materials ending up incinerated or in landfill. Companies like Unspun, Solena, Pact and 1083 show that on-demand weaving, biodegradable fibres, waste-based leather and local, low-impact manufacturing are already possible. From July 2026, the EU bans large companies from destroying unsold clothing, though the rule addresses waste rather than the deeper problem of overproduction itself.",
+    "summary": "The fashion industry accounts for around 8-10% of global emissions (UN estimate, 2019) and is the second-largest consumer of water worldwide. Most of its harm comes from pesticide-heavy cotton farming, toxic dyeing, fossil-fuel-based synthetic fibres, and production waste, with 87% of materials ending up incinerated or in landfill. Companies like Unspun, Solena, Pact and 1083 show that on-demand weaving, biodegradable fibres, waste-based leather and local, low-impact manufacturing are already possible. From July 2026, the EU bans large companies from destroying unsold clothing, though the rule addresses waste rather than the deeper problem of overproduction itself. Reju, Technip Energies, polyester textile-to-textile recycling, 1% of PET textile waste recycled.",
     "category": "circularity-waste",
-    "tags": [],
+    "tags": [
+      "fashion",
+      "circularity",
+      "plastic",
+      "eu-policy"
+    ],
     "keywords": [
       "growing natural fibres",
       "dyeing",
@@ -570,10 +613,10 @@
       "solena",
       "pact",
       "1083",
+      "reju",
       "keep records for five years",
       "-",
-      "- only",
-      "german retail federation (hde)"
+      "- only"
     ]
   },
   {
@@ -676,6 +719,35 @@
     ]
   },
   {
+    "slug": "reusing-textile-fibre-endlessly",
+    "filename": "circularity-waste/reusing-textile-fibre-endlessly.md",
+    "label": "Reusing Textile Fibre Endlessly",
+    "summary": "Reju, Technip Energies, polyester recycling, PET textiles, textile-to-textile recycling, chemical recycling, used clothes, virgin polyester, half the CO2 emissions, upcycling, Frankfurt am Main demonstrator, Germany, NIKI programme, 135 million euros, Chemelot, Sittard-Geleen, Netherlands, Lacq, Pyrénées-Atlantiques, 1% of PET textile waste recycled, Antex Spain, Ultexa Honduras, Nouvelles Fibres Textiles",
+    "category": "circularity-waste",
+    "tags": [
+      "fashion",
+      "circularity",
+      "recycle",
+      "cool-companies",
+      "france",
+      "netherlands"
+    ],
+    "keywords": [
+      "editorial summary",
+      "magazine",
+      "issue",
+      "page",
+      "original title",
+      "author",
+      "photo credit",
+      "website",
+      "translated from french",
+      "pet",
+      "\"deux fois inférieures\"",
+      "upcycling"
+    ]
+  },
+  {
     "slug": "seaqual-ocean-plastic-fashion",
     "filename": "circularity-waste/seaqual-ocean-plastic-fashion.md",
     "label": "Seaqual: Turning Ocean Plastic into Fashion",
@@ -701,9 +773,12 @@
     "slug": "adaptation-and-resilience",
     "filename": "climate-adaptation/Adaptation and Resilience.md",
     "label": "Climate Adaptation and Resilience: Why It Matters and What Is at Stake",
-    "summary": "Climate change is already reshaping the world we live in, and reducing emissions alone is not enough. Alongside mitigation, societies must adapt to impacts that are now unavoidable. This article explores two key concepts: adaptation, which refers to the concrete actions taken in response to climate risks, and resilience, which describes the capacity of a system to absorb and recover from shocks. Resilience is never universal. It depends on who is affected, what type of stress is involved, and over what timeframe. Building resilience for today's risks can sometimes create new vulnerabilities tomorrow. Food systems illustrate this challenge particularly well. Responsible for up to 37% of global greenhouse gas emissions, and increasingly threatened by drought, heat, and extreme weather, food systems sit at the heart of the climate adaptation challenge. Crop yields are already falling, hunger is rising again after decades of progress, and the most exposed regions, particularly in South and Southeast Asia and Sub-Saharan Africa, have the fewest resources to respond.",
+    "summary": "Climate change is already reshaping the world we live in, and reducing emissions alone is not enough. Alongside mitigation, societies must adapt to impacts that are now unavoidable. This article explores two key concepts: adaptation, which refers to the concrete actions taken in response to climate risks, and resilience, which describes the capacity of a system to absorb and recover from shocks. Resilience is never universal. It depends on who is affected, what type of stress is involved, and over what timeframe. Building resilience for today's risks can sometimes create new vulnerabilities tomorrow. Food systems illustrate this challenge particularly well. Responsible for up to 37% of global greenhouse gas emissions, and increasingly threatened by drought, heat, and extreme weather, food systems sit at the heart of the climate adaptation challenge. Crop yields are already falling, hunger is rising again after decades of progress, and the most exposed regions, particularly in South and Southeast Asia and Sub-Saharan Africa, have the fewest resources to respond. Also covers: artificial intelligence for adaptation, AI flood-risk modelling, AI weather forecasting, AI literacy, adaptation workforce skills, COP31 Antalya AI Pledge, Canada National Adaptation Strategy.",
     "category": "climate-adaptation",
-    "tags": [],
+    "tags": [
+      "adaptation",
+      "science"
+    ],
     "keywords": [
       "resilience",
       "adaptation",
@@ -715,8 +790,8 @@
       "means",
       "response",
       "report",
-      "reducing",
-      "social"
+      "weather",
+      "reducing"
     ]
   },
   {
@@ -843,9 +918,13 @@
     "slug": "climate-and-finance-why-money-is-at-the-heart-of-the-climate-crisis",
     "filename": "climate-finance/Climate and Finance - Why Money Is at the Heart of the Climate Crisis.md",
     "label": "Climate and Finance: Why Money Is at the Heart of the Climate Crisis",
-    "summary": "Finance sits at the heart of the climate crisis, yet it rarely gets the attention it deserves in public debate. Addressing climate change at the scale required will cost trillions of dollars every year, and neither governments nor private investors are currently deploying capital fast enough. At the same time, the world's largest banks and financial institutions continue to direct enormous sums toward fossil fuels, often while publicly committing to net zero. This article explores the full landscape of climate finance: how public and private money flows today, where the gaps are, and where progress is being made. It covers key instruments including green bonds, ESG investing, debt-for-climate swaps, and venture capital, alongside their limitations and the persistent problem of greenwashing. It also looks at what individuals can do, because personal banking and investment choices have a more direct climate impact than most people realise. Finance can be a powerful lever for climate action. Whether it becomes one depends on the choices made by governments, institutions, and ordinary people alike.",
+    "summary": "Finance sits at the heart of the climate crisis, yet it rarely gets the attention it deserves in public debate. Addressing climate change at the scale required will cost trillions of dollars every year, and neither governments nor private investors are currently deploying capital fast enough. At the same time, the world's largest banks and financial institutions continue to direct enormous sums toward fossil fuels, often while publicly committing to net zero. This article explores the full landscape of climate finance: how public and private money flows today, where the gaps are, and where progress is being made. It covers key instruments including green bonds, ESG investing, debt-for-climate swaps, and venture capital, alongside their limitations and the persistent problem of greenwashing. It also looks at what individuals can do, because personal banking and investment choices have a more direct climate impact than most people realise. Finance can be a powerful lever for climate action. Whether it becomes one depends on the choices made by governments, institutions, and ordinary people alike. Keywords: Goldman Sachs $750 billion sustainable finance target, HSBC climate targets, anti-ESG backlash, green bonds, debt-for-climate swaps, Green Climate Fund, climate tech venture capital, bitcoin energy use, greener bank.",
     "category": "climate-finance",
-    "tags": [],
+    "tags": [
+      "finance",
+      "esg",
+      "greenwashing"
+    ],
     "keywords": [
       "money",
       "both grew by around 7% a year",
@@ -857,8 +936,8 @@
       "finance",
       "dollars",
       "trillion",
-      "fossil",
-      "green"
+      "green",
+      "fossil"
     ]
   },
   {
@@ -1044,7 +1123,7 @@
     "slug": "global-impact-of-climate-change",
     "filename": "climate-science/Global Impact of Climate Change.md",
     "label": "Global Impact of Climate Change: 1.5°C, Tipping Points and What's Already Happening",
-    "summary": "1.5 degrees Celsius threshold, Paris Agreement, net-zero emissions, carbon budget, Shared Socioeconomic Pathways, SSPs, Integrated Assessment Models, Arctic amplification, ocean heat uptake, ocean acidification, extreme precipitation, glacier retreat, Greenland ice sheet, Antarctic sea ice, sea-level rise, AMOC Atlantic overturning circulation, tipping points, carbon cycle feedbacks, permafrost thaw, coral bleaching, warm-water coral dieback, aerosols cooling effect, Climate Action Tracker, 2026 record year El Niño, 1.37C long-term warming, Earth energy imbalance, safe temperature for ice 1C, Arctic sea ice minimum 2026",
+    "summary": "1.5 degrees Celsius threshold, Paris Agreement, net-zero emissions, carbon budget, Shared Socioeconomic Pathways, SSPs, Integrated Assessment Models, Arctic amplification, ocean heat uptake, ocean acidification, extreme precipitation, glacier retreat, Greenland ice sheet, Antarctic sea ice, sea-level rise, AMOC Atlantic overturning circulation, tipping points, carbon cycle feedbacks, permafrost thaw, coral bleaching, warm-water coral dieback, aerosols cooling effect, Climate Action Tracker, 2026 record year El Niño, 1.37C long-term warming, Earth energy imbalance, safe temperature for ice 1C, Arctic sea ice minimum 2026, November 2026 first month above 2C",
     "category": "climate-science",
     "tags": [
       "science",
@@ -1421,7 +1500,7 @@
     "slug": "record-hot-ocean-el-nino-2026",
     "filename": "climate-science/record-hot-ocean-el-nino-2026.md",
     "label": "A Record-Hot Ocean, Rising Seas, and the 2026 El Niño",
-    "summary": "ocean heat content, El Niño 2026, NOAA declaration, WMO outlook, Copernicus Marine 21C record, marine heatwaves 82% of ocean, Mediterranean marine heatwave, 12 Hiroshima bombs per second, Nature Communications deep ocean 40-80% extreme El Niños, Carlo Buontempo uncharted territory, fourth global coral bleaching, IPCC coral 70-90% at 1.5C and over 99% at 2C, Peru anchoveta collapse, High Seas Treaty January 2026, Ocean Observatories Initiative Trump reversal, ship-tracks sulphur 2020 rule, blue carbon, Daniel Swain atmospheric rivers, methane short-lived pollutants, clean energy 2-to-1 investment, record El Niño Niño3.4 September 2026, 4C December peak, strongest in a millennium, 2027 forecast 1.74C, WFP 49 million acute hunger, India monsoon deficit, Atlantic hurricanes suppressed Pacific cyclone record",
+    "summary": "ocean heat content, El Niño 2026, NOAA declaration, WMO outlook, Copernicus Marine 21C record, marine heatwaves 82% of ocean, Mediterranean marine heatwave, 12 Hiroshima bombs per second, Nature Communications deep ocean 40-80% extreme El Niños, Carlo Buontempo uncharted territory, fourth global coral bleaching, IPCC coral 70-90% at 1.5C and over 99% at 2C, Peru anchoveta collapse, High Seas Treaty January 2026, Ocean Observatories Initiative Trump reversal, ship-tracks sulphur 2020 rule, blue carbon, Daniel Swain atmospheric rivers, methane short-lived pollutants, clean energy 2-to-1 investment, record El Niño Niño3.4 September 2026, 4C December peak, strongest in a millennium, 2027 forecast 1.74C, WFP 49 million acute hunger, India monsoon deficit, Atlantic hurricanes suppressed Pacific cyclone record, November 2026 first month above 2C, Niño 3.4 30.02C, record sea surface anomaly 20.92C, Indonesia wildfire haze, California coastal flooding, Los Angeles stormwater capture 3.3 billion gallons, IMO 2020 forcing 0.3 W/m2",
     "category": "climate-science",
     "tags": [
       "science",
@@ -2323,18 +2402,20 @@
     "slug": "net-zero-target-explained",
     "filename": "concepts/key-ideas/Net-Zero target explained.md",
     "label": "Net-Zero Target Explained",
-    "summary": "net zero, carbon neutral, climate neutral, GHG neutral, IPCC 1.5C pathway, 2050 target, 45% emissions cut by 2030, carbon budget, carbon sinks, ocean and forest sinks, durable net zero, thermal equilibrium, radiative equilibrium, atmospheric CO2 concentration, ppm to gigatonnes conversion, IEA Net Zero Roadmap, UNEP Emissions Gap Report",
+    "summary": "net zero, carbon neutral, climate neutral, GHG neutral, IPCC 1.5C pathway, 2050 target, 45% emissions cut by 2030, carbon budget, carbon sinks, ocean and forest sinks, durable net zero, thermal equilibrium, radiative equilibrium, atmospheric CO2 concentration, ppm to gigatonnes conversion, IEA Net Zero Roadmap, UNEP Emissions Gap Report, corporate net-zero claims, UNFCCC Net-zero Recognition Framework, NAZCA portal, Exponential Roadmap Initiative, transition plans",
     "category": "concepts",
     "tags": [
       "key-ideas",
       "carbon",
       "science",
-      "energy-transition"
+      "energy-transition",
+      "greenwashing"
     ],
     "keywords": [
       "net zero",
       "net-zero co2 by 2050",
       "durable net zero",
+      "net-zero recognition framework",
       "5.5 gtc per year",
       "source",
       "sink",
@@ -2342,8 +2423,7 @@
       "zero",
       "atmosphere",
       "https",
-      "warming",
-      "around"
+      "warming"
     ]
   },
   {
@@ -2375,7 +2455,7 @@
     "slug": "the-economics-of-climate-change-and-carbon-pricing",
     "filename": "concepts/key-ideas/The Economics of Climate Change and Carbon Pricing.md",
     "label": "The Economics of Climate Change and Carbon Pricing",
-    "summary": "environmental economics, GDP, human wellbeing, unpaid labour, social capital, ecological economics, market failure, tragedy of the commons, exploitation mindset, carbon pricing, carbon markets, carbon taxes, EU ETS Emissions Trading System, World Bank State and Trends of Carbon Pricing, Social Cost of Carbon SCC, Integrated Assessment Models, Climate Impact Lab, Gilets Jaunes protests, carbon leakage, equity and justice in carbon pricing, UNEP Hidden assets 2026, air pollution co-benefits, benefit-cost ratio 15 to 1, internal rate of return 60%, PM2.5 premature deaths, cost of delay $1.5 trillion a year, methane, clean cooking",
+    "summary": "environmental economics, GDP, human wellbeing, unpaid labour, social capital, ecological economics, market failure, tragedy of the commons, exploitation mindset, carbon pricing, carbon markets, carbon taxes, EU ETS Emissions Trading System, World Bank State and Trends of Carbon Pricing, Social Cost of Carbon SCC, Integrated Assessment Models, Climate Impact Lab, Gilets Jaunes protests, carbon leakage, equity and justice in carbon pricing, UNEP Hidden assets 2026, air pollution co-benefits, benefit-cost ratio 15 to 1, internal rate of return 60%, PM2.5 premature deaths, cost of delay $1.5 trillion a year, methane, clean cooking, abatement cost, cost per tonne avoided, Christian Gollier, France carbon value Quinet 256 euros, MaPrimeRénov, heat pumps, electric cars, UK shadow price of carbon, Sweden carbon tax, EU ETS revision December 2026",
     "category": "concepts",
     "tags": [
       "carbon",
@@ -2394,8 +2474,8 @@
       "carbon leakage",
       "social cost of carbon (scc)",
       "climate impact lab",
-      "every dollar invested returns around $15",
-      "pricing"
+      "abatement cost",
+      "every dollar invested returns around $15"
     ]
   },
   {
@@ -2671,6 +2751,92 @@
     ]
   },
   {
+    "slug": "fresh-water-a-resource-under-pressure",
+    "filename": "eu-hub/fresh-water-a-resource-under-pressure.md",
+    "label": "Fresh Water: A Resource Under Pressure",
+    "summary": "fresh water, 3% of Earth's water, 1.4 billion km3, glaciers and ice caps 70%, groundwater 29%, lakes and rivers 1%, continental water storage, catchment areas below normal, global glacier mass loss 1,400 gigatonnes 2023 to 2025, France drought restrictions crisis level, water withdrawals 29 billion m3, cooling power stations, nuclear, navigation canals, irrigation, drinking water, leaking pipes 1 litre in 5, water bill 49 euro a month, 143 litres per person per day, Datagora, Écologie 360",
+    "category": "eu-hub",
+    "tags": [
+      "france",
+      "adaptation",
+      "agriculture",
+      "energy",
+      "nature"
+    ],
+    "keywords": [
+      "editorial summary",
+      "magazine",
+      "issue",
+      "pages",
+      "format",
+      "original title",
+      "infographic",
+      "data sources",
+      "translated from french",
+      "1.4 billion km³",
+      "salt water",
+      "fresh water"
+    ]
+  },
+  {
+    "slug": "how-to-decarbonise-quickly-and-at-lower-cost",
+    "filename": "eu-hub/how-to-decarbonise-quickly-and-at-lower-cost.md",
+    "label": "How to Decarbonise Quickly and at Lower Cost",
+    "summary": "abatement cost, cost per tonne of CO2 avoided, Christian Gollier, François-Xavier Oliveau, Écologie & Solutions think tank, Christophe Doré, France climate policy, electric cars, heat pumps, oil boilers, subsidies, rules and bans, insulation, co-benefits, health, economic independence, 110 km/h motorway speed limit, Paris-Toulouse train versus plane, value of travel time, holiday homes",
+    "category": "eu-hub",
+    "tags": [
+      "france",
+      "energy-transition",
+      "ev",
+      "buildings",
+      "transport",
+      "finance"
+    ],
+    "keywords": [
+      "editorial summary",
+      "magazine",
+      "issue and page",
+      "original title",
+      "author",
+      "report discussed",
+      "photo credit",
+      "translated from french",
+      "to download",
+      "abatement cost",
+      "the full report is already in the vault",
+      "\"voiture thermique\""
+    ]
+  },
+  {
+    "slug": "the-unstoppable-rise-of-low-carbon-cement",
+    "filename": "eu-hub/the-unstoppable-rise-of-low-carbon-cement.md",
+    "label": "The Unstoppable Rise of Low-Carbon Cement",
+    "summary": "Hoffmann Green Cement, Vendée, Bournezeau, France, clinker-free cement, 0% clinker, low-carbon cement, 200 kg CO2 per tonne, 800 to 900 kg CO2 classic cement, blast furnace slag, clay, crushed scallop shells, cold activation, Portland cement, Julien Blanchard, Bricomarché, Trecobat 800 houses, wind turbine foundation, Plaine des Moulins, Jazeneuil, 50,000 tonnes 2025, 0.3% of French market, 100,000 tonnes 2026, curing",
+    "category": "eu-hub",
+    "tags": [
+      "building-industry",
+      "industry",
+      "carbon",
+      "cool-companies",
+      "france",
+      "buildings"
+    ],
+    "keywords": [
+      "editorial summary",
+      "magazine",
+      "issue",
+      "page",
+      "original title",
+      "author",
+      "photo credit",
+      "website",
+      "translated from french",
+      "title",
+      "clinker",
+      "portland cement"
+    ]
+  },
+  {
     "slug": "vineyards-adapting-fast",
     "filename": "eu-hub/vineyards-adapting-fast.md",
     "label": "France: vineyards adapting fast to climate change",
@@ -2695,6 +2861,35 @@
       "french",
       "trees",
       "agroforestry"
+    ]
+  },
+  {
+    "slug": "what-the-french-really-want-from-ecology",
+    "filename": "eu-hub/what-the-french-really-want-from-ecology.md",
+    "label": "What the French Really Want from Ecology",
+    "summary": "Ifop survey, Fondation Jean-Jaurès, Urba 2000, Jérôme Fourquet, Mathilde Tchounikine, French public opinion on ecology, practical ecology, nature and biodiversity protection, food quality, health, building insulation, waste management, clean farming, clean energy, soft mobility, electric car, Paris region Île-de-France versus rural France, trust in citizens and mayors, local action, water, forests, air, floods and droughts, water shortages, young people, adaptation, air conditioning, water filters, working-class suburbs",
+    "category": "eu-hub",
+    "tags": [
+      "france",
+      "behaviour",
+      "biodiversity",
+      "adaptation",
+      "food",
+      "nature"
+    ],
+    "keywords": [
+      "editorial summary",
+      "magazine",
+      "issue",
+      "pages",
+      "original title",
+      "author",
+      "survey",
+      "translated from french",
+      "pull quote",
+      "survey method",
+      "ifop",
+      "jérôme fourquet"
     ]
   },
   {
@@ -3289,7 +3484,7 @@
     "slug": "paris-agreement-ndc-where-are-we-10-years-later",
     "filename": "legislation-policy/Paris Agreement - NDC - where are we 10 years later?.md",
     "label": "Paris Agreement - NDC - Where Are We 10 Years Later?",
-    "summary": "Nationally Determined Contributions, NDCs, Paris Agreement 10th anniversary, COP30, emissions gap, global mutirao, AOSIS, Like-Minded Developing Countries, LMDCs, China NDC, India NDC, United States withdrawal, agriculture and food systems, blue NDC challenge, ocean climate action, Paris Performance Ranking, University of Liege, Degroof Petercam, Austria, Germany, Ireland adaptation ranking, 1.5C target, 2026 NDC Synthesis Report, 127 new NDCs 154 Parties, 6 percent cut by 2035, Biennial Transparency Reports, National Adaptation Plans, USD 100 billion goal, USD 1.9 trillion climate finance",
+    "summary": "Nationally Determined Contributions, NDCs, Paris Agreement 10th anniversary, COP30, emissions gap, global mutirao, AOSIS, Like-Minded Developing Countries, LMDCs, China NDC, India NDC, United States withdrawal, agriculture and food systems, blue NDC challenge, ocean climate action, Paris Performance Ranking, University of Liege, Degroof Petercam, Austria, Germany, Ireland adaptation ranking, 1.5C target, 2026 NDC Synthesis Report, 127 new NDCs 154 Parties, 6 percent cut by 2035, Biennial Transparency Reports, National Adaptation Plans, USD 100 billion goal, USD 1.9 trillion climate finance, Democratic Republic of the Congo DRC 2035 NDC, business-as-usual baseline, conditional and unconditional targets, forest-based pledges",
     "category": "legislation-policy",
     "tags": [
       "cop30",
@@ -3304,12 +3499,12 @@
       "2.3 to 2.5°c of warming by 2100",
       "alliance of small island states (aosis)",
       "93% of new ndcs",
+      "business-as-usual",
       "127 new ndcs",
       "countries",
       "ndcs",
       "paris",
-      "agreement",
-      "plans"
+      "agreement"
     ]
   },
   {
@@ -3466,7 +3661,7 @@
     "slug": "cop17-biodiversity-yerevan-2026",
     "filename": "legislation-policy/cop17-biodiversity-yerevan-2026.md",
     "label": "COP17 Biodiversity (Yerevan, 2026): the first progress check on the global nature targets",
-    "summary": "COP17 Biodiversity Yerevan Armenia 19-30 October 2026 Taking Action for Nature, Kunming-Montreal Global Biodiversity Framework 23 targets, 30x30 protect 30 percent land sea Target 3, restore 30 percent Target 2, pesticides fertilisers Target 7, harmful subsidies $500 billion Target 18, nature finance $200 billion Target 19, Cali Fund digital genetic data, COP16 Cali 2024 Rome 2025, NBSAPs national plans Seventh National Reports 125 of 196, IPBES Nexus Assessment 71 response options, Rio Conventions climate desertification COP31, EU Nature Restoration Law 2026, Ireland 4th National Biodiversity Action Plan, Aichi targets failure, halfway point 2022-2030, Article 8(j) Subsidiary Body rules of procedure adopted, Indigenous Peoples and local communities, traditional knowledge",
+    "summary": "COP17 Biodiversity Yerevan Armenia 19-30 October 2026 Taking Action for Nature, Kunming-Montreal Global Biodiversity Framework 23 targets, 30x30 protect 30 percent land sea Target 3, restore 30 percent Target 2, pesticides fertilisers Target 7, harmful subsidies $500 billion Target 18, nature finance $200 billion Target 19, Cali Fund digital genetic data, COP16 Cali 2024 Rome 2025, NBSAPs national plans Seventh National Reports 125 of 196, IPBES Nexus Assessment 71 response options, Rio Conventions climate desertification COP31, EU Nature Restoration Law 2026, Ireland 4th National Biodiversity Action Plan, Aichi targets failure, halfway point 2022-2030, Article 8(j) Subsidiary Body rules of procedure adopted, Indigenous Peoples and local communities, traditional knowledge, UK 3 of 23 targets, River Wensum chalk rivers, Darwin Initiative cuts, biodiversity net gain, bottom trawling, Netherlands nitrogen protests",
     "category": "legislation-policy",
     "tags": [
       "biodiversity",
@@ -3544,9 +3739,16 @@
     "slug": "cop31-antalya-outcomes-2026",
     "filename": "legislation-policy/cop31-antalya-outcomes-2026.md",
     "label": "What COP31 decided: the outcomes of the Antalya climate talks",
-    "summary": "COP31 outcomes Antalya Türkiye 9-22 November 2026, longest COP ever, Antalya Pact cover decision rejected, no consensus, Murat Kurum, Chris Bowen, dual presidency Türkiye Australia, transition away from fossil fuels UAE Consensus recalled in its entirety, Saudi Arabia Russia Arab Group, progressive coalition 130 countries, EU Panama Norway UK Vanuatu Marshall Islands Belize objections, Darragh O'Brien Ireland, carbon capture CCUS gigatonne scale 2.5 gigatonnes, 700 CCUS lobbyists, 35 by 35 electrification China Australia joint statement, just transition mechanism Belém-Antalya deferred to 2027, loss and damage fund $2.8bn requests $342m, tripling adaptation finance $120bn baseline 2019, NCQG $300bn, Adaptation Fund board, mitigation work programme blocked, 1.5C overshoot dialogue, Pacific Resilience Facility, Santa Marta TAFF Tuvalu Ireland 2027 roadmaps 25 countries, Colombia withdraws, Antalya AI Pledge nine countries, CAAD disinformation survey, COP32 Addis Ababa Ethiopia, Copenhagen The Hague precedent",
+    "summary": "COP31 outcomes Antalya Türkiye 9-22 November 2026, longest COP ever, Antalya Pact cover decision rejected, no consensus, Murat Kurum, Chris Bowen, dual presidency Türkiye Australia, transition away from fossil fuels UAE Consensus recalled in its entirety, Saudi Arabia Russia Arab Group, progressive coalition 130 countries, EU Panama Norway UK Vanuatu Marshall Islands Belize objections, Darragh O'Brien Ireland, carbon capture CCUS gigatonne scale 2.5 gigatonnes, 700 CCUS lobbyists, 35 by 35 electrification China Australia joint statement, just transition mechanism Belém-Antalya deferred to 2027, loss and damage fund $2.8bn requests $342m, tripling adaptation finance $120bn baseline 2019, NCQG $300bn, Adaptation Fund board, mitigation work programme blocked, 1.5C overshoot dialogue, Pacific Resilience Facility, Santa Marta TAFF Tuvalu Ireland 2027 roadmaps 25 countries, Colombia withdraws, Antalya AI Pledge nine countries, CAAD disinformation survey, COP32 Addis Ababa Ethiopia, Copenhagen The Hague precedent, at least 32 countries rejected, Prince Abdulaziz bin Salman, EU ETS revision Brussels 12 December 2026, Italy Poland, Sweden Germany Netherlands Denmark Finland, Emma Ytterell",
     "category": "legislation-policy",
-    "tags": [],
+    "tags": [
+      "diplomacy",
+      "fossil-fuels",
+      "finance",
+      "adaptation",
+      "electrification",
+      "carbon-removal"
+    ],
     "keywords": [
       "murat kurum",
       "chris bowen",
@@ -5194,7 +5396,7 @@
     "slug": "environmental-impact-of-football-world-cups",
     "filename": "sectors/Environmental Impact of football world cups.md",
     "label": "Environmental Impact of Football World Cups",
-    "summary": "carbon footprint, World Cup 2026, Russia 2018, Qatar 2022, spectator air travel, stadium construction, cooling, SAF, wet-bulb temperature, heat stress, hydration breaks, climate adaptation, sport, football, FIFA, WBGT, heat risk, athlete performance, North America, Mexico, Canada, extreme heat, boycott, public transport, Saudi Aramco, sportswashing, greenwashing, FIFA sponsorship, fossil fuel, petrostate, SGR, Scientists for Global Responsibility, University of Manchester, 30 million tonnes, flooding, wet winters, University of Bristol, Oscar Berglund, Saudi Arabia 2034, Infantino, private jet, Gulfstream, 516 tonnes, 78 people, BBC Verify, FlightRadar24, leadership, net zero, 9 million tonnes, FIFPRO, wet-bulb globe temperature thresholds, Telemundo, Vanessa Hauc, Enzo Fernandez, Miami heat, Kansas City heat, tennis cooling breaks, LA Marathon, UN Sports for Climate Action Framework, UNFCCC complaint, record of failure, New Weather Institute, Fossil Free Football, FairSquare, 2030 World Cup six countries 64 teams, 2027 women's World Cup",
+    "summary": "carbon footprint, World Cup 2026, Russia 2018, Qatar 2022, spectator air travel, stadium construction, cooling, SAF, wet-bulb temperature, heat stress, hydration breaks, climate adaptation, sport, football, FIFA, WBGT, heat risk, athlete performance, North America, Mexico, Canada, extreme heat, boycott, public transport, Saudi Aramco, sportswashing, greenwashing, FIFA sponsorship, fossil fuel, petrostate, SGR, Scientists for Global Responsibility, University of Manchester, 30 million tonnes, flooding, wet winters, University of Bristol, Oscar Berglund, Saudi Arabia 2034, Infantino, private jet, Gulfstream, 516 tonnes, 78 people, BBC Verify, FlightRadar24, leadership, net zero, 9 million tonnes, FIFPRO, wet-bulb globe temperature thresholds, Telemundo, Vanessa Hauc, Enzo Fernandez, Miami heat, Kansas City heat, tennis cooling breaks, LA Marathon, UN Sports for Climate Action Framework, UNFCCC complaint, record of failure, New Weather Institute, Fossil Free Football, FairSquare, 2030 World Cup six countries 64 teams, 2027 women's World Cup, Aramco Stadium, Al Khobar, Al-Ahsa 50C, 14 new stadiums, inland desert amplification, Climate World Cup, Barney Ronay",
     "category": "sectors",
     "tags": [
       "sport",
@@ -5297,7 +5499,7 @@
     "slug": "facts-about-chocolate-and-cacao",
     "filename": "sectors/agriculture-food/FACTS about CHOCOLATE and CACAO.md",
     "label": "FACTS about Chocolate and Cacao",
-    "summary": "cacao farming, chocolate carbon footprint, chocolate water footprint, cocoa child labour, cocoa farmer income, World Cocoa Foundation, Cocoa Barometer, Ivory Coast, Ghana, deforestation, cacao price surge 2024, El Nino, swollen shoot virus, black pod disease, EUDR, Planet A Foods, ChoViva, cocoa-free chocolate, Tony's Chocolonely, Barry Callebaut, slave-free chocolate, Beyond Good, Madagascar, flavonoids, epicatechin, theobromine",
+    "summary": "cacao farming, chocolate carbon footprint, chocolate water footprint, cocoa child labour, cocoa farmer income, World Cocoa Foundation, Cocoa Barometer, Ivory Coast, Ghana, deforestation, cacao price surge 2024, El Nino, swollen shoot virus, black pod disease, EUDR, Planet A Foods, ChoViva, cocoa-free chocolate, Tony's Chocolonely, Barry Callebaut, slave-free chocolate, Beyond Good, Madagascar, flavonoids, epicatechin, theobromine, Christmas chocolate, shrinkflation, skimpflation, Quality Street, Celebrations, Roses, Terry's Chocolate Orange, Toblerone, ECIU, household food prices",
     "category": "sectors",
     "tags": [
       "food",
@@ -5306,6 +5508,7 @@
       "greenwashing"
     ],
     "keywords": [
+      "shrinkflation",
       "planet a foods",
       "tony's chocolonely",
       "beyond good",
@@ -5315,9 +5518,8 @@
       "cacao",
       "water",
       "news",
-      "tony's",
-      "good",
-      "industry"
+      "theguardian",
+      "price"
     ]
   },
   {
@@ -5561,6 +5763,35 @@
     ]
   },
   {
+    "slug": "going-vegetarian",
+    "filename": "sectors/agriculture-food/going-vegetarian.md",
+    "label": "Going Vegetarian?",
+    "summary": "vegetarian diet, flexitarianism, meat consumption France down 6 percent, plant protein, pulses, soya, tofu, dairy, eggs, India 30 to 40 percent vegetarian, livestock 14 percent greenhouse gas emissions, beef 99.5 kg CO2e per kg, eggs 4.7 kg, tofu 3.2 kg, methane, deforestation soya feed, water pollution, animal welfare industrial farming, Peter Singer Animal Liberation, halve plate carbon footprint, meat-free days",
+    "category": "sectors",
+    "tags": [
+      "food",
+      "agriculture",
+      "methane",
+      "behaviour",
+      "individual-actions",
+      "france"
+    ],
+    "keywords": [
+      "editorial summary",
+      "magazine",
+      "issue",
+      "pages",
+      "section",
+      "original title",
+      "author",
+      "translated from french",
+      "further reading (à consulter)",
+      "\"adieu veau, vache, cochon...\"",
+      "co2e",
+      "cqfd"
+    ]
+  },
+  {
     "slug": "pet-food-climate-impact",
     "filename": "sectors/agriculture-food/pet-food-climate-impact.md",
     "label": "Pet food and climate: the overlooked slice of the agricultural footprint",
@@ -5591,7 +5822,7 @@
     "slug": "ai-emissions-and-corporate-responsibility",
     "filename": "sectors/digital/AI Emissions and Corporate Responsibility.md",
     "label": "AI Emissions and Corporate Responsibility",
-    "summary": "AI emissions, LLM carbon footprint, GPU electricity, inference vs training, data centres, Jevons paradox, AI procurement, vendor evaluation, renewable energy, PPA, REC, scope 2, carbon intensity, grid decarbonisation, AI and sustainability, measuring AI emissions, token count, model ID, corporate sustainability, AI efficiency, right-sizing models, context stuffing, sustainability AI tools",
+    "summary": "AI emissions, LLM carbon footprint, GPU electricity, inference vs training, data centres, Jevons paradox, AI procurement, vendor evaluation, renewable energy, PPA, REC, scope 2, carbon intensity, grid decarbonisation, AI and sustainability, measuring AI emissions, token count, model ID, corporate sustainability, AI efficiency, right-sizing models, context stuffing, sustainability AI tools, OpenAI, ClientEarth, Leitmotiv, UN human rights complaint, emissions disclosure",
     "category": "sectors",
     "tags": [
       "ai",
@@ -5905,7 +6136,7 @@
     "slug": "ai-data-centre-energy-crisis",
     "filename": "sectors/digital/ai-data-centre-energy-crisis.md",
     "label": "AI Data Centres and the Energy Crisis",
-    "summary": "data centres, datacentres, datacenter, datacentre, AI energy demand, gas generators, National Grid, UK clean power 2030, carbon emissions underestimate, Ofgem, Foxglove, Carbon Brief, Ireland data centres, hidden datacentre tax, household electricity bills, Friends of the Earth, Beyond Fossil Fuels, renewable energy, Jevons paradox, fossil gas, grid congestion, AI infrastructure, data centre location, water cooling, offshore wind, power demand, Slough datacentre cluster, urban heat island, Cambridge research, Marinoni, waste heat recovery, 9C local heat increase, hyperscale, AI chips cooling, Water UK fatally flawed forecasts, 125 Affinity Water datacentres, 3 million litres per day, drought hierarchy, critical national infrastructure designation, Jon Chappel, Oliver Hayes Global Action Plan, House of Lords 5bn litre shortfall 2055, Wapseys Wood, Quest Park, ExxonMobil UK emissions comparison, NSIP nationally significant infrastructure project, Caroline Lucas, ClientEarth, PFAS forever chemicals, two-phase cooling, TFA trifluoroacetic acid, Meta RE100 exit, natural gas power purchase agreements, InfluenceMap AI fossil fuel arguments, UN Priorities for Action on AI and Climate Information Integrity, COP31, AI footprint disclosure energy water land, US hyperscale data centres 82 TWh, 1.8 percent of US electricity, 25.7 million tonnes CO2",
+    "summary": "data centres, datacentres, datacenter, datacentre, AI energy demand, gas generators, National Grid, UK clean power 2030, carbon emissions underestimate, Ofgem, Foxglove, Carbon Brief, Ireland data centres, hidden datacentre tax, household electricity bills, Friends of the Earth, Beyond Fossil Fuels, renewable energy, Jevons paradox, fossil gas, grid congestion, AI infrastructure, data centre location, water cooling, offshore wind, power demand, Slough datacentre cluster, urban heat island, Cambridge research, Marinoni, waste heat recovery, 9C local heat increase, hyperscale, AI chips cooling, Water UK fatally flawed forecasts, 125 Affinity Water datacentres, 3 million litres per day, drought hierarchy, critical national infrastructure designation, Jon Chappel, Oliver Hayes Global Action Plan, House of Lords 5bn litre shortfall 2055, Wapseys Wood, Quest Park, ExxonMobil UK emissions comparison, NSIP nationally significant infrastructure project, Caroline Lucas, ClientEarth, PFAS forever chemicals, two-phase cooling, TFA trifluoroacetic acid, Meta RE100 exit, natural gas power purchase agreements, InfluenceMap AI fossil fuel arguments, UN Priorities for Action on AI and Climate Information Integrity, COP31, AI footprint disclosure energy water land, US hyperscale data centres 82 TWh, 1.8 percent of US electricity, 25.7 million tonnes CO2, OpenAI, ChatGPT, ClientEarth, Leitmotiv, UN Human Rights Council complaint, 115.78 million tonnes CO2e",
     "category": "sectors",
     "tags": [
       "ai",
@@ -6078,9 +6309,14 @@
     "slug": "cement-and-concrete-a-hidden-climate-problem",
     "filename": "sectors/industry/Cement and Concrete - A Hidden Climate Problem.md",
     "label": "Cement and Concrete: A Hidden Climate Problem",
-    "summary": "|-",
+    "summary": "concrete, cement, clinker, 8% of global emissions, 4 billion tonnes cement, 10 billion tonnes concrete, 660 kg CO2 per tonne, process emissions, limestone calcination, kiln, urban heat island, sand extraction, air quality, GCCA 2030 targets, clinker substitution, fly ash, GGBS slag, LC3 calcined clay, Seratech olivine, carbon capture and storage, Heidelberg Materials Brevik, Longship, Ecocem, Brimstone, CarbonBuilt, Fortera, microwave plasma clinker, recycled concrete, UC Berkeley, Hoffmann Green Cement, clinker-free cement, timber construction, China, India",
     "category": "sectors",
-    "tags": [],
+    "tags": [
+      "building-industry",
+      "carbon",
+      "science",
+      "industry"
+    ],
     "keywords": [
       "4 billion tonnes",
       "10 billion tonnes",
@@ -6266,7 +6502,7 @@
     "slug": "long-haul-shipping",
     "filename": "sectors/transport/Long-Haul Shipping.md",
     "label": "Long-Haul Shipping",
-    "summary": "maritime shipping emissions, electric cargo ships, battery electric ships, hydrogen shipping, wind-powered cargo ships, green ammonia, nitrogen cycle, International Maritime Organization, IMO carbon intensity targets, onboard carbon capture, Seabound, sailing cargo ships, fossil fuel tonnage, hard-to-decarbonise sectors",
+    "summary": "maritime shipping emissions, electric cargo ships, battery electric ships, hydrogen shipping, wind-powered cargo ships, green ammonia, nitrogen cycle, International Maritime Organization, IMO carbon intensity targets, onboard carbon capture, Seabound, sailing cargo ships, fossil fuel tonnage, hard-to-decarbonise sectors, IMO 2020 sulphur cap, sulphate aerosols, ship tracks, unmasked warming, air pollution deaths",
     "category": "sectors",
     "tags": [
       "shipping",
@@ -6566,7 +6802,7 @@
     "slug": "ev-progress",
     "filename": "solutions/electrification/EV Progress.md",
     "label": "EV Progress",
-    "summary": "electric vehicle sales, EV adoption, Europe EV sales slowdown, US EV growth, China EV market share, EV fleet size, CO2 avoided by EVs, coal plant equivalence, Tim Lenton, Positive Tipping Points, Norway EV tipping point, Morten Harket A-ha, total cost of ownership parity, purchase price parity China, BYD, Dieselgate Volkswagen, ZEV mandates, battery learning rate 20 percent, electric two and three wheelers, India electric rickshaws, Kenya electric motorbikes",
+    "summary": "electric vehicle sales, EV adoption, Europe EV sales slowdown, US EV growth, China EV market share, EV fleet size, CO2 avoided by EVs, coal plant equivalence, Tim Lenton, Positive Tipping Points, Norway EV tipping point, Morten Harket A-ha, total cost of ownership parity, purchase price parity China, BYD, Dieselgate Volkswagen, ZEV mandates, battery learning rate 20 percent, electric two and three wheelers, India electric rickshaws, Kenya electric motorbikes, abatement cost, cost per tonne of CO2 avoided, high-mileage drivers, Christian Gollier, EV leasing",
     "category": "solutions",
     "tags": [
       "ev",
@@ -6577,15 +6813,15 @@
       "more than 30% of new car sales",
       "under €20,000",
       "total cost of owning",
+      "electric",
       "sales",
       "china",
-      "electric",
       "europe",
       "million",
+      "sources",
       "lenton",
-      "cars",
-      "tipping",
-      "sources"
+      "france",
+      "cars"
     ]
   },
   {
@@ -6876,7 +7112,7 @@
     "slug": "facts-about-fossil-fuel-oil-and-gaz-industry",
     "filename": "solutions/energy-transition/FACTS About Fossil Fuel (Oil and Gaz) Industry.md",
     "label": "FACTS About the Fossil Fuel (Oil and Gas) Industry",
-    "summary": "fossil fuel industry, denial and disinformation, ExxonMobil, TotalEnergies, tobacco industry parallel, Big Oil Reality Check 2022, BP, Chevron, Eni, Repsol, Shell, fossil fuel subsidies, IMF, World Bank, Ajay Banga, bank financing, InfluenceMap, Rainforest Action Network, stranded assets, Carbon Tracker, transition risk, Fossil Fuel Non-Proliferation Treaty, climate justice, Michael Mann, greenwashing, BP shareholder rebellion April 2026, Albert Manifold, Meg O'Neill, Legal General Investment Management, Follow This, Tim Lenton, Positive Tipping Points, restricting fossil fuel supply, supply-side policy, damping feedback, local resistance cancelled projects, Keystone XL, killing of activists, UK protest laws, abolition of the slave trade sugar boycott, phase down vs phase out, $7 trillion fossil fuel subsidies 2022, stranded oil",
+    "summary": "fossil fuel industry, denial and disinformation, ExxonMobil, TotalEnergies, tobacco industry parallel, Big Oil Reality Check 2022, BP, Chevron, Eni, Repsol, Shell, fossil fuel subsidies, IMF, World Bank, Ajay Banga, bank financing, InfluenceMap, Rainforest Action Network, stranded assets, Carbon Tracker, transition risk, Fossil Fuel Non-Proliferation Treaty, climate justice, Michael Mann, greenwashing, BP shareholder rebellion April 2026, Albert Manifold, Meg O'Neill, Legal General Investment Management, Follow This, Tim Lenton, Positive Tipping Points, restricting fossil fuel supply, supply-side policy, damping feedback, local resistance cancelled projects, Keystone XL, killing of activists, UK protest laws, abolition of the slave trade sugar boycott, phase down vs phase out, $7 trillion fossil fuel subsidies 2022, stranded oil, methane leaks, fugitive emissions, flaring and venting, Near-Zero Intensity Methane Marketplace NZIMM, King Charles III Windsor Castle, EU methane intensity regulation 2029",
     "category": "solutions",
     "tags": [
       "fossil-fuels",
@@ -6893,11 +7129,11 @@
       "$3.8 trillion",
       "$39 trillion",
       "$6 trillion of shares",
+      "fugitive",
       "$7 trillion in 2022",
       "fossil",
       "fuel",
-      "trillion",
-      "https"
+      "trillion"
     ]
   },
   {
@@ -7089,6 +7325,35 @@
     "tags": [],
     "keywords": [
       "food"
+    ]
+  },
+  {
+    "slug": "innovafeed-the-choice-of-flies",
+    "filename": "solutions/food/innovafeed-the-choice-of-flies.md",
+    "label": "Innovafeed, the Choice of Flies",
+    "summary": "Innovafeed, black soldier fly Hermetia illucens, insect farming, insect meal, fish feed, aquaculture fish farms, fishmeal from wild fish, sardines anchovies krill, Somme France, Aude Guo, 5,000 tonnes protein a year, starch plant by-products, waste heat biomass power plant, circular economy, carbon footprint 70 to 90 percent lower, insect oil poultry pig feed, palm oil replacement washing powder, larvae droppings organic fertiliser, pet food dogs cats, 10 billion people 2050",
+    "category": "solutions",
+    "tags": [
+      "food",
+      "agriculture",
+      "ocean",
+      "circularity",
+      "cool-companies",
+      "france"
+    ],
+    "keywords": [
+      "editorial summary",
+      "magazine",
+      "issue",
+      "page",
+      "original title",
+      "author",
+      "photo credit",
+      "website",
+      "translated from french",
+      "\"farine\"",
+      "meal",
+      "\"ressources halieutiques\""
     ]
   },
   {
@@ -8240,6 +8505,33 @@
     ]
   },
   {
+    "slug": "christmas-chocolate-climate-guardian-2026",
+    "filename": "sources/christmas-chocolate-climate-guardian-2026.md",
+    "label": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate (Guardian, Mark Sweney, December 2026)",
+    "summary": "Christmas chocolate prices, cocoa price record $11,000 a tonne January 2025, Energy and Climate Intelligence Unit ECIU, Chris Jaccarini, shrinkflation, skimpflation, Quality Street, Celebrations, Roses, Heroes, Terry's Chocolate Orange, Toblerone, Nestlé, Mars, Mondelez Cadbury, Purple One, Orange Crunch, west Africa poor harvests, Ghana, Côte d'Ivoire, climate change food prices, household budgets, sugar coffee vegetables",
+    "category": "sources",
+    "tags": [
+      "food",
+      "agriculture",
+      "adaptation",
+      "uk"
+    ],
+    "keywords": [
+      "source",
+      "$11,000 a tonne",
+      "shrinkflation",
+      "skimpflation",
+      "prices",
+      "chocolate",
+      "mark",
+      "sweney",
+      "guardian",
+      "quality",
+      "street",
+      "cocoa"
+    ]
+  },
+  {
     "slug": "climate-aid-share-owid-ritchie-2026",
     "filename": "sources/climate-aid-share-owid-ritchie-2026.md",
     "label": "How much development aid is spent on climate change? (Our World in Data, Hannah Ritchie, October 2026)",
@@ -8458,6 +8750,34 @@
     ]
   },
   {
+    "slug": "cop15-deal-dead-in-water-guardian-2026",
+    "filename": "sources/cop15-deal-dead-in-water-guardian-2026.md",
+    "label": "Four years ago countries made a historic deal to save nature. Is it dead in the water? (Guardian, Patrick Greenfield, October 2026)",
+    "summary": "Kunming-Montreal Global Biodiversity Framework, COP15 Montreal 2022, COP17 Yerevan Armenia, 23 targets none met, 30x30, $500bn harmful subsidies, $30bn biodiversity finance, River Wensum Norwich fish die-off, chalk rivers, sewage pollution, UK on track for 3 of 23 targets, biodiversity net gain weakened, bottom trawling marine protected areas, Darwin Initiative cuts, Guterres fossil fuel subsidies, Netherlands nitrogen farmer protests, EU Nature Restoration Law, USAID cuts Trump, Cali Fund digital sequence information $6,000, French Polynesia marine parks, Kazakhstan Caspian tiger, Indigenous territories",
+    "category": "sources",
+    "tags": [
+      "biodiversity",
+      "nature",
+      "finance",
+      "uk",
+      "eu-policy"
+    ],
+    "keywords": [
+      "source",
+      "nature",
+      "deal",
+      "countries",
+      "greenfield",
+      "biodiversity",
+      "patrick",
+      "montreal",
+      "water",
+      "guardian",
+      "nearly",
+      "targets"
+    ]
+  },
+  {
     "slug": "cop15-targets-slipping-guardian-2026",
     "filename": "sources/cop15-targets-slipping-guardian-2026.md",
     "label": "Four years after COP15, our biodiversity targets are slipping away (Guardian, Patrick Greenfield, October 2026)",
@@ -8593,6 +8913,30 @@
     ]
   },
   {
+    "slug": "cop31-ai-adaptation-skills-conversation-2026",
+    "filename": "sources/cop31-ai-adaptation-skills-conversation-2026.md",
+    "label": "COP31: How AI can help us adapt to climate change (The Conversation, November 2026)",
+    "summary": "artificial intelligence, AI for climate adaptation, COP31 Antalya, implementation COP, Antalya AI Pledge, UNEP 1.5C no longer achievable, overshoot, climate risk assessment, AI weather forecasting, flood risk modelling, Vancouver, Canada National Adaptation Strategy, 70% of professionals by 2027, AI literacy, Climate Action Competency Framework, Royal Roads University, ResilienceByDesign Lab, Professions Advancing Adaptation Competencies, planners, engineers, Indigenous rights, coastal flooding, wetlands restoration, managed retreat, workforce skills",
+    "category": "sources",
+    "tags": [
+      "ai",
+      "adaptation",
+      "diplomacy",
+      "digital"
+    ],
+    "keywords": [
+      "source",
+      "adapting",
+      "skills",
+      "adaptation",
+      "robin",
+      "roads",
+      "better",
+      "question",
+      "professionals"
+    ]
+  },
+  {
     "slug": "cop31-implementation-wdht-2026",
     "filename": "sources/cop31-implementation-wdht-2026.md",
     "label": "From pledges to action: can COP31 become the COP of implementation? (We Don't Have Time, November 2026)",
@@ -8619,6 +8963,32 @@
       "hosts",
       "warming",
       "methane"
+    ]
+  },
+  {
+    "slug": "copernicus-november-2026-2c-month",
+    "filename": "sources/copernicus-november-2026-2c-month.md",
+    "label": "November 2026 is the first month on record above 2°C (Copernicus, December 2026)",
+    "summary": "Copernicus Climate Change Service, C3S, ECMWF, ERA5, November 2026, first month above 2C, 2.05C above pre-industrial, temperature anomaly, warmest boreal autumn, daily 2C exceedances, 12 consecutive days, 2.30C on 28 November, sea surface temperature record 20.92C, Niño 3.4 record, El Niño, Arctic polar vortex, Europe colder than average, Scandinavia, low river flows, navigation, Arctic sea ice Barents and Kara seas, Antarctic sea ice Amundsen-Bellingshausen, 2026 second warmest year, 70% chance of record, Paris Agreement threshold, Carlo Buontempo, Timo Pesonen",
+    "category": "sources",
+    "tags": [
+      "science",
+      "ocean",
+      "eu"
+    ],
+    "keywords": [
+      "source",
+      "november",
+      "above",
+      "record",
+      "average",
+      "month",
+      "copernicus",
+      "warmest",
+      "anomaly",
+      "days",
+      "europe",
+      "first"
     ]
   },
   {
@@ -8697,6 +9067,35 @@
     ]
   },
   {
+    "slug": "decarboner-plus-depenser-moins-gollier-oliveau-2026",
+    "filename": "sources/decarboner-plus-depenser-moins-gollier-oliveau-2026.md",
+    "label": "Decarbonise more, spend less: ranking climate actions by cost per tonne (Gollier and Oliveau, Écologie & Solutions, October 2026)",
+    "summary": "abatement cost, cost per tonne of CO2 avoided, France climate policy, Christian Gollier, Toulouse School of Economics, François-Xavier Oliveau, Écologie & Solutions think tank, electric cars, heat pumps, oil boilers, grid batteries, MaPrimeRénov insulation, 110 km/h speed limit, Paris-Toulouse train versus plane, sustainable aviation fuel, rooftop solar, direct air capture, green steel, cement clay, EPR2 nuclear, reforestation, bioethanol, carbon value Quinet 256 euros, EU ETS, carbon tax, UK shadow price of carbon, solar feed-in tariffs 2009-2012, energy performance certificate DPE rental ban, French forest carbon sink",
+    "category": "sources",
+    "tags": [
+      "france",
+      "finance",
+      "energy-transition",
+      "ev",
+      "buildings",
+      "key-ideas"
+    ],
+    "keywords": [
+      "abatement cost",
+      "minus €120 per tonne",
+      "maprimerénov'",
+      "tonne",
+      "cost",
+      "french",
+      "france",
+      "costs",
+      "year",
+      "value",
+      "electric",
+      "since"
+    ]
+  },
+  {
     "slug": "drawdown-ocean-climate-solutions-2026",
     "filename": "sources/drawdown-ocean-climate-solutions-2026.md",
     "label": "What floats and what sinks when it comes to ocean-based climate solutions?",
@@ -8716,6 +9115,33 @@
       "christina",
       "richardson",
       "offshore"
+    ]
+  },
+  {
+    "slug": "drc-2035-ndc-forests-carbonbrief-2026",
+    "filename": "sources/drc-2035-ndc-forests-carbonbrief-2026.md",
+    "label": "What the Democratic Republic of the Congo's 2035 climate pledge means for forests (Carbon Brief, Orla Dwyer, December 2026)",
+    "summary": "Democratic Republic of the Congo DRC, nationally determined contribution NDC 2035, COP31 Antalya, 21 percent cut against business-as-usual, 700 million tonnes CO2, Congo basin rainforest second-largest tropical rainforest, 60 percent of Congo basin forest, deforestation forest degradation, LULUCF over 90 percent of emissions, primary forest loss record 2024, conditional unconditional targets climate finance, 45 percent 2045 57 percent 2050, carbon credits carbon markets double counting, oil blocks peatlands, logging moratorium, national forest policy, Indigenous peoples local communities, Greenpeace Africa, Ebola conflict super El Niño, ND-GAIN vulnerability, UK aid cuts Congo basin",
+    "category": "sources",
+    "tags": [
+      "forest",
+      "diplomacy",
+      "carbon-offset",
+      "biodiversity"
+    ],
+    "keywords": [
+      "source",
+      "nationally determined contribution (ndc)",
+      "21% by 2035",
+      "plan",
+      "forest",
+      "congo",
+      "orla",
+      "dwyer",
+      "brief",
+      "basin",
+      "forests",
+      "against"
     ]
   },
   {
@@ -9009,6 +9435,34 @@
     ]
   },
   {
+    "slug": "europe-negotiators-walk-away-forbes-2026",
+    "filename": "sources/europe-negotiators-walk-away-forbes-2026.md",
+    "label": "Why Europe's climate negotiators are willing to walk away (Forbes, Ingmar Rentzhog, December 2026)",
+    "summary": "COP31 Antalya, Antalya Pact rejected, 32 countries, EU 27, Panama, Marshall Islands, Darragh O'Brien, Ireland EU presidency, EU emissions trading system ETS revision, carbon permits, 2.4 billion extra permits, steel blast furnace, electric furnace, Italy Poland, Gilberto Pichetto Fratin, Sweden Germany Netherlands Denmark Finland, Emma Ytterell, Brussels environment council 12 December 2026, car CO2 standards 2035, 90 percent 95 percent target, Wopke Hoekstra, Belém COP30, Santa Marta, Tuvalu 2027, We Don't Have Time, UNEP 2.8C",
+    "category": "sources",
+    "tags": [
+      "diplomacy",
+      "eu-policy",
+      "fossil-fuels",
+      "industry",
+      "eu"
+    ],
+    "keywords": [
+      "source",
+      "the balance of power may be shifting",
+      "eu emissions trading system (ets)",
+      "countries",
+      "rentzhog",
+      "time",
+      "december",
+      "july",
+      "forbes",
+      "ingmar",
+      "talks",
+      "deal"
+    ]
+  },
+  {
     "slug": "europe-wetlands-map-copenhagen-2026",
     "filename": "sources/europe-wetlands-map-copenhagen-2026.md",
     "label": "Europe's Most Critical Wetlands Mapped: 10m-resolution Nature study (Phys.org / University of Copenhagen, July 2026)",
@@ -9056,6 +9510,60 @@
       "year",
       "extreme",
       "weather"
+    ]
+  },
+  {
+    "slug": "evolve-irish-smes-thinkbusiness-2026",
+    "filename": "sources/evolve-irish-smes-thinkbusiness-2026.md",
+    "label": "Evolve helps 80 Irish SMEs cut carbon emissions (ThinkBusiness, December 2026)",
+    "summary": "Evolve Future Ready SMEs, Business in the Community Ireland, BITCI, Bank of Ireland, ESB, SSE Airtricity, small and medium-sized enterprises, supply chain decarbonisation, carbon literacy training, voluntary sustainability reporting, VSME, nature impact, community engagement, energy costs, human rights, social impact, just transition, Éadaoin Boyle Tobin, 97% of Irish enterprises",
+    "category": "sources",
+    "tags": [
+      "ireland",
+      "esg",
+      "energy-efficiency",
+      "behaviour"
+    ],
+    "keywords": [
+      "source",
+      "evolve: future ready smes",
+      "smes",
+      "thinkbusiness",
+      "ireland",
+      "community",
+      "reporting",
+      "evolve",
+      "helps",
+      "companies",
+      "training",
+      "voluntary"
+    ]
+  },
+  {
+    "slug": "extreme-year-2026-review-newscientist",
+    "filename": "sources/extreme-year-2026-review-newscientist.md",
+    "label": "Intense heat and rolling catastrophes became increasingly normal in 2026 (New Scientist, December 2026)",
+    "summary": "2026 year in review, El Niño strongest in history, Godzilla El Niño, record temperatures, UK heat May 30C six days, Met Office red warning, UK drought, no rain in July, European heat and drought, 37% of Europe all-time records, European power grid, 50,000 heat deaths in European cities, LSHTM, UKHSA 5,000 heat deaths England, US warmest summer 60% drought, Langtang Lirung glacier collapse Nepal Tibet 5,600 deaths, India monsoon 13% deficit, Indonesia wildfires haze, California coastal sea level El Niño, November first month above 2C, 2027 hottest year, Radhika Khosla, Hannah Cloke, Christopher White",
+    "category": "sources",
+    "tags": [
+      "science",
+      "adaptation",
+      "uk",
+      "eu"
+    ],
+    "keywords": [
+      "source",
+      "el niño",
+      "more than 5,000 people",
+      "heat",
+      "record",
+      "june",
+      "september",
+      "drought",
+      "country",
+      "intense",
+      "scientist",
+      "madeleine"
     ]
   },
   {
@@ -9125,6 +9633,34 @@
       "fifa's",
       "complaint",
       "matches"
+    ]
+  },
+  {
+    "slug": "florida-mangroves-home-values-anthropocene-2026",
+    "filename": "sources/florida-mangroves-home-values-anthropocene-2026.md",
+    "label": "Mangroves are quietly propping up Florida's housing market to the tune of $18 billion (Anthropocene, December 2026)",
+    "summary": "mangroves, Florida, house prices, real estate value, coastal protection, storm surge, flood damage avoided, nature-based adaptation, private value of ecosystems, ecosystem services, public-private partnerships, conservation finance, sea level rise 2050, Collier County, Pinellas County, Charlotte County, Lee County, hurricanes, Galina Hale, UC Santa Cruz, PNAS, $855 billion global flood protection",
+    "category": "sources",
+    "tags": [
+      "nature-based-solutions",
+      "adaptation",
+      "finance",
+      "ocean",
+      "us"
+    ],
+    "keywords": [
+      "source",
+      "mangroves",
+      "billion",
+      "value",
+      "damage",
+      "housing",
+      "flood",
+      "counties",
+      "market",
+      "protection",
+      "same",
+      "homes"
     ]
   },
   {
@@ -9333,6 +9869,34 @@
       "water",
       "drilling",
       "first"
+    ]
+  },
+  {
+    "slug": "goldman-sachs-sustainable-finance-reuters-2026",
+    "filename": "sources/goldman-sachs-sustainable-finance-reuters-2026.md",
+    "label": "Goldman Sachs hits its green finance target four years early (Reuters, December 2026)",
+    "summary": "Goldman Sachs, sustainable finance target, $750 billion, $1 trillion, sustainability report, climate-related financing, Kara Mangone, Sustainable Finance Group, Wall Street banks, anti-ESG backlash, Republicans, Donald Trump, HSBC climate targets pushed back, energy security, AI data centres electricity demand, Middle East conflict, fuel prices, energy transition finance",
+    "category": "sources",
+    "tags": [
+      "finance",
+      "esg",
+      "energy-transition",
+      "company-evaluations",
+      "us"
+    ],
+    "keywords": [
+      "source",
+      "goldman sachs",
+      "reuters",
+      "goldman",
+      "finance",
+      "target",
+      "years",
+      "bank",
+      "investing",
+      "sachs",
+      "green",
+      "four"
     ]
   },
   {
@@ -9954,6 +10518,32 @@
     ]
   },
   {
+    "slug": "la-stormwater-capture-el-nino-guardian-2026",
+    "filename": "sources/la-stormwater-capture-el-nino-guardian-2026.md",
+    "label": "How LA turned monster El Niño storms into a 3.3bn gallon water surplus (The Guardian, December 2026)",
+    "summary": "Los Angeles, stormwater capture, rainwater harvesting, El Niño storms, December 2026 storm, 3.3 billion gallons, groundwater replenishment, aquifer recharge, spreading grounds, Tujunga spreading grounds, cisterns, rain barrels, rain gardens, green streets, turf replacement, Stormwater Capture Parks, Measure W, Safe Clean Water Program, LADWP, acre-feet, urban runoff pollution, ocean pollution, sponge city, water security, drought, Pacific Institute, UCLA Luskin Center, Scripps",
+    "category": "sources",
+    "tags": [
+      "adaptation",
+      "nature-based-solutions",
+      "us"
+    ],
+    "keywords": [
+      "source",
+      "stormwater capture",
+      "water",
+      "rain",
+      "stormwater",
+      "angeles",
+      "december",
+      "flood",
+      "city",
+      "billion",
+      "gallons",
+      "years"
+    ]
+  },
+  {
     "slug": "lancet-countdown-2026-who",
     "filename": "sources/lancet-countdown-2026-who.md",
     "label": "Climate change is a growing health emergency, Lancet Countdown 2026 warns (WHO, October 2026)",
@@ -10222,6 +10812,34 @@
     ]
   },
   {
+    "slug": "methane-marketplace-windsor-newscientist-2026",
+    "filename": "sources/methane-marketplace-windsor-newscientist-2026.md",
+    "label": "Will new incentives force oil and gas producers to plug methane leaks? (New Scientist, December 2026)",
+    "summary": "methane leaks, fugitive emissions, flaring, venting, abandoned wells, coal mines, King Charles III, Windsor Castle, Near-Zero Intensity Methane Marketplace, NZIMM, COP30, low-methane oil and gas premium, methane-tracking satellites, Oil and Gas Climate Initiative, EU methane intensity regulation 2029, US deregulation, ExxonMobil, Shell, BP, UAE, Turkmenistan, Nigeria, Miatta Fahnbulleh, John Kerry, Jonathan Stern, Piers Forster, Adalberto Maluf, Katie White",
+    "category": "sources",
+    "tags": [
+      "methane",
+      "fossil-fuels",
+      "diplomacy",
+      "eu-policy",
+      "uk"
+    ],
+    "keywords": [
+      "source",
+      "methane",
+      "scientist",
+      "report",
+      "leaks",
+      "countries",
+      "fuel",
+      "producers",
+      "king",
+      "intensity",
+      "nzimm",
+      "buyers"
+    ]
+  },
+  {
     "slug": "mineral-age-mining-photos-newscientist-2026",
     "filename": "sources/mineral-age-mining-photos-newscientist-2026.md",
     "label": "Aerial shots show the impact of mining the elements needed for green tech (New Scientist, December 2026)",
@@ -10330,6 +10948,33 @@
       "webs",
       "biodiversity",
       "institute"
+    ]
+  },
+  {
+    "slug": "openai-un-complaint-clientearth-leitmotiv-2026",
+    "filename": "sources/openai-un-complaint-clientearth-leitmotiv-2026.md",
+    "label": "OpenAI faces a UN human rights complaint over its climate impact (ClientEarth and Leitmotiv, December 2026)",
+    "summary": "OpenAI, ChatGPT, ClientEarth, Leitmotiv, UN Human Rights Council, Special Procedures, allegation letter, human rights and climate change, 115.78 million tonnes CO2e, 2026 to 2030, Norway and Ireland combined emissions, hyperscale data centres, AI emissions disclosure, transparency, Marcin Nowak, Christiaan van Veen, Sam Altman, International Court of Justice advisory opinion, Aramco 2023 UN warning, ING climate case, AI Environmental Transparency Initiative, António Guterres, Pope Leo XIV, climate litigation",
+    "category": "sources",
+    "tags": [
+      "ai",
+      "digital",
+      "company-evaluations",
+      "carbon"
+    ],
+    "keywords": [
+      "source",
+      "clientearth",
+      "115.78 million tonnes of co2 equivalent",
+      "rights",
+      "human",
+      "complaint",
+      "leitmotiv",
+      "openai",
+      "december",
+      "company",
+      "experts",
+      "release"
     ]
   },
   {
@@ -10464,6 +11109,35 @@
       "brociek",
       "dogs",
       "plos"
+    ]
+  },
+  {
+    "slug": "plasma-cement-microwave-anthropocene-2026",
+    "filename": "sources/plasma-cement-microwave-anthropocene-2026.md",
+    "label": "Electric plasma cooked cement in seconds (Anthropocene Magazine, December 2026)",
+    "summary": "cement, clinker, microwave, plasma, carbon fibres, 20 seconds, 2400 °C, kiln 1400 °C, limestone, recycled concrete, hardened cement paste, demolition waste, circular cement, renewable electricity, 90% emissions cut, Portland cement, UC Berkeley, Paulo Monteiro, Qi Zheng, Nature 2026, 100-kilogram reactor, 8% of global emissions, process emissions",
+    "category": "sources",
+    "tags": [
+      "building-industry",
+      "industry",
+      "electrification",
+      "circularity",
+      "research",
+      "carbon"
+    ],
+    "keywords": [
+      "source",
+      "clinker",
+      "cement",
+      "anthropocene",
+      "magazine",
+      "team",
+      "plasma",
+      "seconds",
+      "nature",
+      "limestone",
+      "paste",
+      "zheng"
     ]
   },
   {
@@ -10629,6 +11303,33 @@
     ]
   },
   {
+    "slug": "saudi-2034-climate-world-cup-guardian-2026",
+    "filename": "sources/saudi-2034-climate-world-cup-guardian-2026.md",
+    "label": "Saudi Arabia 2034 will be the Climate World Cup (The Guardian, Barney Ronay, December 2026)",
+    "summary": "Saudi Arabia 2034 World Cup, FIFA, Aramco Stadium, Al Khobar, Al-Ahsa, 50C heat, 14 new stadiums, extreme heat, wet-bulb temperature, inland desert amplification, Gulf warming, COP31 Antalya, Prince Abdulaziz bin Salman, fossil fuel phase-out wording, 1.5C threshold 2034, Paris Agreement, net zero 2060, Saudi oil 1934, Arabian American Oil Company, sportswashing, desertification, water and food security",
+    "category": "sources",
+    "tags": [
+      "sport",
+      "fossil-fuels",
+      "adaptation",
+      "diplomacy"
+    ],
+    "keywords": [
+      "source",
+      "the \"climate world cup\"",
+      "inland desert amplification",
+      "saudi",
+      "arabia",
+      "first",
+      "ronay",
+      "december",
+      "khobar",
+      "warming",
+      "barney",
+      "aramco"
+    ]
+  },
+  {
     "slug": "sbti-net-zero-rules-2026",
     "filename": "sources/sbti-net-zero-rules-2026.md",
     "label": "sbti-net-zero-rules-2026",
@@ -10676,6 +11377,34 @@
       "leadership",
       "$80 a tonne",
       "carbon removal credits"
+    ]
+  },
+  {
+    "slug": "scotland-rewilding-gerko-guardian-2026",
+    "filename": "sources/scotland-rewilding-gerko-guardian-2026.md",
+    "label": "Billionaire's £40m land gift paves way for vast rewilding reserve in Scotland (Guardian, Severin Carrell, December 2026)",
+    "summary": "Scotland rewilding, Scottish Wildlife Trust, Alex Gerko, XTX Markets, green lairds, Ullapool north-west Highlands, Cabuie Fada Bruachaig Inverbroom estates, 23,210 hectares, Mar Lodge Cairngorms, Beinn Eighe national nature reserve, woodland planting 1,000 hectares, peatland restoration 3,500 hectares, 37,000 tonnes CO2, wild salmon rivers, deer culling overgrazing, deer fencing, northern hepatic mat liverwort, carbon credits no offsetting, NatureScot budget cuts, Scottish peatland and forestry targets missed",
+    "category": "sources",
+    "tags": [
+      "biodiversity",
+      "forest",
+      "nature-based-solutions",
+      "carbon-offset",
+      "uk"
+    ],
+    "keywords": [
+      "source",
+      "£40m",
+      "23,210 hectares",
+      "land",
+      "estates",
+      "deer",
+      "nature",
+      "gift",
+      "rewilding",
+      "scotland",
+      "severin",
+      "carrell"
     ]
   },
   {
@@ -10755,6 +11484,33 @@
       "already",
       "food",
       "space"
+    ]
+  },
+  {
+    "slug": "ship-sulphur-cuts-warming-newscientist-2026",
+    "filename": "sources/ship-sulphur-cuts-warming-newscientist-2026.md",
+    "label": "Cleaning up ships' pollution caused even more warming than we thought (New Scientist, December 2026)",
+    "summary": "shipping sulphur emissions, IMO 2020, International Maritime Organization, sulphur cap in ship fuel, sulphate aerosols, aerosol cooling, cloud brightening, ship tracks, radiative forcing 0.1 to 0.3 watts per square metre, termination shock, accelerating global warming, air pollution deaths 100,000 lives, particle size, climate models, Joshua Smith University of Exeter, Laura Wilcox University of Reading, Michael Diamond Florida State University, Portugal ship measurements 2019, IPCC aerosol cooling, cloudiness",
+    "category": "sources",
+    "tags": [
+      "shipping",
+      "aerosols",
+      "science",
+      "research"
+    ],
+    "keywords": [
+      "source",
+      "imo 2020",
+      "about three times larger",
+      "warming",
+      "sulphur",
+      "particles",
+      "pollution",
+      "smith",
+      "rule",
+      "effect",
+      "cleaning",
+      "thought"
     ]
   },
   {
@@ -11511,6 +12267,33 @@
     ]
   },
   {
+    "slug": "unfccc-net-zero-recognition-eri-2026",
+    "filename": "sources/unfccc-net-zero-recognition-eri-2026.md",
+    "label": "Eleven companies join the UNFCCC Net-zero Recognition Framework through the Exponential Roadmap Initiative (2026)",
+    "summary": "UNFCCC Net-zero Recognition Framework, NAZCA evidence portal, Exponential Roadmap Initiative, ERI, Johan Falk, Simon Stiell, COP31, transition plans, recognition levels, interim targets, net zero achieved, Climate Performance Review, Exponential Framework five pillars, value chain emissions, Scania, Oatly, Telia, Tele2, Polestar, Beyond Meat, Alfa Laval, Ragn-Sells, Icebug, Adapteo, Scan Global Logistics, corporate accountability",
+    "category": "sources",
+    "tags": [
+      "greenwashing",
+      "esg",
+      "coalition",
+      "key-ideas"
+    ],
+    "keywords": [
+      "source",
+      "unfccc net-zero recognition framework",
+      "evidence",
+      "companies",
+      "framework",
+      "net-zero",
+      "unfccc",
+      "recognition",
+      "exponential",
+      "initiative",
+      "eleven",
+      "roadmap"
+    ]
+  },
+  {
     "slug": "unfccc-paris-progress-reports-2026",
     "filename": "sources/unfccc-paris-progress-reports-2026.md",
     "label": "Paris Agreement progress reports 2026: more countries acting, still far off track (UNFCCC, October 2026)",
@@ -12239,7 +13022,7 @@
     "slug": "what-is-vsme-voluntary-sustainability-reporting",
     "filename": "standards-labels/What is VSME - Voluntary Sustainability Reporting.md",
     "label": "What is VSME - Voluntary Sustainability Reporting",
-    "summary": "What is VSME, Who Does It Apply To, What About Smaller Businesses (Micro-Undertakings), Why Should an SME Voluntarily Adopt It, What Does the Framework Entail, Timelines, REFERENCE, VSME Standard, EFRAG, micro-, small-, and medium-sized enterprises, investors, banks, and larger corporate clients, Basic Module, Comprehensive Module, environmental factors, social factors, governance factors, proportionate yet consistent, guidance and technical definitions, not admitted to trading on a regulated market, Category, Balance Sheet Total, Net Turnover, Avg. Number of Employees, Micro, Small, Medium, Target Approach, only the Basic Module, Omission Flexibility, no direct legal authority, Supply Chain Pressures, Access to Capital, Competitive Growth, General Information (B1–B2), Environmental Metrics (B3–B7), Social Metrics (B8–B10), Governance Metrics (B11), Value Chain Carbon, Climate Risks (C4), Human Rights (C6–C7), Sector Exclusions & Diversity (C8–C9), Standard Publication, December 2024, The Second Year of Reporting, Gender Pay Gap Threshold adjustment, 100 employees starting on June 7, 2031, Final Draft Submission, Official Recommendation (July 2025), official Commission Recommendation, Delegated Act Process (2026), voluntary",
+    "summary": "What is VSME, Who Does It Apply To, What About Smaller Businesses (Micro-Undertakings), Why Should an SME Voluntarily Adopt It, What Does the Framework Entail, Timelines, REFERENCE, VSME Standard, EFRAG, micro-, small-, and medium-sized enterprises, investors, banks, and larger corporate clients, Basic Module, Comprehensive Module, environmental factors, social factors, governance factors, proportionate yet consistent, guidance and technical definitions, not admitted to trading on a regulated market, Category, Balance Sheet Total, Net Turnover, Avg. Number of Employees, Micro, Small, Medium, Target Approach, only the Basic Module, Omission Flexibility, no direct legal authority, Supply Chain Pressures, Access to Capital, Competitive Growth, General Information (B1–B2), Environmental Metrics (B3–B7), Social Metrics (B8–B10), Governance Metrics (B11), Value Chain Carbon, Climate Risks (C4), Human Rights (C6–C7), Sector Exclusions & Diversity (C8–C9), Standard Publication, December 2024, The Second Year of Reporting, Gender Pay Gap Threshold adjustment, 100 employees starting on June 7, 2031, Final Draft Submission, Official Recommendation (July 2025), official Commission Recommendation, Delegated Act Process (2026), voluntary, Ireland, Evolve Future Ready SMEs, Business in the Community Ireland, carbon literacy, supply chain SMEs",
     "category": "standards",
     "tags": [
       "esg",
