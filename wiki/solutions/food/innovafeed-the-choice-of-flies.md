@@ -7,10 +7,10 @@ subject: [farming, ocean]
 kind: example
 place: [france]
 for: both
-sources: ["Écologie 360, V.F., November-December 2026, page 45, Innovafeed, le choix des mouches (translated from French by Fabien Mossière)"]
+sources: ["Écologie 360, V.F., November-December 2026, page 45, Innovafeed, le choix des mouches"]
 created: 2026-12-21
 updated: 2026-12-21
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1766744489655-328ec3d4f417?fm=jpg&q=80&w=1600&fit=crop"
 summary: Innovafeed, black soldier fly Hermetia illucens, insect farming, insect meal, fish feed, aquaculture fish farms, fishmeal from wild fish, sardines anchovies krill, Somme France, Aude Guo, 5,000 tonnes protein a year, starch plant by-products, waste heat biomass power plant, circular economy, carbon footprint 70 to 90 percent lower, insect oil poultry pig feed, palm oil replacement washing powder, larvae droppings organic fertiliser, pet food dogs cats, 10 billion people 2050
 related:
   - the-island-laboratory
@@ -20,7 +20,7 @@ related:
   - Ocean Based Climate Solutions
 ---
 
-> **Editorial summary:** Fabien's translation of an Écologie 360 profile of Innovafeed, a French company in the Somme that farms black soldier fly larvae and turns them into meal for fish farms, so that fewer wild sardines, anchovies and krill are caught to feed farmed fish. It produces 5,000 tonnes of protein a year, feeds its insects on waste from a neighbouring starch plant and uses waste heat from a biomass plant. The 70 to 90% lower carbon footprint quoted in the piece is the company's own claim.
+> **Editorial summary:** An Écologie 360 profile of Innovafeed, a French company in the Somme that farms black soldier fly larvae and turns them into meal for fish farms, so that fewer wild sardines, anchovies and krill are caught to feed farmed fish. It produces 5,000 tonnes of protein a year, feeds its insects on waste from a neighbouring starch plant and uses waste heat from a biomass plant. The 70 to 90% lower carbon footprint quoted in the piece is the company's own claim.
 
 # Innovafeed, the Choice of Flies
 
@@ -32,7 +32,6 @@ related:
 > - **Author:** V.F. (initials only)
 > - **Photo credit:** Innovafeed
 > - **Website:** innovafeed.com
-> - **Translated from French:** 21 December 2026
 
 **This company farms the larvae of the black soldier fly to produce meal for fish farms.**
 
@@ -57,7 +56,7 @@ In its factory, Innovafeed raises the insects in rooms 15 to 30 metres high, whe
 
 ---
 
-## Translator's notes
+## Notes
 
 - **"Farine"** literally means "flour". For animal feed, the usual English word is **meal** (as in "fish meal" or "insect meal"): a dry powder made from ground-up animals or insects.
 - **"Ressources halieutiques"** means wild fish and seafood stocks. A lot of fish meal and fish oil used in fish farming comes from small wild fish like anchovies and sardines, which is the paradox the article points to.
@@ -65,9 +64,9 @@ In its factory, Innovafeed raises the insects in rooms 15 to 30 metres high, whe
 - **The Somme** is a department in northern France, in the Hauts-de-France region.
 - **Hermetia illucens** is the Latin (scientific) name of the black soldier fly. The adult fly does not eat, so all the feeding happens at the larva stage.
 - **"Amidonnerie"** is a starch plant: a factory that extracts starch from crops like wheat or maize. Its by-products are used here as insect feed.
-- **"Effluents"** is translated as "waste water": the liquid waste coming out of the starch plant.
-- **"Cercle vertueux"** (virtuous circle) is translated as "circular model", since the point is that waste from one site becomes a resource for another (circular economy).
-- **"Lessive"** is translated as "washing powder" (laundry detergent).
+- **"Effluents"** here means "waste water": the liquid waste coming out of the starch plant.
+- **"Cercle vertueux"** (virtuous circle) appears here as "circular model", since the point is that waste from one site becomes a resource for another (circular economy).
+- **"Lessive"** means "washing powder" (laundry detergent).
 - The 70 to 90% carbon figure is the company's own claim, quoted by the co-founder. The article does not give a source for it.
 - The first photo has no caption in the magazine. The short description above is mine.
 - The issue number is not visible on the screenshot. Other articles from the November-December 2026 issue are marked n° 18, so it is probably the same issue. Check against the printed copy.

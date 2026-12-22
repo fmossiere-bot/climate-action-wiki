@@ -79,7 +79,7 @@ Not all farms are close enough to the gas grid to inject their biomethane direct
 
 ## 9. Credibility and limitations of this summary
 
-This article is based on a single magazine source (Écologie 360, issue 16) with no publicly available URL, so the figures cannot be cross-checked against other sources at this time. Production capacity, avoided emissions and household figures are all attributed to industry and government sources cited within the original article, but the specific reports behind these numbers were not identified. Some figures, such as the 2030 target of 50 TWh, describe policy goals rather than confirmed outcomes and should be read as such. Quotes from Mauritz Quaak are translated from French and may lose some nuance in translation.
+This article is based on a single magazine source (Écologie 360, issue 16) with no publicly available URL, so the figures cannot be cross-checked against other sources at this time. Production capacity, avoided emissions and household figures are all attributed to industry and government sources cited within the original article, but the specific reports behind these numbers were not identified. Some figures, such as the 2030 target of 50 TWh, describe policy goals rather than confirmed outcomes and should be read as such.
 
 ## 10. Bottom line
 

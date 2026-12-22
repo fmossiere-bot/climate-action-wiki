@@ -11,7 +11,7 @@ sources: ["Own research by Fabien Mossière", "Jean-Marc Jancovici, Wikipedia (E
 created: 2026-11-29
 updated: 2026-12-04
 cover_image: ""
-summary: Jean-Marc Jancovici, Carbone 4, The Shift Project, Bilan Carbone, ADEME, energy and climate, orders of magnitude, sobriety, sobriété, nuclear, degrowth, green growth, Le Monde sans fin, Christophe Blain, Convention citoyenne pour le climat 2019, Gilets Jaunes, 150 citizens, Climat et résilience law, Un commun accord 2026, citizens' assembly, 2027 presidential election, négaWatt, Climate Fresk, Cédric Ringenbach, Faire sa part, flying less, AG Sustainability Workshops
+summary: Jean-Marc Jancovici, Carbone 4, The Shift Project, Bilan Carbone, ADEME, energy and climate, orders of magnitude, sobriety, sobriété, nuclear, degrowth, green growth, Le Monde sans fin, Christophe Blain, Convention citoyenne pour le climat 2019, Gilets Jaunes, 150 citizens, Climat et résilience law, Un commun accord 2026, citizens' assembly, 2027 presidential election, négaWatt, Climate Fresk, Cédric Ringenbach, Faire sa part, flying less
 related:
   - FACTS about  DEGROWTH
   - Energy 101 - Technical and Quantitative Basics
@@ -20,7 +20,7 @@ related:
   - high-income-carbon-paradox
 ---
 
-> **Editorial summary:** A portrait of Jean-Marc Jancovici, the French engineer who made energy and climate a mainstream topic in France. It covers who he is, how he sees the problem, how he links to the 2019 Citizens' Convention for Climate, the new citizens' assembly he launched in 2026 ("Un commun accord"), and what he asks each of us to do. It ends with where the ideas of sobriety and the Climate Fresk come from, and why they matter for our own Sustainability Workshops.
+> **Editorial summary:** A portrait of Jean-Marc Jancovici, the French engineer who made energy and climate a mainstream topic in France. It covers who he is, how he sees the problem, how he links to the 2019 Citizens' Convention for Climate, the new citizens' assembly he launched in 2026 ("Un commun accord"), and what he asks each of us to do. It ends with where the ideas of sobriety and the Climate Fresk come from.
 
 ## Who he is
 
@@ -160,19 +160,6 @@ The **Climate Fresk** is a three-hour workshop where small groups use 42 cards, 
 The Fresk took off in the years after: more than 1 million people had done the workshop by 2023, and more than 2 million by 2025. It also inspired many spin-offs on biodiversity, the circular economy and digital.
 
 So the link to Jancovici is through people and ideas rather than direct authorship. Ringenbach came out of his think tank, and the Fresk shares his belief that people change when they understand the system themselves, not when they are lectured.
-
-## Why this matters for our Sustainability Workshops
-
-Our AG Sustainability Workshops sit in the same family as the Climate Fresk and the two citizens' assemblies. The lesson from all three is the same: when ordinary people get time, good facts and a space to talk, they move further than anyone expects.
-
-A few ideas we can take from Jancovici:
-
-- **Start with orders of magnitude.** Before talking about what to do, show which things are big and which are small. It avoids spending energy on the wrong gestures.
-- **Talk about sobriety, not only efficiency.** A better product is good, but buying fewer products is often better. Watching what we consume (flights, cars, clothes, gadgets, food) is where a lot of the real savings are.
-- **Be honest about the limits of personal action.** About a quarter of the effort can come from us as individuals. The rest needs our workplaces and our governments, so the workshops should also ask "what can we change together, here, in our company?"
-- **Use dilemmas, not slogans.** Like "Un commun accord", ask real trade-off questions and let people find their own answers.
-
-> Editor's note: Fabien, please adapt this last section to how the AG workshops actually run, I did not have details on them.
 
 ## Sources
 

@@ -7,7 +7,7 @@ subject: [farming]
 kind: explainer
 place: [france]
 for: both
-sources: ["raw/articles/vineyards-adapting-fast.md", "Pauline Garaude, French magazine (September-October 2026, pp. 65-67, translated from French)"]
+sources: ["raw/articles/vineyards-adapting-fast.md", "Pauline Garaude, French magazine (September-October 2026, pp. 65-67)"]
 created: 2026-10-26
 updated: 2026-10-26
 summary: French vineyards adaptation climate change, Jonas Dubois Pyrénées-Orientales, Juliette Combe Château Cheval Blanc Saint-Émilion Bordeaux agroforestry 2000 trees 56 species, Alain Canet, Konrad Schreiber La Belle Vigne Beaujolais ground cover, Sun'Agri agrivoltaics mobile solar panels AI 12-34 percent less watering 5 degrees cooler, Olivier Bourdet-Pees Plaimont 39 grape varieties, Manseng noir tardif, Vifa varieties of interest for adaptation, Christian Paly Inao, touriga nacional alvarinho Portugal nebbiolo Italy souvignier gris Germany, castets floréal xinomavro marselan voltis Champagne, Vitilience IFV 2024 Melissa Merdy, rootstocks drought, Hauts-de-France Brittany Normandy 0.1 percent vineyards chardonnay chenin solaris, Antoine Bouin Mentque-Nortbécourt Pas-de-Calais 2021 150 hectares PGI, Aurélien Berthou Saint-Goustan Morbihan 2022 mildew oidium

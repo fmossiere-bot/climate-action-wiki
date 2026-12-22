@@ -33,7 +33,7 @@ sources:
   - The Guardian, Barney Ronay, 12 December 2026. https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis
 created: 2026-11-23
 updated: 2026-12-21
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1648325129746-abcc1b872380?fm=jpg&q=80&w=1600&fit=crop"
 summary: COP31 outcomes Antalya Türkiye 9-22 November 2026, longest COP ever, Antalya Pact cover decision rejected, no consensus, Murat Kurum, Chris Bowen, dual presidency Türkiye Australia, transition away from fossil fuels UAE Consensus recalled in its entirety, Saudi Arabia Russia Arab Group, progressive coalition 130 countries, EU Panama Norway UK Vanuatu Marshall Islands Belize objections, Darragh O'Brien Ireland, carbon capture CCUS gigatonne scale 2.5 gigatonnes, 700 CCUS lobbyists, 35 by 35 electrification China Australia joint statement, just transition mechanism Belém-Antalya deferred to 2027, loss and damage fund $2.8bn requests $342m, tripling adaptation finance $120bn baseline 2019, NCQG $300bn, Adaptation Fund board, mitigation work programme blocked, 1.5C overshoot dialogue, Pacific Resilience Facility, Santa Marta TAFF Tuvalu Ireland 2027 roadmaps 25 countries, Colombia withdraws, Antalya AI Pledge nine countries, CAAD disinformation survey, COP32 Addis Ababa Ethiopia, Copenhagen The Hague precedent, at least 32 countries rejected, Prince Abdulaziz bin Salman, EU ETS revision Brussels 12 December 2026, Italy Poland, Sweden Germany Netherlands Denmark Finland, Emma Ytterell
 related:
   - cop31-antalya-2026

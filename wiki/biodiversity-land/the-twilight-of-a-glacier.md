@@ -7,7 +7,7 @@ subject: []
 kind: example
 place: [world]
 for: both
-sources: ["Écologie 360, Guillaume Jan (text) and Gwenn Dubourthoumieu (photos), Champ libre, Le crépuscule d'un glacier (translated from French by Fabien Mossière)"]
+sources: ["Écologie 360, Guillaume Jan (text) and Gwenn Dubourthoumieu (photos), Champ libre, Le crépuscule d'un glacier"]
 created: 2026-12-21
 updated: 2026-12-21
 cover_image: ""
@@ -20,7 +20,7 @@ related:
   - Adaptation and Resilience
 ---
 
-> **Editorial summary:** Fabien's translation of an Écologie 360 photo reportage from the Rwenzori mountains, on the border between Uganda and the Democratic Republic of the Congo. The Stanley Plateau glacier, one of the sources of the Nile, has lost 90% of its area in a century and could be gone by 2035. With less snow and drying mountain wetlands, the Nyamwamba river now floods every spring, and in Kasese district the WWF is planting bamboo and working with local people to limit tree cutting while the population keeps growing.
+> **Editorial summary:** An Écologie 360 photo reportage from the Rwenzori mountains, on the border between Uganda and the Democratic Republic of the Congo. The Stanley Plateau glacier, one of the sources of the Nile, has lost 90% of its area in a century and could be gone by 2035. With less snow and drying mountain wetlands, the Nyamwamba river now floods every spring, and in Kasese district the WWF is planting bamboo and working with local people to limit tree cutting while the population keeps growing.
 
 # The Twilight of a Glacier
 
@@ -31,7 +31,6 @@ related:
 > - **Text:** Guillaume Jan
 > - **Photos:** Gwenn Dubourthoumieu
 > - **Issue and pages:** not shown on the screenshots
-> - **Translated from French:** 21 December 2026
 
 **The Rwenzori mountains rise to 5,109 metres in the heart of the African continent. Their high glacier, one of the sources of the Nile, is melting away with no way back because of global warming, just like those of Kilimanjaro and Mount Kenya. At the foot of the mountain, local people are getting organised to limit the risk of floods.**
 
@@ -60,7 +59,7 @@ Photos by Gwenn Dubourthoumieu.
 
 ---
 
-## Translator's notes
+## Notes
 
 - **Small screenshots.** The body text was very small, so a few details are my best reading and should be checked against the magazine:
   - **260 hectares** in 1906: the number looks like "26_" with the last digit unclear. 260 fits the "90% melted in a century" figure better than 26.

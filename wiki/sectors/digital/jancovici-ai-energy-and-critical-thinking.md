@@ -7,13 +7,13 @@ subject: [ai]
 kind: explainer
 place: [world]
 for: both
-sources: ["The Shift Project, Jean-Marc Jancovici, video in French (translated by Fabien Mossière). https://www.youtube.com/watch?v=Gzh05_syqvs&list=PLS7BDnoSkCT8"]
+sources: ["The Shift Project, Jean-Marc Jancovici, video in French. https://www.youtube.com/watch?v=Gzh05_syqvs&list=PLS7BDnoSkCT8"]
 created: 2026-11-29
 updated: 2026-12-04
 speaker: Jean-Marc Jancovici
 organisation: The Shift Project
 language_original: French
-type: video-translation
+type: video
 status: to-fact-check
 summary: Jean-Marc Jancovici, The Shift Project, artificial intelligence, AI energy use, data centres electricity, France electricity comparison, IEA 415 TWh, 13 percent annual growth, 10 GW AI campus, digital 4 percent carbon footprint, ChatGPT query versus Google search energy, video streaming 75 percent internet traffic, social media, cryptocurrencies Bitcoin, cloud storage, frugal AI, electricity quota for data centres, impact studies, critical thinking, education and homework, Emissions Gap 5 percent cut
 related:
@@ -24,7 +24,7 @@ related:
   - jean-marc-jancovici
 ---
 
-> **Editorial summary:** Fabien's translation of a video in which Jean-Marc Jancovici of The Shift Project sets out two worries about AI. The first is energy: data centres already use about as much electricity as France and are growing fast, taking power we need to decarbonise transport, homes and industry. The second is that relying on AI may wear away the critical thinking of a generation that never learns to do the work by hand. Each figure he quotes is checked against other sources, and the page is still marked for fact-checking.
+> **Editorial summary:** A video in which Jean-Marc Jancovici of The Shift Project sets out two worries about AI. The first is energy: data centres already use about as much electricity as France and are growing fast, taking power we need to decarbonise transport, homes and industry. The second is that relying on AI may wear away the critical thinking of a generation that never learns to do the work by hand. Each figure he quotes is checked against other sources, and the page is still marked for fact-checking.
 
 # Jancovici on AI: energy cost and the risk to critical thinking
 

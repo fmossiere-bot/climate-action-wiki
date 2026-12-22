@@ -16,6 +16,7 @@ related:
   - IRELAND Land use, Soil and Forestry
   - sitka-spruce-greenwashing-ireland-2026
   - Forests and Land - Our Most Important Carbon Sink
+cover_image: "https://images.unsplash.com/photo-1763584201835-b23b841f4a6f?fm=jpg&q=80&w=1600&fit=crop"
 ---
 This page looks at what reforestation means in practice in Ireland, through three cases:
 - A volunteer native woodland project in County Wicklow

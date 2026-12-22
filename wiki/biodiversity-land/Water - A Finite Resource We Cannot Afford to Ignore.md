@@ -156,7 +156,7 @@ At policy level, the priority is to treat water as a global commons rather than 
 # Sources
 - Water Footprint Network, WaterStat database. https://www.waterfootprint.org/en/resources/waterstat/
 - The Guardian, Katharine Gammon, 18 December 2026. https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water
-- Écologie 360, n° 18, November-December 2026, "L'eau douce : une ressource sous pression", infographic by Datagora (translated by Fabien Mossière)
+- Écologie 360, n° 18, November-December 2026, "L'eau douce : une ressource sous pression", infographic by Datagora
 
 ---
 ---

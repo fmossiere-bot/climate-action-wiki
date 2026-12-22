@@ -17,6 +17,7 @@ related:
   - amoc-monitoring-guardian-2026
   - wildfires-climate-feedback
   - its-too-late
+cover_image: "https://images.unsplash.com/photo-1549320681-b6f1cf24be64?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # Climate Tipping Points: what they are, which are already close, and where the good ones sit

@@ -17,6 +17,7 @@ related:
   - Facts about Air Travel
   - fifa-un-sports-climate-complaint-guardian-2026
   - heatwaves-and-sport
+cover_image: "https://images.unsplash.com/photo-1705593973313-75de7bf95b56?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 Recent host countries built huge amounts of new infrastructure. The 2026 World Cup is different: most of its carbon comes from **geographic scale and travel**.

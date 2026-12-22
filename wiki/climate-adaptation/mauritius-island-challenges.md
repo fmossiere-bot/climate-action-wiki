@@ -9,7 +9,7 @@ place: [world]
 for: both
 sources:
   - raw/articles/mauritius-an-island-facing-its-challenges.md
-  - Françoise Blind-Kempinski, Écologie 360 n°17, September-October 2026, pp. 70-73 (translated from French)
+  - Françoise Blind-Kempinski, Écologie 360 n°17, September-October 2026, pp. 70-73
 created: 2026-10-26
 updated: 2026-10-26
 summary: Mauritius Indian Ocean small island state, François Sarano Longitude 181 sperm whales 40 individuals 25 remaining Red List IUCN, overtourism Flic en Flac Tamarin lagoon, Murali Krishna Appandi Savetheblu, 3.2 million tourists 2033 target 1.4 million current 1.2 million population, 20% GDP 13.5% jobs 37% exports 34% emissions, Sydney Pierre former tourism minister, World Bank 4% GDP drop by 2050, 11.3 billion dollars 9.8 billion euros infrastructure, 80% coral dead, sea level 4.5mm per year, 82% fossil fuels 17.6% renewables 60% target 2030, 42% electricity air conditioning, water shortage 60% runoff 10% groundwater, AFD French Development Agency 200 million euros, Mare Chicose landfill 95% waste 5% recycled sorting at source 2027, Oberoi Beach Resort zero plastic Be.eau bagasse bottles, Phoenix Beverages Group Mauritius Glass Gallery Polypet Recyclers PET

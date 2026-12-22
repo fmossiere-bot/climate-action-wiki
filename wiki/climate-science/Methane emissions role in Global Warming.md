@@ -15,6 +15,7 @@ related:
   - Global Warming Potential explained
   - Global Impact of Climate Change
   - marginal-wells-methane-newscientist-2026
+cover_image: "https://images.unsplash.com/photo-1648369000096-109763c11e8e?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # Methane's Role in Global Warming: Sources, Super-Emitters and Solutions

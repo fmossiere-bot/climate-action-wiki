@@ -209,4 +209,3 @@ His message is simple: vote for nature at every level, talk about it, and ask fo
 - WWF, "Updates from the ground in Yerevan on day 4", via Pressenza, 23 October 2026
 - Greenpeace International, "UN Biodiversity COP17: Halfway to 2030, governments must act on nature", October 2026
 - Vladislav Inozemtsev, "COP17 puts Armenia's environmental record in the spotlight", Al Jazeera (opinion), 24 October 2026
-- Two LinkedIn posts shared by Fabien could not be opened from here and are not used yet

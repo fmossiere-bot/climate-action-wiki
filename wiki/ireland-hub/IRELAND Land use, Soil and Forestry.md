@@ -15,6 +15,7 @@ related:
   - FSC Standard for Forest Certification
   - Greenwashing
   - IRELAND Emissions, Climate Plans
+cover_image: "https://images.unsplash.com/photo-1764918672782-995082fb349a?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # Ireland Land Use, Soil and Forestry

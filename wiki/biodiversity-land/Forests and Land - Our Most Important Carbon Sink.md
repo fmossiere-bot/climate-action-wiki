@@ -17,6 +17,7 @@ related:
   - grassland-carbon-stocks
   - Ireland reforestation on the Ground
   - COP30
+cover_image: "https://images.unsplash.com/photo-1593069567131-53a0614dde1d?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 Reaching net zero by 2050 takes more than switching to renewable energy. We also need to stop adding carbon to the atmosphere faster than natural systems can absorb it. Forests and land play a central part in that, and they are under growing pressure.

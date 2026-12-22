@@ -7,7 +7,7 @@ subject: [batteries, electric-cars]
 kind: explainer
 place: [france]
 for: both
-sources: ["raw/articles/the-race-for-a-battery-made-in-france.md", "Nathalie Mayer, French press (translated from French, 2026)"]
+sources: ["raw/articles/the-race-for-a-battery-made-in-france.md", "Nathalie Mayer, French press (2026)"]
 created: 2026-10-26
 updated: 2026-10-26
 summary: France battery gigafactory Hauts-de-France Battery Valley, ACC Stellantis TotalEnergies Mercedes Peugeot Citroën, Verkor Renault Schneider Arkema Dunkirk 2025, AESC Envision Douai 2025, ProLogium Taiwan solid-state Dunkirk 2029, Sébastien Patoux CEA, lithium nickel cobalt graphite raw materials, Tokai Cobex, Orano XTC New Energy, École de la batterie 10000-20000 trained 2030, CATL 30000 R&D engineers, less than 1000 French battery R&D, slowdown EV sales 2023 2024, six to seven projects left of fifty

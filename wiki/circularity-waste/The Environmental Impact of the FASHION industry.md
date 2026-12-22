@@ -9,7 +9,7 @@ place: [world]
 for: both
 sources:
   - https://earth.org/fast-fashions-detrimental-effect-on-the-environment/,https://theroundup.org/textile-waste-statistics/,https://www.newscientist.com/article/2436303-three-bright-ideas-that-could-fix-fashions-environmental-problems/,https://www.1083.fr/,EU Ecodesign for Sustainable Products Regulation (ESPR), Deutsche Welle, 19 July 2026,The Guardian, "Puffer jackets", Petra Stock, 25 July 2026
-  - Écologie 360, E.B., November-December 2026, page 49, Réutiliser à l'infini la fibre textile (translated by Fabien Mossière)
+  - Écologie 360, E.B., November-December 2026, page 49, Réutiliser à l'infini la fibre textile
 created: 2026-06-01
 updated: 2026-12-21
 summary: The fashion industry accounts for around 8-10% of global emissions (UN estimate, 2019) and is the second-largest consumer of water worldwide. Most of its harm comes from pesticide-heavy cotton farming, toxic dyeing, fossil-fuel-based synthetic fibres, and production waste, with 87% of materials ending up incinerated or in landfill. Companies like Unspun, Solena, Pact and 1083 show that on-demand weaving, biodegradable fibres, waste-based leather and local, low-impact manufacturing are already possible. From July 2026, the EU bans large companies from destroying unsold clothing, though the rule addresses waste rather than the deeper problem of overproduction itself. Reju, Technip Energies, polyester textile-to-textile recycling, 1% of PET textile waste recycled.

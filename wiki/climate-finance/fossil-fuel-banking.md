@@ -20,6 +20,7 @@ related:
   - ariana-mine-santander
   - uk-banks-coal-financing-urgewald-guardian-2026
   - banktrack-coral-triangle-banks-2026
+cover_image: "https://images.unsplash.com/photo-1790452340174-ac666309e495?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # Fossil Fuel Banking

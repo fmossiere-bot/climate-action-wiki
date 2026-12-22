@@ -7,7 +7,7 @@ subject: [ocean]
 kind: example
 place: [france]
 for: both
-sources: ["Écologie 360, Olivier Martocq, n° 18, page 80, L'île laboratoire (translated from French by Fabien Mossière)"]
+sources: ["Écologie 360, Olivier Martocq, n° 18, page 80, L'île laboratoire"]
 created: 2026-12-03
 updated: 2026-12-04
 cover_image: ""
@@ -20,7 +20,7 @@ related:
   - vineyards-adapting-fast
 ---
 
-> **Editorial summary:** Fabien's translation of an Écologie 360 visit to the Paul Ricard Oceanographic Institute on the Île des Embiez, in the south of France, set up in 1966 to study and protect the Mediterranean. Its research platform, opened in 2023, tests fish feed that needs less wild fish, grows local live prey for fish farms and breeds endangered species such as the noble pen shell and seahorses. Its research director makes the point that restoring habitats matters more than breeding animals alone.
+> **Editorial summary:** An Écologie 360 visit to the Paul Ricard Oceanographic Institute on the Île des Embiez, in the south of France, set up in 1966 to study and protect the Mediterranean. Its research platform, opened in 2023, tests fish feed that needs less wild fish, grows local live prey for fish farms and breeds endangered species such as the noble pen shell and seahorses. Its research director makes the point that restoring habitats matters more than breeding animals alone.
 
 # The Island Laboratory
 
@@ -32,7 +32,6 @@ related:
 > - **Original title:** L'île laboratoire
 > - **Author:** Olivier Martocq
 > - **Photo credits:** Delphine Prévot; Fanny Witkowski; Aurélie Vion; Institut océanographique Paul Ricard
-> - **Translated from French:** 3 December 2026
 
 **BIOLOGY. In 1966, Paul Ricard and Alain Bombard set up the oceanographic institute to study and protect the Mediterranean. Sixty years later, the goals have not changed, and the means used have adapted to new challenges. A guided visit.**
 
@@ -69,7 +68,7 @@ The large opening photo is credited to Delphine Prévot. Photos 1 to 4 are credi
 
 ---
 
-## Translator's notes
+## Notes
 
 - **Reading order fixed.** The PDF copy had two paragraphs swapped and a sentence cut in half ("Rien de tape-à-l'œil pour ... la plateforme de recherche"). I joined them back up. No text seems to be missing.
 - **Grande nacre** is the noble pen shell (*Pinna nobilis*), a large Mediterranean shellfish that is now critically endangered after a parasite killed most of them from 2016.

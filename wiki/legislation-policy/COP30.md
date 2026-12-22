@@ -16,6 +16,7 @@ related:
   - Paris Agreement - NDC - where are we 10 years later?
   - tfff-funding-gap-dw-2026
   - community-forest-economies-wri-2026
+cover_image: "https://images.unsplash.com/photo-1591081658714-f576fb7ea3ed?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # COP30

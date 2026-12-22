@@ -7,7 +7,7 @@ subject: [water]
 kind: explainer
 place: [france]
 for: both
-sources: ["Écologie 360, n° 18, November-December 2026, pages 26 to 27, L'eau douce : une ressource sous pression, infographic by Datagora, data from SDES, MNHN, CNES, OFB, OMM and eaufrance (translated from French by Fabien Mossière)"]
+sources: ["Écologie 360, n° 18, November-December 2026, pages 26 to 27, L'eau douce : une ressource sous pression, infographic by Datagora, data from SDES, MNHN, CNES, OFB, OMM and eaufrance"]
 created: 2026-12-21
 updated: 2026-12-21
 cover_image: ""
@@ -20,7 +20,7 @@ related:
   - IRELAND Water Usage and Water Management
 ---
 
-> **Editorial summary:** Fabien's translation of a double-page Écologie 360 infographic by Datagora on fresh water. Only 3% of the planet's water is fresh, most of it locked in ice, and in France water reserves are falling: in 2025 more than 40% of catchment areas had abnormally low storage. It sets out how France's 29 billion m³ of yearly withdrawals are used (mostly to cool power stations), and notes that 1 litre of drinking water in 5 is lost to leaks while household bills keep rising.
+> **Editorial summary:** A double-page Écologie 360 infographic by Datagora on fresh water. Only 3% of the planet's water is fresh, most of it locked in ice, and in France water reserves are falling: in 2025 more than 40% of catchment areas had abnormally low storage. It sets out how France's 29 billion m³ of yearly withdrawals are used (mostly to cool power stations), and notes that 1 litre of drinking water in 5 is lost to leaks while household bills keep rising.
 
 # Fresh Water: A Resource Under Pressure
 
@@ -32,7 +32,6 @@ related:
 > - **Original title:** L'eau douce : une ressource sous pression
 > - **Infographic:** Datagora
 > - **Data sources:** SDES; MNHN; CNES; OFB; OMM; eaufrance
-> - **Translated from French:** 21 December 2026
 
 **On the blue planet, only 3% of the water is fresh, and these reserves are shrinking. In France, droughts bring water restrictions, leaks waste a large share of drinking water, and the price paid by households keeps going up.**
 
@@ -117,7 +116,7 @@ A line chart shows the average monthly bill going up steadily from about 35 euro
 
 ---
 
-## Translator's notes
+## Notes
 
 - **Infographic, not an article.** There is no body text, so each panel is a section here, and the charts are described in words. Values read from the bar chart and the price chart are approximate.
 - **Rounding.** The flow figures in the magazine do not add up exactly: the consumed parts add up to 3.7 (not 3.8) and the returned parts to 25.3 (not 25.2). This is likely rounding in the source data. I kept the magazine's totals.

@@ -15,6 +15,7 @@ related:
   - soil-carbon-emissions-wri-2026
   - solar-on-peatland
   - igbc-building-with-nature-case-studies-2026
+cover_image: "https://images.unsplash.com/photo-1648498027206-9355337cf978?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 

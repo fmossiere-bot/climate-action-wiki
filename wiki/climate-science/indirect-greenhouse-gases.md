@@ -10,7 +10,7 @@ for: both
 sources: ["New Scientist, Alec Luhn, 11 June 2026. https://appuk.newscientist.com/2026/06/11/2530049/content.html; peer-reviewed study: Science, DOI: 10.1126/science.aee5790"]
 created: 2026-06-22
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1686179225818-c07909cd2911?fm=jpg&q=80&w=1600&fit=crop"
 summary: indirect greenhouse gases, carbon monoxide, volatile organic compounds, VOCs, black carbon, soot, ozone, hydroxyl radicals, methane, 15% warming, forgotten pollutants, Ilissa Ocko, Spark Climate Solutions, air pollution, fossil fuels, gas boilers, agricultural burning, hydrogen leakage, Paris Agreement, nitrogen oxides, aerosols
 related:
   - Methane emissions role in Global Warming

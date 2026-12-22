@@ -17,6 +17,7 @@ related:
   - IRELAND Wind Energy
   - solar-on-peatland
   - offshore-wind-food-webs-phys-2026
+cover_image: "https://images.unsplash.com/photo-1503427315916-2ba435dee667?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 ## How Much Wind Power Is Out There

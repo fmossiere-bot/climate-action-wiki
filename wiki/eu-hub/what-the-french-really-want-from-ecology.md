@@ -7,7 +7,7 @@ subject: []
 kind: explainer
 place: [france]
 for: both
-sources: ["Écologie 360, n° 18, November-December 2026, L'écologie que veulent vraiment les Français (translated from French by Fabien Mossière)", "Ifop for the Fondation Jean-Jaurès and Urba 2000, survey of 1,000 French adults, 19 to 22 June 2026"]
+sources: ["Écologie 360, n° 18, November-December 2026, L'écologie que veulent vraiment les Français", "Ifop for the Fondation Jean-Jaurès and Urba 2000, survey of 1,000 French adults, 19 to 22 June 2026"]
 created: 2026-12-21
 updated: 2026-12-21
 cover_image: ""
@@ -20,7 +20,7 @@ related:
   - how-to-decarbonise-quickly-and-at-lower-cost
 ---
 
-> **Editorial summary:** Fabien's translation of an Écologie 360 article on an Ifop survey of 1,000 French adults for the Fondation Jean-Jaurès and Urba 2000, carried out in June 2026. It finds that people in France see ecology first as protecting nature, food, health and housing, with big energy transition symbols such as the electric car far behind, and that they trust citizens and mayors more than distant global goals. Many already expect to need air conditioning and water filters in thirty years, a sign that adapting to a harder climate is on their minds.
+> **Editorial summary:** An Écologie 360 article on an Ifop survey of 1,000 French adults for the Fondation Jean-Jaurès and Urba 2000, carried out in June 2026. It finds that people in France see ecology first as protecting nature, food, health and housing, with big energy transition symbols such as the electric car far behind, and that they trust citizens and mayors more than distant global goals. Many already expect to need air conditioning and water filters in thirty years, a sign that adapting to a harder climate is on their minds.
 
 # What the French Really Want from Ecology
 
@@ -31,7 +31,6 @@ related:
 > - **Original title:** L'écologie que veulent vraiment les Français
 > - **Author:** not named on the spread
 > - **Survey:** Ifop for the Fondation Jean-Jaurès and Urba 2000, 1,000 people, 19 to 22 June 2026
-> - **Translated from French:** 21 December 2026
 
 **What if the French had a different idea of ecology from the one that dominates political debates? This is what a very revealing study suggests. It was carried out by Ifop for the Fondation Jean-Jaurès and Urba 2000 and published in September. Led by Jérôme Fourquet and Mathilde Tchounikine, the survey of 1,000 French people draws the outline of a practical ecology, centred on protecting nature, health and better living conditions.**
 
@@ -77,12 +76,12 @@ The message seems clear: ecology wins more support when it answers needs people 
 
 ---
 
-## Translator's notes
+## Notes
 
 - **Ifop** is one of the main French polling companies. **Jérôme Fourquet** heads its Opinion department and is well known for his books on French society. The **Fondation Jean-Jaurès** is a think tank close to the French centre-left. **Urba 2000** is an association that works on cities, mobility and the ecological transition.
 - **Francilien** means a person living in Île-de-France, the region around Paris. **Province** is the usual French word for the rest of France outside Paris. I wrote "the Paris region" and "the rest of France" or "the regions".
 - **Mobilités douces** ("soft mobility") means walking, cycling and other non-motorised ways of getting around.
 - **Banlieues populaires** are working-class suburbs, mostly around big cities.
-- **Commune** is the smallest local authority in France, led by a mayor. I translated it as "town".
+- **Commune** is the smallest local authority in France, led by a mayor. It is called a "town" here.
 - The article gives no author name and the page numbers are cut off on the screenshot. Add them if you have the printed copy.
 - Percentages are as printed. Some questions allowed more than one answer, so the figures do not add up to 100%.

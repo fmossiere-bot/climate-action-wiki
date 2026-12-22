@@ -13,6 +13,7 @@ summary: global oil demand, road transport, petrochemicals, plastics, aviation, 
 related:
   - FACTS About Fossil Fuel (Oil and Gaz) Industry
   - Renewable on Track to overtake Coal
+cover_image: "https://images.unsplash.com/photo-1518527989017-5baca7a58d3c?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # Where Does Oil Actually Go? A Breakdown of Global Demand

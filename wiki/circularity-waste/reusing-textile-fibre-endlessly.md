@@ -7,7 +7,7 @@ subject: [fashion]
 kind: example
 place: [france, netherlands]
 for: both
-sources: ["Écologie 360, E.B., November-December 2026, page 49, Réutiliser à l'infini la fibre textile (translated from French by Fabien Mossière)"]
+sources: ["Écologie 360, E.B., November-December 2026, page 49, Réutiliser à l'infini la fibre textile"]
 created: 2026-12-21
 updated: 2026-12-21
 cover_image: ""
@@ -20,7 +20,7 @@ related:
   - plastic-mass-balance-greenwashing
 ---
 
-> **Editorial summary:** Fabien's translation of an Écologie 360 article on Reju, a subsidiary of the French engineering group Technip Energies that recycles used polyester clothes into new fibre at industrial scale, with half the CO2 emissions of new polyester. After a demonstrator plant in Frankfurt, it has 135 million euros of Dutch funding for a factory at Chemelot in the Netherlands and plans another in Lacq, France. Only 1% of polyester textile waste is recycled each year.
+> **Editorial summary:** An Écologie 360 article on Reju, a subsidiary of the French engineering group Technip Energies that recycles used polyester clothes into new fibre at industrial scale, with half the CO2 emissions of new polyester. After a demonstrator plant in Frankfurt, it has 135 million euros of Dutch funding for a factory at Chemelot in the Netherlands and plans another in Lacq, France. Only 1% of polyester textile waste is recycled each year.
 
 
 # Reusing Textile Fibre Endlessly
@@ -33,7 +33,6 @@ related:
 > - **Author:** E.B. (initials only)
 > - **Photo credit:** not shown on the screenshot
 > - **Website:** reju.com
-> - **Translated from French:** 21 December 2026
 
 **With Reju, Technip Energies collects polyester clothes to turn them into new fibres.**
 
@@ -57,7 +56,7 @@ Reju has also set up partnerships with two makers of textile yarn, Antex in Spai
 
 ---
 
-## Translator's notes
+## Notes
 
 - The article has no subheadings in the original. I added the heading "From a mini-factory to a real factory" to make the note easier to read.
 - **PET** (polyethylene terephthalate) is the plastic used in drinks bottles. Polyester fabric is mostly made of the same material.

@@ -24,6 +24,7 @@ related:
   - Paris Agreement - NDC - where are we 10 years later?
   - The Ocean Under Pressure, and the First Ocean COP in 2027
   - dw-oil-nations-taff-2026
+cover_image: "https://images.unsplash.com/photo-1648325129746-abcc1b872380?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # COP31 in Antalya: dates, structure and main topics

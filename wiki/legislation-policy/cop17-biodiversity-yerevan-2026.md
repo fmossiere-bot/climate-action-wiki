@@ -23,6 +23,7 @@ related:
   - COP30
   - The Ocean Under Pressure, and the First Ocean COP in 2027
   - Global spending on subsidies that harm environment rises to $2.6tn
+cover_image: "https://images.unsplash.com/photo-1719904510042-664f88779476?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # COP17 Biodiversity (Yerevan, 2026): the first progress check on the global nature targets

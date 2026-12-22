@@ -16,6 +16,7 @@ related:
   - its-too-late
   - un-overshoot-2.8c-newscientist-2026
   - emissions-gap-2026-five-lessons-decoder
+cover_image: "https://images.unsplash.com/photo-1649079599861-f3f1c2c56176?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # Emission Gap Report 2024 - UNEP

@@ -16,6 +16,7 @@ related:
   - Water - A Finite Resource We Cannot Afford to Ignore
   - cop17-biodiversity-yerevan-2026
   - epa-ireland-nature-and-biodiversity
+cover_image: "https://images.unsplash.com/photo-1659028935168-04f812fbed88?fm=jpg&q=80&w=1600&fit=crop"
 ---
 
 # Ireland Biodiversity Plan

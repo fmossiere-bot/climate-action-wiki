@@ -758,6 +758,10 @@ image exists, add the direct image URL to the frontmatter
 as cover_image. If nothing relevant exists, leave 
 cover_image blank. Never force an irrelevant image.
 
+When you add a cover_image from Unsplash, also add the photographer, which the
+app shows under the picture with a link, as Unsplash asks:
+`cover_credit: "Photographer name | https://unsplash.com/@username"`
+
 ### Ingest briefs
 Fabien can guide an ingest by adding optional properties to a raw note. 
 They are instructions from him, so they take priority over your own 

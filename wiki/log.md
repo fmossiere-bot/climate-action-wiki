@@ -2939,3 +2939,12 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 ## [2026-12-22] update | WillowWarm Briquettes
 - Updated: `wiki/solutions/renewables/WillowWarm Briquettes - Carbon neutral alternative?.md`: the page said the carbon neutral claim held up, although its own source, an Advertising Standards Authority decision (August 2025), upheld complaints about it. New section on the ruling; verdict corrected; #greenwashing tag and `greenwashing` subject added.
 - `wiki/index.md`: entry renamed, it called the briquettes carbon neutral.
+
+## [2026-12-22] maintenance | Translation mentions removed
+- 17 articles and `wiki/index.md`: removed the wording saying the page was a translation, from intros, source lines and source boxes. "Translator's notes" sections are now "Notes". Magazine, author and original title credits kept. `updated:` dates unchanged.
+
+## [2026-12-22] maintenance | Private notes removed
+- 4 pages: removed working notes addressed to Fabien (Carbon Offsets, Jean-Marc Jancovici, Sustainability Mindset Principles, Halfway to 2030). `updated:` dates unchanged.
+
+## [2026-12-22] maintenance | Jean-Marc Jancovici
+- `wiki/concepts/key-ideas/jean-marc-jancovici.md`: removed the internal section "Why this matters for our Sustainability Workshops".

@@ -341,7 +341,7 @@ Funding the transition: investment, risk, green banking.
 | [[FACTS about Farming and Food production]] | Farming's GHG, land, water and feed-conversion footprint |
 | [[agriculture-planetary-footprint]] | Agriculture as the single largest planetary disruptor: land use, water, biodiversity, emissions |
 | [[lab-grown-meat]] | Lab-grown and plant-based meat: science, promises, costs, and why it won't solve the problem soon |
-| [[innovafeed-the-choice-of-flies]] | **NEW** (own research, translation of Écologie 360): Innovafeed farms black soldier flies for fish and animal feed; carbon savings are the company's own figures |
+| [[innovafeed-the-choice-of-flies]] | **NEW** (own research, from Écologie 360): Innovafeed farms black soldier flies for fish and animal feed; carbon savings are the company's own figures |
 | [[solar-foods-electro-agriculture]] | **NEW**: Solar foods and electro-agriculture: making food directly from renewable electricity, water, CO2 and nitrogen. Gas fermentation (Solar Foods / Solein, Calysta, Unibio); acetate-based microbes and plants (Jinkerson, Boom, Nolux); Savor's syngas-to-fat; why vertical farming fails but electro-ag could decouple food from land |
 | [[pet-food-climate-impact]] | **NEW**: Pet food and climate: the overlooked slice of the agricultural footprint. Peer-reviewed PLOS One study finds plant-based dog food meets nutritional needs with iodine + vitamin B supplementation. Cats are different (obligate carnivores): do not generalise |
 | [[beef-and-climate-change]] | Six-question WRI framing: methane + land-use change, 20× vs beans, 50 cal/day target reconciles feeding 10bn people with keeping forests |
@@ -353,7 +353,7 @@ Funding the transition: investment, risk, green banking.
 | [[Some Positive stories of Farming adaptation]] | Solar irrigation in Tanzania and chemical-free farming in France |
 | The Environmental impact of COFFEE | Coffee's environmental footprint |
 | The Power of Meat 2024 | Meat industry emissions data |
-| [[going-vegetarian]] | **NEW** (own research, translation of Écologie 360): going vegetarian, good or bad idea? Livestock over 14% of emissions; flexitarian eating halves a plate's footprint |
+| [[going-vegetarian]] | **NEW** (own research, from Écologie 360): going vegetarian, good or bad idea? Livestock over 14% of emissions; flexitarian eating halves a plate's footprint |
 
 ### Buildings (`wiki/sectors/buildings/`)
 
@@ -385,7 +385,7 @@ Funding the transition: investment, risk, green banking.
 | The Environmental Impact of Bitcoin | Bitcoin energy use |
 | [[The Environmental Impact of Digital Activities]] | Digital footprint overview |
 | What is JEVONS Paradox | Efficiency gains that increase total use |
-| [[jancovici-ai-energy-and-critical-thinking]] | (own research, translation) Jancovici (The Shift Project) on AI: data centres use about as much electricity as France and grow about 13% a year; frugal AI, an electricity quota for data centres, compulsory impact studies, and the risk to critical thinking |
+| [[jancovici-ai-energy-and-critical-thinking]] | (own research) Jancovici (The Shift Project) on AI: data centres use about as much electricity as France and grow about 13% a year; frugal AI, an electricity quota for data centres, compulsory impact studies, and the risk to critical thinking |
 
 ### Energy (`wiki/sectors/energy/`)
 
@@ -529,8 +529,8 @@ Funding the transition: investment, risk, green banking.
 | [[Ocean Based Climate Solutions]] | **NEW**: Ocean climate solutions ranked: offshore wind top, coastal wetland protection strong, novel mCDR uncertain, some not recommended |
 | OCEAN - Book Notes | Book notes on ocean ecosystems |
 | [[why-bees-matter]] | **NEW**: Why bees matter: pollinators, food system dependence, rooftop hive myths, what actually helps |
-| [[the-island-laboratory]] | (own research, translation of Écologie 360 n° 18) The Paul Ricard Oceanographic Institute on the Île des Embiez (founded 1966): fish feed with 15-30% microalgae, local live prey instead of imported artemia, breeding the noble pen shell and seahorses, and why restoring habitats comes first |
-| [[the-twilight-of-a-glacier]] | **NEW** (own research, translation of Écologie 360): the slow death of the Stanley Plateau glacier in the Rwenzori mountains (Uganda and DR Congo), 90% lost in a century |
+| [[the-island-laboratory]] | (own research, from Écologie 360 n° 18) The Paul Ricard Oceanographic Institute on the Île des Embiez (founded 1966): fish feed with 15-30% microalgae, local live prey instead of imported artemia, breeding the noble pen shell and seahorses, and why restoring habitats comes first |
+| [[the-twilight-of-a-glacier]] | **NEW** (own research, from Écologie 360): the slow death of the Stanley Plateau glacier in the Rwenzori mountains (Uganda and DR Congo), 90% lost in a century |
 
 ---
 
@@ -559,7 +559,7 @@ Funding the transition: investment, risk, green banking.
 | [[cigarette-butts-marine-pollution]] | **NEW**: Cigarette butts as marine pollution: 137,000 dropped per second worldwide; 20,000 t/yr in France; cellulose acetate microplastics + 7,000 chemicals per butt; 500 L water contaminated; France's AGEC/Alcome scheme, EU SUP Directive, Surfrider filter-ban call, disposable vapes as new waste stream |
 | The Rewearable - Circular Fashion ACTION GUIDE | Circular fashion guide |
 | Waste to Energy - Project Drawdown 58 | Waste-to-energy systems |
-| [[reusing-textile-fibre-endlessly]] | **NEW** (own research, translation of Écologie 360): endless textile fibre recycling, including Reju's polyester regeneration |
+| [[reusing-textile-fibre-endlessly]] | **NEW** (own research, from Écologie 360): endless textile fibre recycling, including Reju's polyester regeneration |
 
 ---
 
@@ -622,10 +622,10 @@ Content about the European Union and its member states. Same logic as the Irelan
 | [[france-urban-transport]] | **NEW**: France: how cities are changing urban transport. Câble C1 Val-de-Marne (Dec 2025), free public transit (Dunkerque, Montpellier), 200+ on-demand transport areas; Cour des comptes finds free transit shifts walkers/cyclists not drivers; national CO2/pkm table |
 | [[vineyards-adapting-fast]] | **NEW**: France: vineyards adapting fast: agroforestry (Château Cheval Blanc 2,000 trees), agrivoltaics (Sun'Agri AI panels cut watering 12-34%), new Vifa grape varieties (Plaimont testing 39 varieties, foreign imports now in regional AOCs), northward expansion (Pas-de-Calais, Brittany, Normandy) |
 | [[france-battery-industry]] | **NEW**: France: Battery Valley in Hauts-de-France (ACC, Verkor, AESC, ProLogium), the production ramp challenge, 6-7 projects left of 50, raw-material dependence on China, École de la batterie target 10-20k trained by 2030 vs CATL's 30k R&D engineers |
-| [[fresh-water-a-resource-under-pressure]] | **NEW** (own research, translation of Écologie 360): France's fresh water under pressure: uses, droughts, agriculture and energy |
-| [[how-to-decarbonise-quickly-and-at-lower-cost]] | **NEW** (own research, translation of Écologie 360): the Gollier and Oliveau report on decarbonising France faster and more cheaply |
-| [[the-unstoppable-rise-of-low-carbon-cement]] | **NEW** (own research, translation of Écologie 360): Hoffmann Green and clinker-free cement in France |
-| [[what-the-french-really-want-from-ecology]] | **NEW** (own research, translation of Écologie 360 n° 18): Ifop survey of what French people want from environmental policy |
+| [[fresh-water-a-resource-under-pressure]] | **NEW** (own research, from Écologie 360): France's fresh water under pressure: uses, droughts, agriculture and energy |
+| [[how-to-decarbonise-quickly-and-at-lower-cost]] | **NEW** (own research, from Écologie 360): the Gollier and Oliveau report on decarbonising France faster and more cheaply |
+| [[the-unstoppable-rise-of-low-carbon-cement]] | **NEW** (own research, from Écologie 360): Hoffmann Green and clinker-free cement in France |
+| [[what-the-french-really-want-from-ecology]] | **NEW** (own research, from Écologie 360 n° 18): Ifop survey of what French people want from environmental policy |
 
 ---
 

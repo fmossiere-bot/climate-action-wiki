@@ -9,6 +9,7 @@ on:
     paths:
       - 'wiki/**/*.md'          # any wiki page added or edited
       - '.github/scripts/build_snippets.py'  # or the script itself
+      - '.github/scripts/build_feed.py'
 
   workflow_dispatch:            # allow manual trigger from GitHub UI
 
@@ -32,11 +33,15 @@ jobs:
       - name: Generate wiki-snippets.json
         run: python3 .github/scripts/build_snippets.py
 
+      # The articles shown on the app's Home page
+      - name: Generate feed.json
+        run: python3 .github/scripts/build_feed.py
+
       - name: Commit and push if changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add wiki/wiki-snippets.json
+          git add wiki/wiki-snippets.json wiki/feed.json
           # Only commit if the file actually changed
           if git diff --staged --quiet; then
             echo "No changes to wiki-snippets.json — skipping commit."

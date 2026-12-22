@@ -7,7 +7,7 @@ subject: []
 kind: example
 place: [france]
 for: both
-sources: ["Écologie 360, V.F., n° 18, November-December 2026, page 60, L'irrésistible ascension du ciment bas carbone (translated from French by Fabien Mossière)"]
+sources: ["Écologie 360, V.F., n° 18, November-December 2026, page 60, L'irrésistible ascension du ciment bas carbone"]
 created: 2026-12-21
 updated: 2026-12-21
 cover_image: ""
@@ -20,7 +20,7 @@ related:
   - plasma-cement-microwave-anthropocene-2026
 ---
 
-> **Editorial summary:** Fabien's translation of an Écologie 360 profile of Hoffmann Green Cement, a company in the Vendée, in the west of France, that makes cement with no clinker at all. Its cement gives off about 200 kg of CO2 per tonne, against 800 to 900 kg for classic cement, using industrial by-products, clay and crushed shells activated without heat. Sales are growing, with about 50,000 tonnes in 2025, but that is still only around 0.3% of the French market.
+> **Editorial summary:** An Écologie 360 profile of Hoffmann Green Cement, a company in the Vendée, in the west of France, that makes cement with no clinker at all. Its cement gives off about 200 kg of CO2 per tonne, against 800 to 900 kg for classic cement, using industrial by-products, clay and crushed shells activated without heat. Sales are growing, with about 50,000 tonnes in 2025, but that is still only around 0.3% of the French market.
 
 
 # The Unstoppable Rise of Low-Carbon Cement
@@ -33,7 +33,6 @@ related:
 > - **Author:** V.F. (initials only)
 > - **Photo credit:** Presse
 > - **Website:** ciments-hoffmann.com
-> - **Translated from French:** 21 December 2026
 
 **In Vendée, Hoffmann Green Cement makes a cement with low CO2 emissions. It is a solution whose volumes are growing, but they are still modest compared with the size of the French market.**
 
@@ -61,7 +60,7 @@ Volumes are growing, even if they are still modest at national level. The roughl
 
 ---
 
-## Translator's notes
+## Notes
 
 - **Title.** "L'irrésistible ascension" literally means "the irresistible rise". I used "unstoppable", which sounds more natural in English.
 - **Clinker** is the main part of classic cement. It is made by heating limestone and clay in a kiln at about 1,450 °C. Most of the CO2 from cement comes from this step: from the fuel burned and from the limestone itself, which releases CO2 when heated.
@@ -72,4 +71,4 @@ Volumes are growing, even if they are still modest at national level. The roughl
 - **Bricomarché** is a French DIY and hardware chain. **Trecobat** is a house builder based in Brittany.
 - **The 32% saving** on the wind turbine is for the whole job, not per tonne of cement. The article does not explain why it is lower than the "divided by four" figure. It is likely because concrete also has other ingredients (sand, gravel, steel) and transport, but this is my guess.
 - **The figures add up:** 50,000 out of 16 million tonnes is 0.31%, and 100,000 is 0.63%.
-- **"Équilibre opérationnel"** I translated as "break even on operations", meaning the business stops losing money on its day-to-day activity.
+- **"Équilibre opérationnel"** appears here as "break even on operations", meaning the business stops losing money on its day-to-day activity.
