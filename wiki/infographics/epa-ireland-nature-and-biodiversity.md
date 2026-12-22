@@ -2,6 +2,11 @@
 title: "Ireland's environment: nature and biodiversity"
 category: infographics
 tags: ["#ireland", "#biodiversity", "#nature", "#individual-actions"]
+theme: [nature]
+subject: []
+kind: picture
+place: [ireland]
+for: both
 sources: ["Environmental Protection Agency (EPA), Ireland's Environment series, undated. https://www.epa.ie/", "National Biodiversity Data Centre and National Parks & Wildlife Service, as printed on the image"]
 created: 2026-12-21
 updated: 2026-12-21

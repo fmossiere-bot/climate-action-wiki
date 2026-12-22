@@ -2,6 +2,11 @@
 title: Sustainable Flights with Hydrogen
 category: solutions
 tags: ["#aviation", "#alternative-fuels", "#carbon"]
+theme: [transport]
+subject: [aviation, low-carbon-fuels]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-12-04
 summary: hydrogen aviation, ZeroAvia, green hydrogen, hydrogen storage logistics, APUS aircraft, Germany, zero-emission flight, hydrogen fuel cells, sustainable aviation fuel, small aircraft, cargo planes, contrails, hydrogen combustion engines, contrail warming, Chalmers University, Susanne Pettersson, lubricating oil

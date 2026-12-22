@@ -2,6 +2,11 @@
 title: "Myth: solar and wind take up too much land"
 category: myths
 tags: ["#myth"]
+theme: [energy, nature]
+subject: [renewables]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-29

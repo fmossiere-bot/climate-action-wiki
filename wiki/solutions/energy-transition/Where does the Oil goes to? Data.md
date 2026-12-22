@@ -2,6 +2,11 @@
 title: "Where Does Oil Actually Go? A Breakdown of Global Demand"
 category: solutions
 tags: ["#fossil-fuels", "#energy-transition", "#transport"]
+theme: [energy, transport]
+subject: [oil-and-gas]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: global oil demand, road transport, petrochemicals, plastics, aviation, shipping, heating, non-energy uses, International Energy Agency, oil end use

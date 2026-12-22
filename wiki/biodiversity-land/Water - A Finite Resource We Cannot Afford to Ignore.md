@@ -2,6 +2,11 @@
 title: "Water: A Finite Resource We Cannot Afford to Ignore"
 category: biodiversity-land
 tags: ["#nature", "#science", "#adaptation", "#water"]
+theme: [nature, impacts]
+subject: [water]
+kind: explainer
+place: [world]
+for: both
 sources: ["Water Footprint Network, WaterStat database. https://www.waterfootprint.org/en/resources/waterstat/", "The Guardian, Katharine Gammon, 18 December 2026. https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water"]
 created: 2026-06-01
 updated: 2026-12-21

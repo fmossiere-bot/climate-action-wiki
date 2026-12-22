@@ -2,6 +2,11 @@
 title: "Myth: wind farms kill huge numbers of birds"
 category: myths
 tags: ["#myth"]
+theme: [energy, nature]
+subject: [renewables]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - US Fish and Wildlife Service, bird mortality statistics

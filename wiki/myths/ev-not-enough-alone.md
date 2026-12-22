@@ -2,6 +2,11 @@
 title: "Myth: Electric cars alone won't solve climate change"
 category: myths
 tags: ["#myth", "#ev", "#transport", "#behaviour"]
+theme: [transport]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/", "WRI, smaller EVs. https://www.wri.org/insights/smaller-electric-vehicles-benefits"]
 created: 2026-07-27
 updated: 2026-10-28

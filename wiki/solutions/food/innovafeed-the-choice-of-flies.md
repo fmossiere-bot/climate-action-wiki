@@ -2,6 +2,11 @@
 title: "Innovafeed, the Choice of Flies"
 category: solutions
 tags: ["#food", "#agriculture", "#ocean", "#circularity", "#cool-companies", "#france"]
+theme: [food]
+subject: [farming, ocean]
+kind: example
+place: [france]
+for: both
 sources: ["Écologie 360, V.F., November-December 2026, page 45, Innovafeed, le choix des mouches (translated from French by Fabien Mossière)"]
 created: 2026-12-21
 updated: 2026-12-21

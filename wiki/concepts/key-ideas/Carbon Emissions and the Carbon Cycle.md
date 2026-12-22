@@ -2,6 +2,11 @@
 title: "Carbon Emissions and the Carbon Cycle"
 category: concepts
 tags: ["#key-ideas", "#carbon", "#science"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: carbon stock, carbon budget, 1.5 degree target, net-zero, bathtub metaphor, atmospheric CO2 concentration, ocean carbon sink, plant and tree carbon sink, carbon spiral, Ed Hawkins, Climate Adam

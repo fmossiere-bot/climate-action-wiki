@@ -2,6 +2,11 @@
 title: Ireland's Emissions and Climate Action Plans
 category: ireland-hub
 tags: ["#ireland", "#science", "#adaptation", "#agriculture", "#energy-transition"]
+theme: [policy, climate]
+subject: []
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-29
 summary: greenhouse gas emissions, EPA, SEAI, per capita emissions, emissions by gas, carbon budgets, 2030 targets, 51% reduction target, Climate Action Plan CAP23, agriculture emissions, transport emissions, energy emissions, LULUCF, Dublin mountains land restoration, waste separation, cold blob, Gulf Stream, Storm Éowyn, weather extremes, Wild Atlantic Nature Scheme, blanket bogs, Climate in the Irish Mind, Ireland's Climate Change Assessment, biodiversity plan, 74 climate commitments, carbon farming framework

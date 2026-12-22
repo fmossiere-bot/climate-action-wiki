@@ -2,6 +2,11 @@
 title: "Climate Communications: How to Talk About Climate Change So People Listen"
 category: concepts
 tags: ["#behaviour", "#key-ideas", "#eco-anxiety", "#science"]
+theme: [people]
+subject: []
+kind: practical
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
 updated: 2026-12-04

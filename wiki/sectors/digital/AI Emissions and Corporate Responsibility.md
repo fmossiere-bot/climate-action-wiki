@@ -2,6 +2,11 @@
 title: "AI Emissions and Corporate Responsibility"
 category: sectors
 tags: ["#ai", "#digital", "#energy", "#esg", "#carbon"]
+theme: [digital]
+subject: [ai]
+kind: explainer
+place: [world]
+for: work
 sources: ["Watershed, Eric Nevalsky & Steven Watson, 2025. https://watershed.com", "Leitmotiv, 3 December 2026. https://leitmotiv.digital/publications/leading-ai-company-openai-faces-legal-action-over-climate-impact"]
 created: 2026-06-04
 updated: 2026-12-21

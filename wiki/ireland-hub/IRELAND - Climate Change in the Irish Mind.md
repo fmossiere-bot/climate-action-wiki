@@ -2,6 +2,11 @@
 title: Ireland - Climate Change in the Irish Mind
 category: ireland-hub
 tags: ["#ireland", "#behaviour", "#research", "#eco-anxiety"]
+theme: [people]
+subject: []
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-12-04
 summary: Climate Change in the Irish Mind Wave 2 Report, EPA survey, public opinion on climate change, theory of planned behaviour, climate denial, perceived agency, pluralistic ignorance, government climate priorities, trust in scientists, Peritia Research, RedC survey, Irish commuters, climate communication, people with disabilities, ChangeABLE survey, GAP Ireland, accessibility, Easy Read, inclusive climate action

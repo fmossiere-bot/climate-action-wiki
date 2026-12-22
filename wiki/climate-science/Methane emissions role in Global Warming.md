@@ -2,6 +2,11 @@
 title: "Methane's Role in Global Warming: Sources, Super-Emitters and Solutions"
 category: climate-science
 tags: ["#methane", "#science", "#carbon"]
+theme: [climate]
+subject: [methane, oil-and-gas]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: methane GWP-100, atmospheric lifetime, super-emitters, Turkmenistan methane leaks, US oil and gas methane underestimate, IEA Global Methane Tracker 2024, top 10 methane emitting countries, Global Methane Pledge, Oil and Gas Decarbonization Charter, COP28, Kayrros, GHGSat, Methane Alert and Response System, hydropower reservoir methane, livestock methane, permafrost methane Svalbard, Bluemethane, marginal wells, MethaneSat, methane intensity, Environmental Defense Fund, Trump methane rule rollback

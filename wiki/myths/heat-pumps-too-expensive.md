@@ -2,6 +2,11 @@
 title: "Myth: heat pumps are too expensive"
 category: myths
 tags: ["#myth"]
+theme: [buildings, energy]
+subject: [heating]
+kind: myth
+place: [world]
+for: home
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Nesta, heat pump adoption survey

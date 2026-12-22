@@ -2,6 +2,11 @@
 title: "Climate Change and Health"
 category: climate-adaptation
 tags: ["#adaptation", "#science", "#energy-transition", "#key-ideas"]
+theme: [impacts]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["World Health Organization, 28 October 2026. https://www.who.int/news/item/28-10-2026-climate-change-is-a-growing-health-emergency--lancet-countdown-warns", "The Lancet Countdown on Health and Climate Change, 2026 report. https://lancetcountdown.org/2026-report/"]
 created: 2026-11-22
 updated: 2026-11-22

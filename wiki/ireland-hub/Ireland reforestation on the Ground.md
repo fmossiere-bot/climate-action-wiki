@@ -2,6 +2,11 @@
 title: "Ireland Reforestation on the Ground: Volunteers, Farms and Rewilding"
 category: ireland-hub
 tags: ["#ireland", "#forest", "#biodiversity"]
+theme: [nature]
+subject: [forests, farming]
+kind: example
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: "A companion piece to the Ireland forestry wiki page, this article follows three ground-level reforestation cases in Ireland: volunteers in County Wicklow planting native oak and cherry from local mother trees, Tibraden Farm's shift from subsidised Sitka spruce toward a mixed \"permanent forest\" model, and the 650-hectare Dunany Estate, where a third of the land has been left to rewild since 2014. It highlights two recurring barriers: Irish law treats land reclassified as forest as permanently changed, and land prices (around €40,000 per hectare) limit expansion. Based on a single ARTE Info video report, so figures are illustrative rather than verified statistics. Updated November 2026 with Hometree's Wild Atlantic Rainforest Project: Irish temperate rainforest, less than 2% native woodland, 4,000 acres, 57,500-acre ten-year plan, restoration hubs, €14.7 million Immigrant Investor Programme match funding, €3.9 million target, West Cork, Ennistymon County Clare."

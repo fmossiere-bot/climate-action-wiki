@@ -2,6 +2,11 @@
 title: "Forests and Land: Our Most Important Carbon Sink"
 category: biodiversity-land
 tags: ["#forest", "#carbon", "#nature"]
+theme: [nature, climate]
+subject: [forests]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12", "The Guardian, Severin Carrell, 18 December 2026. https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland", "Carbon Brief, Orla Dwyer, 18 December 2026. https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests"]
 created: 2026-06-01
 updated: 2026-12-21

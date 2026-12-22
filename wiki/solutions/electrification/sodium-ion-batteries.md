@@ -2,6 +2,11 @@
 title: "Sodium-ion batteries: a second chemistry comes of age"
 category: solutions
 tags: ["#battery", "#renewables", "#electrification", "#ev", "#ireland"]
+theme: [energy]
+subject: [batteries]
+kind: explainer
+place: [world]
+for: both
 sources: ["raw/articles/notebooklm-report-beyond-lithium-understanding-the-sodium-ion-batter-2026-10-08.md", "raw/articles/notebooklm-report-executive-briefing-how-sodium-ion-batteries-are-tr-2026-10-08.md"]
 created: 2026-10-08
 updated: 2026-10-28

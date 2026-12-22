@@ -2,6 +2,11 @@
 title: Facts about Air Travel
 category: sectors
 tags: ["#aviation", "#carbon", "#carbon-offset", "#ai", "#transport", "#eu-policy"]
+theme: [transport]
+subject: [aviation, low-carbon-fuels, carbon-offsets]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-12-04
 summary: aviation emissions, IATA net zero 2050 target, sustainable aviation fuel, SAF production gap, CORSIA, EU ETS, ICAO, Airbus, contrails, radiative forcing, Operation Blue Skies, Shanwick airspace, Google AI contrail forecasting, NATS, air traffic growth, frequent flyer inequality, private jets, corporate travel emissions, carbon offsetting, Dublin Airport expansion, Amsterdam Schiphol, Wynes and Nicholas study, hydrogen aircraft contrails, Chalmers University

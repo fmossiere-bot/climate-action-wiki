@@ -2,6 +2,11 @@
 title: Geothermal Energy
 category: solutions
 tags: ["#renewables", "#science", "#energy-transition", "#ireland"]
+theme: [energy, buildings]
+subject: [renewables, heating]
+kind: explainer
+place: [world]
+for: both
 sources: ["Geological Survey Ireland", "Terra.do Climate Switch newsletter", "New Scientist, Katharine Sanderson, 21 July 2026 (updated 23 July 2026)"]
 created: 2026-06-01
 updated: 2026-10-28

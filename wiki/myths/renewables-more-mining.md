@@ -2,6 +2,11 @@
 title: "Myth: renewables and EVs mean a lot more mining"
 category: myths
 tags: ["#myth"]
+theme: [industry, energy]
+subject: [electric-cars, renewables, oil-and-gas]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30

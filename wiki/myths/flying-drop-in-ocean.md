@@ -2,6 +2,11 @@
 title: "Myth: My one flight makes no difference"
 category: myths
 tags: ["#myth", "#aviation", "#alternative-fuels", "#behaviour", "#transport"]
+theme: [transport, people]
+subject: [aviation]
+kind: myth
+place: [world]
+for: both
 sources: ["Guardian, IATA net zero admission (Jun 2026). https://www.theguardian.com/environment", "New Scientist, wealthy environmentalists. https://www.newscientist.com/"]
 created: 2026-07-27
 updated: 2026-10-28

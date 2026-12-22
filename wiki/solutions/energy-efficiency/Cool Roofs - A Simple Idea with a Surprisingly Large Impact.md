@@ -2,6 +2,11 @@
 title: "Cool Roofs: A Simple Idea with a Surprisingly Large Impact"
 category: solutions
 tags: ["#building-industry", "#adaptation", "#carbon"]
+theme: [buildings, impacts]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: |-

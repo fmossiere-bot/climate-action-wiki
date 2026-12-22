@@ -2,6 +2,11 @@
 title: The Energy Supercycle Is Unstoppable
 category: solutions
 tags: ["#energy-transition", "#electrification", "#ai"]
+theme: [energy]
+subject: [ai]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: energy supercycle, electrification, clean energy generation, artificial intelligence, data centres, grid resilience, transportation electrification, industry electrification, Global Electricity Review

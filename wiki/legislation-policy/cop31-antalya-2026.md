@@ -2,6 +2,11 @@
 title: "COP31 in Antalya: dates, structure and main topics"
 category: legislation-policy
 tags: ["#diplomacy", "#finance", "#coalition", "#adaptation", "#cop31"]
+theme: [policy]
+subject: [climate-summits]
+kind: news
+place: [world]
+for: both
 sources:
   - raw/own-research/cop31-antalya-overview.md
   - UNFCCC COP31 3rd Presidency Letter (24 August 2026)

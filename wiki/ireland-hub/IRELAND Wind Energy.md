@@ -2,6 +2,11 @@
 title: Ireland Wind Energy
 category: ireland-hub
 tags: ["#ireland", "#renewables", "#energy-transition", "#energy"]
+theme: [energy]
+subject: [renewables]
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-29
 summary: Ireland wind energy, offshore wind, floating wind, renewable energy targets 2030 2050, electricity demand growth, EDF, Simply Blue, Emerald Floating Wind, Western Star, energy storage, batteries, renewable capacity, electricity grid, decarbonisation, energy security

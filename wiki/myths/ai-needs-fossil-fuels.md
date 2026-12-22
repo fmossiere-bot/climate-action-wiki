@@ -2,6 +2,11 @@
 title: "Myth: AI will need so much energy we have to burn more fossil fuels to keep up"
 category: myths
 tags: ["#myth"]
+theme: [digital, energy]
+subject: [ai, oil-and-gas]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - IEA, Electricity 2024 report

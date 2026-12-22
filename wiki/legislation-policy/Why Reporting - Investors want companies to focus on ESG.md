@@ -2,6 +2,11 @@
 title: Why Investors Want Companies to Focus on ESG Reporting
 category: legislation-policy
 tags: ["#esg", "#finance"]
+theme: [reporting, money]
+subject: []
+kind: explainer
+place: [world]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: investors, ESG reporting, institutional investors, EY Global Institutional Investor Survey, ESG integration, financial materiality, risk-adjusted returns, sustainability disclosure, CSRD, SFDR, investment decisions

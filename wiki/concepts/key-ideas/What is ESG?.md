@@ -2,6 +2,11 @@
 title: What is ESG?
 category: concepts
 tags: ["#key-ideas", "#esg", "#eu-policy", "#greenwashing"]
+theme: [reporting]
+subject: []
+kind: explainer
+place: [world]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: ESG, environmental social governance, ESG investing, ESG reporting, CSRD, EU Taxonomy, NFRD, net-zero business strategy, ESG litigation, greenwashing lawsuits, Norton Rose Fulbright litigation survey, McKinsey net-zero economy, Deloitte green skills maturity matrix, Tony's Chocolonely golden shares, materiality

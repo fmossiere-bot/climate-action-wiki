@@ -2,6 +2,11 @@
 title: Recycling remain an important action to take
 category: circularity-waste
 tags: ["#plastic", "#recycle", "#circularity"]
+theme: [waste]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 ---

@@ -2,6 +2,11 @@
 title: "Keynote: Dr Chip Fletcher on the Greenhouse Effect and Its Consequences"
 category: climate-science
 tags: ["#science", "#ocean", "#adaptation"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Chip Fletcher, greenhouse effect, Arctic sea ice, water vapour feedback, CO2 growth rate 420ppm, photosynthesis respiration balance, plants as carbon source, heat humidity extremes, Sahara uninhabitable, climate displacement, water overdraft, China India water extraction, cereal nutrient decline, wheat protein

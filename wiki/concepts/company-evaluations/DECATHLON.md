@@ -2,6 +2,11 @@
 title: "Decathlon Sustainability Evaluation"
 category: concepts
 tags: ["#company-evaluations", "#esg", "#circularity", "#carbon", "#recycle"]
+theme: [reporting, waste]
+subject: [company-reviews]
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Decathlon, sport equipment, Scope 1 2 3 emissions, Net Zero 2050, SBTi science-based targets, raw materials extraction, ecodesign, repairability index ADEME, circular business models, rental Belgium, buy-back system, second life products, durability testing, AFNOR certification, GHG Protocol, absolute emissions reduction, supplier decarbonisation, coal phase-out, in-store repair workshops

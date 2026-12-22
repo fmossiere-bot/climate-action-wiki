@@ -2,6 +2,11 @@
 title: "Towards a Wellbeing Economy: EEB Report"
 category: concepts
 tags: ["#key-ideas", "#research", "#finance", "#degrowth"]
+theme: [money, policy]
+subject: []
+kind: explainer
+place: [eu]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: wellbeing economy, European Environmental Bureau, EEB, Oxfam Germany, Climate of Change project, degrowth, economic governance, dismantling exploitative structures, democratising economic governance, degrowing the economy, GDP growth, EU economic model

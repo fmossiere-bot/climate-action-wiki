@@ -2,6 +2,11 @@
 title: "Myth: The battery dies after a few years and costs a fortune to replace"
 category: myths
 tags: ["#myth", "#ev", "#battery", "#recycle"]
+theme: [transport]
+subject: [electric-cars, batteries]
+kind: myth
+place: [world]
+for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28

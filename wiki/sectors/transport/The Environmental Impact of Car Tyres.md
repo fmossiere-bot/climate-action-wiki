@@ -2,6 +2,11 @@
 title: The Environmental Impact of Car Tyres
 category: sectors
 tags: ["#carbon", "#science", "#transport"]
+theme: [transport, waste]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2024-06-01
 updated: 2026-10-28
 summary: How about the impact of your tyres, Environmental Impact, CO2-e Impact, Update on Michelin Sustainability Goals, Resource Consumption, Energy Use and Emissions, Pollution, Waste and Disposal Issues, Tyre Burning, Microplastics and Particulate Emissions, Water Runoff, Innovation and Sustainability Efforts, Manufacturing Emissions, Raw Material Extraction, Transport Emissions, End-of-Life Emissions, Lifecycle Emissions, Innovations to Reduce CO2

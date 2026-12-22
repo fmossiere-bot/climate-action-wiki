@@ -2,6 +2,11 @@
 title: First Cargo Ship Running on BioMethanol
 category: solutions
 tags: ["#shipping", "#alternative-fuels", "#carbon"]
+theme: [transport]
+subject: [shipping, low-carbon-fuels]
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: green methanol, biomethanol, e-methanol, ammonia shipping fuel, methanol production, landfill methane, South Korea, Denmark, Egypt refuelling, shipping emissions, biomass feedstock, carbon-neutral fuel, kite-assisted shipping, Beyond the Sea, Team for the Planet, maritime decarbonisation

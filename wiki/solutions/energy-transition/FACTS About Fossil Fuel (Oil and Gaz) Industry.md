@@ -2,6 +2,11 @@
 title: "FACTS About the Fossil Fuel (Oil and Gas) Industry"
 category: solutions
 tags: ["#fossil-fuels", "#phaseout", "#finance", "#greenwashing", "#energy-transition"]
+theme: [energy, money]
+subject: [oil-and-gas, greenwashing, company-reviews]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12", "New Scientist, Alec Luhn, December 2026"]
 created: 2026-06-01
 updated: 2026-12-21

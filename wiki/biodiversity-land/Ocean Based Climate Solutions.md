@@ -2,6 +2,11 @@
 title: Ocean Based Climate Solutions
 category: biodiversity-land
 tags: ["#ocean", "#renewables", "#nature-based-solutions", "#carbon-removal", "#seaweed"]
+theme: [nature, energy]
+subject: [renewables, ocean, carbon-removal]
+kind: explainer
+place: [world]
+for: both
 sources:
   - Project Drawdown, Christina Richardson PhD, 2 June 2026. https://drawdown.org/insights/what-floats-and-what-sinks-when-it-comes-to-ocean-based-climate-solutions
 created: 2026-06-11

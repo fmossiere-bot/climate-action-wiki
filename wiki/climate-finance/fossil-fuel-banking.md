@@ -2,6 +2,11 @@
 title: Fossil Fuel Banking continues
 category: climate-finance
 tags: ["#fossil-fuels", "#finance", "#esg", "#greenwashing", "#biodiversity"]
+theme: [money, energy]
+subject: [oil-and-gas, greenwashing]
+kind: explainer
+place: [world]
+for: both
 sources:
   - The Guardian, Oliver Milman, 9 June 2026. https://www.theguardian.com/environment/2026/jun/09/world-banks-pledge-billions-fossil-fuel-industry-2025
   - The Guardian, Matthew Taylor, 30 September 2026. https://www.theguardian.com/environment/2026/sep/30/uk-banks-are-europe-biggest-providers-coal-financing-report-finds

@@ -2,6 +2,11 @@
 title: Renewables on Track to Overtake Coal
 category: solutions
 tags: ["#energy-transition", "#renewables", "#phaseout"]
+theme: [energy]
+subject: [renewables, oil-and-gas]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
 updated: 2026-12-04

@@ -2,6 +2,11 @@
 title: "How the Jet Stream Makes Long European Heatwaves: Two Patterns Explained"
 category: climate-science
 tags: ["#science", "#adaptation", "#key-ideas"]
+theme: [impacts, climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["New Scientist, Alec Luhn, 13 July 2026", "Environmental Research Letters, Pappert & Martius (Bern), DOI: 10.1088/1748-9326/ae7f34"]
 created: 2026-07-22
 updated: 2026-10-28

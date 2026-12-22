@@ -2,6 +2,11 @@
 title: "The Circular Economy: A Different Way of Thinking About Stuff"
 category: circularity-waste
 tags: ["#circularity"]
+theme: [waste, policy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: The circular economy offers an alternative to the linear model of take, make, dispose, keeping products and materials in use for as long as possible. It is a central pillar of the EU's climate strategy, yet progress has been slow. The EU's circularity rate stood at just 12.2% in 2024, against a 2030 target of 24%. New legislation, including the Right to Repair Directive, rules on textile and food waste, and the forthcoming Circular Economy Act, is pushing the transition forward. But financing gaps, uneven progress across member states, and persistent reliance on linear models mean the hard work is still ahead.

@@ -2,6 +2,11 @@
 title: "Myth: China emits more than us, so why should we bother"
 category: myths
 tags: ["#myth", "#diplomacy", "#carbon", "#key-ideas", "#science"]
+theme: [climate, energy]
+subject: [renewables]
+kind: myth
+place: [china]
+for: both
 sources: ["Our World in Data, CO2 emissions. https://ourworldindata.org/co2-emissions"]
 created: 2026-07-27
 updated: 2026-10-28

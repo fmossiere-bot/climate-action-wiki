@@ -2,6 +2,11 @@
 title: "Carbon Offsets: How They Work and Why They Often Fall Short"
 category: concepts
 tags: ["#carbon-offset", "#key-ideas", "#forest", "#greenwashing"]
+theme: [claims, nature]
+subject: [forests, carbon-offsets, greenwashing]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: carbon offsets, carbon offset credits, CER Certified Emission Reduction, CDM Clean Development Mechanism, Joint Implementation, compliance vs voluntary markets, RECs PPAs EECs, additionality, permanence, double counting, leakage, overestimation of credits, REDD+, Oxford Offsetting Principles, Microsoft, Stripe, Frontier, insetting, Gold Standard certification, Verra, deforestation credits, carbon insetting, aviation offsetting, Congo TotalEnergies land dispute, Bloomberg Peru Disney investigation, EasyJet offsetting policy

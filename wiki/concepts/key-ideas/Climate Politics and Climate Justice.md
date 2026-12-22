@@ -2,6 +2,11 @@
 title: "Climate Politics and Climate Justice: Who Is Responsible, and Who Pays"
 category: concepts
 tags: ["#diplomacy", "#cop30", "#eu-policy", "#key-ideas", "#ireland"]
+theme: [policy]
+subject: [climate-summits]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
 updated: 2026-12-04

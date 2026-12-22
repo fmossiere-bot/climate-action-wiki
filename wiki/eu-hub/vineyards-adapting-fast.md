@@ -2,6 +2,11 @@
 title: "France: vineyards adapting fast to climate change"
 category: eu-hub
 tags: ["#france", "#agriculture", "#adaptation", "#research"]
+theme: [food, impacts]
+subject: [farming]
+kind: explainer
+place: [france]
+for: both
 sources: ["raw/articles/vineyards-adapting-fast.md", "Pauline Garaude, French magazine (September-October 2026, pp. 65-67, translated from French)"]
 created: 2026-10-26
 updated: 2026-10-26

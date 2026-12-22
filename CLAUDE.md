@@ -40,6 +40,7 @@ raw/                    → Source files. Never modify anything here.
 wiki/                   → Everything here is written and maintained by you.
   index.md              → Master catalog of all wiki pages
   log.md                → Chronological log of all operations
+  labels.json           → Master list of the five article labels
   concepts/             → Key ideas explained plainly. Includes behaviour 
                           change and company greenwashing evaluations.
   sectors/              → What is happening in each sector. Agriculture 
@@ -119,6 +120,11 @@ category: [concepts / sectors / solutions / biodiversity-land /
            climate-adaptation / climate-finance / ireland-hub / eu-hub /
            infographics]
 tags: [relevant tags]
+theme: [main topic, second topic if needed]
+subject: [0 to 4, or empty]
+kind: [explainer / practical / example / news]
+place: [world, or the country or region]
+for: [work / home / both]
 sources: [list of source files this page draws from]
 created: [YYYY-MM-DD]
 updated: [YYYY-MM-DD]
@@ -141,7 +147,7 @@ so it must mean "the content changed", not "the file was touched".
   notice: new facts or sections from an ingest, corrected figures, rewritten
   explanations, a new or removed claim.
 - **Do not change `updated:`** for maintenance: formatting, em-dash or spelling
-  fixes, tag or paragraph-tag changes, `related:` or `summary:` edits, frontmatter
+  fixes, tag, label or paragraph-tag changes, `related:` or `summary:` edits, frontmatter
   clean-up, link repairs, or adding a cover image.
 - `created:` never changes after a page is first written.
 - When a single operation does both (for example an ingest that also converts
@@ -247,6 +253,11 @@ Frontmatter is the standard block plus two extra fields:
 title: "Myth: [the claim, in the words people actually use]"
 category: myths
 tags: ["#myth", "#topic", "#topic"]
+theme: [main topic, second topic if needed]
+subject: [0 to 4, or empty]
+kind: myth
+place: [world, or the country or region]
+for: [work / home / both]
 sources: ["Publication name, Author, Date. URL"]
 created: [YYYY-MM-DD]
 updated: [YYYY-MM-DD]
@@ -337,6 +348,11 @@ Frontmatter:
 title: "[The infographic's own headline, in plain words]"
 category: infographics
 tags: ["#topic", "#topic"]
+theme: [main topic, second topic if needed]
+subject: [0 to 4, or empty]
+kind: picture
+place: [world, or the country or region]
+for: [work / home / both]
 sources: ["Original data source, Publisher, Date. URL"]
 created: [YYYY-MM-DD]
 updated: [YYYY-MM-DD]
@@ -443,6 +459,59 @@ Maximum 7 bullets.
   count as each tag in a user's question, is wiki/tags-vocabulary.json.
   
   
+## The five labels (theme, subject, kind, place, for)
+
+Every wiki page except those in wiki/sources/ carries five labels, on their own
+lines directly under `tags:`. They describe the WHOLE article and are shared by
+the online wiki, the newsfeed and the Knowledge Hub. `tags:` stays as well,
+because Ask AI and the current tag filter read it.
+
+The allowed words are in wiki/labels.json, the master list. Use only those
+words. Never invent one: propose it in the ingest report instead.
+
+| Line | Question | How many | Used for |
+|---|---|---|---|
+| `theme` | What is it about? | 1, or 2 if clearly about both. Main one first | The category readers browse. Shown as "Topic" |
+| `subject` | Anything specific in it? | 0 to 4 | Filter, and what a company blocks |
+| `kind` | What sort of article is it? | 1 | Filter |
+| `place` | Where does the whole article apply? | 1 or more | Filter |
+| `for` | Useful at work, at home or both? | 1 | Filter |
+
+Example:
+
+    tags: ["#biodiversity", "#ireland"]
+    theme: [nature, reporting]
+    subject: []
+    kind: explainer
+    place: [ireland]
+    for: work
+
+Rules:
+- Write each label on one line, without # or quotes. Keep the line when it is
+  empty: `subject: []`.
+- The line is called `theme`, not `topic`, because myths and infographics
+  already use `topic:` for the app's cards. Keep both on those pages.
+- **theme**: if a reader would browse a whole section of it, it is a theme. If
+  they would only want to find or block it, it is a subject.
+- **subject**: add it when the article is substantially about it, because a
+  company that blocks the subject loses the whole article. Leave it out for a
+  passing mention or a single figure. `oil-and-gas` covers all fossil fuels,
+  coal included.
+- **company-reviews**: only for pages that assess a named company. A showcase of
+  promising companies is `kind: example` without it.
+- **kind**: `practical` mainly tells the reader what to do; `example` is mainly
+  about one real project, place or company; `news` mainly reports one dated
+  event; a page that explains a topic and gathers updates is `explainer`. Every
+  page in myths/ is `myth`, every page in infographics/ is `picture`.
+- **place**: `world` when general. A paragraph, a section or an example from a
+  country does not count: tag that passage instead (see "Paragraph and Section
+  Tags"). Projects all in France means `france`, not `eu`.
+- When an ingest changes what an existing page is about, check its labels too.
+- Paragraph tags keep their own names. `company-evaluations` inside the text is
+  the same idea as the subject `company-reviews`; do not rename either.
+- A new subject needs at least five articles, or a client who asks to block it,
+  and Fabien's approval. Never rename a word once an app uses it.
+
 ## Paragraph and Section Tags
 
 Page tags (in the frontmatter) say what a whole page is about. Paragraph and
@@ -676,6 +745,8 @@ When asked to ingest new files:
      pages via semantic search, so be thorough: a page about the ocean 
      should list coral reefs, mangroves, whales, bleaching, acidification, 
      etc. even if they are mentioned only in passing.
+   - For every wiki page created, outside wiki/sources/: add the five labels 
+     (see "The five labels"). For every page updated, check that they still fit.
 3. Update wiki/index.md with any new pages added
 4. Append to wiki/log.md using this exact format:
    ## [YYYY-MM-DD] ingest | [Source Title]
@@ -734,20 +805,21 @@ Every ingest is reviewed with Fabien before anything is written.
    - Importance: high / medium / low, with one line on why
    - Pages: new pages to create, existing pages to update (and what goes 
      into each)
-   - Page tags, and the paragraph tags it expects to add
+   - Page tags, the five labels, and the paragraph tags it expects to add
    - Key figures it would use, with where each comes from
    - Doubts and checks: contradictions with existing pages, figures to 
      verify, anything the brief asked to check and the result
    - Whether to skip it (duplicate, no climate content, empty clip)
 3. **Review in chat.** Present the proposals to Fabien, grouped by theme, 
    one short block per file, most important first. He confirms or changes 
-   tags, pages, emphasis and importance. Do not write anything until he 
+   tags, labels, pages, emphasis and importance. Do not write anything until he 
    has answered. For a large batch, he may approve several at once 
    ("all fine except 3 and 7").
 4. **Write** only what he approved. Two writers never edit the same wiki 
    page at once: if approved files touch the same page, write them in 
    turn. Then update index.md and log.md, run the checks (em-dashes, 
-   tags, links, `related:`), and commit on main.
+   tags, labels against wiki/labels.json, links, `related:`), and commit on 
+   main.
 
 ### Query
 When I ask a question:

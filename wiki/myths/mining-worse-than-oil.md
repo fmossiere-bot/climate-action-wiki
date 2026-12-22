@@ -2,6 +2,11 @@
 title: "Myth: All that mining is worse for the planet than fossil fuels"
 category: myths
 tags: ["#myth", "#fossil-fuels", "#energy-transition", "#industry", "#nature"]
+theme: [industry, energy]
+subject: [oil-and-gas]
+kind: myth
+place: [world]
+for: both
 sources: ["MIT Technology Review, busting materials myths. https://www.technologyreview.com/2023/02/02/1067641/busting-myths-about-materials-and-renewable-energy/", "Hannah Ritchie, energy transition materials. https://www.sustainabilitybynumbers.com/p/energy-transition-materials"]
 created: 2026-07-27
 updated: 2026-10-28

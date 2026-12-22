@@ -2,6 +2,11 @@
 title: "Carbon Removal: Companies to Watch"
 category: solutions
 tags: ["#carbon", "#carbon-removal", "#cool-companies"]
+theme: [climate]
+subject: [carbon-removal]
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Technologie - Carbon removal is a growing field, but it is still far from the scale needed to make a real difference. This article looks at four examples of companies and research projects working on it, using very different approaches. Terra Fertilis uses biochar to store carbon in soil while improving its health. Silicate, an Irish start-up, spreads cement dust on farmland to trigger natural mineral absorption of CO2. Heirloom Carbon pulls CO2 directly from the air using processed limestone. A separate research team is developing an electrically charged mist to capture carbon from power plant emissions. Each approach has promise, and each has limits.

@@ -2,6 +2,11 @@
 title: "Myth: It says recycled on the packaging, so plastic recycling is working"
 category: myths
 tags: ["#myth", "#plastic", "#greenwashing", "#recycle", "#circularity"]
+theme: [claims, waste]
+subject: [plastic, greenwashing]
+kind: myth
+place: [world]
+for: both
 sources: ["Guardian / IJ4EU, mass balance investigation (Jan 2026). https://www.theguardian.com/environment"]
 created: 2026-07-27
 updated: 2026-10-28

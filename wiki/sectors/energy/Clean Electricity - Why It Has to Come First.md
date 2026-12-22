@@ -2,6 +2,11 @@
 title: "Clean Electricity: Why It Has to Come First"
 category: sectors
 tags: ["#science", "#phaseout", "#fossil-fuels", "#renewables", "#energy-transition", "#electrification"]
+theme: [energy]
+subject: [renewables]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: |-

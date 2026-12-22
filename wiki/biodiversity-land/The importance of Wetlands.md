@@ -2,6 +2,11 @@
 title: The importance of Wetlands
 category: biodiversity-land
 tags: ["#wetlands", "#nature", "#methane", "#biodiversity", "#eu-policy"]
+theme: [nature]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["EU Nature Restoration Law (2024)", "Kovács GM et al., Nature (2026), DOI: 10.1038/s41586-026-10760-9", "Phys.org / University of Copenhagen, 15 July 2026. https://phys.org/news/2026-07-europe-critical-wetlands-climate-action.html", "Department of Climate, Energy and the Environment, Climate Action Plan 2025, 15 April 2025. https://assets.gov.ie/static/documents/Climate_Action_Plan_2025_updated_cover.pdf", "World Resources Institute, Gibbs et al., November 2026. https://www.wri.org/insights/soil-carbon-explained"]
 created: 2025-06-01
 updated: 2026-11-22

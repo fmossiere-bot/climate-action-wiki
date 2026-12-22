@@ -2,6 +2,11 @@
 title: "Ariana Mine and Santander: When a $100m Loan Meets Lima's Water Supply"
 category: climate-finance
 tags: ["#finance", "#industry", "#nature", "#greenwashing", "#coalition", "#water"]
+theme: [money, nature]
+subject: [water, company-reviews]
+kind: example
+place: [world]
+for: both
 sources: ["BankTrack. https://www.banktrack.org/project/ariana_copper_and_zinc_mine", "Ekō. https://action.eko.org/a/santander-stop-the-ariana-mining-project"]
 created: 2026-07-01
 updated: 2026-10-28

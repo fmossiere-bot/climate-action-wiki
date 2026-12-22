@@ -2,6 +2,11 @@
 title: "Solar Impulse Foundation: A Guide to Clean and Profitable Solutions"
 category: solutions
 tags: ["#energy-transition", "#coalition", "#research"]
+theme: [energy]
+subject: []
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Solar Impulse Foundation, Bertrand Piccard, solar-powered plane, clean technology solutions, Solutions Explorer, carbon neutrality, policy roadmap, decision-makers, profitable climate solutions

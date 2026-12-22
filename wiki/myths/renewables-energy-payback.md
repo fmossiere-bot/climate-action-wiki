@@ -2,6 +2,11 @@
 title: "Myth: It takes more energy to build a wind turbine than it ever produces"
 category: myths
 tags: ["#myth", "#renewables", "#energy", "#carbon", "#science"]
+theme: [energy]
+subject: [renewables]
+kind: myth
+place: [world]
+for: both
 sources: ["UN Climate Mythbusters. https://www.un.org/en/climatechange/science/mythbusters", "ScienceDirect, wind turbine energy payback. https://www.sciencedirect.com/science/article/abs/pii/S0960148111002254"]
 created: 2026-07-27
 updated: 2026-10-28

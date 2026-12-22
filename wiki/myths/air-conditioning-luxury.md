@@ -2,6 +2,11 @@
 title: "Myth: air conditioning is a luxury the climate can't afford"
 category: myths
 tags: ["#myth"]
+theme: [buildings, impacts]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - IEA, Future of Cooling reports

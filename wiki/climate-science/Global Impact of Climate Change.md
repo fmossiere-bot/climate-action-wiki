@@ -2,6 +2,11 @@
 title: "Global Impact of Climate Change: 1.5°C, Tipping Points and What's Already Happening"
 category: climate-science
 tags: ["#science", "#adaptation", "#ocean"]
+theme: [climate, impacts]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-12-21
 summary: 1.5 degrees Celsius threshold, Paris Agreement, net-zero emissions, carbon budget, Shared Socioeconomic Pathways, SSPs, Integrated Assessment Models, Arctic amplification, ocean heat uptake, ocean acidification, extreme precipitation, glacier retreat, Greenland ice sheet, Antarctic sea ice, sea-level rise, AMOC Atlantic overturning circulation, tipping points, carbon cycle feedbacks, permafrost thaw, coral bleaching, warm-water coral dieback, aerosols cooling effect, Climate Action Tracker, 2026 record year El Niño, 1.37C long-term warming, Earth energy imbalance, safe temperature for ice 1C, Arctic sea ice minimum 2026, November 2026 first month above 2C

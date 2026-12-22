@@ -2,6 +2,11 @@
 title: Powering Ships with a Kite
 category: solutions
 tags: ["#shipping", "#alternative-fuels", "#cool-companies"]
+theme: [transport]
+subject: [shipping]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: wind-assisted shipping, kite propulsion, Airseas, Pyxis Ocean, Seakite, Beyond the Sea, Team for the Planet, shipping emissions, sails, rotors, France, Bordeaux, maritime decarbonisation

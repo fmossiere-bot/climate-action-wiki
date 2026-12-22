@@ -2,6 +2,11 @@
 title: "Glencore: Green Digest Evaluation"
 category: concepts
 tags: ["#company-evaluations", "#fossil-fuels", "#greenwashing", "#esg"]
+theme: [reporting, industry]
+subject: [company-reviews, oil-and-gas]
+kind: example
+place: [world]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: Glencore, mining, metals, energy, agriculture, Green Digest impact score, MSCI ESG rating, Mount Isa Mines Australia, bribery corruption Cameroon Guinea Ivory Coast Nigeria South Sudan Brazil Venezuela DRC, water contamination 336000 people, 433 million tonnes CO2, coal-fired power plants equivalent, land rehabilitation, Sustainable Development Goals, double materiality, second largest mining company

@@ -2,6 +2,11 @@
 title: "Climate Change Isn't Fair: The Inequality of Who Emits and Who Pays"
 category: concepts
 tags: ["#key-ideas", "#carbon", "#adaptation", "#finance"]
+theme: [climate, people]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: emissions inequality, top 1% emitters, IEA, country pledges, Gambia, household consumption, income and emissions, carbon budget, Stockholm Environment Institute, richest decile, United States emissions, European Union emissions, China emissions, India emissions, within-country inequality, Guardian carbon divide, millionaires, billionaires, philanthropy, Jeff Bezos, Elon Musk, climate finance shortfall

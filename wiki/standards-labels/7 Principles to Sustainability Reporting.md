@@ -2,6 +2,11 @@
 title: 7 Principles to Sustainability Reporting
 category: standards-labels
 tags: ["#esg"]
+theme: [reporting]
+subject: []
+kind: practical
+place: [world]
+for: work
 created: 2024-06-01
 updated: 2026-10-28
 summary: |-

@@ -2,6 +2,11 @@
 title: "Solar Farms and Pollinators: Why Panel Shade Isn't the Whole Story"
 category: biodiversity-land
 tags: ["#renewables", "#biodiversity"]
+theme: [energy, nature]
+subject: [renewables]
+kind: explainer
+place: [world]
+for: both
 sources: ["The Economic Times, 18 August 2026; Lec'hvien, A. et al. (2025), Biological Conservation"]
 created: 2026-08-18
 updated: 2026-10-28

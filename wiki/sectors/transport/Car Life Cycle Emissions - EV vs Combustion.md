@@ -2,6 +2,11 @@
 title: Car Life Cycle Emissions - EV vs Combustion
 category: sectors
 tags: ["#ev", "#battery", "#transport", "#carbon"]
+theme: [transport]
+subject: [electric-cars, batteries]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: EV lifecycle emissions, ICE comparison, battery electric vehicles, BEV production emissions, McKinsey study, lithium cobalt nickel mining, electricity grid decarbonisation, SUV EVs, battery size, small petrol car comparison, electric pickup trucks, EV charging infrastructure, Norway EV adoption, vehicle weight, IPCC transport decarbonisation, IEA transport emissions, recycling end-of-life vehicles

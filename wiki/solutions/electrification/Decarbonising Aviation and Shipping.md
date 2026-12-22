@@ -2,6 +2,11 @@
 title: Decarbonising Aviation and Shipping
 category: solutions
 tags: ["#aviation", "#shipping", "#alternative-fuels", "#transport"]
+theme: [transport]
+subject: [aviation, shipping, low-carbon-fuels]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
 updated: 2026-12-04

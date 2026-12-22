@@ -2,6 +2,11 @@
 title: Ireland Biodiversity Plan
 category: ireland-hub
 tags: ["#ireland", "#biodiversity", "#nature", "#agriculture"]
+theme: [nature, policy]
+subject: []
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: Ireland's 4th National Biodiversity Action Plan 2023-2030, National Parks and Wildlife Service, NPWS, Wildlife Amendment Act 2023, peatland restoration and rewetting, Marine Protected Areas, invasive species, Japanese knotweed, rhododendron, nature-friendly farming, pesticide reduction, native bee species, pollinator corridors, industrial estates rewilding, Maynooth University, farm ponds, pollinators, Our Dúlra Agreement schools, Irish Schools Sustainability Network, Nature Restoration Plan 2027, Irish Green Building Council case studies, Portrane wetland, Seven Mills Clonburris, biodiversity net gain, social housing gardens

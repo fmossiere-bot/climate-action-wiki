@@ -2,6 +2,11 @@
 title: "Myth: we'll never be able to make low-carbon steel"
 category: myths
 tags: ["#myth"]
+theme: [industry]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - H2 Green Steel, Boston Metal, ArcelorMittal

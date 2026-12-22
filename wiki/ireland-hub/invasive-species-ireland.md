@@ -2,6 +2,11 @@
 title: "Ireland and invasive species: a bureaucratic paralysis"
 category: ireland-hub
 tags: ["#ireland", "#biodiversity", "#nature", "#eu-policy"]
+theme: [nature, policy]
+subject: []
+kind: explainer
+place: [ireland]
+for: both
 sources: ["raw/articles/Invasive species are spreading across Ireland. So why is the response so inadequate?.md"]
 created: 2026-10-26
 updated: 2026-10-28

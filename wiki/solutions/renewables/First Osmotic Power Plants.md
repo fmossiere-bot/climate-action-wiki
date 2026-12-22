@@ -2,6 +2,11 @@
 title: First Osmotic Power Plants
 category: solutions
 tags: ["#renewables", "#ocean", "#nature"]
+theme: [energy]
+subject: [renewables]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: osmotic power, salinity gradient energy, Fukuoka Japan, Denmark osmotic plant, desalination, membrane technology, freshwater seawater energy, renewable electricity, 2050 energy demand

@@ -2,6 +2,11 @@
 title: "Methane from Landfills: A Bacteria-Based Solution"
 category: solutions
 tags: ["#methane", "#carbon", "#science"]
+theme: [waste, climate]
+subject: [methane]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: |-

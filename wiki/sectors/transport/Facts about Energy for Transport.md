@@ -2,6 +2,11 @@
 title: Facts about Energy for Transport
 category: sectors
 tags: ["#transport", "#ev", "#alternative-fuels", "#energy-transition"]
+theme: [transport, energy]
+subject: [electric-cars, low-carbon-fuels]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: transport energy consumption, final energy use, renewable energy in transport, Nationally Determined Contributions, electric car sales, EV fleet share, SUV electric models, biofuels, hard-to-decarbonise sectors, aviation shipping long-haul, renewable electricity-based fuels, hydrogen, biomethane, REN21

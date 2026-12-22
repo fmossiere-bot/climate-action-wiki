@@ -2,6 +2,11 @@
 title: "ISSB Chooses a 'Practice Statement' Over a Mandatory Nature Standard: The 2026 Controversy"
 category: standards-labels
 tags: ["#biodiversity", "#esg", "#finance", "#nature", "#eu-policy"]
+theme: [reporting, nature]
+subject: []
+kind: news
+place: [world]
+for: work
 sources: ["Reuters Events, Catherine Early, 'Nature at a Crossroads: The evolving architecture of nature disclosure' (2026)"]
 created: 2026-07-13
 updated: 2026-10-28

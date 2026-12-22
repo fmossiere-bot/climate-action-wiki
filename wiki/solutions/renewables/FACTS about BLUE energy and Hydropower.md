@@ -2,6 +2,11 @@
 title: Facts about Blue Energy and Hydropower
 category: solutions
 tags: ["#renewables", "#ocean", "#nature"]
+theme: [energy, nature]
+subject: [renewables, ocean]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: blue energy, wave power, ocean current energy, ocean thermal energy, hydropower, mega dams, deforestation, biodiversity loss, displacement, methane emissions from dams, mini-hydro, micro-hydro, Hydro Empowerment Network, Seabased, China dam building, protected areas

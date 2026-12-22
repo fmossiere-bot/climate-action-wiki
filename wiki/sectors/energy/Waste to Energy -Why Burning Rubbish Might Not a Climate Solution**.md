@@ -2,6 +2,11 @@
 title: "Waste to Energy: Why Burning Rubbish Might Not a Climate Solution"
 category: sectors
 tags: ["#methane", "#carbon", "#circularity"]
+theme: [waste, energy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2025-06-01
 updated: 2026-10-28
 summary: Waste to energy plants burn waste to generate electricity and heat. The concept seems practical, but Project Drawdown rates it as "not recommended" as a climate solution. Incineration produces greenhouse gas emissions, is less efficient than most alternatives, and creates a structural dependency on waste production that runs counter to circular economy principles. Some EU countries already import waste to keep their plants running. Air pollution and environmental justice concerns add to the problems. Pyrolysis and gasification, which convert waste using heat without direct combustion, perform significantly better. Incineration may have a residual role for hazardous waste, but it is not a credible path to emissions reduction.

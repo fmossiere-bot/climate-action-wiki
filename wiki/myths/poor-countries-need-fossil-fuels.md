@@ -2,6 +2,11 @@
 title: "Myth: poor countries need fossil fuels to develop"
 category: myths
 tags: ["#myth"]
+theme: [energy, money]
+subject: [oil-and-gas, renewables]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Our World in Data, CO2 by country

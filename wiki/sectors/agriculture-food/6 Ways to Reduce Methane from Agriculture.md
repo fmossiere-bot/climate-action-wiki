@@ -2,6 +2,11 @@
 title: 6 Ways to Reduce Methane from Agriculture
 category: sectors
 tags: ["#agriculture", "#methane", "#food", "#ireland"]
+theme: [food]
+subject: [farming, methane]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-29
 summary: enteric fermentation, ruminant burping, manure management, rice cultivation methane, crop residue burning, methane-inhibiting feed additives, 3-nitroxypropanol, 3-NOP, red seaweed, Asparagopsis, low-methane cattle breeding, anti-methane vaccines, biogas digesters, digestate, Alternate Wetting and Drying, SUSIBA 2 rice variety, GasAbate, Glasport Bio, Ireland slurry emissions, Teagasc, EPA agricultural emissions, co-digestion

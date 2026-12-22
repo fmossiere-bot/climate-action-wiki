@@ -2,6 +2,11 @@
 title: "Myth: There aren't enough minerals in the world to build all this"
 category: myths
 tags: ["#myth", "#battery", "#energy-transition", "#research", "#industry"]
+theme: [industry, energy]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources: ["MIT Technology Review, busting materials myths. https://www.technologyreview.com/2023/02/02/1067641/busting-myths-about-materials-and-renewable-energy/", "IEA, critical minerals in clean energy transitions. https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/executive-summary"]
 created: 2026-07-27
 updated: 2026-10-28

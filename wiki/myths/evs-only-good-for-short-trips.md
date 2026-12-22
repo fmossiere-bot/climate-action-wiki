@@ -2,6 +2,11 @@
 title: "Myth: electric cars are only good for short trips"
 category: myths
 tags: ["#myth"]
+theme: [transport]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - IEA, Global EV Outlook 2024

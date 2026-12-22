@@ -2,6 +2,11 @@
 title: "Emissions and the Global Carbon Cycle"
 category: climate-science
 tags: ["#science", "#carbon", "#methane"]
+theme: [climate]
+subject: [methane]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: global warming potential, GWP, CO2 equivalent, CO2e, methane lifetime 12 years, radiative efficiency, halocarbons, HFC-134a, CFC-11, Kigali Amendment, refrigerant management, carbon sinks, carbon sources, carbon stocks and flows, ocean acidification, permafrost thaw, Amazon rainforest carbon source, California wildfires, net-zero emissions, Climate TRACE, atmospheric CO2 concentration, IEA Global Methane Tracker

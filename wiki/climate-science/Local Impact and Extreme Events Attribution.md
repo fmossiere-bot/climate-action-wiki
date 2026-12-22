@@ -2,6 +2,11 @@
 title: "Local Impact and Extreme Events Attribution: When Climate Change Hits Home"
 category: climate-science
 tags: ["#science", "#adaptation", "#agriculture"]
+theme: [impacts, climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: extreme event attribution, World Weather Attribution, Friederike Otto, Pacific Northwest heat dome, AR6 attribution confidence, Hurricane Harvey, climate justice, disaster vulnerability and exposure, Pakistan floods 2022, non-linearity, food security, migration, critical infrastructure, wet-bulb survivability threshold, heat-related deaths Europe, Delhi heatwave, Sicily drought tourism, Catalunya water restrictions, water scarcity Spain, desalination, Carbon Impacts Tracer, project-level damage attribution, Scarborough gas project, drop in the ocean defence

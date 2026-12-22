@@ -2,6 +2,11 @@
 title: "Myth: we'll just swap fossil fuel dependency for mineral dependency"
 category: myths
 tags: ["#myth"]
+theme: [industry, energy]
+subject: [oil-and-gas]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30

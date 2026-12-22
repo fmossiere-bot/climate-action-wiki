@@ -2,6 +2,11 @@
 title: "Jancovici on AI: energy cost and the risk to critical thinking"
 category: sectors
 tags: ["#ai", "#digital", "#energy"]
+theme: [digital, energy]
+subject: [ai]
+kind: explainer
+place: [world]
+for: both
 sources: ["The Shift Project, Jean-Marc Jancovici, video in French (translated by Fabien Mossière). https://www.youtube.com/watch?v=Gzh05_syqvs&list=PLS7BDnoSkCT8"]
 created: 2026-11-29
 updated: 2026-12-04

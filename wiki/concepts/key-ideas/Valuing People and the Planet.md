@@ -2,6 +2,11 @@
 title: "Valuing People and the Planet: Four Models of Development Beyond GDP"
 category: concepts
 tags: ["#key-ideas", "#nature-based-solutions", "#forest", "#finance"]
+theme: [money]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Sarvodaya Shramadana movement Sri Lanka, Dr A.T. Ariyaratne, Green New Deal United States, Alexandria Ocasio-Cortez, Costa Rica sustainable development, carbon neutrality, petrol tax reforestation, forest coverage recovery, Doughnut Economics, Kate Raworth, Doughnut Economics Action Lab, planetary boundaries, Rockstrom 2009, ecological overshoot, social foundation, GDP growth critique, wellbeing economy, degrowth

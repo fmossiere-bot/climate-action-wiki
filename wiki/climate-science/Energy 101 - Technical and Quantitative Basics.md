@@ -2,6 +2,11 @@
 title: "Energy 101: Technical and Quantitative Basics"
 category: climate-science
 tags: ["#science", "#energy"]
+theme: [energy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: energy versus power, watts, watt-hours, energy content of fuels, carbon intensity of fuels, unit conversions, efficiency, capacity factor, load curve, load duration curve, duck curve, solar generation midday, grid capacity planning, 100% renewable studies, levelized cost of energy, LCOE, capital costs, fixed and variable operation costs, fuel costs, transmission costs

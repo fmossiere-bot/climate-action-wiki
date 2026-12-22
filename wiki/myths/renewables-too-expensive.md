@@ -2,6 +2,11 @@
 title: "Myth: renewable energy is too expensive"
 category: myths
 tags: ["#myth"]
+theme: [energy]
+subject: [renewables]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - IEA, Renewables cost reports

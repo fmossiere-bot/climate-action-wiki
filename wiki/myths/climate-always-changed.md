@@ -2,6 +2,11 @@
 title: "Myth: The climate has always changed"
 category: myths
 tags: ["#myth", "#science", "#carbon", "#key-ideas", "#ocean"]
+theme: [climate]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources: ["UN Climate Mythbusters. https://www.un.org/en/climatechange/science/mythbusters", "WRI, ocean warming (2026). https://www.wri.org/"]
 created: 2026-07-27
 updated: 2026-10-28

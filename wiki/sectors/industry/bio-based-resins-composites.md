@@ -2,6 +2,11 @@
 title: "Bio-Based Resins: Wood-Derived Composites That Beat Fossil Equivalents"
 category: sectors
 tags: ["#industry", "#circularity", "#renewables", "#research", "#alternative-fuels"]
+theme: [industry, waste]
+subject: []
+kind: example
+place: [world]
+for: both
 sources: ["New Atlas. https://newatlas.com/materials/bio-based-wooden-plastic-resins/", "Composites Part B: Engineering. https://www.sciencedirect.com/science/article/pii/S1359836825011722"]
 created: 2026-07-06
 updated: 2026-10-28

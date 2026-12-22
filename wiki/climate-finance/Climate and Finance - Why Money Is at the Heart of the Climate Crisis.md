@@ -2,6 +2,11 @@
 title: "Climate and Finance: Why Money Is at the Heart of the Climate Crisis"
 category: climate-finance
 tags: ["#finance", "#esg", "#greenwashing"]
+theme: [money]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["McKinsey", "IPCC AR6 Working Group III", "Climate Policy Initiative, Global Landscape of Climate Finance", "Project Drawdown, Saving for the Planet", "Banking on Climate Chaos 2021 and 2025", "Reuters, 10 December 2026. https://www.investing.com/news/stock-market-news/goldman-sachs-hits-green-finance-target-four-years-early-eyes-1-trillion-5079615"]
 created: 2023-11-01
 updated: 2026-12-21

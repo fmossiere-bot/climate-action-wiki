@@ -2,6 +2,11 @@
 title: COP30
 category: legislation-policy
 tags: ["#cop30", "#diplomacy", "#finance", "#adaptation", "#fossil-fuels", "#phaseout"]
+theme: [policy]
+subject: [climate-summits, oil-and-gas, forests]
+kind: news
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: COP30, Belem, Brazil, Paris Agreement 10th anniversary, NDCs, nationally determined contributions, climate finance, New Collective Quantified Goal, NCQG, Baku to Belem Roadmap, adaptation finance, Tropical Forests Forever Facility, TFFF, just transition mechanism, fossil fuel phase-out roadmap, UAE consensus, deforestation, Amazon, Santa Marta conference, Transition Away From Fossil Fuels, TAFF, COP31 Turkey, South Korea coal phase-out, Powering Past Coal Alliance, Indigenous Peoples land rights, Sustainable Ocean Plans, Ireland, TFFF $10 billion seed capital $7.9 billion pledged November 2026, Norway $3 billion conditional, Germany €1 billion, $4 per hectare, Intergovernmental Land Tenure Commitment 160 million hectares 15 governments, Forest and Land Tenure Pledge $1.8 billion, Bioeconomy Challenge, Brazil fossil fuel roadmap 3 November 2026 2028-2033, deforestation roadmap, Ana Toni, Observatório do Clima

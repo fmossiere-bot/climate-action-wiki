@@ -2,6 +2,11 @@
 title: "The TNFD: What It Is, Who Joined, and What Comes Next"
 category: standards-labels
 tags: ["#esg", "#nature", "#finance"]
+theme: [reporting, nature]
+subject: []
+kind: explainer
+place: [world]
+for: work
 created: 2023-06-01
 updated: 2026-10-28
 summary: The Taskforce on Nature-related Financial Disclosures (TNFD) was created to help companies and financial institutions identify and report on risks related to nature, including biodiversity loss, water stress, and deforestation. Published in 2023, its framework covers governance, strategy, risk management, and targets. Adoption grew rapidly, with over 700 companies representing 9.4 trillion dollars in market value signing on across 54 countries. In November 2025, the TNFD announced it will close by 2026 and transfer responsibility for nature reporting to the International Sustainability Standards Board (ISSB). In April 2026 the ISSB chose a non-mandatory practice statement instead of a standard, and published a draft for consultation in October 2026. Nature disclosure is becoming mainstream corporate reporting.

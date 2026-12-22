@@ -2,6 +2,11 @@
 title: "Myth: heat pumps don't work in cold climates"
 category: myths
 tags: ["#myth"]
+theme: [buildings, energy]
+subject: [heating]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Nesta, UK heat pump user survey (2,500 respondents)

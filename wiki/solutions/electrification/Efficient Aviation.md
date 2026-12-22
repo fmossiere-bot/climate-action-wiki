@@ -2,6 +2,11 @@
 title: Efficient Aviation
 category: solutions
 tags: ["#aviation", "#alternative-fuels", "#transport"]
+theme: [transport]
+subject: [aviation]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Project Drawdown, aircraft efficiency, winglets, fuel-efficient engines, aircraft retrofitting, early retirement of older aircraft, air freight, belly freight, aviation emissions share, fuel burn improvement, lightweight interiors

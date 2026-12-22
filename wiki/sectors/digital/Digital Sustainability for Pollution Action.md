@@ -2,6 +2,11 @@
 title: "Digital Sustainability for Pollution Action"
 category: sectors
 tags: ["#digital", "#circularity", "#plastic", "#ai"]
+theme: [digital, waste]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: pollution, air pollution, chemical pollution, land and soil pollution, plastic pollution, waste management, circular economy, Montreal Protocol, ozone layer, Rachel Carson, Silent Spring, Oxfam Climate Equality, IQAir, Circularity Gap Report, sustainable lifestyles, IoT sensors, remote sensing, GIS, freshwater ecosystems, ocean pollution, mismanaged waste

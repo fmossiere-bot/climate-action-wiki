@@ -2,6 +2,11 @@
 title: "Climate Adaptation and Resilience: Why It Matters and What Is at Stake"
 category: climate-adaptation
 tags: ["#adaptation", "#science"]
+theme: [impacts, food]
+subject: [farming]
+kind: explainer
+place: [world]
+for: both
 sources: ["The Conversation, Robin Cox, 11 November 2026. https://theconversation.com/cop31-how-ai-can-help-us-adapt-to-climate-change-294050"]
 created: 2026-06-01
 updated: 2026-12-21

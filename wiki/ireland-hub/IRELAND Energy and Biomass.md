@@ -2,6 +2,11 @@
 title: Ireland Energy and Biomass
 category: ireland-hub
 tags: ["#ireland", "#alternative-fuels", "#energy", "#energy-transition"]
+theme: [energy]
+subject: [low-carbon-fuels]
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Ireland peat-fired power stations, Edenderry power plant, peatland restoration, bioenergy, biomass renewable energy supply, biomass imports and production, biomethane, Gas Networks Ireland, anaerobic digesters, farming and food waste, natural gas replacement, biomethane strategy, Commission for the Regulation of Utilities, sustainable feedstock, Friends of the Earth Ireland

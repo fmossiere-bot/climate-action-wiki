@@ -2,6 +2,11 @@
 title: Ireland Transport Emissions
 category: ireland-hub
 tags: ["#ireland", "#transport", "#ev", "#fossil-fuels"]
+theme: [transport]
+subject: []
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-29
 summary: Ireland transport emissions, fossil fuel dependence, price shocks, Climate Change Advisory Council, CCAC, EV uptake, public transport, active travel, DART+ South West, Luas Finglas, Local Link, Transport for Ireland, TFI, car dependency, electrification, EV charging infrastructure, scrappage scheme, road emissions, rail electrification, EU comparison

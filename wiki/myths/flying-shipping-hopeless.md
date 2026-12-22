@@ -2,6 +2,11 @@
 title: "Myth: there's no hope for low-carbon flying and shipping"
 category: myths
 tags: ["#myth"]
+theme: [transport]
+subject: [aviation, shipping, low-carbon-fuels]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Maersk, 18 methanol ships announcement

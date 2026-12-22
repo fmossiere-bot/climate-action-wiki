@@ -2,6 +2,11 @@
 title: The Environmental Impact of the Fashion Industry
 category: circularity-waste
 tags: ["#fashion", "#circularity", "#plastic", "#eu-policy"]
+theme: [waste]
+subject: [fashion]
+kind: explainer
+place: [world]
+for: both
 sources:
   - https://earth.org/fast-fashions-detrimental-effect-on-the-environment/,https://theroundup.org/textile-waste-statistics/,https://www.newscientist.com/article/2436303-three-bright-ideas-that-could-fix-fashions-environmental-problems/,https://www.1083.fr/,EU Ecodesign for Sustainable Products Regulation (ESPR), Deutsche Welle, 19 July 2026,The Guardian, "Puffer jackets", Petra Stock, 25 July 2026
   - Écologie 360, E.B., November-December 2026, page 49, Réutiliser à l'infini la fibre textile (translated by Fabien Mossière)

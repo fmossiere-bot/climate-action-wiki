@@ -2,6 +2,11 @@
 title: Cool Irish Companies
 category: ireland-hub
 tags: ["#ireland", "#carbon-removal", "#cool-companies", "#industry"]
+theme: [climate]
+subject: [carbon-removal]
+kind: example
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Silicate, Irish start-up, concrete dust, enhanced weathering, carbon removal, concrete waste, Sligo, farm fields, soil enhancement, cement industry emissions, limestone, carbon sequestration, carbon credits, construction waste, climate tech

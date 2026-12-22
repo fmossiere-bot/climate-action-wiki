@@ -2,6 +2,11 @@
 title: "BP's Triple Climate Rebellion: Shareholders Push Back at the April 2026 AGM"
 category: climate-finance
 tags: ["#fossil-fuels", "#finance", "#esg", "#greenwashing", "#company-evaluations"]
+theme: [money, energy]
+subject: [oil-and-gas, company-reviews]
+kind: news
+place: [world]
+for: both
 sources: ["The Guardian, Jillian Ambrose, 23 April 2026. https://www.theguardian.com/uk-news/2026/apr/23/bp-board-suffers-triple-climate-rebellion-from-shareholders"]
 created: 2026-07-06
 updated: 2026-10-28

@@ -2,6 +2,11 @@
 title: "Myth: we can just keep burning fossil fuels and capture the CO2"
 category: myths
 tags: ["#myth"]
+theme: [climate, energy]
+subject: [oil-and-gas, carbon-removal]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Oxford University Smith School, cost of CCS pathways

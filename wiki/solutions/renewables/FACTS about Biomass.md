@@ -2,6 +2,11 @@
 title: FACTS about Biomass
 category: solutions
 tags: ["#alternative-fuels", "#energy-transition", "#forest", "#agriculture"]
+theme: [energy]
+subject: [low-carbon-fuels, forests]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: "biomass energy, bioenergy, wood pellets, briquettes, first-generation biofuels, second-generation lignocellulosic biofuels, third-generation algae biofuels, electrofuels, corn ethanol emissions, indirect land use change, BECCS bioenergy carbon capture, Drax power station UK emissions, biogas, rice husk electrification, cow manure biomethane, sustainable feedstock chemical industry, biomethanol, Ireland biomass energy strategy"

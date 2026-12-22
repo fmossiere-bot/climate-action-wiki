@@ -2,6 +2,11 @@
 title: "Smaller EVs Are Better: Why Bigger Batteries Undermine the Transition"
 category: sectors
 tags: ["#ev", "#transport", "#electrification", "#battery", "#key-ideas"]
+theme: [transport]
+subject: [electric-cars, batteries]
+kind: explainer
+place: [world]
+for: both
 sources: ["WRI, Zhang-Billert, Cassius & Albuquerque, 28 July 2025. https://www.wri.org/insights/electric-vehicles-smaller-better"]
 created: 2026-07-26
 updated: 2026-10-28

@@ -2,6 +2,11 @@
 title: The Rise of Batteries
 category: solutions
 tags: ["#battery", "#ev", "#energy-transition", "#phaseout"]
+theme: [energy, transport]
+subject: [electric-cars, batteries]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-12-04
 summary: battery sales growth, S-curves, battery cost decline, energy density, battery domino effect, fossil fuel phase-out, lithium-ion batteries, RMI X-Change Batteries report, BNEF forecasts, electric vehicles, stationary storage, shipping and aviation batteries, lithium mining myths, battery waste, battery recycling, UNITAR Global Batteries Monitor 2026, PFAS, cobalt, lead

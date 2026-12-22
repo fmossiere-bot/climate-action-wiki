@@ -2,6 +2,11 @@
 title: Divert your food waste from landfill by implementing a home compost system
 category: circularity-waste
 tags: ["#circularity", "#food", "#france", "#korea", "#nature-based-solutions"]
+theme: [waste, food]
+subject: [food-waste]
+kind: practical
+place: [world]
+for: home
 created: 2024-06-01
 updated: 2026-10-29
 summary: |-

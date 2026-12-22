@@ -2,6 +2,11 @@
 title: "A Record-Hot Ocean, Rising Seas, and the 2026 El Niño"
 category: climate-science
 tags: ["#science", "#ocean", "#adaptation", "#key-ideas", "#coalition"]
+theme: [climate, impacts]
+subject: [ocean]
+kind: explainer
+place: [world]
+for: both
 sources: ["Forbes, Ingmar Rentzhog, 9 July 2026. https://www.forbes.com/sites/we-dont-have-time/2026/07/09/why-a-record-hot-ocean-is-supercharging-the-el-nio-effect/", "Copernicus Climate Change Service, 10 December 2026. https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels", "New Scientist, Madeleine Cuff, 15 December 2026. https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/", "The Guardian, Katharine Gammon, 18 December 2026. https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water", "New Scientist, Syris Valentine, December 2026. DOI: 10.5194/acp-26-17187-2026"]
 created: 2026-07-13
 updated: 2026-12-21

@@ -2,6 +2,11 @@
 title: "Myth: An EV has to drive 50,000 miles before it beats a petrol car"
 category: myths
 tags: ["#myth", "#ev", "#battery", "#carbon", "#transport"]
+theme: [transport]
+subject: [electric-cars, batteries]
+kind: myth
+place: [world]
+for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28

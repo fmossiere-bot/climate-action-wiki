@@ -2,6 +2,11 @@
 title: "Myth: Hydrogen or synthetic fuel is the real answer, not batteries"
 category: myths
 tags: ["#myth", "#ev", "#alternative-fuels", "#energy-transition", "#transport"]
+theme: [transport, energy]
+subject: [electric-cars, low-carbon-fuels]
+kind: myth
+place: [world]
+for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28

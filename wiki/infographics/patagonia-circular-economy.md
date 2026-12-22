@@ -2,6 +2,11 @@
 title: "Patagonia's circular economy: how it keeps gear in use for longer"
 category: infographics
 tags: ["#circularity", "#fashion", "#company-evaluations"]
+theme: [waste]
+subject: [fashion, company-reviews]
+kind: picture
+place: [world]
+for: both
 sources: ["LinkedIn, Antonio Vizcaya Abdo, October 2026. https://www.linkedin.com/feed/update/urn:li:activity:7520665625732653056/", "Patagonia, Work in Progress Report, November 2025"]
 created: 2026-10-27
 updated: 2026-10-27

@@ -2,6 +2,11 @@
 title: "Myth: electric cars pollute just as much as petrol cars"
 category: myths
 tags: ["#myth"]
+theme: [transport]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-29

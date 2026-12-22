@@ -2,6 +2,11 @@
 title: Greenwashing
 category: concepts
 tags: ["#key-ideas", "#greenwashing", "#eu-policy", "#ireland", "#fossil-fuels", "#plastic"]
+theme: [claims]
+subject: [greenwashing]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: greenwashing, Corporate Sustainability Reporting Directive, CSRD, Coca-Cola, Evian, Rainforest Alliance, Hersheys, Bud Light Climate Neutral, TotalEnergies, Sitka spruce, Irish schools, Alliance for Responsible Citizenship, Chris Wright, UK heatwave, EU anti-greenwashing rules, ESG, RepRisk Greenwashing Report 2026, energy transition greenwashing, biodiversity, critical minerals mining, wind farms, banks and financial services, repeat offenders, sustainable additive bias, eco-friendly giveaways, packaging reduction

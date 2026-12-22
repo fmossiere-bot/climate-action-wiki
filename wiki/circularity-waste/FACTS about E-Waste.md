@@ -2,6 +2,11 @@
 title: "E-Waste: The Fastest-Growing Waste Stream in the World category"
 category: circularity-waste
 tags: ["#e-waste", "#circularity"]
+theme: [waste, digital]
+subject: [electronics]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: What are E-Waste, How much E-Waste do we generate, What is driving that increase, What about Recycling, The Global Flow of Uncontrolled E-Waste, An EU e-waste target, COMPANIES, Source

@@ -2,6 +2,11 @@
 title: "Wet-Bulb Temperature Explained: Why Humidity Can Be More Dangerous Than Heat Alone"
 category: climate-science
 tags: ["#science", "#adaptation"]
+theme: [impacts]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: wet-bulb temperature, evaporative cooling, sweating, human survivability threshold, 35 degrees Celsius limit, 31 degrees Celsius danger point, Probable Futures maps, heat index, humidity and heat stress, South Asia Persian Gulf wet-bulb events

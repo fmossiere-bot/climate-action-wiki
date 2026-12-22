@@ -2,6 +2,11 @@
 title: "Digital Sustainability for Biodiversity Action"
 category: sectors
 tags: ["#digital", "#biodiversity", "#nature", "#ocean", "#forest", "#agriculture"]
+theme: [nature, digital]
+subject: [farming, ocean]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: biodiversity, ecosystems, Kunming-Montreal Global Biodiversity Framework, GBF, 30x30, Biodiversity Intactness Index, deforestation, mining-related deforestation, marine heatwaves, Digital Twin of the Ocean, precision agriculture, urbanisation, IUCN Red List, ecosystem restoration, Earth Overshoot Day, overfishing, food waste, UN Biodiversity Lab, WWF Living Planet Report, remote sensing, AI-driven conservation

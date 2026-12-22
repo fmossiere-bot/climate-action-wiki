@@ -2,6 +2,11 @@
 title: "Can Everyone Live a 'Good Life' Within Planetary Limits? Guimarães as a Working Case"
 category: concepts
 tags: ["#key-ideas", "#behaviour", "#circularity", "#eu-policy", "#nature-based-solutions"]
+theme: [people, policy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["New Scientist, April Reese, 14 July 2026 (updated 15 July 2026), 'Can everyone live a good life without destroying the planet?'"]
 created: 2026-07-26
 updated: 2026-10-28

@@ -2,6 +2,11 @@
 title: "Mauritius: an island facing its challenges"
 category: climate-adaptation
 tags: ["#adaptation", "#ocean", "#biodiversity", "#circularity", "#overtourism"]
+theme: [impacts, nature]
+subject: [ocean]
+kind: example
+place: [world]
+for: both
 sources:
   - raw/articles/mauritius-an-island-facing-its-challenges.md
   - Françoise Blind-Kempinski, Écologie 360 n°17, September-October 2026, pp. 70-73 (translated from French)

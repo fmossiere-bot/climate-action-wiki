@@ -2,6 +2,11 @@
 title: "Pet food and climate: the overlooked slice of the agricultural footprint"
 category: sectors
 tags: ["#food", "#agriculture", "#individual-actions", "#research"]
+theme: [food]
+subject: [pets, meat-and-diet]
+kind: explainer
+place: [world]
+for: home
 sources: ["raw/papers/NS-DogsPlantBasedFood.pdf", "New Scientist / PLOS One (Brociek et al. 2025)"]
 created: 2026-10-18
 updated: 2026-10-28

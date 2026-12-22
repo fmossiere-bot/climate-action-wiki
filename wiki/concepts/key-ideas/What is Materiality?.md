@@ -2,6 +2,11 @@
 title: What is Materiality?
 category: concepts
 tags: ["#key-ideas", "#esg", "#eu-policy"]
+theme: [reporting]
+subject: []
+kind: explainer
+place: [world]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: materiality assessment, double materiality, single materiality, ESG issues, CSRD, stakeholder engagement, CFA Institute material risk, inside-out outside-in, Norton Rose, sustainability reporting, ESG risk ratings, Garst et al research, ESB example

@@ -493,7 +493,7 @@ Funding the transition: investment, risk, green banking.
 
 | Page | Description |
 |------|-------------|
-| Briquettes Carbon Neutral by WillowWarm | Low-carbon fuel briquettes |
+| WillowWarm Briquettes | Irish willow briquettes, and the 2025 ruling on their carbon neutral claim |
 | FACTS about BLUE energy and Hydropower | Hydropower data |
 | FACTS about Biomass | Biomass energy |
 | [[france-biomethane-boom]] | **NEW**: France's biomethane industry: 820+ farm and industrial digesters, 15.9 TWh installed (3.9% of national gas), Ademe says 6× less CO2 than fossil gas; Shell (Nature Energy, Burgundy 230 GWh), TotalEnergies (BioBéarn), Engie, Waga Energy (landfill), Sublime Énergie (on-farm liquefaction); 2030 target 50 TWh; feedstock ceiling ~20% of gas demand |

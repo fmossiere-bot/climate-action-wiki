@@ -2,6 +2,11 @@
 title: "A Patagonia Story"
 category: concepts
 tags: ["#company-evaluations", "#fashion", "#cool-companies", "#behaviour"]
+theme: [waste, people]
+subject: [fashion, company-reviews]
+kind: example
+place: [world]
+for: both
 sources: ["Own research by Fabien Mossière"]
 created: 2026-06-12
 updated: 2026-08-26

@@ -2,6 +2,11 @@
 title: FACTS about Farming and Food Production
 category: sectors
 tags: ["#agriculture", "#food", "#biodiversity", "#methane"]
+theme: [food]
+subject: [farming, meat-and-diet]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: farming greenhouse gas emissions, food supply chain emissions, freshwater use in agriculture, land use for agriculture, eutrophication, livestock biomass, wild mammal decline, poultry biomass, animal feed calorie conversion, grain to beef ratio, food waste statistics, fish farming, aquaculture, wild fish bycatch, farmed salmon feed ratio, wheat yield climate impact, coffee farming altitude, microalgae fish feed, fishmeal and fish oil, rainbow trout, Nannochloropsis, Schizochytrium

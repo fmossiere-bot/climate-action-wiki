@@ -2,6 +2,11 @@
 title: "Myth: nuclear power is too expensive"
 category: myths
 tags: ["#myth", "#nuclear"]
+theme: [energy]
+subject: [nuclear]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Sam Dumitriu and Ben Hopkinson (Britain Remade), nuclear construction cost data

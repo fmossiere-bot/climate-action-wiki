@@ -2,6 +2,11 @@
 title: Landfill Methane to energy conversion
 category: solutions
 tags: ["#methane", "#circularity", "#carbon"]
+theme: [waste, energy]
+subject: [methane]
+kind: explainer
+place: [world]
+for: both
 created: 2025-06-01
 updated: 2026-10-28
 summary: |-

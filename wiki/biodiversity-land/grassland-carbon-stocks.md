@@ -2,6 +2,11 @@
 title: "Grassland carbon stocks: the overlooked climate ally"
 category: biodiversity-land
 tags: ["#carbon", "#biodiversity", "#forest", "#nature-based-solutions", "#finance"]
+theme: [nature, climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["raw/articles/Massive carbon stocks in grasslands are ignored by climate finance.md", "Peixoto et al., PLANTS, PEOPLE, PLANET (2026)"]
 created: 2026-10-26
 updated: 2026-10-28

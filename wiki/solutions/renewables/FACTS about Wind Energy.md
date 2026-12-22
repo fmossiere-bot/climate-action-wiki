@@ -2,6 +2,11 @@
 title: FACTS about Wind Energy
 category: solutions
 tags: ["#renewables", "#energy-transition", "#biodiversity", "#recycle", "#phaseout"]
+theme: [energy, nature]
+subject: [renewables, ocean]
+kind: explainer
+place: [world]
+for: both
 sources: ["Global Wind Energy Council 2022 report", "Frontiers in Marine Science (2026). https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1733177/full", "EcoPortal, July 2026. https://www.ecoportal.net/en/divers-went-check-offshore-wind-turbines/29373/", "EcoPortal, 13 August 2026. https://www.ecoportal.net/en/robot-inspected-underwater-components/32017/", "Karlsson et al., Wind Energ. Sci., 7, 801-814, 2022. https://doi.org/10.5194/wes-7-801-2022", "Lato et al., Scientific Reports, 2026. https://dx.doi.org/10.1038/s41598-026-63407-0", "Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
 updated: 2026-12-04

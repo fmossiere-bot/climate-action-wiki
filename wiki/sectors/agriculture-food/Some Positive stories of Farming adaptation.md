@@ -2,6 +2,11 @@
 title: Some Positive Stories of Farming Adaptation
 category: sectors
 tags: ["#agriculture", "#adaptation", "#food", "#biodiversity"]
+theme: [food, nature]
+subject: [farming]
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: solar irrigation, Chamwino Tanzania, mango farming, World Resources Institute, TaTEDO, drip irrigation, water stress Africa, drought Tanzania, agroecology France, chemical-free farming, biodiversity collapse, pollinators, rapeseed yields, acetamiprid pesticide debate, soil conservation, earthworms indicator species

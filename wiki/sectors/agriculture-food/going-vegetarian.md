@@ -2,6 +2,11 @@
 title: "Going Vegetarian?"
 category: sectors
 tags: ["#food", "#agriculture", "#methane", "#behaviour", "#individual-actions", "#france"]
+theme: [food]
+subject: [meat-and-diet]
+kind: explainer
+place: [world]
+for: home
 sources: ["Écologie 360, Pierre Sommé, Bonne ou mauvaise idée ?, Devenir végétarien ? (translated from French by Fabien Mossière)"]
 created: 2026-12-21
 updated: 2026-12-21

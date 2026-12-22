@@ -2,6 +2,11 @@
 title: Ireland Climate Adaptation
 category: ireland-hub
 tags: ["#ireland", "#adaptation"]
+theme: [impacts]
+subject: []
+kind: explainer
+place: [ireland]
+for: both
 sources:
   - Irish Times, Powerscourt hedges piece
   - Irish Independent, Liam Coates and Azmia Riaz, 29 January 2026. https://www.independent.ie/county/dublin/dublin-faces-complex-emissions-challenges-as-sea-rises-twice-as-fast-as-global-average/a/126667590.html

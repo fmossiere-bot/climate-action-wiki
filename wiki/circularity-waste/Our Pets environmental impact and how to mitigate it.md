@@ -2,6 +2,11 @@
 title: Our Pets environmental impact and how to mitigate it
 category: circularity-waste
 tags: ["#circularity", "#food", "#carbon"]
+theme: [people, food]
+subject: [pets, company-reviews]
+kind: explainer
+place: [world]
+for: home
 created: 2025-11-01
 updated: 2026-10-28
 summary: "Carbon 'PawPrint' of having a pet, Food, Is Vegetarian Food a good option for Pets, What is the impact of Meat in Pet Food overall Carbon Footprint, The Circular Economy and Blue Waste Upcycling - HARLEY & MARLEY, Renewable Infrastructure and Biodiversity Reserves: Go Native, Conclusions and Recommendations"

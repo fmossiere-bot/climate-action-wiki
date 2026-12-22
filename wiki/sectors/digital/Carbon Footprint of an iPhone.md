@@ -2,6 +2,11 @@
 title: Carbon Footprint of an iPhone
 category: sectors
 tags: ["#digital", "#e-waste", "#science"]
+theme: [digital]
+subject: [electronics]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 cover_image: https://images.unsplash.com/photo-1609692814858-f7cd2f0afa4f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D

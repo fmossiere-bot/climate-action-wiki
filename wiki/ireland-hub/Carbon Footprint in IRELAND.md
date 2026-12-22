@@ -2,6 +2,11 @@
 title: "Average Carbon Footprint in Ireland"
 category: ireland-hub
 tags: ["#carbon", "#ireland", "#agriculture", "#transport"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [ireland]
+for: both
 created: 2025-11-01
 updated: 2026-10-29
 summary: Ireland carbon footprint, production-based emissions, consumption-based emissions, EPA, ESRI, SEAI, CSO, agriculture methane, transport emissions, housing and energy, food waste, per capita emissions, EU comparison, dispersed housing, oil boilers, embodied carbon, imported emissions

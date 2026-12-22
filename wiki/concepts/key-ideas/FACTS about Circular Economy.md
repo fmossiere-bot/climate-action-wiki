@@ -2,6 +2,11 @@
 title: FACTS about Circular Economy
 category: concepts
 tags: ["#key-ideas", "#circularity", "#recycle", "#e-waste", "#eu-policy", "#ireland"]
+theme: [waste]
+subject: [electronics]
+kind: explainer
+place: [eu]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: circular economy, circularity rate, EU circular economy action plan, European Court of Auditors, right to repair, textile waste, food waste, e-waste, WEEE Ireland, sharing economy, Library of Things, Earth Overshoot Day, European Parliament, recycling targets

@@ -2,6 +2,11 @@
 title: "Low-Flow Fixtures: Project Drawdown 70"
 category: solutions
 tags: ["#building-industry", "#energy-efficiency", "#nature", "#water"]
+theme: [buildings, nature]
+subject: [water]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: low-flow fixtures, showerheads, taps, hot water heating, water conservation, water treatment emissions, water pumping, Project Drawdown, household water use, sustainable water resource management

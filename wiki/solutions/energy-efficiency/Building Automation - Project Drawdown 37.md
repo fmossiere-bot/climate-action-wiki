@@ -2,6 +2,11 @@
 title: "Building Automation: Project Drawdown 37"
 category: solutions
 tags: ["#building-industry", "#energy-efficiency", "#buildings"]
+theme: [buildings]
+subject: []
+kind: explainer
+place: [world]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: building automation systems, BAS, centralised control systems, heating and cooling, HVAC, lighting control, appliances, commercial buildings, residential buildings, energy efficiency, worker productivity, Project Drawdown, return on investment, operating costs

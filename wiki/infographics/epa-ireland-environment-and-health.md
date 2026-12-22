@@ -2,6 +2,11 @@
 title: "Ireland's environment: environment and health"
 category: infographics
 tags: ["#ireland", "#science", "#individual-actions"]
+theme: [impacts, nature]
+subject: []
+kind: picture
+place: [ireland]
+for: both
 sources: ["Environmental Protection Agency (EPA), Ireland's Environment series, undated. https://www.epa.ie/"]
 created: 2026-12-21
 updated: 2026-12-21

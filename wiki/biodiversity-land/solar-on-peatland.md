@@ -2,6 +2,11 @@
 title: "Solar Farms on Peatland: A Triple Win, If Done Right"
 category: biodiversity-land
 tags: ["#renewables", "#wetlands", "#biodiversity", "#nature-based-solutions", "#energy"]
+theme: [energy, nature]
+subject: [renewables]
+kind: explainer
+place: [world]
+for: both
 sources: ["New Scientist, Alec Luhn, 8 June 2026; Ecological Solutions and Evidence, Hanna Rae Martens et al., DOI: 10.1002/2688-8319.70259"]
 created: 2026-06-28
 updated: 2026-10-28

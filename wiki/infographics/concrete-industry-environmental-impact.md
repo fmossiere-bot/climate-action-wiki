@@ -2,6 +2,11 @@
 title: "The concrete industry and its environmental impact"
 category: infographics
 tags: ["#building-industry", "#industry", "#carbon", "#china", "#india"]
+theme: [industry, buildings]
+subject: []
+kind: picture
+place: [world]
+for: both
 sources: ["Pinterest, Progressive Pathway. https://ie.pinterest.com/pin/512988213825221929/", "Carbon Brief; MIT Climate Portal; The Guardian; Chatham House; GCCA; McKinsey & Company"]
 created: 2026-12-21
 updated: 2026-12-21

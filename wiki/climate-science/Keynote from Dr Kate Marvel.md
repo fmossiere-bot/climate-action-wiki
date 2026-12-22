@@ -2,6 +2,11 @@
 title: "Keynote: Dr Kate Marvel on Clouds and Climate Uncertainty"
 category: climate-science
 tags: ["#science", "#research"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Kate Marvel, cloud feedback, water vapour evaporation, climate sensitivity uncertainty, Steven Sherwood cloud study, CERN Cloud experiment, aerosols and cloud formation, cloud brightness, air pollution reduction knock-on effects

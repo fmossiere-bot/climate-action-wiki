@@ -2,6 +2,11 @@
 title: "Beef and Climate Change: Six Questions, Answered Plainly"
 category: sectors
 tags: ["#agriculture", "#food", "#carbon", "#methane", "#behaviour"]
+theme: [food]
+subject: [farming, meat-and-diet, methane]
+kind: explainer
+place: [world]
+for: both
 sources: ["WRI, Waite, Searchinger, Ranganathan & Zionts (updated Mar 2022). https://www.wri.org/insights/6-pressing-questions-about-beef-and-climate-change-answered"]
 created: 2026-07-06
 updated: 2026-10-28

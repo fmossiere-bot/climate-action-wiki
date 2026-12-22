@@ -2,6 +2,11 @@
 title: "Colgate-Palmolive Sustainability Evaluation"
 category: concepts
 tags: ["#company-evaluations", "#greenwashing", "#plastic", "#recycle", "#circularity"]
+theme: [claims, waste]
+subject: [plastic, greenwashing, company-reviews]
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Colgate-Palmolive, toothpaste tube recycling, greenwashing lawsuit, Reuters, monomaterial HDPE tube, Break Free From Plastic Audit 2019, plastic footprint 287000 tonnes, virgin plastic reduction target, MacArthur Foundation Global Commitment, Ann Tracy CSO, Talking Trash report, recycled content 7 percent, curb-side recycling, TerraCycle Loop, packaging lightweighting

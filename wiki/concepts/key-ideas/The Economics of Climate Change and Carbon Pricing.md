@@ -2,6 +2,11 @@
 title: "The Economics of Climate Change and Carbon Pricing"
 category: concepts
 tags: ["#carbon", "#finance", "#key-ideas", "#energy-transition"]
+theme: [money, policy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["World Bank, State and Trends of Carbon Pricing 2022", "Resources for the Future", "Carbon Brief", "Climate Impact Lab", "UNEP, Hidden assets, September 2026", "Christian Gollier and François-Xavier Oliveau, Décarboner plus, dépenser moins, Écologie & Solutions, October 2026. https://ecologie-solutions.fr", "Forbes, Ingmar Rentzhog, 20 December 2026. https://www.forbes.com/sites/we-dont-have-time/2026/12/20/why-europes-climate-negotiators-are-willing-to-walk-away/"]
 created: 2026-06-01
 updated: 2026-12-21

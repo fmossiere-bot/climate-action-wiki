@@ -2,6 +2,11 @@
 title: "Myth: there isn't enough land for everyone to go plant-based"
 category: myths
 tags: ["#myth"]
+theme: [food, nature]
+subject: [meat-and-diet, farming]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30

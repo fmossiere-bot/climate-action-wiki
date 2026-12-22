@@ -2,6 +2,11 @@
 title: Is your Bank Funding Climate Change? Here Is What You Can Do About It.
 category: climate-finance
 tags: ["#finance", "#fossil-fuels", "#uk", "#us", "#france"]
+theme: [money, people]
+subject: [oil-and-gas]
+kind: practical
+place: [world]
+for: home
 created: 2026-06-01
 updated: 2026-10-28
 summary: "Most people trying to reduce their climate impact think about flights, diet, or energy use at home. But one of the most powerful actions available is one that almost nobody talks about: choosing where to bank. Banks use your deposits to fund loans and investments across the economy, and a significant share of that money flows to fossil fuel companies and other carbon-intensive industries. Research by Project Drawdown shows that every 1,000 euros held in a carbon-intensive bank generates roughly the same emissions as a one-way flight from New York to Seattle, every year. Switching to a greener bank could reduce the climate impact of your personal banking by up to 76%. It is a one-time action that requires no ongoing effort and no financial sacrifice. This article explains how the banking and climate connection works, what to look for in a greener bank, and where to find independent tools to help you make the switch."

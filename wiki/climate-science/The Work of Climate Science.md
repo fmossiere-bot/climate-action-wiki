@@ -2,6 +2,11 @@
 title: "The Work of Climate Science: Observation, Statistics and Models"
 category: climate-science
 tags: ["#science", "#research", "#key-ideas"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Global Climate Observing System, essential climate variables, ice cores, satellite data, temperature anomalies, aerosols cooling effect, correlation versus causation, climate models, integrated assessment models, climate sensitivity, equilibrium climate sensitivity, transient climate response, Earth system sensitivity, CMIP, IPCC, UNFCCC, COP, AR6, Carbon Brief, Global South climate science, Zeke Hausfather, Joeri Rogelj

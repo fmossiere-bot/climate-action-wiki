@@ -2,6 +2,11 @@
 title: Ireland's Waste Management, Recycling and Plastic Problem
 category: ireland-hub
 tags: ["#ireland", "#circularity", "#plastic", "#recycle"]
+theme: [waste]
+subject: [plastic]
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: waste management, recycling, brown bin, composting, anaerobic digestion, Repak, material recovery facilities, Bord na Móna, Drehid landfill, contamination, soft plastics, packaging waste, EPA waste characterisation, black bin, organic waste, EU Green Deal targets, municipal waste, mywaste.ie, reusable cups, Belfast venues, Northern Ireland, Venue Sustainability Forum, single-use plastic cups, reuse schemes

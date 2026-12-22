@@ -2,6 +2,11 @@
 title: FACTS about Clean & Green Hydrogen
 category: solutions
 tags: ["#alternative-fuels", "#energy-transition", "#renewables", "#science"]
+theme: [energy]
+subject: [low-carbon-fuels]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
 updated: 2026-12-04

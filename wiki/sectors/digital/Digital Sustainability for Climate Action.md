@@ -2,6 +2,11 @@
 title: "Digital Sustainability for Climate Action"
 category: sectors
 tags: ["#digital", "#adaptation", "#energy-efficiency", "#ai"]
+theme: [digital, impacts]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: climate change mitigation, climate change adaptation, digital transformation, smart grids, IoT, carbon accounting, circular economy, data centre electricity, e-waste, early warning systems, disaster mortality, remote sensing, GIS, climate resilient infrastructure, virtual and augmented reality, community engagement, Climate Action Tracker, World Bank climate data, WRI, Climate Watch

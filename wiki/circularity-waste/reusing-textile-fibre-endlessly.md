@@ -2,6 +2,11 @@
 title: "Reusing Textile Fibre Endlessly"
 category: circularity-waste
 tags: ["#fashion", "#circularity", "#recycle", "#cool-companies", "#france", "#netherlands"]
+theme: [waste]
+subject: [fashion]
+kind: example
+place: [france, netherlands]
+for: both
 sources: ["Écologie 360, E.B., November-December 2026, page 49, Réutiliser à l'infini la fibre textile (translated from French by Fabien Mossière)"]
 created: 2026-12-21
 updated: 2026-12-21

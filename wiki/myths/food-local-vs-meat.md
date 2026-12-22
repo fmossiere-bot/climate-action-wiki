@@ -2,6 +2,11 @@
 title: "Myth: Buying local matters more than cutting down on meat"
 category: myths
 tags: ["#myth", "#food", "#agriculture", "#methane", "#carbon"]
+theme: [food]
+subject: [meat-and-diet, farming]
+kind: myth
+place: [world]
+for: both
 sources: ["WRI, 6 questions about beef and climate. https://www.wri.org/insights/6-pressing-questions-about-beef-and-climate-change-answered", "Carbon Brief, EAT-Lancet 2025. https://www.carbonbrief.org/"]
 created: 2026-07-27
 updated: 2026-10-28

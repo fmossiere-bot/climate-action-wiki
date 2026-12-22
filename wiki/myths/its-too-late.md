@@ -2,6 +2,11 @@
 title: "Myth: it's too late, we're heading for 5 or 6 degrees, so nothing matters"
 category: myths
 tags: ["#myth"]
+theme: [climate, people]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - UNEP Emissions Gap Report 2024

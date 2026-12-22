@@ -2,6 +2,11 @@
 title: "Google's Emissions Profile"
 category: concepts
 tags: ["#ai", "#digital", "#energy", "#esg", "#carbon-removal", "#company-evaluations"]
+theme: [digital, energy]
+subject: [ai, nuclear, carbon-removal, company-reviews]
+kind: example
+place: [world]
+for: both
 created: 2025-01-01
 updated: 2026-10-28
 summary: Google, AI emissions rise 48 percent, data centre electricity demand, 2024 environmental report, 14.3 million metric tons CO2, net zero 2019 baseline, International Energy Agency data centre forecast, SemiAnalysis 4.5 percent global energy 2030, nuclear power Elementl Power, Kairos Power small modular reactor, biochar carbon capture, landfill waste, artificial intelligence energy demand

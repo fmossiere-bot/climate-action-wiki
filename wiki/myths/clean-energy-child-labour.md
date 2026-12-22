@@ -2,6 +2,11 @@
 title: "Myth: clean energy relies on child labour and exploitation"
 category: myths
 tags: ["#myth"]
+theme: [industry, energy]
+subject: [batteries]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30

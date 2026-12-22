@@ -2,6 +2,11 @@
 title: AI Data Centres and the Energy Crisis
 category: sectors
 tags: ["#ai", "#ireland", "#carbon", "#energy", "#uk"]
+theme: [digital, energy]
+subject: [ai, water]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-06
 updated: 2026-12-21
 summary: data centres, datacentres, datacenter, datacentre, AI energy demand, gas generators, National Grid, UK clean power 2030, carbon emissions underestimate, Ofgem, Foxglove, Carbon Brief, Ireland data centres, hidden datacentre tax, household electricity bills, Friends of the Earth, Beyond Fossil Fuels, renewable energy, Jevons paradox, fossil gas, grid congestion, AI infrastructure, data centre location, water cooling, offshore wind, power demand, Slough datacentre cluster, urban heat island, Cambridge research, Marinoni, waste heat recovery, 9C local heat increase, hyperscale, AI chips cooling, Water UK fatally flawed forecasts, 125 Affinity Water datacentres, 3 million litres per day, drought hierarchy, critical national infrastructure designation, Jon Chappel, Oliver Hayes Global Action Plan, House of Lords 5bn litre shortfall 2055, Wapseys Wood, Quest Park, ExxonMobil UK emissions comparison, NSIP nationally significant infrastructure project, Caroline Lucas, ClientEarth, PFAS forever chemicals, two-phase cooling, TFA trifluoroacetic acid, Meta RE100 exit, natural gas power purchase agreements, InfluenceMap AI fossil fuel arguments, UN Priorities for Action on AI and Climate Information Integrity, COP31, AI footprint disclosure energy water land, US hyperscale data centres 82 TWh, 1.8 percent of US electricity, 25.7 million tonnes CO2, OpenAI, ChatGPT, ClientEarth, Leitmotiv, UN Human Rights Council complaint, 115.78 million tonnes CO2e

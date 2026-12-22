@@ -2,6 +2,11 @@
 title: Cigarette Butts and Their Impact on Marine Environments
 category: circularity-waste
 tags: ["#plastic", "#ocean", "#circularity", "#eu-policy"]
+theme: [waste, nature]
+subject: [plastic, ocean]
+kind: explainer
+place: [world]
+for: both
 sources: ["raw/own-research/Cigarette Butts.md", "Ecologie360 (original French source)", "Surfrider Foundation Europe", "Ocean Conservancy International Coastal Cleanup reports", "EU Single-Use Plastics Directive (2019/904)", "France AGEC law (2020) and Alcome eco-organisme"]
 created: 2026-08-03
 updated: 2026-08-03

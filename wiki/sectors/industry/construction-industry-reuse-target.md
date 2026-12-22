@@ -2,6 +2,11 @@
 title: "Construction industry: the reuse target"
 category: sectors
 tags: ["#buildings", "#industry", "#circularity", "#carbon", "#eu-policy"]
+theme: [buildings, waste]
+subject: []
+kind: explainer
+place: [france]
+for: work
 sources: ["Ecologie360 magazine (2025)"]
 created: 2026-07-13
 updated: 2026-07-13

@@ -2,6 +2,11 @@
 title: "Climate TRACE: Real-time Emissions Data Goes Live"
 category: concepts
 tags: ["#key-ideas", "#carbon", "#research", "#digital"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Climate TRACE, Al Gore, satellite emissions monitoring, artificial intelligence, monthly emissions data, self-reported inventories, greenhouse gas monitoring, power plants, factories, farms, shipping vessels, satellite heat signatures, spectral imagery, ground validation, coalition of nonprofits and universities

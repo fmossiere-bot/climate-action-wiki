@@ -2,6 +2,11 @@
 title: "Climate Tipping Points: what they are, which are already close, and where the good ones sit"
 category: climate-science
 tags: ["#science", "#key-ideas", "#carbon", "#ocean", "#forest"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["raw/papers/Positive Tipping Points – Part I summary.pdf", "Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-09-17
 updated: 2026-12-04

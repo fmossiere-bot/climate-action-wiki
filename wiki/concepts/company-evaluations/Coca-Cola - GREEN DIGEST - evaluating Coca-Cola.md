@@ -2,6 +2,11 @@
 title: "Coca-Cola: Green Digest Evaluation"
 category: concepts
 tags: ["#company-evaluations", "#greenwashing", "#plastic", "#esg", "#food"]
+theme: [claims, waste]
+subject: [plastic, greenwashing, company-reviews]
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Coca-Cola, Green Digest impact score, MSCI ESG rating AAA, Sustainable Development Goals, water stewardship, 100 percent water return, packaging recycled content, Scope 1 2 3 emissions, World Without Waste, reusable packaging target dropped, BEUC ClientEarth ECOS complaint, 100 percent recycled label, plastic pollution, greenhushing, 64 million tonnes CO2, sugary soft drinks, 2.2 billion servings daily, bottling partners

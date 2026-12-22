@@ -2,6 +2,11 @@
 title: "Carbon Removal: What are we talking about? a guide to the different options"
 category: solutions
 tags: ["#carbon-removal", "#carbon", "#science", "#forest"]
+theme: [climate]
+subject: [carbon-removal, forests]
+kind: explainer
+place: [world]
+for: both
 created: 2023-11-01
 updated: 2026-11-22
 summary: "What is Carbon Dioxide removal and Why we need it, CAVEATS interesting people and articles, SCALE = Unrealistic Expectations, Fast Moving space, Nature-Base Solutions: Land and Ocean Sinks, Risk Facing Nature-Based solutions, Forests: How important are forests for climate stability, Peatlands, Sequestering soil carbon on farms, Ocean and Coastal Solutions, Seaweed Farming, Technological, Geological and Hybrid removal solutions, Industrial-point-source carbon capture and storage (CCS) or carbon capture and utilisation (GCU), Technological solutions face their own challenges: , Direct Air Capture (DAC), BECCS (Hybrid), A Contested Space, Agenda, ==PRICE DIFFERENCE, SCALE, Additionality, Leakage, Permanence, Additional social and environmental harm, 15 percent of the world’s peatlands, Cost remains high, conventional versus novel removal, double counting forest regrowth, 0.002 billion tonnes novel removal, biochar 0.7 billion tonnes, CMIP7 scenarios, Jonathan Foley Project Drawdown, predatory delay"

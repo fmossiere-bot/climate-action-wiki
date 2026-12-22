@@ -2,6 +2,11 @@
 title: Ireland Land Use, Soil and Forestry
 category: ireland-hub
 tags: ["#ireland", "#forest", "#biodiversity", "#carbon-removal", "#nature-based-solutions"]
+theme: [nature]
+subject: [forests]
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-29
 summary: soil science, Irish Soil Information System, SSSI, forestry, afforestation, Sitka spruce, greenwashing, ecological dead zones, LULUCF, carbon sequestration, peatlands, bog rehabilitation, EDRRS, Bord na Móna, National Parks and Wildlife Service, Miyawaki method, Kinvara, Amazon reforestation, deforestation, forest strategy, wood construction

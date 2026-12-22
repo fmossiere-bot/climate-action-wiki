@@ -2,6 +2,11 @@
 title: "What the French Really Want from Ecology"
 category: eu-hub
 tags: ["#france", "#behaviour", "#biodiversity", "#adaptation", "#food", "#nature"]
+theme: [people]
+subject: []
+kind: explainer
+place: [france]
+for: both
 sources: ["Écologie 360, n° 18, November-December 2026, L'écologie que veulent vraiment les Français (translated from French by Fabien Mossière)", "Ifop for the Fondation Jean-Jaurès and Urba 2000, survey of 1,000 French adults, 19 to 22 June 2026"]
 created: 2026-12-21
 updated: 2026-12-21

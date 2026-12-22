@@ -2,6 +2,11 @@
 title: "Formula 1: On Track for Net Zero by 2030"
 category: sectors
 tags: ["#sport", "#carbon", "#alternative-fuels", "#aviation", "#energy-efficiency"]
+theme: [climate, transport]
+subject: [sport]
+kind: example
+place: [world]
+for: both
 sources: ["BBC Sport, Andrew Benson, 17 June 2026. https://www.bbc.com/sport/formula1/articles/cvgjp4rj2p5o"]
 created: 2026-06-22
 updated: 2026-10-28

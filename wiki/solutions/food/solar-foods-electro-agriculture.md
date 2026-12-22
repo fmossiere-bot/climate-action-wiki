@@ -2,6 +2,11 @@
 title: "Solar foods and electro-agriculture: making food directly from electricity"
 category: solutions
 tags: ["#food", "#agriculture", "#research", "#carbon-removal", "#electrification"]
+theme: [food]
+subject: [farming]
+kind: explainer
+place: [world]
+for: both
 sources: ["raw/papers/Food-growing-NS.pdf", "New Scientist, Michael Le Page, 22 September 2026"]
 created: 2026-10-08
 updated: 2026-10-28

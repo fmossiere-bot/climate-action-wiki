@@ -2,6 +2,11 @@
 title: "The High-Income Carbon Paradox"
 category: concepts
 tags: ["#behaviour", "#aviation", "#research", "#carbon"]
+theme: [people, climate]
+subject: [aviation]
+kind: explainer
+place: [world]
+for: both
 sources: ["New Scientist, Alec Luhn, from raw/papers/Wealthy people with environmental ideals are the biggest emitters.pdf"]
 created: 2026-06-11
 updated: 2026-10-28

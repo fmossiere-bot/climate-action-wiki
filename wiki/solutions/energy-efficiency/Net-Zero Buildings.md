@@ -2,6 +2,11 @@
 title: Net-Zero Buildings
 category: solutions
 tags: ["#building-industry", "#energy-efficiency", "#renewables", "#buildings"]
+theme: [buildings]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: net-zero buildings, zero net energy, onsite renewables, passive solar design, natural air conditioning, rainwater harvesting, high-performance glass, green and cool roofs, insulation, distributed energy storage, Project Drawdown, retrofit, solid-wall homes, aerogel insulation, insulating lime plaster, cavity wall insulation, Thermulon, Keey Aerogel, heritage buildings, low-carbon heating

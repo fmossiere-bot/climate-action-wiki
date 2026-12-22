@@ -2,6 +2,11 @@
 title: Why Sustainability Reporting Is Important
 category: legislation-policy
 tags: ["#esg", "#ireland", "#finance"]
+theme: [reporting]
+subject: []
+kind: explainer
+place: [ireland]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: sustainability reporting, ESG reporting, AnPost, stakeholders, investors, employee engagement, N100 Ireland, KPMG Survey of Sustainability Reporting, carbon reduction targets, biodiversity goals, independent assurance, CSRD, Paris Agreement alignment

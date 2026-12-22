@@ -2,6 +2,11 @@
 title: "Ocean-Based Carbon Removal: The Potential of Marine Algae"
 category: solutions
 tags: ["#ocean", "#carbon", "#seaweed", "#carbon-removal"]
+theme: [climate, nature]
+subject: [ocean, carbon-removal]
+kind: explainer
+place: [world]
+for: both
 created: 2023-06-01
 updated: 2026-10-28
 summary: The ocean has absorbed roughly one third of all human CO2 emissions since the industrial revolution. It is one of the planet's most important carbon sinks, and researchers are increasingly looking at how marine ecosystems, particularly seaweed and kelp, could be actively used to remove more carbon from the atmosphere. Sugar kelp, offshore wind multi-use, Aarhus University, Denmark, nitrogen phosphorus removal, agrivoltaics-style co-location.

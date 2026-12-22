@@ -2,6 +2,11 @@
 title: "The 'Recycled' Plastic That Isn't: Mass-Balance Accounting and the Pyrolysis Loophole"
 category: circularity-waste
 tags: ["#plastic", "#circularity", "#greenwashing", "#eu-policy", "#fossil-fuels"]
+theme: [waste, claims]
+subject: [plastic, greenwashing, oil-and-gas]
+kind: explainer
+place: [eu]
+for: both
 sources: ["The Guardian, Stefano Valentino, 27 January 2026. https://www.theguardian.com/environment/2026/jan/27/recycled-plastic-packaging-claims-misleading-say-experts", "IJ4EU cross-border investigation"]
 created: 2026-07-13
 updated: 2026-10-28

@@ -2,6 +2,11 @@
 title: FACTS about Rice Production
 category: sectors
 tags: ["#food", "#methane", "#agriculture", "#carbon"]
+theme: [food]
+subject: [farming, methane]
+kind: explainer
+place: [world]
+for: both
 created: 2025-06-01
 updated: 2026-10-28
 summary: rice paddy methane, enteric fermentation comparison, nitrous oxide, Alternate Wetting and Drying, AWD, integrated rice-fish farming, fertiliser management, straw burning, rice water footprint, rice soil degradation, Asia rice consumption, global carbon footprint of rice, rice fertiliser use

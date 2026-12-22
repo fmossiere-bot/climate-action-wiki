@@ -2,6 +2,11 @@
 title: Greenwashing Lawsuits on the Rise
 category: concepts
 tags: ["#greenwashing", "#fossil-fuels", "#esg"]
+theme: [claims, policy]
+subject: [oil-and-gas, meat-and-diet, greenwashing]
+kind: explainer
+place: [world]
+for: work
 created: 2025-06-01
 updated: 2026-11-22
 summary: greenwashing lawsuits, climate litigation, JBS Greenpeace Netherlands petition, TotalEnergies Paris ruling, EnergyAustralia, Apple carbon neutral, Rosebank oilfield, Norwegian oilfields, Urgenda, Shell Milieudefensie, ICJ advisory opinion, human right to healthy climate, net zero false claims, carbon offsets, meat industry, fossil fuel approval, scope 3 emissions, UK climate plan, coal, $6bn expansion, Nigeria 1.2 million hectares, Dutch duty of care, JBS net zero 2040 scrapped, Carbon Impacts Tracer, drop in the ocean defence, attribution science, Scarborough gas project, Woodside Browse, ExxonMobil, glacier melt, AFP Future of the Planet Legal Desk, Ivan Couronne, climate law journalism

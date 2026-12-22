@@ -2,6 +2,11 @@
 title: Ireland Water Usage and Water Management
 category: ireland-hub
 tags: ["#ireland", "#nature", "#adaptation", "#agriculture", "#water"]
+theme: [nature, impacts]
+subject: [farming, water]
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Ireland water quality, EPA water report, nitrates, phosphorous, rivers, lakes, nutrient pollution, agriculture runoff, wastewater infrastructure, Lough Neagh, algae bloom, zebra mussels, climate change and water resources, freshwater scarcity, flooding, Dublin water supply, River Shannon, Uisce Éireann, Water Supply Project, Parteen Basin, Lough Derg, pipeline leakage, climate-resilient infrastructure, Greater Dublin, irrigated agriculture

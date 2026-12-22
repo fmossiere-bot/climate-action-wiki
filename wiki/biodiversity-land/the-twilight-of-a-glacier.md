@@ -2,6 +2,11 @@
 title: "The Twilight of a Glacier"
 category: biodiversity-land
 tags: ["#adaptation", "#science", "#nature", "#biodiversity"]
+theme: [impacts, nature]
+subject: []
+kind: example
+place: [world]
+for: both
 sources: ["Écologie 360, Guillaume Jan (text) and Gwenn Dubourthoumieu (photos), Champ libre, Le crépuscule d'un glacier (translated from French by Fabien Mossière)"]
 created: 2026-12-21
 updated: 2026-12-21

@@ -2,6 +2,11 @@
 title: The Sustainability Mindset Principles (Isabel Rimanoczy)
 category: concepts
 tags: ["#behaviour", "#key-ideas", "#nature", "#adaptation"]
+theme: [people]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["raw/own-research/What is a Sustainable Mindset.md", "Isabel Rimanoczy, The Sustainability Mindset Principles (Routledge)"]
 created: 2026-09-17
 updated: 2026-09-17

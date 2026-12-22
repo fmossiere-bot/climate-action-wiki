@@ -2,6 +2,11 @@
 title: "Environmental Impact of Football World Cups"
 category: sectors
 tags: ["#sport", "#carbon", "#aviation", "#adaptation"]
+theme: [climate, transport]
+subject: [aviation, sport]
+kind: explainer
+place: [world]
+for: both
 sources: ["FIFA official reports", "Carbon Market Watch", "Greenly carbon assessment", "Reuters, 10 June 2026. https://www.reuters.com/business/environment/volatile-summer-weather-threatens-turn-world-cup-into-test-heat-2026-06-10/", "Outrage+Optimism podcast, June 2026", "We Don't Have Time, Markus Lutteman, June 2026. https://app.wedonthavetime.org/posts/44991735-7f37-43f6-bca2-c677af540e95", "Covering Climate Now, 23 July 2026. https://coveringclimatenow.org/from-us-story/the-world-cup-story-almost-no-one-told/", "The Guardian, Paul MacInnes, 17 November 2026. https://www.theguardian.com/football/2026/nov/17/fifa-accused-climate-record-failure-aramco-deal-tournament-expansion", "The Guardian, Barney Ronay, 12 December 2026. https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis"]
 created: 2026-06-01
 updated: 2026-12-21

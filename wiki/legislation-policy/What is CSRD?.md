@@ -2,6 +2,11 @@
 title: What is CSRD? The EU Corporate Sustainability Reporting Directive
 category: legislation-policy
 tags: ["#eu-policy", "#esg", "#greenwashing"]
+theme: [reporting, policy]
+subject: []
+kind: explainer
+place: [eu]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: Corporate Sustainability Reporting Directive, CSRD, Non-Financial Reporting Directive, NFRD, EFRAG, European Sustainability Reporting Standards, ESRS, double materiality, European Green Deal, greenwashing, Sustainable Finance Disclosure Regulation, SFDR, omnibus reforms, Ireland companies, climate transition plans, Extended Producer Responsibility, textiles, food waste

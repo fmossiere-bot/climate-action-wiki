@@ -2,6 +2,11 @@
 title: Flight Carbon Footprint and Offset Guide
 category: sectors
 tags: ["#aviation", "#carbon-offset", "#carbon", "#transport"]
+theme: [transport]
+subject: [aviation, carbon-offsets]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: flight carbon footprint calculation, jet fuel burn, great circle distance, aircraft and engine type, cargo vs passenger allocation, seat occupancy rate, passenger load factor, seat class multiplier, carbon calculators comparison, Google Flights, ICAO methodology, MyClimate, CarbonFootprint.com, contrails, radiative forcing, net cooling research, carbon offsetting, CORSIA, EU ETS, EasyJet, offset price, additionality

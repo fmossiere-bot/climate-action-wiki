@@ -2,6 +2,11 @@
 title: "Carbon Emission Facts: Agriculture, Transport and Ocean Carbon"
 category: concepts
 tags: ["#key-ideas", "#carbon", "#agriculture", "#transport", "#aviation", "#ocean"]
+theme: [climate, food]
+subject: [farming, meat-and-diet]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: agriculture emissions, livestock emissions, methane, beef production, meat consumption, food technology, fish meal, food mileage, vegetable box deliveries, EU transport emissions, private car use, flying emissions, aviation, ocean carbon storage, whales, carbon sinks

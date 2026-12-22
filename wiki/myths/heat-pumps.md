@@ -2,6 +2,11 @@
 title: "Myth: Heat pumps don't work in cold weather and gas is cheaper anyway"
 category: myths
 tags: ["#myth", "#buildings", "#energy-efficiency", "#electrification", "#energy"]
+theme: [buildings, energy]
+subject: [heating]
+kind: myth
+place: [world]
+for: both
 sources: ["UN Climate Mythbusters. https://www.un.org/en/climatechange/science/mythbusters"]
 created: 2026-07-27
 updated: 2026-10-28

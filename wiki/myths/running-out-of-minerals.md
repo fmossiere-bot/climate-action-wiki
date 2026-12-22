@@ -2,6 +2,11 @@
 title: "Myth: we're going to run out of the minerals needed for clean energy"
 category: myths
 tags: ["#myth"]
+theme: [industry, energy]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - IEA, Critical Minerals reports

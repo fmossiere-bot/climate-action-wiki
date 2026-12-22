@@ -2,6 +2,11 @@
 title: "Stena Line Sustainability Commitment"
 category: concepts
 tags: ["#shipping", "#company-evaluations", "#esg", "#greenwashing"]
+theme: [transport, claims]
+subject: [shipping, greenwashing, company-reviews]
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Stena Line, ferry industry, IMO 2023 GHG strategy, net-zero 2050, e-methanol, battery-powered vessels, Stena Futuro concept ship, shore power, ISO14001, Green Marine certification, carbon intensity reduction 40 percent, greenwashing communication chaos, One Percent for the Planet comparison, Brittany Ferries, MSC certified seafood, energy saving programme 4.5 million dollars, propeller alternation, solar panels, LED technology

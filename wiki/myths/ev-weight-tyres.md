@@ -2,6 +2,11 @@
 title: "Myth: Heavy EVs produce more pollution from tyres and brakes than petrol cars"
 category: myths
 tags: ["#myth", "#ev", "#transport", "#research"]
+theme: [transport]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: both
 sources: ["MIT Technology Review, huge EVs. https://www.technologyreview.com/2023/02/16/1068708/huge-evs-safety-climate/", "Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28

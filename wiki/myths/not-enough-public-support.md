@@ -2,6 +2,11 @@
 title: "Myth: there isn't enough public support to tackle climate change"
 category: myths
 tags: ["#myth"]
+theme: [people, policy]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - University of Bonn / Nature Climate Change survey of 130,000 people, 125 countries

@@ -2,6 +2,11 @@
 title: "The EAT-Lancet Planetary Health Diet (2025 Update)"
 category: sectors
 tags: ["#food", "#agriculture", "#methane", "#behaviour", "#key-ideas"]
+theme: [food]
+subject: [farming, meat-and-diet]
+kind: explainer
+place: [world]
+for: both
 sources: ["Carbon Brief. https://www.carbonbrief.org/eat-lancet-report-three-key-takeaways-on-climate-and-diet-change/", "EAT-Lancet Commission 2025, The Lancet, DOI: 10.1016/S0140-6736(25)01201-2"]
 created: 2026-07-06
 updated: 2026-10-28

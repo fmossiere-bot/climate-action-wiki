@@ -2,6 +2,11 @@
 title: Wildfires as a Climate Feedback
 category: climate-science
 tags: ["#science", "#carbon", "#adaptation", "#biodiversity"]
+theme: [climate, impacts]
+subject: [forests]
+kind: explainer
+place: [world]
+for: both
 sources:
   - New Scientist, Alec Luhn, 29 April 2026, from raw/papers/New Scientist 2.pdf
   - New Scientist, Michael Le Page, 13 May 2026, from raw/papers/New Scientist 2.pdf and raw/papers/Artic-Fires.pdf

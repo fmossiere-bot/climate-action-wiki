@@ -2,6 +2,11 @@
 title: Electrify Everything
 category: solutions
 tags: ["#electrification", "#energy-transition", "#transport", "#buildings", "#industry", "#key-ideas"]
+theme: [energy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
 updated: 2026-12-04

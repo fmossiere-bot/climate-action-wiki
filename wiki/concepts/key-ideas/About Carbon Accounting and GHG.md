@@ -2,6 +2,11 @@
 title: "About Carbon Accounting and GHG Scopes"
 category: concepts
 tags: ["#key-ideas", "#carbon", "#esg"]
+theme: [reporting, climate]
+subject: []
+kind: explainer
+place: [world]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: carbon accounting, GHG Protocol, Scope 1 emissions, Scope 2 emissions, Scope 3 emissions, direct emissions, indirect emissions, natural gas classification, on-premises fuel combustion, UCD course notes, corporate emissions reporting

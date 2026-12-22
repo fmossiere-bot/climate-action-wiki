@@ -2,6 +2,11 @@
 title: Mangrove Forests Recovery
 category: biodiversity-land
 tags: ["#ocean", "#biodiversity", "#nature", "#carbon", "#adaptation"]
+theme: [nature, impacts]
+subject: [ocean, forests]
+kind: explainer
+place: [world]
+for: both
 sources: ["BBC News, Matt McGrath and Esme Stallard, 5 June 2026. https://www.bbc.com/news/articles/cn4pk07npvvo", "Anthropocene Magazine, Sarah DeWeerdt, 15 December 2026. https://www.anthropocenemagazine.org/2026/12/mangroves-are-quietly-propping-up-floridas-housing-market-to-the-tune-of-18-billion/"]
 created: 2026-06-06
 updated: 2026-12-21

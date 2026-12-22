@@ -2,6 +2,11 @@
 title: "Myth: renewables aren't replacing fossil fuels, they're just being added on top"
 category: myths
 tags: ["#myth"]
+theme: [energy]
+subject: [renewables, oil-and-gas]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Ember, Global Electricity Review

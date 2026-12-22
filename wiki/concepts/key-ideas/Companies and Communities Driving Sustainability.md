@@ -2,6 +2,11 @@
 title: "Companies and Communities Are Driving Sustainability, Not Governments"
 category: concepts
 tags: ["#key-ideas", "#behaviour", "#esg"]
+theme: [people, policy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: François Gemenne, IPCC AR6, Sciences Po, HEC, University of Liège, 2050 climate target, bottom-up climate action, corporate sustainability, community-led action, Ecologie360, climate governance, government inaction

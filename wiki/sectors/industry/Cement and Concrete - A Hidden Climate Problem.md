@@ -2,6 +2,11 @@
 title: "Cement and Concrete: A Hidden Climate Problem"
 category: sectors
 tags: ["#building-industry", "#carbon", "#science", "#industry"]
+theme: [industry, buildings]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["Global Cement and Concrete Association (GCCA)", "Chatham House", "World Resources Institute (2023)", "Project Drawdown", "Carbon Brief", "MIT Climate Portal", "The Guardian", "Écologie 360", "Climate Capitalism, Akshat Rathi", "Anthropocene Magazine, Anthropocene Team, 10 December 2026. https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/"]
 created: 2025-06-01
 updated: 2026-12-21

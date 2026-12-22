@@ -2,6 +2,11 @@
 title: "Bamboo: a versatile material for the low-carbon transition"
 category: solutions
 tags: ["#nature", "#forest", "#carbon", "#nature-based-solutions", "#buildings"]
+theme: [buildings, nature]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["Project Drawdown 31, Bamboo Production", "La Bambouseraie en Cévennes", "The Guardian, Yassin El-Moudden, 22 January 2026. https://www.theguardian.com/environment/2026/jan/22/bamboo-architecture-construction-engineering-schools-airports-towers", "Institution of Structural Engineers, ISO 22156 manual"]
 created: 2026-06-01
 updated: 2026-10-28

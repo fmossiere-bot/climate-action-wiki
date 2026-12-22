@@ -2,6 +2,11 @@
 title: "How to Decarbonise Quickly and at Lower Cost"
 category: eu-hub
 tags: ["#france", "#energy-transition", "#ev", "#buildings", "#transport", "#finance"]
+theme: [policy, money]
+subject: [electric-cars, heating]
+kind: explainer
+place: [france]
+for: both
 sources: ["Écologie 360, Christophe Doré, Comment décarboner vite et à moindre coût (translated from French by Fabien Mossière)", "Christian Gollier and François-Xavier Oliveau, Décarboner plus, dépenser moins, Écologie & Solutions, October 2026. https://ecologie-solutions.fr"]
 created: 2026-12-21
 updated: 2026-12-21

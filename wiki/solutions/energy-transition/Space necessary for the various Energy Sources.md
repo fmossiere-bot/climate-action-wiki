@@ -2,6 +2,11 @@
 title: Space Necessary for the Various Energy Sources
 category: solutions
 tags: ["#energy-transition", "#renewables", "#research"]
+theme: [energy]
+subject: [renewables]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: land use, land footprint, energy density, solar power, wind power, nuclear power, fossil fuels, bioenergy, agrivoltaics, offshore wind

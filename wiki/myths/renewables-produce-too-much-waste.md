@@ -2,6 +2,11 @@
 title: "Myth: solar panels and wind turbines create huge amounts of waste"
 category: myths
 tags: ["#myth"]
+theme: [waste, energy]
+subject: [renewables]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-29

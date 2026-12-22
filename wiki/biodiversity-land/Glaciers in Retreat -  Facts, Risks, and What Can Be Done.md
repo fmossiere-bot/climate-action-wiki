@@ -2,6 +2,11 @@
 title: "Glaciers in Retreat: Facts, Risks, and What Can Be Done"
 category: biodiversity-land
 tags: ["#science", "#nature", "#adaptation", "#water"]
+theme: [impacts, nature]
+subject: [water]
+kind: explainer
+place: [world]
+for: both
 created: 2025-09-01
 updated: 2026-12-21
 summary: |-

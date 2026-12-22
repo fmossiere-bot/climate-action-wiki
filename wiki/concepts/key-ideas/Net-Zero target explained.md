@@ -2,6 +2,11 @@
 title: Net-Zero Target Explained
 category: concepts
 tags: ["#key-ideas", "#carbon", "#science", "#energy-transition", "#greenwashing"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 sources: ["UN, What is net zero?", "Oxford Net Zero", "UNEP Emissions Gap Report", "Carbon Brief", "Global Carbon Project", "IEA Net Zero Roadmap", "Exponential Roadmap Initiative, We Don't Have Time, December 2026. https://app.wedonthavetime.org/posts/fd0c0052-5f43-49bf-a238-3411fadb1653"]
 created: 2026-06-01
 updated: 2026-12-21

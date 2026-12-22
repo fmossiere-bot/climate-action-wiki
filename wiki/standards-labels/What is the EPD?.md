@@ -2,6 +2,11 @@
 title: Environmental Product Declarations (EPDs)
 category: standards-labels
 tags: ["#esg", "#building-industry"]
+theme: [reporting, buildings]
+subject: []
+kind: explainer
+place: [world]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: An Environmental Product Declaration (EPD) is a standardised, independently verified document that reports a product's environmental impact across its life cycle, based on a Life Cycle Assessment under ISO 14040/14044. Governed by ISO 14025, and by EN 15804 for construction products, EPDs are issued by programme operators such as EPD International, IBU, and BRE, many coordinated through ECO Platform in Europe. EPDs do not declare a product "good" or "bad"; they provide comparable data for informed decision-making. Growth has been rapid, with over 18,000 valid EPDs in the International EPD System alone, and EU regulation is set to make this kind of data close to mandatory for construction products.

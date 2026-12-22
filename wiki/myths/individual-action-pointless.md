@@ -2,6 +2,11 @@
 title: "Myth: My individual actions are a drop in the ocean"
 category: myths
 tags: ["#myth", "#behaviour", "#key-ideas", "#carbon"]
+theme: [people]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources: ["New Scientist, wealthy environmentalists. https://www.newscientist.com/", "Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-07-27
 updated: 2026-12-04

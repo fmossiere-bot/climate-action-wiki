@@ -2,6 +2,11 @@
 title: Food Carbon Footprint - Does Food Mileage Really Matter?
 category: sectors
 tags: ["#food", "#carbon", "#transport"]
+theme: [food, transport]
+subject: [meat-and-diet]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: food miles, food transport emissions, tonne-kilometre, field to fork study, air freight emissions, sea freight emissions, tomatoes UK glasshouse, beef carbon footprint, peas carbon footprint, lamb cheese emissions, poultry pork emissions, land use change emissions, enteric fermentation, Poore and Nemecek 2018, Our World in Data, EU diet footprint study, international food trade

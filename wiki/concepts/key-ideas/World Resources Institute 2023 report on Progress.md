@@ -2,6 +2,11 @@
 title: "World Resources Institute 2023: State of Climate Action"
 category: concepts
 tags: ["#key-ideas", "#research", "#science", "#cop30"]
+theme: [climate, policy]
+subject: []
+kind: news
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: State of Climate Action 2023, World Resources Institute, WRI, Global Stocktake, Paris Agreement 1.5C, electric vehicle sales, coal phase-out, deforestation, rapid transit infrastructure, plant-based diet shift, fossil fuel subsidies, Systems Change Lab, Bezos Earth Fund, Climate Action Tracker, ClimateWorks Foundation, solar and wind power growth, corporate climate risk disclosure

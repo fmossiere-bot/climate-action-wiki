@@ -2,6 +2,11 @@
 title: Is the Meat Industry Following the Oil Industry's Climate Playbook?
 category: sectors
 tags: ["#food", "#fossil-fuels", "#greenwashing", "#science"]
+theme: [food, claims]
+subject: [meat-and-diet, greenwashing]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: animal agriculture climate disinformation, industry-funded research, Jennifer Jacquet, Climatic Change journal study, IPCC meat and dairy language lobbying, litigation against oil and gas, The Playbook, Is Shame Necessary, fossil fuel industry delay tactics, Ireland farmer climate misinformation, dietary change emissions research

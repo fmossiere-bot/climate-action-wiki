@@ -2,6 +2,11 @@
 title: The Ben & Jerry's Story
 category: concepts
 tags: ["#company-evaluations", "#cool-companies", "#greenwashing", "#food", "#agriculture"]
+theme: [food]
+subject: [company-reviews]
+kind: example
+place: [world]
+for: both
 sources:
   - The Guardian, Heather Timmons, 31 July 2026
   - Zero, Bloomberg Green podcast, interview with Ben Cohen

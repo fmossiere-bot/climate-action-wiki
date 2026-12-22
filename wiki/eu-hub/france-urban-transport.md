@@ -2,6 +2,11 @@
 title: "France: how cities are changing urban transport"
 category: eu-hub
 tags: ["#france", "#transport", "#eu-policy", "#individual-actions"]
+theme: [transport]
+subject: []
+kind: explainer
+place: [france]
+for: both
 sources: ["raw/articles/Ça bouge en ville, how French cities are changing transport.md", "Eco360 magazine n°17, September-October 2026, pp. 36-41 (Marc Lomazzi)"]
 created: 2026-10-18
 updated: 2026-10-28

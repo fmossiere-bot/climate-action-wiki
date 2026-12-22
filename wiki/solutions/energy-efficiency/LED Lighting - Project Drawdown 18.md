@@ -2,6 +2,11 @@
 title: "LED Lighting: Project Drawdown 18"
 category: solutions
 tags: ["#building-industry", "#energy-efficiency", "#eu-policy"]
+theme: [buildings, energy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: LED lighting, light-emitting diodes, incandescent bulbs, halogen bulbs, kerosene lamps, off-grid lighting, total addressable market, EU energy labels, Single Lighting Regulation, Energy Label Regulation, halogen ban 2018, incandescent ban 2009, compact fluorescent lamps, CFL, colour temperature, lumens, IP rating, ADEME, household energy savings

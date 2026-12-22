@@ -2,6 +2,11 @@
 title: "EcoVadis: A Sustainability Rating for Your Supply Chain"
 category: standards-labels
 tags: ["#esg"]
+theme: [reporting]
+subject: []
+kind: explainer
+place: [world]
+for: work
 created: 2025-06-01
 updated: 2026-10-28
 summary: "What is Ecovadis, Ecovadis certifications, The Process, Medals, The Subscriptions, EcoVadis methodology. EcoVadis is a sustainability rating platform used by companies worldwide to assess and improve ESG performance across their supply chains. It covers four areas: environment, labour rights, ethics, and sustainable procurement. Companies complete a questionnaire, submit supporting documents, and receive a score out of 100 reviewed by EcoVadis analysts. High-performing companies are awarded a Bronze, Silver, Gold, or Platinum medal, reflecting their position relative to others in the database. The rating is not a product certification, but a measure of management quality. It is widely required by large buyers as part of supplier qualification, making it a practical standard for supply chain due diligence."

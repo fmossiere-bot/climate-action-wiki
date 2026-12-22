@@ -2,6 +2,11 @@
 title: Long-Haul Shipping
 category: sectors
 tags: ["#shipping", "#carbon", "#alternative-fuels", "#transport"]
+theme: [transport]
+subject: [shipping, low-carbon-fuels]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-12-21
 summary: maritime shipping emissions, electric cargo ships, battery electric ships, hydrogen shipping, wind-powered cargo ships, green ammonia, nitrogen cycle, International Maritime Organization, IMO carbon intensity targets, onboard carbon capture, Seabound, sailing cargo ships, fossil fuel tonnage, hard-to-decarbonise sectors, IMO 2020 sulphur cap, sulphate aerosols, ship tracks, unmasked warming, air pollution deaths

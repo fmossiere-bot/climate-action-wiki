@@ -2,6 +2,11 @@
 title: "Myth: we need fossil fuels to build renewable energy"
 category: myths
 tags: ["#myth"]
+theme: [energy]
+subject: [renewables, oil-and-gas]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - EROI research literature (Hall, Prieto, King and others)

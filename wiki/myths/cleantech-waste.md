@@ -2,6 +2,11 @@
 title: "Myth: Wind turbine blades and solar panels just end up in landfill"
 category: myths
 tags: ["#myth", "#recycle", "#circularity", "#renewables", "#battery"]
+theme: [waste, energy]
+subject: [renewables, batteries]
+kind: myth
+place: [world]
+for: both
 sources: ["MIT Technology Review, GEM battery recycling. https://www.technologyreview.com/2023/10/04/1080126/2023-climate-tech-companies-gem-battery-recycling-factory-electronic-waste/", "Inside Climate News, solar panel waste reality check. https://insideclimatenews.org/news/12102023/inside-clean-energy-reality-check-solar-panel-waste/"]
 created: 2026-07-27
 updated: 2026-10-28

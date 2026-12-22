@@ -2,6 +2,11 @@
 title: "COP17 Biodiversity (Yerevan, 2026): the first progress check on the global nature targets"
 category: legislation-policy
 tags: ["#biodiversity", "#eu-policy", "#nature", "#finance", "#cop17"]
+theme: [policy, nature]
+subject: [climate-summits]
+kind: news
+place: [world]
+for: both
 sources:
   - raw/articles/cop17-biodiversity-yerevan-2026.md
   - Écologie 360 n°17 (Christophe Doré)

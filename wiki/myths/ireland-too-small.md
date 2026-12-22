@@ -2,6 +2,11 @@
 title: "Myth: Ireland is too small to make any difference"
 category: myths
 tags: ["#myth", "#ireland", "#digital", "#energy", "#key-ideas"]
+theme: [climate, digital]
+subject: []
+kind: myth
+place: [ireland]
+for: both
 sources: ["Irish Independent, Ireland data centre boom (Jun 2026). https://www.independent.ie/", "Guardian, Ireland data centre hidden tax (May 2026). https://www.theguardian.com/environment", "Climate Change Advisory Council, Annual Review 2026, Electricity, 14 October 2026. https://www.climatecouncil.ie/councilpublications/annualreviewandreport/CCAC-AR2026-2-electricity-final.pdf"]
 created: 2026-07-27
 updated: 2026-10-29

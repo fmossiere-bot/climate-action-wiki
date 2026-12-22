@@ -2,6 +2,11 @@
 title: "Biodiversity Restoration Credits: Coffeeangel"
 category: biodiversity-land
 tags: ["#biodiversity", "#nature", "#carbon-offset", "#ireland", "#cool-companies", "#finance"]
+theme: [nature, money]
+subject: [carbon-offsets]
+kind: example
+place: [ireland]
+for: work
 sources: ["Coffeeangel. https://coffeeangel.com/pages/coffeeangel-brewing-a-better-future-with-biodiversity"]
 created: 2024-11-01
 updated: 2026-10-28

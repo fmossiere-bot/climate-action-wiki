@@ -2,6 +2,11 @@
 title: IMO Compromise Deal - Shipping Companies to Pay for Carbon Dioxide Produced by Vessels
 category: legislation-policy
 tags: ["#shipping", "#transport", "#carbon", "#alternative-fuels"]
+theme: [transport, policy]
+subject: [shipping, low-carbon-fuels]
+kind: news
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: International Maritime Organisation, IMO, shipping emissions, carbon price, net zero 2050, carbon intensity targets, e-fuels, green ammonia, methanol, biofuels, Paris Agreement, petrostates, Saudi Arabia, Russia, United Arab Emirates, gross tonnage, fuel intensity, low-carbon fuels, decarbonisation, climate levy

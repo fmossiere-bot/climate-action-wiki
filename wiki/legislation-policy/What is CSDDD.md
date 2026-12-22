@@ -2,6 +2,11 @@
 title: What is CSDDD? The EU Corporate Sustainability Due Diligence Directive
 category: legislation-policy
 tags: ["#eu-policy", "#esg"]
+theme: [reporting, policy]
+subject: []
+kind: explainer
+place: [eu]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: Corporate Sustainability Due Diligence Directive, CSDDD, EU directive, human rights due diligence, environmental due diligence, value chains, civil liability, omnibus reforms, ACCA Ireland, PwC, sustainability reporting, corporate accountability, turnover thresholds, employee thresholds

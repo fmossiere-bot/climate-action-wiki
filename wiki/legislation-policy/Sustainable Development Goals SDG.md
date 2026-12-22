@@ -2,6 +2,11 @@
 title: The Sustainable Development Goals (SDGs)
 category: legislation-policy
 tags: ["#esg", "#ireland", "#sdg"]
+theme: [policy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Sustainable Development Goals, SDGs, Global Goals, United Nations, 2030 Agenda, poverty, hunger, AIDS, gender equality, justice and equity, Sustainable Development Goals Report 2024, child mortality, HIV, energy access, mobile broadband, climate change, peace and security, inequality, Ireland SDG progress, UN Statistics Division

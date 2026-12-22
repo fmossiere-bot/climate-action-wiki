@@ -2,6 +2,11 @@
 title: Ireland's Energy System
 category: ireland-hub
 tags: ["#ireland", "#energy", "#energy-transition", "#renewables", "#fossil-fuels"]
+theme: [energy]
+subject: [renewables, oil-and-gas]
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-29
 summary: installed electricity capacity, dispatchable generation, wind energy, solar PV, energy storage, energy imports, natural gas, Moffat pipeline, oil, biomass, peat, electricity interconnectors, net-zero pathway, energy consumption per capita, SEAI, EirGrid, CRU, data centres, renewable energy targets, decarbonisation

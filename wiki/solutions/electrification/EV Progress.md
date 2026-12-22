@@ -2,6 +2,11 @@
 title: EV Progress
 category: solutions
 tags: ["#ev", "#transport", "#electrification"]
+theme: [transport]
+subject: [electric-cars]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12", "Christian Gollier and François-Xavier Oliveau, Décarboner plus, dépenser moins, Écologie & Solutions, October 2026. https://ecologie-solutions.fr"]
 created: 2026-06-01
 updated: 2026-12-21

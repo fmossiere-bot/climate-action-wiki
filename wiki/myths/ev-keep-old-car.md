@@ -2,6 +2,11 @@
 title: "Myth: Keeping my old car running is greener than buying a new EV"
 category: myths
 tags: ["#myth", "#ev", "#transport", "#carbon"]
+theme: [transport]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: home
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/", "New Scientist, Madeleine Cuff, 6 August 2026. https://www.newscientist.com/article/2583523-its-good-for-the-planet-to-scrap-a-new-petrol-car-and-buy-electric/"]
 created: 2026-07-27
 updated: 2026-10-28

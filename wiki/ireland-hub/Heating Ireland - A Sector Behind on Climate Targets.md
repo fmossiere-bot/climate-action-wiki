@@ -2,6 +2,11 @@
 title: "Heating Ireland: A Sector Behind on Climate Targets"
 category: ireland-hub
 tags: ["#ireland", "#adaptation", "#science"]
+theme: [buildings, energy]
+subject: [heating]
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: "Some of the Key Findings, Energy Used for Heating Buildings in Ireland, District heating potential, Prominence of heat pumps, Electricity, Natural Gas, Coal and Peat, Renewables. Heating is one of Ireland's most overlooked climate problems. It accounts for nearly a quarter of all national greenhouse gas emissions, it is still dominated by oil and fossil fuels, and emissions from the sector have actually been rising since 2014. The SEAI National Heat Study, commissioned by the Sustainable Energy Authority of Ireland, provides the most comprehensive analysis to date of what it will take to decarbonise heating by 2050. The findings are clear: current policy is not enough, and the pace of change needs to accelerate significantly."

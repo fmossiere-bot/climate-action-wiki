@@ -2,6 +2,11 @@
 title: "Myth: the energy transition will destroy jobs"
 category: myths
 tags: ["#myth"]
+theme: [energy, money]
+subject: [oil-and-gas]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - IEA, World Energy Employment Report 2023

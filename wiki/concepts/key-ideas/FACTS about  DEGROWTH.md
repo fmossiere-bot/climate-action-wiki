@@ -2,6 +2,11 @@
 title: FACTS about Degrowth
 category: concepts
 tags: ["#key-ideas", "#degrowth", "#finance", "#research"]
+theme: [money]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: degrowth, green growth, decoupling, Joan Martinez-Alier, Jason Hickel, Kate Raworth doughnut economics, Bill McKibben, William Nordhaus, Genevieve Guenther, planetary boundaries, Johan Rockstrom, Paul Crutzen, GDP, Simon Kuznets, Genuine Progress Indicator, material footprint, Jevons paradox, BECCS, Romania decoupling, George Monbiot, IPCC 1.5C target, post-growth public opinion

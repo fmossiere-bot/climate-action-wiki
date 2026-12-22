@@ -2,6 +2,11 @@
 title: "Myth: The transition will destroy jobs"
 category: myths
 tags: ["#myth", "#energy-transition", "#phaseout", "#industry"]
+theme: [energy, money]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources: ["ScienceDirect, employment effects of energy spending. https://www.sciencedirect.com/science/article/abs/pii/S026499931630709X", "Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28

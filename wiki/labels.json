@@ -1,0 +1,114 @@
+{
+  "_readme": "Master list of the five article labels (theme, subject, kind, place, for). The rules for using them are in CLAUDE.md, \"The five labels\". Never rename an id once an app uses it; only the label people see may change. Places are \"world\" plus the regions and countries in tags-vocabulary.json.",
+  "version": 1,
+  "agreed": "2026-12-22",
+  "theme": {
+    "climate": {
+      "label": "Climate basics",
+      "covers": "Science, carbon, emissions"
+    },
+    "impacts": {
+      "label": "Heat, floods and health",
+      "covers": "Effects of climate change, heat, floods, health, adaptation"
+    },
+    "energy": {
+      "label": "Energy",
+      "covers": "Electricity, renewables, fuels"
+    },
+    "buildings": {
+      "label": "Buildings and heating",
+      "covers": "Heating, cooling, construction"
+    },
+    "transport": {
+      "label": "Transport",
+      "covers": "Cars, freight, flights, ships"
+    },
+    "food": {
+      "label": "Food and farming",
+      "covers": "Farming, diet, food products"
+    },
+    "waste": {
+      "label": "Waste and reuse",
+      "covers": "Packaging, recycling, reuse, circular economy"
+    },
+    "nature": {
+      "label": "Nature and water",
+      "covers": "Biodiversity, land, sea, water"
+    },
+    "industry": {
+      "label": "Materials and industry",
+      "covers": "Cement, steel, minerals, manufacturing"
+    },
+    "digital": {
+      "label": "Digital and AI",
+      "covers": "Data centres, devices, AI"
+    },
+    "money": {
+      "label": "Money and finance",
+      "covers": "Banks, investment, economics"
+    },
+    "policy": {
+      "label": "Climate policy",
+      "covers": "Laws, targets, climate summits"
+    },
+    "reporting": {
+      "label": "Reporting and standards",
+      "covers": "Company reporting, standards, ESG"
+    },
+    "claims": {
+      "label": "Green claims and labels",
+      "covers": "Greenwashing, product labels"
+    },
+    "people": {
+      "label": "People and habits",
+      "covers": "Behaviour, talking about climate"
+    }
+  },
+  "subject": [
+    "aviation",
+    "shipping",
+    "electric-cars",
+    "batteries",
+    "renewables",
+    "nuclear",
+    "oil-and-gas",
+    "low-carbon-fuels",
+    "heating",
+    "farming",
+    "meat-and-diet",
+    "food-waste",
+    "plastic",
+    "fashion",
+    "electronics",
+    "water",
+    "ocean",
+    "forests",
+    "methane",
+    "carbon-removal",
+    "carbon-offsets",
+    "ai",
+    "crypto",
+    "climate-summits",
+    "greenwashing",
+    "company-reviews",
+    "sport",
+    "pets"
+  ],
+  "kind": [
+    "explainer",
+    "practical",
+    "example",
+    "news",
+    "myth",
+    "picture"
+  ],
+  "place": "world, or any region or country in tags-vocabulary.json",
+  "for": [
+    "work",
+    "home",
+    "both"
+  ],
+  "paragraph_tag_equivalents": {
+    "company-evaluations": "company-reviews"
+  }
+}

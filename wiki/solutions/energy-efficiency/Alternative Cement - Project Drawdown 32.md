@@ -2,6 +2,11 @@
 title: "Alternative Cement: Project Drawdown 32"
 category: solutions
 tags: ["#building-industry", "#carbon", "#energy-efficiency", "#industry"]
+theme: [industry, buildings]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: cement, clinker, Portland cement, fly ash, ground bottle glass, industrial waste, volcanic ash, limestone, aluminosilicate clay, calcium oxide, kiln emissions, Project Drawdown, carbon footprint reduction, building materials, construction industry, cement market share

@@ -2,6 +2,11 @@
 title: "Myth: what happens when the sun doesn't shine and the wind doesn't blow?"
 category: myths
 tags: ["#myth"]
+theme: [energy]
+subject: [renewables, batteries]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Chris Goodall, UK storage cost analysis

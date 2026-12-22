@@ -2,6 +2,11 @@
 title: "Digital Transformation for Sustainable Development"
 category: sectors
 tags: ["#digital", "#e-waste", "#ai", "#circularity"]
+theme: [digital]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: digitization, digitalization, digital transformation, CODES coalition, Coalition for Digital Environmental Sustainability, data centre energy use, ICT electricity consumption, e-waste, critical minerals, lithium, cobalt, graphite, misinformation, prebunking, debunking, digital divide, digital rights, digital surveillance, digital privacy, Climate TRACE, Destination Earth, NVIDIA Earth-2, Digital Product Passport, circular economy, sustainable consumption, Domestic Material Consumption

@@ -2,6 +2,11 @@
 title: "Heatwaves and Sport: A Two-Way Problem"
 category: sectors
 tags: ["#sport", "#adaptation", "#behaviour", "#fossil-fuels"]
+theme: [impacts]
+subject: [sport]
+kind: explainer
+place: [world]
+for: both
 sources: ["Bloomberg Green, Zero: The Climate Race podcast, 'Is the world becoming too hot for summer sports?', 2 July 2026", "Covering Climate Now, 23 July 2026. https://coveringclimatenow.org/from-us-story/the-world-cup-story-almost-no-one-told/"]
 created: 2026-07-06
 updated: 2026-08-26

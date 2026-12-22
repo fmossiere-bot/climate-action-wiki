@@ -2,6 +2,11 @@
 title: "Fresh Water: A Resource Under Pressure"
 category: eu-hub
 tags: ["#france", "#adaptation", "#agriculture", "#energy", "#nature", "#water"]
+theme: [nature, impacts]
+subject: [water]
+kind: explainer
+place: [france]
+for: both
 sources: ["Écologie 360, n° 18, November-December 2026, pages 26 to 27, L'eau douce : une ressource sous pression, infographic by Datagora, data from SDES, MNHN, CNES, OFB, OMM and eaufrance (translated from French by Fabien Mossière)"]
 created: 2026-12-21
 updated: 2026-12-21

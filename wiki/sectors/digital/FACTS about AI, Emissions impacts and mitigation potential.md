@@ -2,6 +2,11 @@
 title: "FACTS about AI, Emissions Impacts and Mitigation Potential"
 category: sectors
 tags: ["#ai", "#carbon", "#science", "#aviation", "#methane", "#digital"]
+theme: [digital]
+subject: [ai]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: AI climate mitigation potential, ICEF roadmap, satellite detection of methane leaks, MethaneSAT, contrail avoidance, Google Project Contrails, American Airlines trial, aviation emissions, AI data centre energy demand, Ireland data centres, nuclear power for AI, Google and Microsoft emissions targets, Lawrence Berkeley National Laboratory, US data centre electricity consumption, water use for AI cooling, Sasha Luccioni, Hugging Face, France AI investment, Mistral AI, carbon footprint of a Google search, carbon footprint of streaming

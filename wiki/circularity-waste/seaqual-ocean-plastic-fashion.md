@@ -2,6 +2,11 @@
 title: "Seaqual: Turning Ocean Plastic into Fashion"
 category: circularity-waste
 tags: ["#ocean", "#plastic", "#fashion", "#circularity", "#research"]
+theme: [waste, nature]
+subject: [plastic, fashion, ocean]
+kind: example
+place: [world]
+for: both
 sources:
   - Seaqual Initiative. https://www.seaqual.org/the-problem/
 created: 2026-06-12

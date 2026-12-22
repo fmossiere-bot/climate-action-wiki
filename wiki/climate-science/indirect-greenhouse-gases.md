@@ -2,6 +2,11 @@
 title: "The Forgotten Pollutants: Indirect Greenhouse Gases"
 category: climate-science
 tags: ["#aerosols", "#methane", "#carbon", "#science", "#fossil-fuels"]
+theme: [climate]
+subject: [methane]
+kind: explainer
+place: [world]
+for: both
 sources: ["New Scientist, Alec Luhn, 11 June 2026. https://appuk.newscientist.com/2026/06/11/2530049/content.html; peer-reviewed study: Science, DOI: 10.1126/science.aee5790"]
 created: 2026-06-22
 updated: 2026-10-28

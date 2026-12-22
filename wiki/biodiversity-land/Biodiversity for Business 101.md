@@ -2,6 +2,11 @@
 title: Biodiversity for Business 101
 category: biodiversity-land
 tags: ["#biodiversity", "#nature", "#esg", "#ireland"]
+theme: [nature, reporting]
+subject: []
+kind: explainer
+place: [ireland]
+for: work
 created: 2024-06-01
 updated: 2026-11-22
 summary: " Biodiversity Objectives for Business, Business for Biodiversity, why biodiversity matters to businesses, supply chain, impact of businesses on biodiversity, Trinity Business + Nature Hub, IPBES Business and Biodiversity assessment, nature transition plans 2 percent vs climate plans 63 percent, 55 percent global GDP $58 trillion, nature as critical infrastructure, IBEC, Mary Robinson, self-assessment tool, pollinators soil floodplains"

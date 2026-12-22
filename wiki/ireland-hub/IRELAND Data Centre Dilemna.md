@@ -2,6 +2,11 @@
 title: Ireland's Data Centre Dilemma
 category: ireland-hub
 tags: ["#ireland", "#ai", "#digital", "#energy", "#energy-transition", "#fossil-fuels"]
+theme: [digital, energy]
+subject: [ai]
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: data centres, digital infrastructure, hyperscale, AWS, Microsoft, Google, Meta, EirGrid, electricity demand, CRU connection policy, renewable energy rules, moratorium, planning permission, Bitpower, Jevons paradox, water footprint, grid congestion, gas generators, hidden data centre tax, household electricity bills, Taiwan hardware imports, South Dublin County Council, High Court challenge

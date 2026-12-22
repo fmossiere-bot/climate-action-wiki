@@ -2930,3 +2930,12 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Page tags: #nuclear on the 4 nuclear myths and the Jancovici profile; FACTS about NUCLEAR energy swapped #renewables for #france. #water on IRELAND Water Usage, the clean-energy-water myth, Ariana mine, Low-Flow Fixtures, and Fresh Water: A Resource Under Pressure.
 - Section and paragraph tags (`<!-- tag: ... -->`): nuclear on 5 passages (GOOGLE Emissions, Clean Electricity, 3 myths); water on 8 sections and 15 paragraphs (data centres, agriculture, drought case studies, hedgerows, AI, crypto, coffee, chocolate, beef, rice, johads, COP17 mountains, and others).
 - No page text or dates changed. Own-research bodies left untouched.
+
+## [2026-12-22] schema | Five article labels (theme, subject, kind, place, for)
+- Added to the frontmatter of all 333 pages outside `wiki/sources/`. No page text, tags or `updated:` dates changed by this.
+- `wiki/labels.json`: new master list of the allowed words.
+- `CLAUDE.md`: new section "The five labels", the three page templates, the ingest steps and the review proposal now include them.
+
+## [2026-12-22] update | WillowWarm Briquettes
+- Updated: `wiki/solutions/renewables/WillowWarm Briquettes - Carbon neutral alternative?.md`: the page said the carbon neutral claim held up, although its own source, an Advertising Standards Authority decision (August 2025), upheld complaints about it. New section on the ruling; verdict corrected; #greenwashing tag and `greenwashing` subject added.
+- `wiki/index.md`: entry renamed, it called the briquettes carbon neutral.

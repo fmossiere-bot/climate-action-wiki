@@ -2,6 +2,11 @@
 title: Emission Gap Report 2024 - UNEP
 category: concepts
 tags: ["#research", "#science", "#carbon", "#cop30"]
+theme: [climate, policy]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: UNEP, Emissions Gap Report 2024, No More Hot Air Please, nationally determined contributions, NDCs, Paris Agreement, 1.5 degrees, global warming projections, greenhouse gas emissions, top emitters, China, United States, India, European Union, Russia, LULUCF, land use, mitigation potential, techno-economic, decarbonisation costs, emissions gap, 2030 targets, 2035 targets, Emissions Gap Report 2026 The Point of Return, 58.4 billion tonnes 2025, overshoot, 2.8C current policies, 45 percent cut by 2035, 220 policy evaluations

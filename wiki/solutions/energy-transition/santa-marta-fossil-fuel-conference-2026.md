@@ -2,6 +2,11 @@
 title: Santa Marta Conference, Building a Coalition to Phase Out Fossil Fuels (2026)
 category: solutions
 tags: ["#fossil-fuels", "#phaseout", "#diplomacy", "#coalition", "#cop30"]
+theme: [policy, energy]
+subject: [oil-and-gas, climate-summits]
+kind: news
+place: [world]
+for: both
 sources: ["raw/articles/'Historic breakthrough' Colombia climate talks end with hopes raised for fossil fuel phaseout.md", "raw/articles/Oil nations on edge in the face of new climate coalition.md", "DW, Natalie Muller, 16 November 2026. https://www.dw.com/en/can-a-coalition-of-the-willing-create-momentum-for-a-fossil-fuel-phaseout/a-79926748"]
 created: 2026-05-29
 updated: 2026-11-22

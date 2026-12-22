@@ -2,6 +2,11 @@
 title: "Myth: electric cars catch fire all the time"
 category: myths
 tags: ["#myth"]
+theme: [transport]
+subject: [electric-cars, batteries]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - EV FireSafe (Australia)

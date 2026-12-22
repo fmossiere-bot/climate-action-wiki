@@ -2,6 +2,11 @@
 title: "Myth: electric cars will break the electricity grid"
 category: myths
 tags: ["#myth"]
+theme: [transport, energy]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - UK National Grid, Future Energy Scenarios

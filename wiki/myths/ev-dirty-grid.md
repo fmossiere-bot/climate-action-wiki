@@ -2,6 +2,11 @@
 title: "Myth: EVs just move the pollution to the power station"
 category: myths
 tags: ["#myth", "#ev", "#energy", "#electrification", "#transport"]
+theme: [transport, energy]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/", "ICCT global lifecycle comparison (2021). https://theicct.org/publication/a-global-comparison-of-the-life-cycle-greenhouse-gas-emissions-of-combustion-engine-and-electric-passenger-cars/"]
 created: 2026-07-27
 updated: 2026-10-28

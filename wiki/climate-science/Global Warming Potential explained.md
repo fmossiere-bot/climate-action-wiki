@@ -2,6 +2,11 @@
 title: "Global Warming Potential Explained: Why Methane Punches Above Its Weight"
 category: climate-science
 tags: ["#science", "#methane", "#carbon"]
+theme: [climate]
+subject: [methane]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Global Warming Potential, GWP, radiative efficiency, atmospheric lifetime, wavelength absorption, infrared radiation, MODTRAN model, Slugulator model, water vapour absorption, methane concentration saturation, CO2 absorption bands, shallow and deep ocean heat reservoirs, University of Chicago climate models

@@ -2,6 +2,11 @@
 title: "Carbon Footprint of Various Energies"
 category: concepts
 tags: ["#key-ideas", "#energy", "#carbon"]
+theme: [energy, climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: energy sources, carbon intensity, fossil fuels, renewables, nuclear, energy comparison

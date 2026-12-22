@@ -2,6 +2,11 @@
 title: Global Spending on Subsidies That Harm the Environment Rises to $2.6tn
 category: legislation-policy
 tags: ["#fossil-fuels", "#agriculture", "#finance", "#biodiversity"]
+theme: [money, nature]
+subject: [oil-and-gas, farming]
+kind: news
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: environmentally harmful subsidies, fossil fuel subsidies, agricultural subsidies, deforestation, water pollution, groundwater pumping, beef production Amazon, Earth Track, IMF, Kunming-Montreal agreement, Paris Agreement, farm subsidies, smallholder farmers, biodiversity loss, tax breaks, government spending

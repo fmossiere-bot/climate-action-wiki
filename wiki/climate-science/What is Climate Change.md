@@ -2,6 +2,11 @@
 title: "What Is Climate Change? Earth's Energy Balance and the Greenhouse Effect"
 category: climate-science
 tags: ["#science", "#key-ideas", "#carbon"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: energy balance model, solar flux, albedo, Stefan-Boltzmann law, blackbody temperature, greenhouse effect, radiative forcing, CO2 concentration ppm, 424 ppm, pre-industrial 280 ppm, warming 1.1 degrees Celsius, anthropogenic emissions, methane, atmosphere, aerosols, orbital cycles, land use albedo, global emissions by sector and gas, Our World in Data, World Resources Institute, NOAA, NASA energy imbalance

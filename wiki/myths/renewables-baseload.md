@@ -2,6 +2,11 @@
 title: "Myth: Renewables can't keep the lights on when the wind stops"
 category: myths
 tags: ["#myth", "#renewables", "#energy", "#energy-transition"]
+theme: [energy]
+subject: [renewables]
+kind: myth
+place: [world]
+for: both
 sources: ["Project Drawdown, ocean climate solutions (2026). https://drawdown.org/"]
 created: 2026-07-27
 updated: 2026-10-28

@@ -2,6 +2,11 @@
 title: Artificial Reefs for Coastal Protection and Marine Biodiversity
 category: climate-adaptation
 tags: ["#adaptation", "#ocean", "#biodiversity", "#nature-based-solutions"]
+theme: [impacts, nature]
+subject: [ocean]
+kind: explainer
+place: [france]
+for: both
 sources: ["raw/own-research/Artificial Reefs for Coastal Protection and Marine Biodiversity.md", "Écologie 360, issue 16 (July-August 2026, print magazine)"]
 created: 2026-08-04
 updated: 2026-08-04

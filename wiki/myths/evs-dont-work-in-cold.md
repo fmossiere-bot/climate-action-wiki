@@ -2,6 +2,11 @@
 title: "Myth: electric cars don't work in cold weather"
 category: myths
 tags: ["#myth"]
+theme: [transport]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: home
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Norwegian Automobile Federation (NAF), 50-car winter range test

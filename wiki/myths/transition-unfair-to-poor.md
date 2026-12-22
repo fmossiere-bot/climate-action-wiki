@@ -2,6 +2,11 @@
 title: "Myth: This is all fine for people who can afford it"
 category: myths
 tags: ["#myth", "#behaviour", "#key-ideas", "#ireland", "#finance"]
+theme: [people, money]
+subject: []
+kind: myth
+place: [world]
+for: both
 sources: ["RTE, CCAC 2026 Annual Review. https://www.rte.ie/news/"]
 created: 2026-07-27
 updated: 2026-10-28

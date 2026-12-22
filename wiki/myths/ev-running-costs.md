@@ -2,6 +2,11 @@
 title: "Myth: EVs will soon cost more to run than petrol cars"
 category: myths
 tags: ["#myth", "#ev", "#transport", "#finance"]
+theme: [transport]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: home
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28

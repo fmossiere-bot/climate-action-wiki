@@ -2,6 +2,11 @@
 title: "Canva's Scope 3 Emissions Reduction Strategy"
 category: concepts
 tags: ["#company-evaluations", "#esg", "#carbon", "#energy-transition", "#renewables"]
+theme: [reporting, energy]
+subject: [renewables, company-reviews]
+kind: example
+place: [world]
+for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: Canva, Scope 3 emissions, print suppliers, Watershed, Virtual Power Purchase Agreement, VPPA, Renewable Energy Certificates, RECs, additionality, solar projects, Illinois community solar, market-based Scope 2, supply-chain decarbonisation, GHG Protocol, SBTi, CDP, TCFD, carbon accounting, 15000 tonnes CO2 avoided

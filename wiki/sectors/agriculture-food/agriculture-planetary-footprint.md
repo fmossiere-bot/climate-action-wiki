@@ -2,6 +2,11 @@
 title: Agriculture's Planetary Footprint
 category: sectors
 tags: ["#agriculture", "#food", "#biodiversity", "#carbon", "#nature"]
+theme: [food, nature]
+subject: [farming]
+kind: explainer
+place: [world]
+for: both
 sources: ["Project Drawdown, Jonathan Foley, 30 March 2024. https://drawdown.org/insights/how-food-and-farming-will-determine-the-fate-of-planet-earth"]
 created: 2026-06-04
 updated: 2026-10-28

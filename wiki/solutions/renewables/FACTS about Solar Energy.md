@@ -2,6 +2,11 @@
 title: Facts about Solar Energy
 category: solutions
 tags: ["#renewables", "#energy", "#energy-efficiency"]
+theme: [energy]
+subject: [renewables]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-06-01
 updated: 2026-12-04

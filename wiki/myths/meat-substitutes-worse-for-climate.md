@@ -2,6 +2,11 @@
 title: "Myth: meat substitutes are worse for the climate because they're processed"
 category: myths
 tags: ["#myth"]
+theme: [food]
+subject: [meat-and-diet]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30

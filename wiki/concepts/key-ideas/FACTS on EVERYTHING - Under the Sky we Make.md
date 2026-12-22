@@ -2,6 +2,11 @@
 title: FACTS on EVERYTHING - Under the Sky We Make
 category: concepts
 tags: ["#key-ideas", "#eco-anxiety", "#fossil-fuels", "#agriculture", "#behaviour", "#food"]
+theme: [people, climate]
+subject: [farming]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Under the Sky We Make, Kimberly Nicholas, carbon budget, planetary boundaries, biomass breakdown, extinction, deforestation, coral bleaching, Great Barrier Reef, grief, climate privilege, Paris Agreement pledges, per capita emissions, flying emissions, SUVs, electric vehicles, industrial agriculture, food subsidies, fossil fuel subsidies, divestment, Svante Arrhenius, Kevin Anderson, Stefan Gossling, 25 percent tipping point

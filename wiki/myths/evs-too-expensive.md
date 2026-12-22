@@ -2,6 +2,11 @@
 title: "Myth: electric cars are too expensive for the average driver"
 category: myths
 tags: ["#myth"]
+theme: [transport]
+subject: [electric-cars]
+kind: myth
+place: [world]
+for: home
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Gulf Oil, 33-country running-cost study

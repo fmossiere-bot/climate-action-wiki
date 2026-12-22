@@ -2,6 +2,11 @@
 title: "The Island Laboratory"
 category: biodiversity-land
 tags: ["#ocean", "#biodiversity", "#research", "#france", "#food"]
+theme: [nature, food]
+subject: [ocean]
+kind: example
+place: [france]
+for: both
 sources: ["Écologie 360, Olivier Martocq, n° 18, page 80, L'île laboratoire (translated from French by Fabien Mossière)"]
 created: 2026-12-03
 updated: 2026-12-04

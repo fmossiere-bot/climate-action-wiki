@@ -2,6 +2,11 @@
 title: "The Unstoppable Rise of Low-Carbon Cement"
 category: eu-hub
 tags: ["#building-industry", "#industry", "#carbon", "#cool-companies", "#france", "#buildings"]
+theme: [industry, buildings]
+subject: []
+kind: example
+place: [france]
+for: both
 sources: ["Écologie 360, V.F., n° 18, November-December 2026, page 60, L'irrésistible ascension du ciment bas carbone (translated from French by Fabien Mossière)"]
 created: 2026-12-21
 updated: 2026-12-21

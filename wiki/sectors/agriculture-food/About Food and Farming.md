@@ -2,6 +2,11 @@
 title: About Food and Farming - Challenges, Regenerative Agriculture and Decarbonisation Levers
 category: sectors
 tags: ["#agriculture", "#food", "#methane", "#nature-based-solutions"]
+theme: [food]
+subject: [farming, meat-and-diet, food-waste]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-11-22
 summary: global food system emissions, food and farm worker exploitation, food inequality, farmer livelihoods, off-farm income, Sri Lanka organic farming ban, regenerative agriculture, soil health principles, soil carbon sequestration, 4 per mille initiative, cover cropping, biochar, crop rotation, carbon offsets for farmers, soil carbon measurement tools, chemical fertiliser emissions, nitrous oxide, vertical farming, precision fermentation, alternative proteins, food transport and refrigeration, dietary shift, seaweed farming, food waste, composting, agroecology, cultured meat, dairy farm transition, soil carbon losses, peat drainage, tillage, Iowa, Ireland farming model, women farmers, Pippa Hackett, International Year of the Woman Farmer

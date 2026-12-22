@@ -2,6 +2,11 @@
 title: Cryptocurrency and the Environment
 category: sectors
 tags: ["#ai", "#digital", "#finance", "#carbon"]
+theme: [digital]
+subject: [crypto]
+kind: explainer
+place: [world]
+for: both
 created: 2024-06-01
 updated: 2026-10-28
 summary: "cryptocurrency, bitcoin, proof-of-work, crypto mining, energy use, carbon footprint, water footprint, e-waste, Kazakhstan, China ban, Venezuela, quantum computing, D-Wave, Advantage2, Quip blockchain, Postquant Labs, quantum proof-of-work, optimisation, energy efficiency, quantum-safe, blockchain encryption, ASIC waste, mining hardware, fossil fuels, renewable energy, IMF, global emissions"

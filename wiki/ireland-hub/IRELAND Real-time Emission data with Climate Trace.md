@@ -2,6 +2,11 @@
 title: Ireland Real-Time Emission Data with Climate Trace
 category: ireland-hub
 tags: ["#ireland", "#carbon", "#agriculture", "#transport"]
+theme: [climate]
+subject: []
+kind: explainer
+place: [ireland]
+for: both
 created: 2026-06-01
 updated: 2026-10-29
 summary: Climate TRACE, Al Gore, real-time emissions monitoring, satellite data, Ireland emissions breakdown, agriculture emissions, transport emissions, emissions underestimation, land use and forestry exclusion, greenhouse gas inventory

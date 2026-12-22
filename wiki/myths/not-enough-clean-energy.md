@@ -2,6 +2,11 @@
 title: "Myth: there isn't enough clean energy to replace fossil fuels"
 category: myths
 tags: ["#myth"]
+theme: [energy]
+subject: [renewables]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - IEA, Global electricity data 2010-2022

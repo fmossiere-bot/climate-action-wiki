@@ -2,6 +2,11 @@
 title: "L'Oréal: Green Digest Evaluation"
 category: concepts
 tags: ["#company-evaluations", "#greenwashing", "#esg", "#plastic"]
+theme: [reporting]
+subject: [company-reviews]
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: L'Oreal, beauty industry, Green Digest impact score, MSCI ESG rating, harmful chemicals lead PFAS formaldehyde, child labour forced labour supply chain, 11.5 million tonnes CO2, packaging recyclability 44 percent, water stress regions, industrial waste recovery 97 percent, Sustainable Development Goals, Eugene Schueller, animal testing ban 1989, double materiality

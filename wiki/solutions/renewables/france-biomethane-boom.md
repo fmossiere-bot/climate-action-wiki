@@ -2,6 +2,11 @@
 title: "France's Biomethane Boom: Farm Waste Becomes a National Energy Source"
 category: solutions
 tags: ["#renewables", "#agriculture", "#energy-transition", "#circularity", "#methane"]
+theme: [energy, food]
+subject: [renewables, low-carbon-fuels, farming, methane]
+kind: explainer
+place: [france]
+for: both
 sources: ["raw/own-research/France's Biomethane Boom.md", "Nathalie Mayer, La ruée vers le biogaz, Écologie 360 issue 16"]
 created: 2026-08-04
 updated: 2026-08-04

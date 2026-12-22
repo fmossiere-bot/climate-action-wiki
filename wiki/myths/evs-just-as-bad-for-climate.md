@@ -2,6 +2,11 @@
 title: "Myth: electric cars are just as bad for the climate as petrol cars"
 category: myths
 tags: ["#myth"]
+theme: [transport]
+subject: [electric-cars, batteries]
+kind: myth
+place: [world]
+for: both
 sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Transport & Environment, Battery electric vehicles lifecycle emissions

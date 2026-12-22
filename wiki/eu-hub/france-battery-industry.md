@@ -2,6 +2,11 @@
 title: "France: the race for a battery made in France"
 category: eu-hub
 tags: ["#france", "#battery", "#ev", "#industry", "#research"]
+theme: [industry, transport]
+subject: [batteries, electric-cars]
+kind: explainer
+place: [france]
+for: both
 sources: ["raw/articles/the-race-for-a-battery-made-in-france.md", "Nathalie Mayer, French press (translated from French, 2026)"]
 created: 2026-10-26
 updated: 2026-10-26

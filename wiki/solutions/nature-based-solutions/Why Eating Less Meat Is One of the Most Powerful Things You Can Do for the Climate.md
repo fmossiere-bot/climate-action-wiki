@@ -2,6 +2,11 @@
 title: Why Eating Less Meat Is One of the Most Powerful Things You Can Do for the Climate
 category: solutions
 tags: ["#food", "#behaviour"]
+theme: [food, people]
+subject: [meat-and-diet]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2025-06-01
 updated: 2026-12-04

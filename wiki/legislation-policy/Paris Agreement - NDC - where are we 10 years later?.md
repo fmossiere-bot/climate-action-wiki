@@ -2,6 +2,11 @@
 title: Paris Agreement - NDC - Where Are We 10 Years Later?
 category: legislation-policy
 tags: ["#cop30", "#diplomacy", "#adaptation", "#ireland"]
+theme: [policy]
+subject: [climate-summits]
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-12-21
 sources: ["Climate Watch, NDC Tracker. https://www.climatewatchdata.org/ndc-tracker", "UNFCCC, The direction of travel. https://unfccc.int/news/the-direction-of-travel-improving-every-year-but-we-need-to-urgently-pick-up-the-pace-un-climate", "DPAM, Paris Performance Ranking. https://www.dpaminvestments.com/retail/fr/en/paris-performance-ranking", "UN Climate Change News, 27 October 2026. https://unfccc.int/news/un-climate-change-reports-show-paris-agreement-supporting-whole-of-economy-approaches-but-progress", "Carbon Brief, Orla Dwyer, 18 December 2026. https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests"]

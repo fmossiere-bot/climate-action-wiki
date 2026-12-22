@@ -2,6 +2,11 @@
 title: "Ecosia: The Search Engine That Plants Trees"
 category: sectors
 tags: ["#digital", "#cool-companies", "#nature-based-solutions", "#coalition"]
+theme: [digital, nature]
+subject: [forests]
+kind: example
+place: [world]
+for: both
 sources: ["ecosia.org", "Good Good Good, Kamrin Baker, 11 December 2025. https://www.goodgoodgood.co/articles/nobel-prize-in-climate-and-planetary-health-ecosia"]
 created: 2026-06-05
 updated: 2026-10-28

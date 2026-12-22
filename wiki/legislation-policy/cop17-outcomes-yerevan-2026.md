@@ -2,6 +2,11 @@
 title: "What COP17 decided: the outcomes of the Yerevan biodiversity talks"
 category: legislation-policy
 tags: ["#biodiversity", "#finance", "#diplomacy", "#nature", "#eu-policy"]
+theme: [policy, nature]
+subject: [climate-summits]
+kind: news
+place: [world]
+for: both
 sources: ["Carbon Brief, Carbon Brief Staff, 31 October 2026 (corrected 3 November 2026). https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan", "Reuters, Simon Jessop and Virginia Furness, 31 October 2026. https://www.reuters.com/sustainability/cop/countries-reach-cop17-deal-speed-up-biodiversity-action-money-still-short-2026-10-31/", "UN Environment Programme, 28 October 2026. https://www.unep.org/en/news-and-stories/press-release/armenia-partnership-unep-launches-global-initiative-drive-action"]
 created: 2026-11-22
 updated: 2026-11-22

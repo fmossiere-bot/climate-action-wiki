@@ -2,6 +2,11 @@
 title: The Environmental Impact of Digital Activities
 category: sectors
 tags: ["#digital", "#ai", "#carbon", "#e-waste", "#behaviour"]
+theme: [digital]
+subject: []
+kind: explainer
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: digital emissions share of global GHG, digital emissions forecast to 2040, smartphone usage statistics, Ireland phone-checking frequency, Google searches per day, digital transformation for sustainability, Sustainable Development Goals, Triple Planetary Crisis, YouTube audio-only streaming, carbon footprint of a Google search, carbon footprint of streaming video, software carbon efficiency, digital behaviour change, elow carbon tracking app, Bitcoin transaction growth, data centre expansion

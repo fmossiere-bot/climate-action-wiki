@@ -2,6 +2,11 @@
 title: Methane Digesters - Turning Farm Waste into Energy and Fertiliser
 category: solutions
 tags: ["#methane", "#carbon", "#food", "#agriculture"]
+theme: [food, energy]
+subject: [farming, methane]
+kind: explainer
+place: [world]
+for: both
 sources:
   - Project Drawdown. https://drawdown.org/solutions/methane-digesters
   - "New Scientist, Alec Luhn, 7 April 2026, Environmental Research Letters, DOI: 10.1088/1748-9326/ae4fe4"

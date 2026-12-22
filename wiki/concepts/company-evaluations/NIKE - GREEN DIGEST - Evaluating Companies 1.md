@@ -2,6 +2,11 @@
 title: "Nike: Green Digest Evaluation"
 category: concepts
 tags: ["#company-evaluations", "#greenwashing", "#fashion", "#esg"]
+theme: [reporting]
+subject: [fashion, company-reviews]
+kind: example
+place: [world]
+for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Nike, athletic footwear apparel, Green Digest impact score positive, MSCI ESG rating, OECD guidelines complaint garment workers Cambodia India Indonesia Pakistan Sri Lanka, Amazon rainforest deforestation leather supply chain, 16.7 million tonnes CO2, water stress, waste management 97.5 percent, Leather Working Group certification, Carolyn Davidson swoosh logo, Just Do It, Nike Air, Made to Play, Sustainable Development Goals

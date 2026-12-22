@@ -2,6 +2,11 @@
 title: "Positive Tipping Points: how small pushes can set off fast climate solutions"
 category: concepts
 tags: ["#key-ideas", "#energy-transition", "#behaviour", "#science", "#renewables", "#ev"]
+theme: [energy, people]
+subject: [electric-cars, renewables]
+kind: explainer
+place: [world]
+for: both
 sources: ["Tim Lenton, Positive Tipping Points, Part I: Urgency, chapters 1-6", "Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12", "The Guardian, Matthew Pearce, 10 September 2026 (University of Exeter and Earthshot Prize report)"]
 created: 2026-12-04
 updated: 2026-12-04

@@ -2,6 +2,11 @@
 title: "What COP31 decided: the outcomes of the Antalya climate talks"
 category: legislation-policy
 tags: ["#diplomacy", "#fossil-fuels", "#finance", "#adaptation", "#electrification", "#carbon-removal"]
+theme: [policy]
+subject: [climate-summits, oil-and-gas]
+kind: news
+place: [world]
+for: both
 sources:
   - Carbon Brief, DeBriefed, Daisy Dunne and Josh Gabbatiss, 20 November 2026. https://www.carbonbrief.org/debriefed-20-november-2026-deal-distant-fossil-fuel-fractions-coalitions-seek-progress
   - Carbon Brief, Simon Evans, 22 November 2026. https://connect.carbonbrief.org/t/experts-is-there-a-precedent-for-events-at-cop31/216
