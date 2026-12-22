@@ -349,10 +349,10 @@
       "original title",
       "author",
       "photo credits",
-      "translated from french",
       "reading order fixed",
       "grande nacre",
-      "artémias"
+      "artémias",
+      "étang de thau"
     ]
   },
   {
@@ -375,11 +375,11 @@
       "text",
       "photos",
       "issue and pages",
-      "translated from french",
       "small screenshots",
       "260 hectares",
       "8.4 hectares",
-      "\"in ten years\""
+      "\"in ten years\"",
+      "850,000 people"
     ]
   },
   {
@@ -796,10 +796,10 @@
       "author",
       "photo credit",
       "website",
-      "translated from french",
       "pet",
       "\"deux fois inférieures\"",
-      "upcycling"
+      "upcycling",
+      "technip energies"
     ]
   },
   {
@@ -1790,7 +1790,6 @@
       "editorial summary",
       "12 thinking habits",
       "lohas",
-      "note for fabien",
       "information is not enough",
       "feelings are the fuel",
       "it gives power back",
@@ -1798,7 +1797,8 @@
       "slow down",
       "stop, reflect, write, share",
       "ask the contribution question gently",
-      "look at influence, not only control"
+      "look at influence, not only control",
+      "take small, real actions"
     ]
   },
   {
@@ -2733,7 +2733,7 @@
     "slug": "jean-marc-jancovici",
     "filename": "concepts/key-ideas/jean-marc-jancovici.md",
     "label": "Jean-Marc Jancovici, the engineer who taught France to count in carbon",
-    "summary": "Jean-Marc Jancovici, Carbone 4, The Shift Project, Bilan Carbone, ADEME, energy and climate, orders of magnitude, sobriety, sobriété, nuclear, degrowth, green growth, Le Monde sans fin, Christophe Blain, Convention citoyenne pour le climat 2019, Gilets Jaunes, 150 citizens, Climat et résilience law, Un commun accord 2026, citizens' assembly, 2027 presidential election, négaWatt, Climate Fresk, Cédric Ringenbach, Faire sa part, flying less, AG Sustainability Workshops",
+    "summary": "Jean-Marc Jancovici, Carbone 4, The Shift Project, Bilan Carbone, ADEME, energy and climate, orders of magnitude, sobriety, sobriété, nuclear, degrowth, green growth, Le Monde sans fin, Christophe Blain, Convention citoyenne pour le climat 2019, Gilets Jaunes, 150 citizens, Climat et résilience law, Un commun accord 2026, citizens' assembly, 2027 presidential election, négaWatt, Climate Fresk, Cédric Ringenbach, Faire sa part, flying less",
     "category": "concepts",
     "tags": [
       "energy",
@@ -2893,10 +2893,10 @@
       "original title",
       "infographic",
       "data sources",
-      "translated from french",
       "1.4 billion km³",
       "salt water",
-      "fresh water"
+      "fresh water",
+      "how to read it"
     ]
   },
   {
@@ -2921,11 +2921,11 @@
       "author",
       "report discussed",
       "photo credit",
-      "translated from french",
       "to download",
       "abatement cost",
       "the full report is already in the vault",
-      "\"voiture thermique\""
+      "\"voiture thermique\"",
+      "110 km/h"
     ]
   },
   {
@@ -2951,10 +2951,10 @@
       "author",
       "photo credit",
       "website",
-      "translated from french",
       "title",
       "clinker",
-      "portland cement"
+      "portland cement",
+      "blast furnace waste"
     ]
   },
   {
@@ -3006,11 +3006,11 @@
       "original title",
       "author",
       "survey",
-      "translated from french",
       "pull quote",
       "survey method",
       "ifop",
-      "jérôme fourquet"
+      "jérôme fourquet",
+      "fondation jean-jaurès"
     ]
   },
   {
@@ -5945,11 +5945,11 @@
       "section",
       "original title",
       "author",
-      "translated from french",
       "further reading (à consulter)",
       "\"adieu veau, vache, cochon...\"",
       "co2e",
-      "cqfd"
+      "cqfd",
+      "flexitarianism"
     ]
   },
   {
@@ -7585,10 +7585,10 @@
       "author",
       "photo credit",
       "website",
-      "translated from french",
       "\"farine\"",
       "meal",
-      "\"ressources halieutiques\""
+      "\"ressources halieutiques\"",
+      "krill"
     ]
   },
   {
@@ -8164,14 +8164,14 @@
       "biomethane",
       "grid",
       "france",
-      "french",
       "farm",
       "biogas",
+      "french",
       "production",
       "sector",
       "waste",
       "national",
-      "quaak"
+      "methanisation"
     ]
   },
   {
