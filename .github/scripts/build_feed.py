@@ -3,7 +3,7 @@
 build_feed.py
 Generates wiki/feed.json: one short card per article, for the app's Home feed
 (wiki.the-uptake.com/news/app/home.php). Labels come from the frontmatter
-(theme, subject, kind, place), the text from the first real paragraph, or
+(theme, subject, kind, place, for), the text from the first real paragraph, or
 "Say this" for myths. Sources, infographics and unlabelled pages are left out.
 
 Run: python3 .github/scripts/build_feed.py
@@ -72,7 +72,7 @@ def build() -> list[dict]:
         out.append({
             'path': f'wiki/{rel.as_posix()}',
             'title': re.sub(r'^Myth: *', '', field(fm, 'title') or f.stem),
-            'kind': kind, 'topics': topics, 'subjects': words(fm, 'subject'), 'places': words(fm, 'place'),
+            'kind': kind, 'topics': topics, 'subjects': words(fm, 'subject'), 'places': words(fm, 'place'), 'for': field(fm, 'for'),
             'added': field(fm, 'created'), 'updated': field(fm, 'updated') or field(fm, 'created'),
             'minutes': max(1, round(len(body.split()) / 200)), 'text': text,
             'cover': cover if cover.startswith('https://') else '',
