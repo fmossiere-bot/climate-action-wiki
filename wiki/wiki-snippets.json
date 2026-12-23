@@ -1332,7 +1332,7 @@
     "slug": "local-impact-and-extreme-events-attribution",
     "filename": "climate-science/Local Impact and Extreme Events Attribution.md",
     "label": "Local Impact and Extreme Events Attribution: When Climate Change Hits Home",
-    "summary": "extreme event attribution, World Weather Attribution, Friederike Otto, Pacific Northwest heat dome, AR6 attribution confidence, Hurricane Harvey, climate justice, disaster vulnerability and exposure, Pakistan floods 2022, non-linearity, food security, migration, critical infrastructure, wet-bulb survivability threshold, heat-related deaths Europe, Delhi heatwave, Sicily drought tourism, Catalunya water restrictions, water scarcity Spain, desalination, Carbon Impacts Tracer, project-level damage attribution, Scarborough gas project, drop in the ocean defence",
+    "summary": "extreme event attribution, World Weather Attribution, Friederike Otto, Pacific Northwest heat dome, AR6 attribution confidence, Hurricane Harvey, climate justice, disaster vulnerability and exposure, Pakistan floods 2022, non-linearity, food security, migration, critical infrastructure, wet-bulb survivability threshold, heat-related deaths Europe, Delhi heatwave, Sicily drought tourism, Catalunya water restrictions, water scarcity Spain, desalination, Carbon Impacts Tracer, project-level damage attribution, Scarborough gas project, drop in the ocean defence, Ireland marine heatwave 2026, WASITUS Maynooth University, Celtic Sea",
     "category": "climate-science",
     "tags": [
       "science",
@@ -1346,12 +1346,12 @@
       "migration",
       "critical infrastructure",
       "wet-bulb temperature",
+      "over 900 times more likely",
       "https",
       "weather",
       "water",
       "attribution",
-      "extreme",
-      "disasters"
+      "extreme"
     ]
   },
   {
@@ -3152,7 +3152,7 @@
     "slug": "ireland-emissions-climate-plans",
     "filename": "ireland-hub/IRELAND Emissions, Climate Plans.md",
     "label": "Ireland's Emissions and Climate Action Plans",
-    "summary": "greenhouse gas emissions, EPA, SEAI, per capita emissions, emissions by gas, carbon budgets, 2030 targets, 51% reduction target, Climate Action Plan CAP23, agriculture emissions, transport emissions, energy emissions, LULUCF, Dublin mountains land restoration, waste separation, cold blob, Gulf Stream, Storm Éowyn, weather extremes, Wild Atlantic Nature Scheme, blanket bogs, Climate in the Irish Mind, Ireland's Climate Change Assessment, biodiversity plan, 74 climate commitments, carbon farming framework",
+    "summary": "greenhouse gas emissions, EPA, SEAI, per capita emissions, emissions by gas, carbon budgets, 2030 targets, 51% reduction target, Climate Action Plan CAP23, agriculture emissions, transport emissions, energy emissions, LULUCF, Dublin mountains land restoration, waste separation, cold blob, Gulf Stream, Storm Éowyn, weather extremes, Wild Atlantic Nature Scheme, blanket bogs, Climate in the Irish Mind, Ireland's Climate Change Assessment, biodiversity plan, 74 climate commitments, carbon farming framework, Climate Action Plan 2026-2027, WASITUS, marine heatwave 2026",
     "category": "ireland-hub",
     "tags": [
       "ireland",
@@ -3427,21 +3427,23 @@
     "category": "ireland-hub",
     "tags": [
       "ireland",
-      "adaptation"
+      "adaptation",
+      "ocean",
+      "science"
     ],
     "keywords": [
       "acute, extreme weather events",
       "slow-onset changes",
       "just resilience",
       "avoiding maladaptation",
+      "sea",
+      "over 900 times more likely",
+      "summer",
+      "drought",
+      "rain",
       "garden climate assessment tool",
       "planned retreat",
-      "174 potentially eligible homes",
-      "parks, rivers and canals as buffer zones",
-      "adaptation",
-      "https",
-      "national",
-      "ireland"
+      "174 potentially eligible homes"
     ]
   },
   {
@@ -4778,7 +4780,7 @@
     "slug": "intermittency-storage-problem",
     "filename": "myths/intermittency-storage-problem.md",
     "label": "Myth: what happens when the sun doesn't shine and the wind doesn't blow?",
-    "summary": "intermittency storage, three time windows minutes hours days months, batteries 98% efficient, pumped hydro 80%, hydrogen 40-50%, heat storage, solar-wind complementarity summer winter, cross-border sharing, £3 trillion UK batteries backup vs billions hydrogen, nuclear geothermal hydro firm, Chris Goodall, Hannah Ritchie",
+    "summary": "intermittency storage, three time windows minutes hours days months, batteries 98% efficient, pumped hydro 80%, hydrogen 40-50%, heat storage, solar-wind complementarity summer winter, cross-border sharing, £3 trillion UK batteries backup vs billions hydrogen, nuclear geothermal hydro firm, Chris Goodall, Hannah Ritchie, BloombergNEF grid battery growth",
     "category": "myths",
     "tags": [
       "myth"
@@ -4792,10 +4794,10 @@
       "\"so it's not solved.\"",
       "keeping some gas for",
       "solar and wind work together",
+      "how fast batteries are growing",
       "sharing power across borders",
       "the next step",
-      "heat storage in action",
-      "batteries"
+      "heat storage in action"
     ]
   },
   {
@@ -6770,6 +6772,34 @@
     ]
   },
   {
+    "slug": "winter-sport-and-snow",
+    "filename": "sectors/winter-sport-and-snow.md",
+    "label": "Winter Sport and Disappearing Snow",
+    "summary": "winter sport, skiing, ski resorts, snow cover, artificial snow, snowmaking, snow cannon, Alps, Pyrenees, La Molina, Vall de Núria, feldspar, water use, electricity use, carbon footprint of snowmaking, winter tourism, mountain economies, snow supply risk 2C 4C, summer tourism, adaptation limits",
+    "category": "sectors",
+    "tags": [
+      "sport",
+      "adaptation",
+      "water",
+      "energy",
+      "eu"
+    ],
+    "keywords": [
+      "artificial snow",
+      "5.6% less time each decade",
+      "53%",
+      "feldspar",
+      "snow",
+      "resorts",
+      "https",
+      "artificial",
+      "water",
+      "sport",
+      "skiing",
+      "cold"
+    ]
+  },
+  {
     "slug": "landfill-methane-capture",
     "filename": "solutions/Landfill Methane Capture.md",
     "label": "Landfill Methane to energy conversion",
@@ -7129,27 +7159,28 @@
     "slug": "the-rise-of-the-batteries",
     "filename": "solutions/electrification/The rise of the batteries.md",
     "label": "The Rise of Batteries",
-    "summary": "battery sales growth, S-curves, battery cost decline, energy density, battery domino effect, fossil fuel phase-out, lithium-ion batteries, RMI X-Change Batteries report, BNEF forecasts, electric vehicles, stationary storage, shipping and aviation batteries, lithium mining myths, battery waste, battery recycling, UNITAR Global Batteries Monitor 2026, PFAS, cobalt, lead",
+    "summary": "battery sales growth, S-curves, battery cost decline, energy density, battery domino effect, fossil fuel phase-out, lithium-ion batteries, RMI X-Change Batteries report, BNEF forecasts, electric vehicles, stationary storage, shipping and aviation batteries, lithium mining myths, battery waste, battery recycling, UNITAR Global Batteries Monitor 2026, PFAS, cobalt, lead, grid batteries, home batteries, lithium-iron phosphate LFP, Thorpe Marsh Yorkshire, vehicle-to-grid V2G, plug-in batteries, battery prices 2026",
     "category": "solutions",
     "tags": [
       "battery",
       "ev",
       "energy-transition",
-      "phaseout"
+      "phaseout",
+      "renewables"
     ],
     "keywords": [
       "domino effect of adoption",
       "99%",
+      "rose 5%",
       "battery domino effect",
       "600 to 800 wh/kg",
+      "ten times its 2025 level by 2036",
       "sodium-ion batteries",
       "stationary grid storage",
       "lithium-air batteries",
       "solid electrolytes",
       "15.6 million tonnes",
-      "batteries",
-      "battery",
-      "fossil"
+      "batteries"
     ]
   },
   {
@@ -9874,6 +9905,34 @@
     ]
   },
   {
+    "slug": "feldspar-artificial-snow-ski-resorts-guardian-2026",
+    "filename": "sources/feldspar-artificial-snow-ski-resorts-guardian-2026.md",
+    "label": "Could a common mineral help ski resorts make more snow? (Guardian, December 2026)",
+    "summary": "feldspar, artificial snow, snow cannon, ski resorts, Pyrenees, La Molina, Vall de Núria, Catalonia, Alps warming 2C, snow cover decline, winter tourism, Albert Verdaguer, Institute of Materials Science of Barcelona, Paolo Aversa, Hot Snow project, ice nucleation, mountain soils, snow-free tourism",
+    "category": "sources",
+    "tags": [
+      "sport",
+      "adaptation",
+      "science",
+      "water",
+      "energy"
+    ],
+    "keywords": [
+      "source",
+      "primary source",
+      "feldspar",
+      "27% more snow",
+      "snow",
+      "cannon",
+      "https",
+      "egusphere",
+      "resorts",
+      "guardian",
+      "preprint",
+      "water"
+    ]
+  },
+  {
     "slug": "fifa-un-sports-climate-complaint-guardian-2026",
     "filename": "sources/fifa-un-sports-climate-complaint-guardian-2026.md",
     "label": "Fifa accused of a climate 'record of failure' over Aramco deal and tournament expansion (Guardian, Paul MacInnes, November 2026)",
@@ -10216,6 +10275,33 @@
       "antonio",
       "abdo",
       "november"
+    ]
+  },
+  {
+    "slug": "grid-batteries-newscientist-2026",
+    "filename": "sources/grid-batteries-newscientist-2026.md",
+    "label": "Grid and home batteries are growing fast (New Scientist, December 2026)",
+    "summary": "grid battery storage, home batteries, Thorpe Marsh Green Energy Hub Yorkshire, Fidra Energy, 3.1 gigawatt-hours, BloombergNEF 209 GW 2027, tenfold growth, lithium-iron phosphate LFP, cobalt, curtailment payments, gas peaker plants, UK low-carbon electricity, vehicle-to-grid V2G, plug-in batteries, plug-in solar, iron-air batteries, battery pack prices 2026, data centre demand, Iain Staffell, Kingsmill Bond, Ember",
+    "category": "sources",
+    "tags": [
+      "battery",
+      "renewables",
+      "energy-transition",
+      "uk"
+    ],
+    "keywords": [
+      "source",
+      "grid batteries",
+      "209 gw",
+      "rose 5%",
+      "batteries",
+      "battery",
+      "power",
+      "home",
+      "scientist",
+      "december",
+      "solar",
+      "electricity"
     ]
   },
   {
@@ -10696,6 +10782,33 @@
       "better",
       "good",
       "phosphorus"
+    ]
+  },
+  {
+    "slug": "irish-sea-temperatures-wasitus-thejournal-2026",
+    "filename": "sources/irish-sea-temperatures-wasitus-thejournal-2026.md",
+    "label": "Extreme sea temperatures around Ireland made over 900 times more likely by climate change (The Journal, December 2026)",
+    "summary": "WASITUS Maynooth University Year in Review 2026, extreme event attribution Ireland, marine heatwave 2026, Celtic Sea, Irish Sea, sea surface temperature 60 days, over 900 times more likely, hottest summer on record 40 times more likely, flash drought evaporation, Storm Chandra rainfall, saturated soil flooding, wildfire risk, Claire Bergin, Peter Thorne, fish migration, bacteria swimming, flood defences, shutters, heat pumps, Climate Action Plan 2026",
+    "category": "sources",
+    "tags": [
+      "ireland",
+      "ocean",
+      "science",
+      "adaptation"
+    ],
+    "keywords": [
+      "source",
+      "primary source",
+      "attribution",
+      "sea",
+      "looking ahead",
+      "summer",
+      "drought",
+      "storm chandra",
+      "preparation",
+      "times",
+      "likely",
+      "wasitus"
     ]
   },
   {
