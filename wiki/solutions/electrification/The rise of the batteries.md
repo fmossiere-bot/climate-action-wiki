@@ -1,19 +1,19 @@
 ---
 title: The Rise of Batteries
 category: solutions
-tags: ["#battery", "#ev", "#energy-transition", "#phaseout"]
+tags: ["#battery", "#ev", "#energy-transition", "#phaseout", "#renewables"]
 theme: [energy, transport]
-subject: [electric-cars, batteries]
+subject: [electric-cars, batteries, renewables]
 kind: explainer
 place: [world]
 for: both
 created: 2026-06-01
-updated: 2026-12-04
-summary: battery sales growth, S-curves, battery cost decline, energy density, battery domino effect, fossil fuel phase-out, lithium-ion batteries, RMI X-Change Batteries report, BNEF forecasts, electric vehicles, stationary storage, shipping and aviation batteries, lithium mining myths, battery waste, battery recycling, UNITAR Global Batteries Monitor 2026, PFAS, cobalt, lead
+updated: 2026-12-23
+summary: battery sales growth, S-curves, battery cost decline, energy density, battery domino effect, fossil fuel phase-out, lithium-ion batteries, RMI X-Change Batteries report, BNEF forecasts, electric vehicles, stationary storage, shipping and aviation batteries, lithium mining myths, battery waste, battery recycling, UNITAR Global Batteries Monitor 2026, PFAS, cobalt, lead, grid batteries, home batteries, lithium-iron phosphate LFP, Thorpe Marsh Yorkshire, vehicle-to-grid V2G, plug-in batteries, battery prices 2026
 related:
   - EV Progress
   - Decarbonising Trucking and Rail Freight
-  - smaller-evs-better
+  - grid-batteries-newscientist-2026
   - sodium-ion-batteries
   - sand-battery-finland-pornainen-2026
 cover_image: "https://images.unsplash.com/photo-1670322196746-e8c6ea72ab90?fm=jpg&q=80&w=1600&fit=crop"
@@ -38,6 +38,8 @@ As more batteries have been made, costs have dropped sharply and energy density,
 
 As with many technologies built from small, repeatable units, the more batteries are deployed, the cheaper they get, and cheaper batteries in turn get deployed more. Each time deployment has doubled, battery costs have fallen by 19% and density has risen by 7%. That makes batteries the fastest-improving clean energy technology RMI tracks.
 
+The path is not perfectly smooth. BloombergNEF found that average pack prices **rose 5%** in 2026, to $117 per kWh, only the second yearly rise since it began tracking them in 2010. Battery racks for grid storage rose 23%, to $89 per kWh. It expects average pack prices to fall again in 2027.
+
 ## The battery domino effect
 
 As costs fall and density improves, one market after another tips over to battery-electric. RMI calls this the **battery domino effect**: each market that goes battery-electric brings the scale and the technical progress needed to tip the next one. Batteries first took over consumer electronics, then two- and three-wheelers, then cars. Lorries and stationary battery storage are next, and by 2030 batteries are expected to start winning market share in shipping and aviation too.
@@ -47,6 +49,27 @@ As costs fall and density improves, one market after another tips over to batter
 Forecasters have consistently underestimated how fast batteries would grow. Better technologies whose costs are falling fast tend to grow exponentially, but analysts tend to miss this and project roughly straight-line growth instead. Real battery sales keep outrunning those forecasts, which then have to be revised upwards again and again.
 
 RMI's own outlook to 2030 expects the best batteries to reach a density of **600 to 800 Wh/kg**, costs to fall to US$32 to 54 per kWh, and global battery sales to rise to 5.5 to 8 TWh a year. The lower end of that range is roughly in line with BNEF's Net Zero scenario. RMI's faster scenario goes beyond it.
+
+## Batteries on the grid
+
+A grid battery does not make electricity. It stores power when there is plenty, such as on a sunny afternoon, and gives most of it back when people need it, such as in the evening. That means less gas or coal burned at busy times, and less wind and solar power going to waste.
+
+Two units describe a battery. Gigawatts (GW) say how fast it can deliver power, and gigawatt-hours (GWh) say how much it holds. BloombergNEF expects 209 GW and 638 GWh to be added worldwide in 2027, which works out at about three hours of supply at full power.
+
+The International Energy Agency calls battery storage the fastest-growing power technology today. Global capacity could reach about **ten times its 2025 level by 2036**, according to BloombergNEF. The US is expected to add about 32 GW in 2027 and China almost 80 GW. Around nine in ten new installations use lithium-iron phosphate (LFP) batteries, which contain no cobalt and are less likely to catch fire ([New Scientist](../../sources/grid-batteries-newscientist-2026.md)).
+
+<!-- tag: uk -->
+Thorpe Marsh, in Yorkshire, shows the scale. On a former coal plant site, up to 500 shipping containers of batteries are due to store up to 3.1 GWh from 2027, which New Scientist says is enough for 450,000 homes for a day.
+
+<!-- tag: uk -->
+The UK added 3 GW of battery storage in 2026 and is expected to add 5.4 GW in 2027. It also spends hundreds of millions of pounds a year paying wind and solar farms to switch off when there is too much power, which more storage could reduce.
+
+## Batteries at home
+
+A home battery works the same way on a smaller scale. It charges when electricity is cheap and runs the house when it is expensive. Some countries are also testing vehicle-to-grid (V2G) chargers, which let a parked electric car sell power back to the grid.
+
+<!-- tag: uk -->
+Plug-in batteries are not yet approved in the UK, although New Scientist expects that to change in 2027. Plug-in solar panels of up to 800 W became legal in Great Britain in August 2026, but the change left batteries out.
 
 ## Enabling the phase-out of fossil fuels
 
@@ -91,3 +114,8 @@ Because electric cars sold today will be on the road for years, the researchers 
 - Placke et al. (2017), battery sales data, 1991-2014
 - The Carbon Copy podcast, episode on the price of batteries. https://podcasts.apple.com/ie/podcast/the-carbon-copy/id1593203014
 - New Scientist, Shosha Adie, 3 December 2026. "Our discarded batteries contain billions' worth of critical materials", reporting UNITAR, *The Global Batteries Monitor 2026*
+- New Scientist, Alec Luhn, December 2026. "Batteries will soon be providing much of the power you use at home"
+- BloombergNEF, battery price survey, 1 December 2026. https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/
+- ESS News, Pilar Sanchez Molina, 12 November 2026. https://www.ess-news.com/2026/11/12/bnef-forecasts-209-gw-of-new-batteries-in-2027/
+- International Energy Agency, Global Energy Review 2026, battery storage. https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage
+- pv magazine, Matthew Lynas, 27 August 2026. https://www.pv-magazine.com/2026/08/27/plug-in-solar-panels-now-legal-in-the-uk/

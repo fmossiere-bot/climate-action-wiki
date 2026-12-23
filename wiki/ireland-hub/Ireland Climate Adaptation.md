@@ -1,7 +1,7 @@
 ---
 title: Ireland Climate Adaptation
 category: ireland-hub
-tags: ["#ireland", "#adaptation"]
+tags: ["#ireland", "#adaptation", "#ocean", "#science"]
 theme: [impacts]
 subject: []
 kind: explainer
@@ -10,13 +10,15 @@ for: both
 sources:
   - Irish Times, Powerscourt hedges piece
   - Irish Independent, Liam Coates and Azmia Riaz, 29 January 2026. https://www.independent.ie/county/dublin/dublin-faces-complex-emissions-challenges-as-sea-rises-twice-as-fast-as-global-average/a/126667590.html
+  - The Journal, Ottoline Spearman, 21 December 2026. https://www.thejournal.ie/climate-change-ireland-4-7260906-Dec2026/
   - Guardian, Miatta Mbriwa, 3 November 2026. https://www.theguardian.com/environment/2026/nov/03/garden-climate-assessment-tool-drought-gardening
 created: 2026-06-01
-updated: 2026-11-22
+updated: 2026-12-23
 summary: |-
   
-  Ireland's second statutory National Adaptation Framework (NAF), published in June 2024 by Minister Eamon Ryan, replaces the original 2018 framework. It sets the national strategy for reducing vulnerability to climate impacts such as flooding, drought, heatwaves and sea level rise, citing recent events like the Midleton floods and the 2023 fodder crisis. It requires 13 priority sectors, led by 7 government departments, to prepare Sectoral Adaptation Plans by Q3 2025, with Planning and Built Environment added as a new sector. It also introduces concepts of Just Resilience and stronger local authority requirements for climate-proofed development.Powerscourt hedges, box tree moth, Dublin Bay sea level rise 7-8mm per year, planned retreat, Voluntary Homeowners Relocation Scheme, East Coast Railway Infrastructure Protection Projects, DART line coastal flooding, Portrane Beach SeaBees, DCC DLRCC FCC SDCC, decarbonisation zones, Storm Bram, Garden Climate Assessment Tool, drought-resistant gardening, RHS, silver birch, hydrangeas, lawns
+  Ireland's second statutory National Adaptation Framework (NAF), published in June 2024 by Minister Eamon Ryan, replaces the original 2018 framework. It sets the national strategy for reducing vulnerability to climate impacts such as flooding, drought, heatwaves and sea level rise, citing recent events like the Midleton floods and the 2023 fodder crisis. It requires 13 priority sectors, led by 7 government departments, to prepare Sectoral Adaptation Plans by Q3 2025, with Planning and Built Environment added as a new sector. It also introduces concepts of Just Resilience and stronger local authority requirements for climate-proofed development.Powerscourt hedges, box tree moth, Dublin Bay sea level rise 7-8mm per year, planned retreat, Voluntary Homeowners Relocation Scheme, East Coast Railway Infrastructure Protection Projects, DART line coastal flooding, Portrane Beach SeaBees, DCC DLRCC FCC SDCC, decarbonisation zones, Storm Bram, Garden Climate Assessment Tool, drought-resistant gardening, RHS, silver birch, hydrangeas, lawns, WASITUS Maynooth University, marine heatwave 2026, Irish Sea, Celtic Sea, hottest summer 2026, flash drought, Storm Chandra, extreme event attribution
 related:
+  - irish-sea-temperatures-wasitus-thejournal-2026
   - garden-climate-assessment-tool-guardian-2026
   - Adaptation and Resilience
   - dublin-sea-rise-emissions-2026
@@ -64,8 +66,23 @@ There is also a clear gap between policy and delivery. Independent reviews by th
 
 In Ireland, climate adaptation means a defined, legally required government strategy to reduce vulnerability to both sudden extreme weather and slower, building climate change. For now, it is clearer on paper than in finished infrastructure and funded projects. The direction of policy is settled. How fast and how evenly it is carried out across sectors and local authorities is still an open question.
 
+## 7. 2026: A Year of Irish Extremes
+
+Ireland had its warmest summer on record in 2026, and the sea around it was unusually warm too. The WASITUS project at Maynooth University measured how much climate change added to the year's extremes ([source summary](../sources/irish-sea-temperatures-wasitus-thejournal-2026.md)).
+
+- **Sea:** the warmest 60 days of the year in the seas around Ireland were made **over 900 times more likely**. That is a best estimate with a very wide range, from 4.5 to 752,000 times. Such heat was expected about once every 9,000 years before warming, and about once every 10 years now.
+- **Summer:** the record warmth was made 40 times more likely, and 1.4°C warmer.
+- **Drought:** the evaporation that dried out the soil was made 8 times more likely. The very low rainfall itself has no clear link to human activities.
+- **Rain:** the week of heavy rain up to Storm Chandra was made 3 times more likely, with 9% more rain.
+
+At 2°C of global warming, similar sea heat is expected three years in every ten. That matters for fishing communities, because fish change their routes or move to cooler water.
+
+Dr Claire Bergin, one of the researchers, thinks Ireland is not prepared enough. She points to flood defences, shutters on buildings and heat pumps that can also cool.
+
 ## Sources and Further Reading
 
+- The Journal, Ottoline Spearman, 21 December 2026. https://www.thejournal.ie/climate-change-ireland-4-7260906-Dec2026/
+- WASITUS, Maynooth University, Year in Review 2026, 21 December 2026. https://wasitus.ie/events/year_in_review_2026/
 - National Adaptation Framework 2024 (full PDF): [https://assets.gov.ie/static/documents/national-adaptation-framework-2024-0fa761a3-84e5-4bcf-ac40-0f91f6431ae8.pdf](https://assets.gov.ie/static/documents/national-adaptation-framework-2024-0fa761a3-84e5-4bcf-ac40-0f91f6431ae8.pdf)
 - NAF landing page, Department of Climate, Energy and the Environment: [https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/national-adaptation-framework-naf/](https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/national-adaptation-framework-naf/)
 - Sectoral Planning Guidelines for Climate Change Adaptation 2024: [https://assets.gov.ie/static/documents/sectoral-planning-guidelines-for-climate-change-adaptation-2024-0c865921-6232-42a1-ade.pdf](https://assets.gov.ie/static/documents/sectoral-planning-guidelines-for-climate-change-adaptation-2024-0c865921-6232-42a1-ade.pdf)

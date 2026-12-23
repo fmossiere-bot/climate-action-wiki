@@ -8,7 +8,7 @@ kind: explainer
 place: [world]
 for: both
 created: 2025-09-01
-updated: 2026-12-21
+updated: 2026-12-23
 summary: |-
   Le Mont-Blanc, Is 2025 the year of the Glacier, Protecting them is still possible, why glacier matters, gl;aciers and fresh water impact,There are around **192,870 glaciers** in the world. (Counts vary between scientific inventories. The UN and the World Meteorological Organisation cite more than 275,000.)
   - Mountain glaciers cover about **664,000 square kilometres**, which is roughly 1.2 times the size of France. This figure does not include the much larger polar ice caps.
@@ -72,6 +72,9 @@ The 1.5°C target is becoming very hard to keep. A recent report found that, at 
 ### Melting in the Alps
 
 In the Alps, **80% of glaciers are at risk of disappearing by 2100**. In the summer of 2025, Mont Blanc began to thaw as early as June, with the freezing level (0°C) rising above 5,100 metres.
+
+<!-- tag: eu -->
+Snow cover in the Alps is shrinking too. It lasted **5.6% less time each decade** between 1971 and 2019 (Matiu et al., 2021). [Winter Sport and Disappearing Snow](../sectors/winter-sport-and-snow.md) looks at what that means for ski resorts.
 
 #### June 2026: second-earliest "glacier loss day" on record
 
@@ -188,4 +191,5 @@ Public support is strong. According to a Eurobarometer survey, **85% of European
 - June 2026 Pine Island Glacier attribution: Phys.org / King's College London / British Antarctic Survey, 28 June 2026. https://phys.org/news/2026-06-human-driven-retreat-antarctica-fastest.html (peer-reviewed in *The Cryosphere*, Bradley et al. 2026)
 - Cryosphere overshoot reports: RTÉ News, Colman O'Sullivan, 2 November 2026. https://www.rte.ie/news/world/2026/1102/1597677-un-climate-ice/
 - Nepal glacier collapse death toll: New Scientist, "Intense heat and rolling catastrophes became increasingly normal in 2026", December 2026. https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/
+- Alpine snow cover: Matiu et al., *The Cryosphere*, 2021. https://tc.copernicus.org/articles/15/1343/2021/
 - Yerevan Platform on Mountains: UN Environment Programme press release, 28 October 2026. https://www.unep.org/en/news-and-stories/press-release/armenia-partnership-unep-launches-global-initiative-drive-action

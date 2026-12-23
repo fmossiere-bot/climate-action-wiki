@@ -11,10 +11,10 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
   - Chris Goodall, UK storage cost analysis
 created: 2026-07-29
-updated: 2026-10-28
+updated: 2026-12-23
 cover_image: "https://images.unsplash.com/photo-1694551073674-f8809f1685f4?fm=jpg&q=80&w=1600&fit=crop"
 cover_credit: "Matteo del Piano | https://unsplash.com/@matteodelpiano"
-summary: intermittency storage, three time windows minutes hours days months, batteries 98% efficient, pumped hydro 80%, hydrogen 40-50%, heat storage, solar-wind complementarity summer winter, cross-border sharing, £3 trillion UK batteries backup vs billions hydrogen, nuclear geothermal hydro firm, Chris Goodall, Hannah Ritchie
+summary: intermittency storage, three time windows minutes hours days months, batteries 98% efficient, pumped hydro 80%, hydrogen 40-50%, heat storage, solar-wind complementarity summer winter, cross-border sharing, £3 trillion UK batteries backup vs billions hydrogen, nuclear geothermal hydro firm, Chris Goodall, Hannah Ritchie, BloombergNEF grid battery growth
 claim_id: intermittency-storage-problem
 verdict: mostly-false
 topic: energy
@@ -98,6 +98,8 @@ Keeping some gas for **rare, occasional backup** is far better than running gas 
 
 **Solar and wind work together.** In most temperate climates, solar peaks in summer and in the daytime, and wind peaks in winter and at night. That's a lucky quirk of physics: the temperature differences that drive wind are strongest just when the sun is weakest. A grid that uses both is much better balanced than one using either alone.
 
+**How fast batteries are growing.** BloombergNEF expects 209 GW of battery storage to be added worldwide in 2027, able to hold 638 GWh. That is about three hours of supply at full power, which is why batteries cover the evening peak and not a windless week. Total capacity could reach about ten times its 2025 level by 2036. See the [grid batteries source summary](../sources/grid-batteries-newscientist-2026.md).
+
 **Sharing power across borders.** Trading electricity between countries is nothing new. France and Germany trade power every day, and the US Northeast is connected to Canada. Doing much more of it is one of the cheapest ways to deal with changing weather. It's always sunny in Morocco and always windy over the North Sea, and cables between countries let those places supply their neighbours. The politics can be fiddly, but the engineering is cheap.
 
 **What playing it safe with batteries would cost.** Chris Goodall's figure of £3 trillion a year to back up the UK with batteries alone shows why "batteries can do everything" is wrong. Batteries suit short gaps, hydrogen or hydro suit long ones, and trade between countries smooths out the middle.
@@ -110,3 +112,5 @@ Keeping some gas for **rare, occasional backup** is far better than running gas 
 
 - Hannah Ritchie, *Not the End of the World* (Chatto & Windus, 2024)
 - Chris Goodall, UK long-term storage cost analysis
+- New Scientist, Alec Luhn, December 2026. "Batteries will soon be providing much of the power you use at home"
+- ESS News, Pilar Sanchez Molina, 12 November 2026. https://www.ess-news.com/2026/11/12/bnef-forecasts-209-gw-of-new-batteries-in-2027/

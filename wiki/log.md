@@ -2955,3 +2955,23 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 
 ## [2026-12-22] maintenance | Photo captions removed
 - 6 imported articles: removed the "Photo captions" sections, since the photos are not on the pages.
+
+## [2026-12-23] ingest | Extreme sea temperatures in Ireland's waters over 900 times more likely due to climate change (The Journal)
+- Source: `raw/articles/Extreme sea temperatures in Ireland's waters over 900 times more likely due to climate change.md`, checked against the WASITUS scientific report
+- Created: `wiki/sources/irish-sea-temperatures-wasitus-thejournal-2026.md`
+- Updated: Ireland Climate Adaptation (new section 7, tags #ocean and #science), IRELAND Emissions, Climate Plans (2026 plan published, 15 Mt gap, 2026 extremes), Local Impact and Extreme Events Attribution (Irish case)
+- Not used: the article's "up to €28 billion" in EU fines, which names no estimator. The €8-26 billion from the Climate Change Advisory Council stays.
+
+## [2026-12-23] ingest | Batteries will soon be providing much of the power you use at home (New Scientist)
+- Source: `raw/papers/NS-batteryPower-Dec2026.pdf` (URL and exact date still missing)
+- Created: `wiki/sources/grid-batteries-newscientist-2026.md`
+- Updated: The rise of the batteries (grid and home sections, 2026 price rise, #renewables tag and `renewables` subject), Myth: what happens when the sun doesn't shine (Go deeper and Sources only)
+- Not used: UK total of almost 17 GW (conflicts with another industry count) and 1.3% of UK electricity from batteries (unverified).
+
+## [2026-12-23] ingest | How a common mineral could help Europe's ski resorts hold off climate crisis (Guardian)
+- Source: `raw/articles/How a common mineral could help Europe’s ski resorts hold off climate crisis.md`
+- Created: `wiki/sources/feldspar-artificial-snow-ski-resorts-guardian-2026.md`, `wiki/sectors/winter-sport-and-snow.md`
+- Updated: Glaciers in Retreat (Alpine snow cover). `related:` only on Heatwaves and Sport.
+
+## [2026-12-23] ingest | Skipped
+- `raw/articles/How a common mineral could help Europe’s ski resorts hold off climate crisis 1.md`: duplicate clip of the Guardian article above.

@@ -1,6 +1,6 @@
 # Climate Action Wiki: Master Index
 
-Last updated: 2026-12-04
+Last updated: 2026-12-23
 
 This index lists all pages in the wiki, organised by category. Use it as the first stop when answering a query.
 
@@ -196,6 +196,9 @@ Summaries of every ingested source file.
 | [[saudi-2034-climate-world-cup-guardian-2026]] | Guardian opinion (Dec 2026): Saudi Arabia 2034 as the "Climate World Cup": Aramco Stadium, 50°C heat, COP31 links |
 | [[europe-negotiators-walk-away-forbes-2026]] | Forbes (Dec 2026): why EU negotiators were willing to walk away at COP31, and the failed EU ETS revision in Brussels |
 | [[decarboner-plus-depenser-moins-gollier-oliveau-2026]] | Gollier and Oliveau, *Décarboner plus, dépenser moins* (Oct 2026): ranking French climate measures by cost per tonne of CO2 avoided |
+| [[irish-sea-temperatures-wasitus-thejournal-2026]] | The Journal (Dec 2026): Maynooth's WASITUS team finds 60 days of extreme sea heat around Ireland made over 900 times more likely by climate change (very wide range); record summer 40 times more likely |
+| [[grid-batteries-newscientist-2026]] | New Scientist (Dec 2026): grid and home batteries: 209 GW expected worldwide in 2027, Thorpe Marsh 3.1 GWh, LFP, V2G, and the 2026 price rise |
+| [[feldspar-artificial-snow-ski-resorts-guardian-2026]] | Guardian (Dec 2026): feldspar in snow cannon made 27% more snow in a small Pyrenees trial, not yet peer reviewed |
 
 ---
 
@@ -409,6 +412,7 @@ Funding the transition: investment, risk, green banking.
 | Environmental Impact of the Paris Olympics | Paris 2024 Olympics environmental assessment |
 | [[formula-1-sustainability-2026]] | Formula 1 down 35% on 2018 carbon baseline; SAF mandatory from 2026; net zero by 2030 target on track |
 | [[heatwaves-and-sport]] | Heatwaves and sport as a two-way problem: heat health risk (athletes, humidity, wet-bulb), major-event emissions (2026 World Cup ~7.8 Mt CO2), fossil fuel sponsorship, calendar rethink: **updated** August 2026 with FIFPRO's negotiated wet-bulb thresholds |
+| [[winter-sport-and-snow]] | **NEW**: Winter sport and disappearing snow: Alpine snow cover, ski resorts at risk at 2°C and 4°C, water and energy use of artificial snow, feldspar trials, planning for less snow |
 
 ### Transport (`wiki/sectors/transport/`)
 
@@ -451,7 +455,7 @@ Funding the transition: investment, risk, green banking.
 | [[EV Progress]] | Electric vehicle adoption data |
 | [[Efficient Aviation]] | Aviation efficiency improvements |
 | [[Decarbonising Trucking and Rail Freight]] | Truck and rail freight decarbonisation: BEVs vs FCEVs, barriers, policy, battery chemistry |
-| [[The rise of the batteries]] | Battery technology progress: **updated** October 2026 with a new "A second chemistry" section introducing sodium-ion |
+| [[The rise of the batteries]] | Battery technology progress: **updated** October 2026 with a new "A second chemistry" section introducing sodium-ion, and December 2026 with grid and home batteries |
 | [[sodium-ion-batteries]] | **NEW**: Sodium-ion batteries: a second chemistry at commercial scale (CATL TENER, BYD Xuzhou, GM/Peak Energy); best fit for grid storage, urban EVs, cold-climate home storage; cobalt-free; 95% of planned capacity in China; Ireland angle (Eleven Energy's Galvani, TRIDENT project) |
 | [[Active Travel and Human-Powered Transport]] | Active travel action guide: walking, cycling and human-powered transport |
 
@@ -637,7 +641,7 @@ Content about the European Union and its member states. Same logic as the Irelan
 | [[Cool Irish Companies]] | Silicate: Sligo carbon-removal start-up using concrete dust and enhanced weathering |
 | [[IRELAND Emissions, Climate Plans]] | Ireland's overall climate plans: **updated** July 2026 with a progress report finding only 10 of 74 committed climate measures delivered since 2023 |
 | [[IRELAND - Climate Change in the Irish Mind]] | Irish public opinion on climate |
-| IRELAND Climate Adaptation | Ireland's adaptation measures: **updated** with Dublin Bay sea level rising 7–8 mm/yr, planned retreat, €230m East Coast Railway Protection, decarbonising zones |
+| IRELAND Climate Adaptation | Ireland's adaptation measures: **updated** with Dublin Bay sea level rising 7–8 mm/yr, planned retreat, €230m East Coast Railway Protection, decarbonising zones, and December 2026 with the year's Irish extremes (WASITUS) |
 | [[invasive-species-ireland]] | **NEW**: Ireland's invasive species response: Invasive Alien Species Bureau announced May 2026 has no staff by October; community groups blocked by unclear "qualified professional" rules and no NPWS/EPA waste-facility list. Rhododendron, Japanese knotweed, gunnera, Spanish bluebells, Asian hornets, box tree moth |
 | [[IRELAND Data Centre Dilemna]] | Ireland's data centre energy problem: **updated** with Dublin city 7% and south county 46% emissions shares, SDCC nationwide ban motion |
 | [[IRELAND Energy Systems]] | Ireland's energy mix |

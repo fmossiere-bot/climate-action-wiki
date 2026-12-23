@@ -16,7 +16,7 @@ related:
   - Environmental Impact of the Paris Olympics
   - formula-1-sustainability-2026
   - Wet-Bulb explained
-  - home-cooling-heatwaves
+  - winter-sport-and-snow
 cover_image: "https://images.unsplash.com/photo-1581889470536-467bdbe30cd0?fm=jpg&q=80&w=1600&fit=crop"
 cover_credit: "Isaac Wendland | https://unsplash.com/@isaacwendland"
 ---

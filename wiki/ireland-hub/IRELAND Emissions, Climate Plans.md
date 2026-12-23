@@ -8,8 +8,8 @@ kind: explainer
 place: [ireland]
 for: both
 created: 2026-06-01
-updated: 2026-10-29
-summary: greenhouse gas emissions, EPA, SEAI, per capita emissions, emissions by gas, carbon budgets, 2030 targets, 51% reduction target, Climate Action Plan CAP23, agriculture emissions, transport emissions, energy emissions, LULUCF, Dublin mountains land restoration, waste separation, cold blob, Gulf Stream, Storm Éowyn, weather extremes, Wild Atlantic Nature Scheme, blanket bogs, Climate in the Irish Mind, Ireland's Climate Change Assessment, biodiversity plan, 74 climate commitments, carbon farming framework
+updated: 2026-12-23
+summary: greenhouse gas emissions, EPA, SEAI, per capita emissions, emissions by gas, carbon budgets, 2030 targets, 51% reduction target, Climate Action Plan CAP23, agriculture emissions, transport emissions, energy emissions, LULUCF, Dublin mountains land restoration, waste separation, cold blob, Gulf Stream, Storm Éowyn, weather extremes, Wild Atlantic Nature Scheme, blanket bogs, Climate in the Irish Mind, Ireland's Climate Change Assessment, biodiversity plan, 74 climate commitments, carbon farming framework, Climate Action Plan 2026-2027, WASITUS, marine heatwave 2026
 related:
   - IRELAND Land use, Soil and Forestry
   - IRELAND Waste Management, Recycling and Plastic
@@ -89,6 +89,8 @@ The government's Climate Action Plan 2023 sets out the policies and measures nee
 
 A progress report from the Department of Climate and the Environment found that the government has completed just **10 of the 74 measures** promised across the 2023, 2024 and 2025 Climate Action Plans. The 2026 plan itself had still not been published at the time, and was delayed to Q3 2026.
 
+The plan, now covering 2026 and 2027, was eventually published on 16 December 2026. Critics said it added no new actions to close the gap to the 2030 target ([Irish Times](https://www.irishtimes.com/environment/climate-crisis/2026/12/16/overdue-climate-action-plan-criticised-for-failing-to-include-new-actions/)). Climate Minister Darragh O'Brien has admitted that the target will be missed by around **15 million tonnes of CO2 equivalent** ([The Journal](../sources/irish-sea-temperatures-wasitus-thejournal-2026.md)).
+
 Completed items include the second Circular Economy Strategy, 200km of cycling infrastructure, and a new national strategy for managing transport demand. Delays to the remaining **64 measures** are put down to limited capacity, consultation requirements, funding and procurement problems, and the need to line up with other national or EU policy. The report itself warns that these delays "threaten Ireland's ability to meet" its binding emissions targets.
 
 Neither of the **two agriculture commitments** in the 2023-2025 plans has been delivered. One was a framework to reduce feed costs for organic livestock. The other was a draft carbon farming framework, now over two years late. This matters because agriculture was Ireland's highest-emitting sector in 2025, at 38.7% of national emissions (excluding LULUCF) according to Ireland's Provisional Greenhouse Gas Emissions 1990-2025, published in July 2026, with methane (mostly from cattle, sheep and manure) making up 70% of that sector's total.
@@ -118,7 +120,7 @@ Other EPA data from the same period: **1.2 million tonnes** of packaging waste w
 
 **The "cold blob."** Global warming has produced an unusual cool patch in the North Atlantic that is already shaping Ireland's weather, shielding the country from the worst summer heat seen on the continent. Many scientists link it to a slowdown of the Atlantic Meridional Overturning Circulation (AMOC), the wider system of ocean currents that includes the Gulf Stream, the current of warm water that flows north-east across the Atlantic from the coast of Florida. How much the AMOC has actually weakened so far is still debated: the IPCC has only low confidence that it declined over the 20th century. The Gulf Stream acts like central heating for the seas west of Ireland and keeps the climate mild. While almost everywhere else has been getting warmer, this patch of the Atlantic has not. Scientists expect this system of currents to weaken over this century, by around 30% in many estimates, partly because melting Greenland ice and heavier rainfall are making the sea less salty. The cold blob is expected to bring warmer summers to Europe in general, but because of where Ireland sits, it should escape the worst of that heat.
 
-**Weather extremes.** Recent storms in Ireland have become much stronger because of climate change, according to climatologist Paul Moore. Ireland's average temperature in 2025 was **1.59°C above the 1961-1990 baseline**, and almost 1°C (0.97°C) above the more recent 1991-2020 baseline, making it the second-warmest year on record (Met Éireann). Storm Éowyn, in January 2025, brought the strongest wind gust ever measured in Ireland, at 184 km/h. A marine heatwave in April 2025 was also linked to climate change.
+**Weather extremes.** Recent storms in Ireland have become much stronger because of climate change, according to climatologist Paul Moore. Ireland's average temperature in 2025 was **1.59°C above the 1961-1990 baseline**, and almost 1°C (0.97°C) above the more recent 1991-2020 baseline, making it the second-warmest year on record (Met Éireann). Storm Éowyn, in January 2025, brought the strongest wind gust ever measured in Ireland, at 184 km/h. A marine heatwave in April 2025 was also linked to climate change. In 2026, Ireland had its warmest summer on record, made 40 times more likely by climate change, and 60 days of extreme sea heat made over 900 times more likely (a best estimate with a very wide range). See [2026: A Year of Irish Extremes](Ireland%20Climate%20Adaptation.md).
 
 ## Agriculture: Ireland's highest-emitting sector
 
@@ -165,6 +167,9 @@ Several other official reports and plans feed into Ireland's climate picture, wi
 - RTÉ, 22 September 2023. EPA waste report. https://www.rte.ie/news/ireland/2023/0922/1406665-epa-waste-report/
 - RTÉ, 1 June 2023. The "cold blob" and Irish climate. https://www.rte.ie/news/environment/2023/0601/1386813-climate-change-tourism/
 - Irish Times, January 2026. Weather extremes and Storm Éowyn
+- Irish Times, 16 December 2026. Overdue climate action plan criticised for failing to include new actions. https://www.irishtimes.com/environment/climate-crisis/2026/12/16/overdue-climate-action-plan-criticised-for-failing-to-include-new-actions/
+- The Journal, Ottoline Spearman, 21 December 2026. https://www.thejournal.ie/climate-change-ireland-4-7260906-Dec2026/
+- WASITUS, Maynooth University, Year in Review 2026, 21 December 2026. https://wasitus.ie/events/year_in_review_2026/
 - RTÉ, 31 May 2023. CSO emissions data, agriculture's share. https://www.rte.ie/news/2023/0531/1386693-cso-emissions/
 - RTÉ, 20 June 2023. Wild Atlantic Nature Scheme, farmer incentives for biodiversity. https://www.rte.ie/news/environment/2023/0620/1390095-farmers-biodiversity-carbon/
 - 180 Degrees podcast, EPA. https://podcasts.apple.com/ie/podcast/180-degrees/id1480205675?i=1000652125625

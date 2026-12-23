@@ -8,8 +8,8 @@ kind: explainer
 place: [world]
 for: both
 created: 2026-06-01
-updated: 2026-11-22
-summary: extreme event attribution, World Weather Attribution, Friederike Otto, Pacific Northwest heat dome, AR6 attribution confidence, Hurricane Harvey, climate justice, disaster vulnerability and exposure, Pakistan floods 2022, non-linearity, food security, migration, critical infrastructure, wet-bulb survivability threshold, heat-related deaths Europe, Delhi heatwave, Sicily drought tourism, Catalunya water restrictions, water scarcity Spain, desalination, Carbon Impacts Tracer, project-level damage attribution, Scarborough gas project, drop in the ocean defence
+updated: 2026-12-23
+summary: extreme event attribution, World Weather Attribution, Friederike Otto, Pacific Northwest heat dome, AR6 attribution confidence, Hurricane Harvey, climate justice, disaster vulnerability and exposure, Pakistan floods 2022, non-linearity, food security, migration, critical infrastructure, wet-bulb survivability threshold, heat-related deaths Europe, Delhi heatwave, Sicily drought tourism, Catalunya water restrictions, water scarcity Spain, desalination, Carbon Impacts Tracer, project-level damage attribution, Scarborough gas project, drop in the ocean defence, Ireland marine heatwave 2026, WASITUS Maynooth University, Celtic Sea
 related:
   - What is Climate Change
   - Global Impact of Climate Change
@@ -72,6 +72,11 @@ The toll is already real. An estimated 62,000 heat-related deaths occurred acros
 
 Delhi has broken heatwave records, reaching 49.9°C, and there is growing concern that conditions are nearing the limit of what the human body can bear. With 2°C of warming, Delhi could face 31 to 90 days a year above 45°C. Taking heat and humidity together, large parts of India, Pakistan and Nepal already have several days a year when wet-bulb temperatures come close to the 31-35°C danger zone.
 
+### Ireland: Record Sea Heat
+
+<!-- tag: ireland -->
+In summer 2026, the seas around Ireland went through 60 days of extreme warmth. Researchers at Maynooth University found that climate change had made this **over 900 times more likely**, turning an event expected about once in 9,000 years into one expected about once in 10. The range around that estimate is very wide, from 4.5 to 752,000 times, because events that were almost impossible in the past are hard to put odds on ([source summary](../sources/irish-sea-temperatures-wasitus-thejournal-2026.md)).
+
 ### Sicily and Southern Italy: Crops or Tourism
 <!-- tag: water -->
 
@@ -105,4 +110,6 @@ The region's response has five strands: restoring water basins to stop seawater 
 - CNN, Delhi heat records and water rationing, 29 May 2024. https://edition.cnn.com/2024/05/29/weather/india-heat-record-water-rationing-intl/index.html
 - The New York Times, Sicily drought and tourism, 24 July 2024. https://www.nytimes.com/2024/07/24/world/europe/drought-farming-tourism.html
 - Écologie 360, Catalunya water shortage solutions
+- The Journal, Ottoline Spearman, 21 December 2026. https://www.thejournal.ie/climate-change-ireland-4-7260906-Dec2026/
+- WASITUS, Maynooth University, Year in Review 2026, 21 December 2026. https://wasitus.ie/events/year_in_review_2026/
 - The Conversation, Claudia Stepin and co-authors, 28 September 2026. https://theconversation.com/we-can-finally-measure-the-damage-each-new-coal-gas-or-oil-project-will-do-to-people-and-nature-292128
