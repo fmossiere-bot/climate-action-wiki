@@ -825,6 +825,39 @@ Every ingest is reviewed with Fabien before anything is written.
    tags, labels against wiki/labels.json, links, `related:`), and commit on 
    main.
 
+### Automatic drafts (swipe to wiki)
+Fabien can send a news article to the wiki by swiping it in the news app. 
+Every morning a job (in the news app's own repository) reads this file and 
+the style guide, drafts the page, and emails Fabien. The draft replaces step 
+2 of "Review before writing", and Fabien's Accept in the app replaces step 3. 
+Nothing is written to the wiki before that Accept.
+
+**What may be drafted automatically.** All of these must be true:
+- It is one article about one topic.
+- It can be read in full: no paywall, no cut-off text.
+- It has enough content to build on: at least 250 words, with facts that 
+  stand on their own.
+
+**What is set aside for Fabien to decide, one by one:**
+- newsletters, round-ups, and pages that mostly link to other articles 
+  (for example a Project Drawdown newsletter). Each linked article is 
+  reviewed and agreed on its own, never added in bulk
+- pages covering several topics, live updates, adverts and company promotion
+- articles that can't be read in full
+- anything in doubt: whether it belongs, or where it goes
+
+Fabien can then ask for a draft anyway, paste the article's text, leave it 
+out, or ingest it by hand as described above.
+
+**How automatic drafts differ from a normal ingest:**
+- There is no file in raw/. The log entry holds the link instead.
+- They never create pages in myths/, infographics/ or synthesis/, and never 
+  change Fabien's own writing (pages with an **Editorial summary**).
+- Cover images are left out. Add them later.
+- `updated:`, index.md and log.md are filled in when the draft is published.
+- Published drafts arrive on GitHub first: pull before working in Obsidian. 
+  At the next ingest, do not ingest again an article already in log.md.
+
 ### Query
 When I ask a question:
 1. Read wiki/index.md first to find relevant pages
