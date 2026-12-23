@@ -16,6 +16,8 @@ related:
   - IRELAND Land use, Soil and Forestry
   - greenwashing-follows-energy-transition-reprisk-2026
   - sustainable-additive-bias-anthropocene-2026
+cover_image: "https://images.unsplash.com/photo-1517544181962-9157536e648b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Lily Banse | https://unsplash.com/@lvnatikk"
 ---
 
 # Greenwashing

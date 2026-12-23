@@ -17,6 +17,8 @@ related:
   - FACTS About Fossil Fuel (Oil and Gaz) Industry
   - Global spending on subsidies that harm environment rises to $2.6tn
   - IRELAND Emissions, Climate Plans
+cover_image: "https://images.unsplash.com/photo-1516199423456-1f1e91b06f25?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Zbynek Burival | https://unsplash.com/@zburival"
 ---
 
 # Santa Marta Conference: Building a Coalition to Phase Out Fossil Fuels (2026)

@@ -17,6 +17,8 @@ related:
   - What is the Circular Economy
   - construction-industry-reuse-target
   - eat-lancet-planetary-diet-2025
+cover_image: "https://images.unsplash.com/photo-1764001855288-3dd35c716c9f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Mihai Moisa | https://unsplash.com/@moisamihai092"
 ---
 
 # Can Everyone Live a 'Good Life' Within Planetary Limits? Guimarães as a Working Case

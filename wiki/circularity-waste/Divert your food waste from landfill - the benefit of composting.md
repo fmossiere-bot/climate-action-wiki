@@ -12,6 +12,8 @@ updated: 2026-10-29
 summary: |-
   Diverts harmful methane emissions from landfills, Stores carbon in soil, Reduces the Need for Fertilizers, Improves Soil Health and Resilience, Finding your Spot and Sizing it Up, Compost Bin Options, Compost Supplies and Setup , Watch the Magic Happen, Filling Your Compost, Time to Compost, Composting Top Tips & Tricks, Enhance your own garden, Share it with others. 
   Compost is also an important solution in general for climate action. In Korea, 100% food waste is sent to compost
+cover_image: "https://images.unsplash.com/photo-1678977254015-fc3f7c93f4ac?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Catherine Breslin | https://unsplash.com/@photography_cb_"
 ---
 
 

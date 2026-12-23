@@ -16,6 +16,8 @@ related:
   - FACTS about Wind Energy
   - FACTS about Solar Energy
   - FACTS about NUCLEAR energy
+cover_image: "https://images.unsplash.com/photo-1552772588-12592fc15a64?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Thomas Despeyroux | https://unsplash.com/@thomasdes"
 ---
 
 # Ireland's Energy System

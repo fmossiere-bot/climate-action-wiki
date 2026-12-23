@@ -14,6 +14,8 @@ related:
   - Sustainable Aviation Fuel -  A Necessary but Complicated Solution
   - Decarbonising Aviation and Shipping
   - Facts about Air Travel
+cover_image: "https://images.unsplash.com/photo-1585484932734-1e8f55fb3d04?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Géraud Gordias | https://unsplash.com/@geraudgordias"
 ---
 
 # Efficient Aviation

@@ -17,6 +17,8 @@ related:
   - climate-finance/bp-shareholder-rebellion-2026
   - positive-tipping-points
   - methane-marketplace-windsor-newscientist-2026
+cover_image: "https://images.unsplash.com/photo-1721554146444-379243d27942?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Buddy AN | https://unsplash.com/@stbuddyp"
 ---
 
 # FACTS About the Fossil Fuel (Oil and Gas) Industry

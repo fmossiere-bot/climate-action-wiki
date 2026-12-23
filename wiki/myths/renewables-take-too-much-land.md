@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1629726797843-618688139f5a?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Raphael Cruz | https://unsplash.com/@cyborgxxl"
 summary: renewable land use, nuclear 0.3 m2 per MWh, gas 1, rooftop solar 3, ground solar 13 to 19, coal 15, hydro 33, wind direct 0.1% visual 2-3%, US 1-6% solar 5-22% wind visual, EU 3% solar 15% wind, bioethanol 2.5% US land 10% of petrol needs, half of habitable land is farmland, rooftop first, offshore wind, community partnerships, Hannah Ritchie
 claim_id: renewables-take-too-much-land
 verdict: mostly-false

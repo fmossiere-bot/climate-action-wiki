@@ -17,6 +17,8 @@ related:
   - co2-exporters-history-carbon-brief-guardian-2026
   - cop31-antalya-outcomes-2026
   - positive-tipping-points
+cover_image: "https://images.unsplash.com/photo-1695277966664-7df3bd5ee11f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Markus Spiske | https://unsplash.com/@markusspiske"
 ---
 
 # Climate Politics and Climate Justice: Who Is Responsible, and Who Pays

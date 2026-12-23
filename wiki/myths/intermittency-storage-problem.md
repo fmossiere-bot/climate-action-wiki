@@ -12,7 +12,8 @@ sources:
   - Chris Goodall, UK storage cost analysis
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1694551073674-f8809f1685f4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Matteo del Piano | https://unsplash.com/@matteodelpiano"
 summary: intermittency storage, three time windows minutes hours days months, batteries 98% efficient, pumped hydro 80%, hydrogen 40-50%, heat storage, solar-wind complementarity summer winter, cross-border sharing, £3 trillion UK batteries backup vs billions hydrogen, nuclear geothermal hydro firm, Chris Goodall, Hannah Ritchie
 claim_id: intermittency-storage-problem
 verdict: mostly-false

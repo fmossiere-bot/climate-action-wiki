@@ -10,7 +10,8 @@ for: both
 sources: ["Écologie 360, n° 18, November-December 2026, L'écologie que veulent vraiment les Français", "Ifop for the Fondation Jean-Jaurès and Urba 2000, survey of 1,000 French adults, 19 to 22 June 2026"]
 created: 2026-12-21
 updated: 2026-12-21
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1524396309943-e03f5249f002?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Andrea Maschio | https://unsplash.com/@superandrew"
 summary: Ifop survey, Fondation Jean-Jaurès, Urba 2000, Jérôme Fourquet, Mathilde Tchounikine, French public opinion on ecology, practical ecology, nature and biodiversity protection, food quality, health, building insulation, waste management, clean farming, clean energy, soft mobility, electric car, Paris region Île-de-France versus rural France, trust in citizens and mayors, local action, water, forests, air, floods and droughts, water shortages, young people, adaptation, air conditioning, water filters, working-class suburbs
 related:
   - not-enough-public-support
@@ -27,7 +28,7 @@ related:
 > [!info] Source
 > - **Magazine:** Écologie 360
 > - **Issue:** n° 18 (November-December 2026)
-> - **Pages:** a two-page spread (page numbers not readable on the screenshot)
+> - **Pages:** a two-page spread
 > - **Original title:** L'écologie que veulent vraiment les Français
 > - **Author:** not named on the spread
 > - **Survey:** Ifop for the Fondation Jean-Jaurès and Urba 2000, 1,000 people, 19 to 22 June 2026
@@ -73,15 +74,3 @@ The message seems clear: ecology wins more support when it answers needs people 
 > **Survey method**
 >
 > Survey carried out by Ifop for the Fondation Jean-Jaurès and Urba 2000. The survey was done with a sample of 1,000 people representative of the French population aged 18 and over. The sample was made representative using the quota method (sex, age, job of the person asked), after sorting by region and type of urban area. Interviews were done by online questionnaire, filled in by the people themselves, from 19 to 22 June 2026.
-
----
-
-## Notes
-
-- **Ifop** is one of the main French polling companies. **Jérôme Fourquet** heads its Opinion department and is well known for his books on French society. The **Fondation Jean-Jaurès** is a think tank close to the French centre-left. **Urba 2000** is an association that works on cities, mobility and the ecological transition.
-- **Francilien** means a person living in Île-de-France, the region around Paris. **Province** is the usual French word for the rest of France outside Paris. I wrote "the Paris region" and "the rest of France" or "the regions".
-- **Mobilités douces** ("soft mobility") means walking, cycling and other non-motorised ways of getting around.
-- **Banlieues populaires** are working-class suburbs, mostly around big cities.
-- **Commune** is the smallest local authority in France, led by a mayor. It is called a "town" here.
-- The article gives no author name and the page numbers are cut off on the screenshot. Add them if you have the printed copy.
-- Percentages are as printed. Some questions allowed more than one answer, so the figures do not add up to 100%.

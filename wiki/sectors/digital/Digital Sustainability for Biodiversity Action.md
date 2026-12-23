@@ -15,6 +15,8 @@ related:
   - Digital Sustainability for Pollution Action
   - FACTS on EVERYTHING - Under the Sky we Make
   - Ocean Based Climate Solutions
+cover_image: "https://images.unsplash.com/photo-1682687981907-170c006e3744?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "NEOM | https://unsplash.com/@neom"
 ---
 
 # Digital Sustainability for Biodiversity Action

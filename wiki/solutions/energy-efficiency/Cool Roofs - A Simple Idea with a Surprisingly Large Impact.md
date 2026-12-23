@@ -13,6 +13,8 @@ summary: |-
   Most cities are darker than they need to be. Black asphalt roads, dark rooftops and dense building materials absorb solar radiation during the day and release it slowly as heat, keeping urban areas several degrees warmer than the surrounding countryside even well into the night. This is the urban heat island effect, and it drives up energy demand, worsens air quality and accelerates local warming.
 
   The solution, at least in part, is remarkably simple: make roofs lighter and more reflective.Cool Roof made in France - TFTP, Extract from TERRA.DO Course on buildings, Cooler outside air, Fewer power plant emissions, Better air quality, Slowed climate change, Energy and cost savings, Reduced electrical grid strain, Improved indoor comfort, Application, Impact, Further reading
+cover_image: "https://images.unsplash.com/photo-1793082471731-64f629a1b4b3?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "JLASGA | https://unsplash.com/@jlasga"
 ---
 Most cities are darker than they need to be. Black asphalt roads, dark rooftops and dense building materials soak up sunlight during the day and give it back slowly as heat. That keeps towns and cities several degrees warmer than the countryside around them, often well into the night. This is the **urban heat island effect**. It pushes up energy demand, makes air quality worse and speeds up local warming.
 

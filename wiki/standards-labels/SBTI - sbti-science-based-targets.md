@@ -10,7 +10,8 @@ for: work
 sources: ["Wall Street Journal, Yusuf Khan, 11 June 2026. https://www.wsj.com/pro/sustainable-business/climate-standard-setter-sbti-sets-new-rules-for-companies-seeking-net-zero-43a38733", "Earthly blog, Faith Sayo, 23 July 2026. https://earthly.org/blog/what-sbti-corporate-net-zero-standard-v2-means-for-business-carbon-credit-strategy"]
 created: 2026-06-15
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Markus Winkler | https://unsplash.com/@markuswinkler"
 summary: SBTi, Science Based Targets initiative, corporate net zero, decarbonisation, environmental credits, SAF credits, carbon removal, direct air capture, reforestation, PPA, power purchase agreement, hourly matching, annual matching, hard-to-abate emissions, best-efforts framework, David Kennedy, corporate climate targets, scope 1 scope 2 scope 3, supply chain, net zero standard V2, Ongoing Emissions Responsibility OER, Beyond Value Chain Mitigation BVCM, Category A Category B, 2035 mandatory carbon removal, $80 per tonne Leadership, $20 per tonne Engaged, five-year cycles, annual reporting, nature-based solutions removals 90%, durable removals
 related:
   - Greenwashing

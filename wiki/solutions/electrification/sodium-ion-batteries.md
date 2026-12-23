@@ -17,6 +17,8 @@ related:
   - renewables-more-mining
   - clean-energy-child-labour
   - mineral-dependency-same-as-oil
+cover_image: "https://images.unsplash.com/photo-1574494461093-20eb17efdd8d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Claudio Schwarz | https://unsplash.com/@purzlbaum"
 ---
 
 # Sodium-ion batteries: a second chemistry comes of age

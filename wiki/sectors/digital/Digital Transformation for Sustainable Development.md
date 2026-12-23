@@ -14,6 +14,8 @@ related:
   - Digital Sustainability for Climate Action
   - IRELAND Data Centre Dilemna
   - Carbon Footprint of an iPhone
+cover_image: "https://images.unsplash.com/photo-1577100078279-b3445eae827c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Agefis | https://unsplash.com/@agefis"
 ---
 
 # Digital Transformation for Sustainable Development

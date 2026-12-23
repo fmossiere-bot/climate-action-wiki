@@ -17,6 +17,8 @@ related:
   - FACTS about Plastic
   - Sustainable Aviation Fuel -  A Necessary but Complicated Solution
   - positive-tipping-points
+cover_image: "https://images.unsplash.com/photo-1678984239420-43cdc183bce6?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jakub Pabis | https://unsplash.com/@jakubpabis"
 ---
 
 ## What is Green Hydrogen

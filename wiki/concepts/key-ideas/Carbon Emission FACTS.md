@@ -13,6 +13,8 @@ summary: agriculture emissions, livestock emissions, methane, beef production, m
 related:
   - Food Carbon FootPrint
   - Carbon Emissions and the Carbon Cycle
+cover_image: "https://images.unsplash.com/photo-1665105519765-a0ec8e027100?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Anna Ogiienko | https://unsplash.com/@panafotkas"
 ---
 
 # Carbon Emission Facts: Agriculture, Transport and Ocean Carbon

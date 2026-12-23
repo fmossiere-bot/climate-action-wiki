@@ -12,7 +12,8 @@ sources:
   - IEA, Global EV Outlook 2024
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1571060141636-5ed2014d4bc2?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Tim Stief | https://unsplash.com/@timstief"
 summary: EV range, 2010 average 80 miles, 2021 average 220 miles, US average 450 miles, top-end 520 miles Lucid Air, BMW ActiveE 94 miles, UK 20 miles a day, US 40 miles a day, motorway break every few hours, battery degradation 2% per year, range anxiety, Hannah Ritchie
 claim_id: evs-only-good-for-short-trips
 verdict: false

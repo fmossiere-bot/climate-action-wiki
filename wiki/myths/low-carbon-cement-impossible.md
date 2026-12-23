@@ -12,7 +12,8 @@ sources:
   - Bill Gates, How to Avoid a Climate Disaster
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1685464196317-b3e2a55501d6?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Mélyna Côté | https://unsplash.com/@laptiteminimaliste"
 summary: low-carbon cement, 7% of global emissions, 1 tonne CO2 per tonne concrete, calcination limestone process, cement 78% Europe mix cut to 50% saves 40%, CCS Heidelberg Norway, Brimstone basalt calcium silicate, cement CCS $100 to 200 more per tonne, house cost small fraction, US IRA $85 per tonne, three routes cement, Hannah Ritchie
 claim_id: low-carbon-cement-impossible
 verdict: false

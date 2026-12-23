@@ -14,6 +14,8 @@ related:
   - FACTS on EVERYTHING - Under the Sky we Make
   - Global Impact of Climate Change
   - Local Impact and Extreme Events Attribution
+cover_image: "https://images.unsplash.com/photo-1493130952181-47e36589f64d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Łukasz Łada | https://unsplash.com/@lukaszlada"
 ---
 
 # Keynote: Dr Chip Fletcher on the Greenhouse Effect and Its Consequences

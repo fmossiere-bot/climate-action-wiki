@@ -13,7 +13,8 @@ sources:
   - Koomey J., Koomey's Law of computing efficiency
 created: 2026-07-28
 updated: 2026-11-22
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1691927458684-8b30380b9412?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Billy Joachim | https://unsplash.com/@baj810"
 summary: AI energy demand, data centres 1 to 3 percent of world electricity, Google Alphabet 10x AI search claim, IEA 6000 TWh growth by 2030, data centres 3 percent of that growth, Koomey's Law, 550% compute growth 6% energy 2010 2018, Ireland 17 percent data centres, Three Mile Island Microsoft, Amazon Google nuclear, gas dash for AI, ChatGPT 100 queries streaming 20 minutes, hype cycle, InfluenceMap pro-fossil arguments AI, UN Priorities for Action on AI and Climate Information Integrity COP31
 claim_id: ai-needs-fossil-fuels
 verdict: mostly-false

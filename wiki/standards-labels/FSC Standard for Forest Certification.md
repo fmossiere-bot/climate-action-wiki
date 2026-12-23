@@ -10,6 +10,8 @@ for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: "The Forest Stewardship Council (FSC) is the world's most recognised forest certification standard, covering timber, paper, bamboo and other forest-derived products. Founded in 1993, it sets requirements across environmental, social and economic dimensions, verified by independent auditors. The FSC label signals that a forest or product has met a structured set of responsible management criteria. However, it has real limits: mixed-source products may contain uncertified material, manufacturing impacts are not covered, and enforcement has been inconsistent in high-risk regions. Alternatives exist, notably PEFC, though generally considered less stringent. FSC 100% remains the most reliable label when full traceability matters."
+cover_image: "https://images.unsplash.com/photo-1425153183311-601003867b82?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Aleksandar Radovanovic | https://unsplash.com/@aleksandarr"
 ---
 
 Pick up a wooden floor panel, a paper notebook or even a pair of bamboo socks, and you may spot a small logo showing a tree and a tick. That is the mark of the **Forest Stewardship Council**, better known as FSC, one of the most widely recognised sustainability labels in the world. This page looks at what it guarantees and where it falls short.

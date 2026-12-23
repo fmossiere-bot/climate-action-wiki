@@ -13,7 +13,8 @@ sources:
   - Field study of 550 heat pumps across Switzerland, Germany, UK, Canada and US
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1639084932110-91a8b834e23a?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Hans | https://unsplash.com/@hansphoto"
 summary: heat pumps cold weather, COP coefficient of performance 2.7, Nordic countries highest heat pump adoption, Norway Finland Sweden, gas boiler 70-80%, electric radiator 100%, heat pumps beat both, Nesta 2500 users survey, Alaska minus 20C, UK 3000 to 30000 engineers, insulation, Hannah Ritchie
 claim_id: heat-pumps-dont-work-in-cold
 verdict: false

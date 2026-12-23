@@ -12,7 +12,8 @@ sources:
   - EROI research literature (Hall, Prieto, King and others)
 created: 2026-07-28
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1616007579077-22bee7dd35a5?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Thomas Coker | https://unsplash.com/@thomas_coker_nz"
 summary: EROI energy return on investment, solar payback less than one year, wind payback few months, nuclear payback few months, 25 to 30 year lifespan, 25 times more energy than build cost, energy cliff, EROI minimum 5 to 10, transitions always use old system to build new, renewables need fossil fuels to build myth, mining electrification, supply chain decarbonisation, Hannah Ritchie
 claim_id: renewables-need-fossil-fuels-to-build
 verdict: false

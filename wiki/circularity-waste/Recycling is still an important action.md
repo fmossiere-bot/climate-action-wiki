@@ -9,6 +9,8 @@ place: [world]
 for: both
 created: 2026-06-01
 updated: 2026-10-28
+cover_image: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Pawel Czerwinski | https://unsplash.com/@pawel_czerwinski"
 ---
 
 

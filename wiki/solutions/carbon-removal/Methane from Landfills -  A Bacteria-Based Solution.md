@@ -13,6 +13,8 @@ summary: |-
   Researchers are developing portable bioreactors filled with a specially selected strain of methane-eating bacteria. The bacteria consume methane as it leaks from landfill sites or coal mines, converting it before it reaches the atmosphere. The system is designed to be off-grid and deployable in locations where infrastructure for conventional capture does not exist.
 
   If scaled up, these bioreactors could capture the equivalent of 24 million tonnes of CO2 per year by mid-century. That is not a transformative number on its own, but as one part of a broader set of methane reduction measures, it is a meaningful contribution.
+cover_image: "https://images.unsplash.com/photo-1495556650867-99590cea3657?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Hermes Rivera | https://unsplash.com/@hermez777"
 ---
 
 Over a 20-year period, methane is around 80 times more potent as a greenhouse gas than CO2. One of its largest sources is waste rotting in landfills. Landfills alone account for around 12% of all methane emissions caused by people (Project Drawdown), and landfills and wastewater together for about 20% (UNEP Global Methane Assessment, 2021). When organic waste breaks down without oxygen, it releases methane straight into the atmosphere.

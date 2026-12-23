@@ -16,6 +16,8 @@ related:
   - beef-and-climate-change
   - eat-lancet-planetary-diet-2025
   - solar-foods-electro-agriculture
+cover_image: "https://images.unsplash.com/photo-1561037404-61cd46aa615b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Victor G | https://unsplash.com/@victor_vector"
 ---
 
 # Pet food and climate: the overlooked slice of the agricultural footprint

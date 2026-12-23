@@ -14,6 +14,8 @@ related:
   - Biodiversity for Business 101
   - Ireland Biodiversity Plan
   - FACTS about Farming and Food production
+cover_image: "https://images.unsplash.com/photo-1600752384899-7d3dcbb2428c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Bastian Alexander-Coleman | https://unsplash.com/@bastian_alexandercoleman"
 ---
 
 

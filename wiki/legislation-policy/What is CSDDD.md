@@ -13,6 +13,8 @@ summary: Corporate Sustainability Due Diligence Directive, CSDDD, EU directive, 
 related:
   - What is CSRD?
   - What is ESG?
+cover_image: "https://images.unsplash.com/photo-1759169306825-d1d4b832ae3a?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "𝕡𝕒𝕨𝕤 𝕒𝕟𝕕 𝕡𝕣𝕚𝕟𝕥𝕤 | https://unsplash.com/@paws_and_prints"
 ---
 
 # What is CSDDD? The EU Corporate Sustainability Due Diligence Directive

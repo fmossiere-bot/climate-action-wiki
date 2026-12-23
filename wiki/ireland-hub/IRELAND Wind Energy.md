@@ -13,6 +13,8 @@ summary: Ireland wind energy, offshore wind, floating wind, renewable energy tar
 related:
   - IRELAND Energy and Biomass
   - FACTS about Wind Energy
+cover_image: "https://images.unsplash.com/photo-1546883648-8c5648200abc?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Abby Anaday | https://unsplash.com/@aalteredstaate"
 ---
 
 # Ireland Wind Energy

@@ -16,6 +16,8 @@ related:
   - amoc-collapse-carbon
   - the-island-laboratory
   - marine-institute-postdoc-fellowships-2026
+cover_image: "https://images.unsplash.com/photo-1560260240-c6ef90a163a4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Silas Baisch | https://unsplash.com/@silasbaisch"
 ---
 
 

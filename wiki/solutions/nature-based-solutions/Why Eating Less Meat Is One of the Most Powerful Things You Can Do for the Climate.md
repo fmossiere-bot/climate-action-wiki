@@ -16,6 +16,8 @@ summary: |-
   Also covers: Tim Lenton, Positive Tipping Points, diets tipping, social norms on meat, peak meat, nudging vegetarian options, alternative proteins, plant-based milk market share, cultured meat ban Italy, meat and dairy lobbying, Denmark fat tax, beef and tropical deforestation, double dividend regrowing forests
 related:
   - positive-tipping-points
+cover_image: "https://images.unsplash.com/photo-1547496502-affa22d38842?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Yoav Aziz | https://unsplash.com/@yoavaziz"
 ---
 
 

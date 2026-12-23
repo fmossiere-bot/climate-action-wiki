@@ -15,6 +15,8 @@ related:
   - Talking about Climate Change ACTION GUIDE
   - IRELAND - Climate Change in the Irish Mind
   - positive-tipping-points
+cover_image: "https://images.unsplash.com/photo-1582298537624-c6a00f906e51?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Toa Heftiba | https://unsplash.com/@heftiba"
 ---
 
 # Climate Communications: How to Talk About Climate Change So People Listen

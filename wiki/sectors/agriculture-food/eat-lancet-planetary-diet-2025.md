@@ -17,6 +17,8 @@ related:
   - Is the meat industry following the Oil Industry
   - Why Eating Less Meat Is One of the Most Powerful Things You Can Do for the Climate
   - lab-grown-meat
+cover_image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Anna Pelzer | https://unsplash.com/@annapelzer"
 ---
 
 # The EAT-Lancet Planetary Health Diet (2025 Update)

@@ -12,6 +12,8 @@ updated: 2026-10-28
 summary: |-
   
   Most people accept that climate change is real, yet few take meaningful action. The reason is not a lack of information. It is the way human brains are wired. Evolved to respond to immediate, visible threats, our minds struggle with risks that are slow, complex, and distant. Cognitive biases such as short-term thinking, the bystander effect, and resistance to change all work against sustained climate engagement. But the picture is not hopeless. Small group dynamics, positive framing, social comparison, and local ownership of solutions can shift behaviour in meaningful ways, particularly when combined with systemic policy change.
+cover_image: "https://images.unsplash.com/photo-1772471586699-a770c551f442?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Apartment Life | https://unsplash.com/@apartmentlife"
 ---
 
 # Why People Know About Climate Change But Do Not Act

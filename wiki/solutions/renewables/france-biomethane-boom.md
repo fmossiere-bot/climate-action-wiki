@@ -17,6 +17,8 @@ related:
   - Methane emissions role in Global Warming
   - 6 Ways to Reduce Methane from Agriculture
   - fossil-fuel-banking
+cover_image: "https://images.unsplash.com/photo-1786913507786-f0d6bf11b2ed?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Bernd 📷 Dittrich | https://unsplash.com/@hdbernd"
 ---
 
 # France's Biomethane Boom: Farm Waste Becomes a National Energy Source

@@ -10,7 +10,8 @@ for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/", "ICCT global lifecycle comparison (2021). https://theicct.org/publication/a-global-comparison-of-the-life-cycle-greenhouse-gas-emissions-of-combustion-engine-and-electric-passenger-cars/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1593941707874-ef25b8b4a92b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "CHUTTERSNAP | https://unsplash.com/@chuttersnap"
 summary: "long tailpipe, power station emissions, coal grid, Poland, China, UK grid, ICCT, motor efficiency, four times more efficient, grid decarbonisation, lifecycle emissions, 22000 miles, electricity mix, EV emissions by country"
 claim_id: ev-dirty-grid
 verdict: false

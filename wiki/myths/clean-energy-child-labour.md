@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1709489662983-3674d790b224?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "MiningWatch Portugal | https://unsplash.com/@miningwatch_portugal"
 summary: cobalt DRC child labour, 74% cobalt from Congo, 45% cobalt use EVs 26% electronics, 60% DRC below $2 a day, 80% no electricity, weak governance mineral reserves 94% rare earths 70% cobalt 59% nickel, Tesla LFP more than half, BYD sodium-ion, EU Critical Raw Materials Act 2023, phones fossil fuels also use cobalt, boycotting harm workers, supply chain audit, Hannah Ritchie
 claim_id: clean-energy-child-labour
 verdict: mostly-false

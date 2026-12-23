@@ -14,6 +14,8 @@ related:
   - agriculture-planetary-footprint
   - FACTS about Farming and Food production
   - positive-tipping-points
+cover_image: "https://images.unsplash.com/photo-1595154038117-db4cda69f11d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Girl with red hat | https://unsplash.com/@girlwithredhat"
 ---
 
 # Summary

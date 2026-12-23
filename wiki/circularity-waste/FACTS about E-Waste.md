@@ -10,6 +10,8 @@ for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: What are E-Waste, How much E-Waste do we generate, What is driving that increase, What about Recycling, The Global Flow of Uncontrolled E-Waste, An EU e-waste target, COMPANIES, Source
+cover_image: "https://images.unsplash.com/photo-1759500657339-6e11b99a8882?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "banah | https://unsplash.com/@banah"
 ---
 
 E-waste, from smartphones to washing machines, is the fastest-growing waste stream in the world. It reached 53.6 million tonnes in 2019 and is expected to nearly double by 2050. Rising consumption, devices that are replaced quickly and few repair options are driving the growth, along with heavy mining of metals such as lithium and cobalt. Only around 17% of e-waste is properly recycled worldwide. In Ireland, WEEE Ireland has collected over 609,000 tonnes of electrical waste since 2005, but it argues that the EU's weight-based recycling targets give no credit for repair and reuse. Irish recyclers are paying more and more attention to recovering rare earth materials from old technology.

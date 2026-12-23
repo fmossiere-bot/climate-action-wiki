@@ -17,6 +17,8 @@ related:
   - lenton-positive-tipping-points-part1-2026
   - earthshot-positive-tipping-points-guardian-2026
   - its-too-late
+cover_image: "https://images.unsplash.com/photo-1607171028974-319ba56cb013?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ernest Ojeh | https://unsplash.com/@namzo"
 ---
 
 # Positive Tipping Points: how small pushes can set off fast climate solutions

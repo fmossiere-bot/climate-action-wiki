@@ -13,6 +13,8 @@ summary: circular economy, circularity rate, EU circular economy action plan, Eu
 related:
   - FACTS about Biomass
   - Companies and Communities Driving Sustainability
+cover_image: "https://images.unsplash.com/photo-1650112274147-03a2dba421c8?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Cheung Yin | https://unsplash.com/@cheungyin"
 ---
 
 

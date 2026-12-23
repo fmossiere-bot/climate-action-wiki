@@ -13,6 +13,8 @@ summary: land use, land footprint, energy density, solar power, wind power, nucl
 related:
   - Renewable on Track to overtake Coal
   - The Energy Supercycle is Unstoppable
+cover_image: "https://images.unsplash.com/photo-1628206554160-63e8c921e398?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Derek Sutton | https://unsplash.com/@dereksutton"
 ---
 
 # Space Necessary for the Various Energy Sources

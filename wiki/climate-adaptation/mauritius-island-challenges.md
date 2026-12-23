@@ -17,6 +17,8 @@ related:
   - record-hot-ocean-el-nino-2026
   - artificial-reefs-coastal-protection
   - Ocean Based Climate Solutions
+cover_image: "https://images.unsplash.com/photo-1513415277900-a62401e19be4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Xavier  Coiffic | https://unsplash.com/@xaviercoiffic"
 ---
 
 > Mauritius is a case study of small-island-state climate challenges. It shows the compounding pressures on a small island state: overtourism (sperm-whale harassment at Flic en Flac is the vivid lead), climate adaptation (80% of coral already dead, €9.8bn of infrastructure needed over 25 years), the water-and-waste gap (95% of waste to one landfill at capacity), and the macroeconomic puzzle of a government aiming for 3.2 million tourists on an island of 1.2 million people.** 
@@ -39,11 +41,7 @@ The problem gives the country a bad image, and local groups are pushing for chan
 
 ## 3.2 million tourists in 2033?
 
-Between protecting its biodiversity, managing its natural resources, adapting to climate change and building fair economic development, Mauritius is torn. "We are at a turning point," admits Sydney Pierre, former junior minister for Tourism of Mauritius. The sectors linked to tourism...
-
-> **Gap check:** page 70 ends with "Les secteurs liés au tourisme ..." and the next page starts with "... représentent environ 20 % du PIB". The dots are the magazine's "continued" marks, so the sentence reads as one. Nothing is missing here.
-
-...make up about 20% of GDP, 13.5% of jobs and 37% of exports. But also 34% of the country's greenhouse gas emissions! So should it really try to attract more than 1.4 million tourists a year, when the island only has 1.2 million people?
+Between protecting its biodiversity, managing its natural resources, adapting to climate change and building fair economic development, Mauritius is torn. "We are at a turning point," admits Sydney Pierre, former junior minister for Tourism of Mauritius. The sectors linked to tourism make up about 20% of GDP, 13.5% of jobs and 37% of exports. But also 34% of the country's greenhouse gas emissions! So should it really try to attract more than 1.4 million tourists a year, when the island only has 1.2 million people?
 
 Yet this is the ambition of the Government Programme, which aims, between 2024 and 2033, for a rise of 10% a year in the number of tourists and of 15% a year in tourism income. According to the World Bank, this could bring the total number of arrivals to 3.2 million within four years. But not everyone agrees with this model. "We have to think about development while taking into account the vulnerability of our small island state," says Sydney Pierre. "My main concern is not to increase the number of tourists, but how much each tourist spends locally."
 

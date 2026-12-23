@@ -10,7 +10,8 @@ for: home
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/", "New Scientist, Madeleine Cuff, 6 August 2026. https://www.newscientist.com/article/2583523-its-good-for-the-planet-to-scrap-a-new-petrol-car-and-buy-electric/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1698871538326-6b0acf31d1c9?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jorgen Hendriksen | https://unsplash.com/@jor9en"
 summary: "old car, keep my car, EV replacement, scrappage, embodied emissions, manufacturing emissions, Tesla Model Y, 45 tonnes CO2, 14 year old petrol car, break even, 20000 miles, 32000 miles, secondhand car, lifecycle comparison, greenest car, Campbell Geyer study, brand new petrol car, scrappage schemes, coal-heavy grid exception, second-hand car market"
 claim_id: ev-keep-old-car
 verdict: false

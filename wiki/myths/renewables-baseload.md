@@ -10,7 +10,8 @@ for: both
 sources: ["Project Drawdown, ocean climate solutions (2026). https://drawdown.org/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1451847251646-8a6c0dd1510c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Karsten Würth | https://unsplash.com/@karsten_wuerth"
 summary: "baseload power, intermittency, variability, grid storage, battery storage, interconnection, demand shifting, geographic spread, gas backup, Ireland wind, offshore wind, Project Drawdown, grid stability"
 claim_id: renewables-baseload
 verdict: mostly-false

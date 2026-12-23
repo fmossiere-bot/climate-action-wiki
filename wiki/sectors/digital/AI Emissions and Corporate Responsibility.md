@@ -10,7 +10,8 @@ for: work
 sources: ["Watershed, Eric Nevalsky & Steven Watson, 2025. https://watershed.com", "Leitmotiv, 3 December 2026. https://leitmotiv.digital/publications/leading-ai-company-openai-faces-legal-action-over-climate-impact"]
 created: 2026-06-04
 updated: 2026-12-21
-cover_image:
+cover_image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jordan Harrison | https://unsplash.com/@jouwdan"
 summary: AI emissions, LLM carbon footprint, GPU electricity, inference vs training, data centres, Jevons paradox, AI procurement, vendor evaluation, renewable energy, PPA, REC, scope 2, carbon intensity, grid decarbonisation, AI and sustainability, measuring AI emissions, token count, model ID, corporate sustainability, AI efficiency, right-sizing models, context stuffing, sustainability AI tools, OpenAI, ClientEarth, Leitmotiv, UN human rights complaint, emissions disclosure
 related:
   - FACTS about AI, Emissions impacts and mitigation potential

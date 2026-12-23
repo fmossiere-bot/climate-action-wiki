@@ -10,7 +10,8 @@ for: home
 sources: ["Écologie 360, Pierre Sommé, Bonne ou mauvaise idée ?, Devenir végétarien ?"]
 created: 2026-12-21
 updated: 2026-12-21
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1787813583468-798079ccbb02?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "JAEGON LEE | https://unsplash.com/@ragoni"
 summary: vegetarian diet, flexitarianism, meat consumption France down 6 percent, plant protein, pulses, soya, tofu, dairy, eggs, India 30 to 40 percent vegetarian, livestock 14 percent greenhouse gas emissions, beef 99.5 kg CO2e per kg, eggs 4.7 kg, tofu 3.2 kg, methane, deforestation soya feed, water pollution, animal welfare industrial farming, Peter Singer Animal Liberation, halve plate carbon footprint, meat-free days
 related:
   - Why Eating Less Meat Is One of the Most Powerful Things You Can Do for the Climate
@@ -26,8 +27,7 @@ related:
 
 > [!info] Source
 > - **Magazine:** Écologie 360
-> - **Issue:** not shown on the screenshot
-> - **Pages:** one page (page number not shown on the screenshot)
+> - **Pages:** one page
 > - **Section:** Bonne ou mauvaise idée ? (Good or bad idea?)
 > - **Original title:** Devenir végétarien ?
 > - **Author:** Pierre Sommé
@@ -60,16 +60,3 @@ If the idea of giving up some food rituals and taste pleasures puts off even the
 >
 > - *La Libération animale*, by Peter Singer, Payot, 500 pages, 2012.
 > - *La Biodiversité en infographies. L'urgence du vivant : comprendre pour agir*, by Tatiana Giraud, Hervé Bouilly and Catherine Huguet, Tana Éditions, 136 pages, 2026.
-
----
-
-## Notes
-
-- **"Adieu veau, vache, cochon..."** is a well-known line from La Fontaine's fable *The Milkmaid and the Pot of Milk*, where the milkmaid dreams of the animals she will buy and then loses everything. The article adds "and chicken" as a joke.
-- **CO2e** means CO2 equivalent: other greenhouse gases, like methane from cattle, are converted into the amount of CO2 that would have the same warming effect.
-- The kilo figures (99.5, 4.7 and 3.2 kg CO2e) seem to match the Poore and Nemecek (2018) study as shown by Our World in Data, where 99.5 kg is for beef from beef herds. The "more than 14%" figure is close to the FAO estimate of 14.5% of human-caused emissions. The article does not give its sources.
-- **CQFD** ("ce qu'il fallait démontrer") is the French for QED, "which was to be shown".
-- **Flexitarianism** means a mostly vegetarian diet that still includes some meat or fish from time to time. "Well-named" is a play on "flexible".
-- **Peter Singer** is an Australian philosopher. *La Libération animale* is the French edition of his book *Animal Liberation* (first published in English in 1975). The quote follows the French edition as printed, so its wording may differ from the English book.
-- The second book has no English edition that I know of. Its title means "Biodiversity in infographics. The urgency of the living world: understanding in order to act".
-- The issue number and page number are not visible on the screenshot. Add them if you have the printed copy.

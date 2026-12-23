@@ -14,6 +14,8 @@ related:
   - FACTS about Solar Energy
   - FACTS about Wind Energy
   - FACTS about Clean & GREEN Hydrogen
+cover_image: "https://images.unsplash.com/photo-1772374310788-d7ef27259350?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Energie-portal.sk | https://unsplash.com/@energie_portal_sk"
 ---
 
 # Facts about Nuclear Energy

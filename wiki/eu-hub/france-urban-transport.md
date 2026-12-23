@@ -17,6 +17,8 @@ related:
   - ireland-transport-ccac-2026
   - Active Travel and Human-Powered Transport
   - EV Progress
+cover_image: "https://images.unsplash.com/photo-1588777930357-fb171e43f7ae?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Noralí Nayla | https://unsplash.com/@noralinayla"
 ---
 
 # France: how cities are changing urban transport

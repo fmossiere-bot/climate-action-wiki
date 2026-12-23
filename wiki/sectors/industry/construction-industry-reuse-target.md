@@ -16,6 +16,8 @@ related:
   - bio-based-resins-composites
   - The incredible environmental properties of Bamboo
   - What is the Circular Economy
+cover_image: "https://images.unsplash.com/photo-1611906622516-be9a76360430?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Troy Mortier | https://unsplash.com/@troyscanon"
 ---
 
 > **Editorial summary:** Reuse (as opposed to recycling) is emerging as one of the most concrete ways for French construction to cut its carbon footprint. Ademe estimates a **30–40% cut** is achievable if doors, tiles, sanitary ware, panels and other elements are taken straight from demolition sites and refitted into new projects. This page files the original own-research write-up on the topic, drawing on Ecologie360 (2025) and covering the Blanchemaille project in Roubaix, Engie's new head office, RE2020 policy support, and the practical bottlenecks (insurance, certification, supply/demand matching). It sits alongside [Cement and Concrete: A Hidden Climate Problem](../industry/Cement and Concrete - A Hidden Climate Problem.md), [Bio-based resins and composites](../industry/bio-based-resins-composites.md), and the [Bamboo for construction update](../../solutions/nature-based-solutions/The incredible environmental properties of Bamboo.md).

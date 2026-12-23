@@ -10,6 +10,8 @@ for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Technologie - Carbon removal is a growing field, but it is still far from the scale needed to make a real difference. This article looks at four examples of companies and research projects working on it, using very different approaches. Terra Fertilis uses biochar to store carbon in soil while improving its health. Silicate, an Irish start-up, spreads cement dust on farmland to trigger natural mineral absorption of CO2. Heirloom Carbon pulls CO2 directly from the air using processed limestone. A separate research team is developing an electrically charged mist to capture carbon from power plant emissions. Each approach has promise, and each has limits.
+cover_image: "https://images.unsplash.com/photo-1593429474506-005c2cbebbfe?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Nick Page | https://unsplash.com/@nickpage"
 ---
 
 

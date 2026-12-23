@@ -10,7 +10,8 @@ for: both
 sources: ["New Scientist, Alec Luhn, 8 June 2026; Ecological Solutions and Evidence, Hanna Rae Martens et al., DOI: 10.1002/2688-8319.70259"]
 created: 2026-06-28
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1545209575-704d1434f9cd?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Mariana Proença | https://unsplash.com/@marianaproenca"
 summary: "solar farm, peatland, rewetted peat, peatland restoration, biodiversity, bird species, Wattmanufactur, Germany, agrivoltaics, peatland PV, photovoltaics, carbon store, drained peat, greenhouse gas, carbon emissions, meadow pipit, wetland birds, Greifswald, Hanna Rae Martens, Catherine Waite, Cambridge, triple win, energy generation, habitat restoration, carbon sequestration, UK peatland, German peatland"
 related:
   - The importance of Wetlands

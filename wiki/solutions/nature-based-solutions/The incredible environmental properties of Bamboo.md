@@ -15,6 +15,8 @@ related:
   - Cement and Concrete - A Hidden Climate Problem
   - bio-based-resins-composites
   - bamboo-construction-guardian-2026
+cover_image: "https://images.unsplash.com/photo-1583642037383-861ac716c3f0?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "enkuu smile | https://unsplash.com/@enkuu"
 ---
 # Summary
 Bamboo plantations do a lot for the land around them. Their wide-spreading underground stems hold the soil, which reduces erosion and stops sediment washing into streams and rivers. Fallen leaves carpet the ground and cut evaporation. The hollow stems hold water into the dry season, which keeps the surrounding air more humid. Dense bamboo can even catch water droplets from fog.

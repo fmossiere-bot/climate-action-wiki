@@ -12,6 +12,8 @@ subject: []
 kind: example
 place: [france]
 for: both
+cover_image: "https://images.unsplash.com/photo-1646151067116-80a86e5eee69?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Polina Zimenkova | https://unsplash.com/@polina8952"
 ---
 Reinventing chocolate through fermentation
 

@@ -10,7 +10,8 @@ for: both
 sources: ["Own research by Fabien Mossière"]
 created: 2026-06-12
 updated: 2026-08-26
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1769981281734-4d8cf9fe7b75?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kamilla Isalieva | https://unsplash.com/@kamillaisalieva"
 summary: Patagonia, Yvon Chouinard, company ownership transfer, One Percent for the Planet, organic cotton, repair culture, Don't Buy This Jacket, national monuments Utah, Trump lawsuit, climate activism, outdoor industry, greenwashing criticism, circular fashion, anti-consumerism, B Corp, purpose-driven business, clothing brand, pitons, climbing, Fitz Roy, Earth as shareholder
 related:
   - Greenwashing

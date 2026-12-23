@@ -15,6 +15,8 @@ related:
   - FACTS about Solar Energy
   - FACTS about Wind Energy
   - jean-marc-jancovici
+cover_image: "https://images.unsplash.com/photo-1610028290816-5d937a395a49?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Andrey Metelev | https://unsplash.com/@metelevan"
 ---
 
 # Energy 101: Technical and Quantitative Basics

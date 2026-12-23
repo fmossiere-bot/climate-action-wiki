@@ -15,6 +15,8 @@ related:
   - Decarbonising Aviation and Shipping
   - First Cargo ship running on BioMethanol
   - Powering Ships with a kite
+cover_image: "https://images.unsplash.com/photo-1571244222371-0b0b60f3c92b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Diego Fernandez | https://unsplash.com/@diegitane"
 ---
 
 # Long-Haul Shipping

@@ -14,6 +14,8 @@ related:
   - Emissions and the Global Carbon Cycle
   - Methane emissions role in Global Warming
   - What is Climate Change
+cover_image: "https://images.unsplash.com/photo-1633271295947-548e0b4db5ea?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "michelle mirabell | https://unsplash.com/@michellemirabell"
 ---
 
 # Global Warming Potential Explained: Why Methane Punches Above Its Weight

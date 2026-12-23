@@ -10,6 +10,8 @@ for: both
 created: 2024-06-01
 updated: 2026-10-28
 summary: "sustainable aviation fuel, SAF, aviation decarbonisation, hydrothermal liquefaction, HTL, food waste, biofuel, feedstock, HEFA, cooking oil, corn ethanol, synthetic fuel, e-fuel, solar SAF, Synhelion, blending, ASTM, EU ReFuelEU, UK SAF mandate, land use, lifecycle analysis, negative carbon emissions, University of Illinois, Yuanhui Zhang, Nature Sustainability, carbon footprint, aviation emissions"
+cover_image: "https://images.unsplash.com/photo-1562368370-cff10978a647?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kevin Hackert | https://unsplash.com/@kevin_hackert"
 ---
 
 

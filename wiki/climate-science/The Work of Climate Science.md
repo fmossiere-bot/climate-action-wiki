@@ -14,6 +14,8 @@ related:
   - What is Climate Change
   - IPCC 10 findings 2023
   - Cool Roofs - A Simple Idea with a Surprisingly Large Impact
+cover_image: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "NASA | https://unsplash.com/@nasa"
 ---
 
 # The Work of Climate Science: Observation, Statistics and Models

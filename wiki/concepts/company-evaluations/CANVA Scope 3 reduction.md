@@ -13,6 +13,8 @@ summary: Canva, Scope 3 emissions, print suppliers, Watershed, Virtual Power Pur
 related:
   - What is ESG?
   - Greenwashing
+cover_image: "https://images.unsplash.com/photo-1758876201660-103984519266?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Vitaly Gariev | https://unsplash.com/@silverkblack"
 ---
 
 *Source: [Watershed, Canva case study](https://watershed.com/en-GB/customers/canva)*

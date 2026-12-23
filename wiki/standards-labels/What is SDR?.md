@@ -10,6 +10,8 @@ for: work
 created: 2025-06-01
 updated: 2026-10-28
 summary: "The UK's Sustainability Disclosure Requirements (SDR) are the FCA's framework to reduce greenwashing in investment products. A broad anti-greenwashing rule applies to all FCA-regulated firms, while four voluntary labels and entity-level sustainability reports apply mainly to asset managers, phased in between 2024 and December 2026 depending on firm size. SDR does not yet extend to non-financial companies: mandatory reporting for listed companies against UK Sustainability Reporting Standards is proposed from January 2027, and rules for private companies are still under consultation. The FCA's February 2026 review found improving but still inconsistent compliance with labelling criteria."
+cover_image: "https://images.unsplash.com/photo-1707157284454-553ef0a4ed0d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jakub Żerdzicki | https://unsplash.com/@jakubzerdzicki"
 ---
 
 The UK's Sustainability Disclosure Requirements (SDR) are the Financial Conduct Authority's response to a long-running problem in sustainable investing: too many products sold as "green", "ESG" or "sustainable" with very little behind the label. SDR is not a certification like the Gold Standard or FSC, and it is not a broad corporate reporting law like the EU's CSRD. It is a set of rules for financial services, aimed first at asset managers and the products they sell. Wider corporate reporting is still some way off.

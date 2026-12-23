@@ -10,7 +10,8 @@ for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1607197109166-3ab4ee4b468f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ernest Ojeh | https://unsplash.com/@namzo"
 summary: "charging network, charge points, National Grid, grid capacity, 20 nuclear plants claim, off peak charging, home charging, 50000 charge points, 300000 target, IEA, charging infrastructure growth, EV sales growth"
 claim_id: ev-infrastructure
 verdict: false

@@ -14,6 +14,8 @@ related:
   - Sustainable Aviation Fuel -  A Necessary but Complicated Solution
   - FACTS about Clean & GREEN Hydrogen
   - hydrogen-planes-contrails-newscientist-2026
+cover_image: "https://images.unsplash.com/photo-1660369207758-5728707560d3?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Sven Piper | https://unsplash.com/@svenpiper"
 ---
 
 # Sustainable Flights with Hydrogen

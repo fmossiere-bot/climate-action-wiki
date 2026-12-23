@@ -17,6 +17,8 @@ related:
   - FACTS about Wind Energy
   - Facts about Air Travel
   - FACTS about Plastic
+cover_image: "https://images.unsplash.com/photo-1498092651296-641e88c3b057?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Andrik Langfield | https://unsplash.com/@andriklangfield"
 ---
 
 # Bio-Based Resins: Wood-Derived Composites That Beat Fossil Equivalents

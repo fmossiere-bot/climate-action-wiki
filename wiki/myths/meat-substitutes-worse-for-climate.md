@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1546441471-c81f0586d0a9?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Filip Mishevski | https://unsplash.com/@filip_mishevski"
 summary: meat substitutes carbon footprint, Impossible Beyond Meat Quorn tofu peas, 10x lower than pork, much lower than beef lamb, lab-grown meat similar to chicken, best beef vs substitutes, plant vs animal protein per 100g, lifecycle whole supply chain, clean electricity improves, Hannah Ritchie, unfounded lab-grown 25x claim
 claim_id: meat-substitutes-worse-for-climate
 verdict: false

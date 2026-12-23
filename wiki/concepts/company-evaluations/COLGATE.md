@@ -14,6 +14,8 @@ related:
   - Greenwashing
   - Greenwashing lawsuits on the rise
   - FACTS about Circular Economy
+cover_image: "https://images.unsplash.com/photo-1637251393207-6c870eaca402?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Teslariu Mihai | https://unsplash.com/@mihaiteslariu0"
 ---
 
 ## Some facts about Colgate-Palmolive

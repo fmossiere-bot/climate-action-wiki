@@ -17,6 +17,8 @@ related:
   - cop17-biodiversity-yerevan-2026
   - refarm-wicklow-farmer-nature-thejournal-2026
   - hedgerow-management-farmers-journal-2026
+cover_image: "https://images.unsplash.com/photo-1777954171968-d16c55746a5a?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "panpan ma | https://unsplash.com/@mymphoebe"
 ---
 # Ireland and invasive species: a bureaucratic paralysis
 

@@ -12,7 +12,8 @@ sources:
   - IEA, Global EV Outlook 2024 (charging infrastructure)
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1594535182308-8ffefbb661e1?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Michael Marais | https://unsplash.com/@michael_marais"
 summary: EV chargers, charger anxiety, 41% drivers want parity with petrol stations, 1 million new public chargers a year, EU charging tripled in three years, 10 EVs per public charger global average, 88 New Zealand vs 3 South Korea, charging speed matters, home charging 70% homes UK garage, 30% city EV drivers, Shell oil companies installing chargers, dense cities and rural areas, Hannah Ritchie
 claim_id: not-enough-ev-chargers
 verdict: mostly-false

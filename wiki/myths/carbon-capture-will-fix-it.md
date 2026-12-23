@@ -12,7 +12,8 @@ sources:
   - Oxford University Smith School, cost of CCS pathways
 created: 2026-07-28
 updated: 2026-11-22
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1650668013755-9434dfd0f067?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Etienne Girardet | https://unsplash.com/@etiennegirardet"
 summary: CCS, carbon capture and storage, Hannah Ritchie, 45 sites, 0.1% of global emissions, 149 projects, 100 cancelled, 80% US CCS projects failed, cement steel fertiliser 15% emissions, Oxford CCS pathways, $1 trillion per year cost, gas with CCS, silver bullet, delay decarbonisation, fossil fuel industry profits, $4 trillion 2022 profits, $100 per tonne, DAC direct air capture, novel carbon removal 0.002 billion tonnes, DAC over $1,000 per tonne, Jonathan Foley, predatory delay
 claim_id: carbon-capture-will-fix-it
 verdict: mostly-false

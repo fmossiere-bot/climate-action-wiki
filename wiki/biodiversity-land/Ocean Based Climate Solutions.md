@@ -16,6 +16,8 @@ related:
   - mangrove-forests-recovery
   - The importance of Wetlands
   - amoc-collapse-carbon
+cover_image: "https://images.unsplash.com/photo-1518837695005-2083093ee35b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Matt Hardy | https://unsplash.com/@matthardy"
 ---
 
 # Ocean-Based Climate Solutions

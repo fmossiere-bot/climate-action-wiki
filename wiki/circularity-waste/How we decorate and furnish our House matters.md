@@ -10,6 +10,8 @@ for: home
 created: 2025-06-01
 updated: 2026-10-28
 summary: "> 6.6% of the household Carbon Footprint is linked to the furniture, painting and so on that we use inside our houses. When we think about our carbon footprint at home, we usually focus on heating, electricity, or the car. But a less obvious part of it comes from what is actually inside our homes: the furniture, the paint on the walls, the floor under our feet, the cushions and curtains around us. All of these products need to be made, transported, and eventually thrown away, and each of those steps has an environmental cost."
+cover_image: "https://images.unsplash.com/photo-1760516476528-bfa65002547a?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "mdreza jalali | https://unsplash.com/@mdrezajalali"
 ---
 
 > 6.6% of the household Carbon Footprint is linked to the furniture, painting and so on that we use inside our houses

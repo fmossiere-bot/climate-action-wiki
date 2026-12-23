@@ -12,6 +12,8 @@ updated: 2026-10-28
 summary: carbon accounting, GHG Protocol, Scope 1 emissions, Scope 2 emissions, Scope 3 emissions, direct emissions, indirect emissions, natural gas classification, on-premises fuel combustion, UCD course notes, corporate emissions reporting
 related:
   - What is ESG?
+cover_image: "https://images.unsplash.com/photo-1578776349090-de61da00ff1a?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Alex Simpson | https://unsplash.com/@m_simpsan"
 ---
 
 # About Carbon Accounting and GHG Scopes

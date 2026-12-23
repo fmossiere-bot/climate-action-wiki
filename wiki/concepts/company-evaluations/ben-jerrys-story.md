@@ -12,7 +12,8 @@ sources:
   - Zero, Bloomberg Green podcast, interview with Ben Cohen
 created: 2026-08-26
 updated: 2026-08-26
-cover_image:
+cover_image: "https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Lama Roscu | https://unsplash.com/@lamaroscu"
 summary: Ben and Jerry's, Ben Cohen, Jerry Greenfield, Unilever, Magnum Ice Cream Company, Free Ben and Jerry's campaign, independent board of directors, social mission, B Corporation, steward ownership, dairy emissions, non-dairy ice cream, Caring Dairy programme, greenwashing, corporate activism, occupied West Bank, Palestine, Gaza, boycott, shareholder capitalism, Vermont, Pillsbury Doughboy campaign, values-led business
 related:
   - patagonia-story

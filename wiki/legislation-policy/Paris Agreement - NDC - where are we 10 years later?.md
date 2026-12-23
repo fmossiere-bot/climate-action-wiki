@@ -17,6 +17,8 @@ related:
   - unfccc-paris-progress-reports-2026
   - emissions-gap-2026-five-lessons-decoder
   - cop31-antalya-2026
+cover_image: "https://images.unsplash.com/photo-1583265266785-aab9e443ee68?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Fabien Maurin | https://unsplash.com/@fabienmaurin"
 ---
 
 # Paris Agreement - NDC - Where Are We 10 Years Later?

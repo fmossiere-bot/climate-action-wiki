@@ -15,6 +15,8 @@ related:
   - FACTS About Fossil Fuel (Oil and Gaz) Industry
   - The Energy Supercycle is Unstoppable
   - positive-tipping-points
+cover_image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "American Public Power Association | https://unsplash.com/@publicpowerorg"
 ---
 
 # Renewables on Track to Overtake Coal

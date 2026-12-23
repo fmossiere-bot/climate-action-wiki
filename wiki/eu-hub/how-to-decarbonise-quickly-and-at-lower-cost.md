@@ -10,7 +10,8 @@ for: both
 sources: ["Écologie 360, Christophe Doré, Comment décarboner vite et à moindre coût", "Christian Gollier and François-Xavier Oliveau, Décarboner plus, dépenser moins, Écologie & Solutions, October 2026. https://ecologie-solutions.fr"]
 created: 2026-12-21
 updated: 2026-12-21
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1608179675969-6cef76642777?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kin Li | https://unsplash.com/@kinli"
 summary: abatement cost, cost per tonne of CO2 avoided, Christian Gollier, François-Xavier Oliveau, Écologie & Solutions think tank, Christophe Doré, France climate policy, electric cars, heat pumps, oil boilers, subsidies, rules and bans, insulation, co-benefits, health, economic independence, 110 km/h motorway speed limit, Paris-Toulouse train versus plane, value of travel time, holiday homes
 related:
   - decarboner-plus-depenser-moins-gollier-oliveau-2026
@@ -26,11 +27,9 @@ related:
 
 > [!info] Source
 > - **Magazine:** Écologie 360
-> - **Issue and page:** not shown on the screenshot
 > - **Original title:** Comment décarboner vite et à moindre coût
 > - **Author:** Christophe Doré
 > - **Report discussed:** Christian Gollier and François-Xavier Oliveau, "Décarboner plus, dépenser moins", Écologie & Solutions, October 2026
-> - **Photo credit:** Presse
 
 **Doing more for the climate with the means we have. This is the main idea of the report by Christian Gollier and François-Xavier Oliveau, from the think tank Écologie & Solutions.**
 
@@ -57,24 +56,4 @@ Another point to watch: some insulation works avoid little CO2, even though they
 *Christophe Doré*
 
 > **To download**
-> Christian Gollier and François-Xavier Oliveau, "Décarboner plus, dépenser moins" ("Decarbonise more, spend less"), Écologie & Solutions, October 2026. (A QR code links to the report.)
-
----
-
-## Photo captions
-
-1. The cover of the report: "Écologie & Solutions 01. Décarboner plus, dépenser moins." Photo: Presse.
-
----
-
-## Notes
-
-- **Abatement cost** ("coût d'abattement") is usually given in euros per tonne of CO2 avoided. It can be negative when the savings over the years are bigger than the cost, which means the action saves money as well as carbon. The article does not give the actual figures. They are in the report.
-- **The full report is already in the vault:** `raw/papers/261021_E&S_rapport-01_web-pap(1).pdf`.
-- **"Voiture thermique"** means a car with a combustion engine (petrol or diesel). It appears here as "petrol or diesel car".
-- **110 km/h:** the normal speed limit on French motorways is 130 km/h. Lowering it to 110 km/h is an idea that comes back often in the French debate.
-- **Paris to Toulouse** is one of the busiest domestic air routes in France. The train takes several hours longer than the flight, which is why the value given to travel time changes the result so much.
-- **Groupe de réflexion** means a think tank. Écologie & Solutions is the think tank linked to the magazine, and this report is number 01 of its series.
-- **Christian Gollier** is a well-known French economist working on climate economics (Toulouse School of Economics).
-- **"Souveraineté économique"** literally means "economic sovereignty". I used "economic independence", which is simpler.
-- **Co-benefits** are the good effects of an action other than cutting CO2, for example better health or comfort.
+> Christian Gollier and François-Xavier Oliveau, "Décarboner plus, dépenser moins" ("Decarbonise more, spend less"), Écologie & Solutions, October 2026.

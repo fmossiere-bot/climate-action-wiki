@@ -16,6 +16,8 @@ related:
   - Jet Fuel from Captured CO2
   - Sustainable FLighs with Hydrogen
   - Efficient Aviation
+cover_image: "https://images.unsplash.com/photo-1569629743817-70d8db6c323b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "John McArthur | https://unsplash.com/@snowjam"
 ---
 
 ## 2026 Update: The Industry Admits the 2050 Target Is Slipping

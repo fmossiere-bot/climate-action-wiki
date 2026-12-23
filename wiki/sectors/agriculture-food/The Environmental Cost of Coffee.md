@@ -10,6 +10,8 @@ for: both
 created: 2025-06-01
 updated: 2026-10-28
 summary: "Coffee is one of the most consumed drinks in the world, and its environmental footprint is larger than most people realise. Global coffee consumption **has been increasing steadily for almost 30 years**. With a daily average consumption of 2.7 cups of coffee per person, coffee is now Canada’s most popular drink. It is estimated that **around 2.25 billion cups of coffee are consumed daily worldwide**.The problems run from the farm to the cup: water use, greenhouse gas emissions, deforestation, and now a growing vulnerability to climate change that threatens production in key regions. The good news is that small changes in how you brew and consume coffee can make a real difference.Coffee production is becoming more difficult as a result of Climate Change, Impact on Water resources, Impact on GHG, What do I drink, What was used for the study, What about Moka Pot coffee, The Nestle LCA for Nespresso Capsules, Key differences with the study above, Other Research"
+cover_image: "https://images.unsplash.com/photo-1626402679707-b248aa61e5ff?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Dang Cong | https://unsplash.com/@dangcong"
 ---
 
 ### Summary

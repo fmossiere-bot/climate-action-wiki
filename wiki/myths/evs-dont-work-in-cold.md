@@ -12,7 +12,8 @@ sources:
   - Norwegian Automobile Federation (NAF), 50-car winter range test
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1763994625128-86d0d5fffb24?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Pablo Sanchez Cuesta | https://unsplash.com/@pablo_saancheezz"
 summary: EV cold weather, 10 to 20% range drop winter, NAF 50 cars test, Tesla Model Y 11% loss, Skoda Enyaq iV80 32% loss, fast charging 37 vs 33 minutes, US 5% of trips over 50 km, Norway Sweden Denmark Finland Iceland high EV adoption, heat pumps, pre-heat battery, cold range labelling, Hannah Ritchie
 claim_id: evs-dont-work-in-cold
 verdict: mostly-false

@@ -10,6 +10,8 @@ for: both
 created: 2025-06-01
 updated: 2026-10-28
 summary: The Marine Stewardship Council (MSC) is a non-profit that certifies wild seafood fisheries against a set of environmental sustainability standards covering fish stock health, ecosystem impact, and fisheries management. Its distinctive blue label appears on over 20,000 products worldwide. Certification is carried out by independent third-party auditors, not the MSC itself, and involves scoring across 28 performance indicators. Fisheries are audited annually and must recertify every five years. The MSC label does not cover social conditions or carbon footprint, and has faced some criticism over conflicts of interest. It remains the most widely recognised and adopted standard for sustainable wild-catch seafood globally.
+cover_image: "https://images.unsplash.com/photo-1627862079351-7bcdcba0c1f1?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Eddie Mark Blair | https://unsplash.com/@blaireddieau"
 ---
 
 If you pick up a packet of fish in a supermarket and see a small blue label with a fish on it, that is the [MSC certification](https://www.msc.org). Here is what it guarantees, and what it does not.

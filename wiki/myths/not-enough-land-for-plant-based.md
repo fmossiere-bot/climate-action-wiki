@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1620053835579-c97b606e18f9?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Lisa Summerour | https://unsplash.com/@lsummerour"
 summary: plant-based diets land use, 4 billion hectares current vs 1 billion vegan 75% drop, three-quarters farmland for livestock, two-thirds grazing land unarable, only half cereals for humans, 75% soybeans animal feed, tofu 7% of soy, cow 3 calories out of 100 in, pig 9, chicken 13, meat substitute alternatives, precision fermentation, Savor Foods lab fats, Hannah Ritchie
 claim_id: not-enough-land-for-plant-based
 verdict: false

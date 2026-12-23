@@ -16,6 +16,8 @@ related:
   - The Economics of Climate Change and Carbon Pricing
   - Climate Change Isn't Fair
   - guardian-extreme-weather-qa-watts-niranjan-2026
+cover_image: "https://images.unsplash.com/photo-1596518433611-6f099bf4be3c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Miles Burke | https://unsplash.com/@milesb"
 ---
 
 # FACTS about Degrowth

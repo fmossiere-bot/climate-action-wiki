@@ -13,7 +13,8 @@ sources:
   - Yale Program on Climate Change Communication
 created: 2026-07-28
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1552799446-159ba9523315?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Li-An Lim | https://unsplash.com/@li_anlim"
 summary: public support climate action, pluralistic ignorance, 86% humans causing climate change, 89% want more political action, 74% US join international action, 93% EU serious problem, 62% to 97% government not doing enough, Americans underestimate support, majority illusion, climate communication, Hannah Ritchie, silent majority, doom media, solutions journalism
 claim_id: not-enough-public-support
 verdict: false

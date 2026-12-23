@@ -17,6 +17,8 @@ related:
   - europe-negotiators-walk-away-forbes-2026
   - unep-hidden-assets-climate-clean-air-2026
   - FACTS on EVERYTHING - Under the Sky we Make
+cover_image: "https://images.unsplash.com/photo-1768207450151-30c0bf8e8091?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kamil | https://unsplash.com/@kamil916"
 ---
 
 # The Economics of Climate Change and Carbon Pricing

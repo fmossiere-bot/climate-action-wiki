@@ -16,6 +16,8 @@ related:
   - The Environmental Impact of Digital Activities
   - IRELAND Data Centre Dilemna
   - GOOGLE Emissions
+cover_image: "https://images.unsplash.com/photo-1739036868260-c26b292cd85d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Igor Omilaev | https://unsplash.com/@omilaev"
 ---
 
 # FACTS about AI, Emissions Impacts and Mitigation Potential

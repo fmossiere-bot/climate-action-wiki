@@ -15,6 +15,8 @@ related:
   - the-unstoppable-rise-of-low-carbon-cement
   - plasma-cement-microwave-anthropocene-2026
   - concrete-industry-environmental-impact
+cover_image: "https://images.unsplash.com/photo-1685464197144-790d716b8649?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Mélyna Côté | https://unsplash.com/@laptiteminimaliste"
 ---
 
 # Alternative Cement: Project Drawdown 32

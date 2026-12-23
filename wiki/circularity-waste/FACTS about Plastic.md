@@ -10,6 +10,8 @@ for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: Global plastic production has grown from 2 million tonnes in 1950 to around 460 million tonnes in 2019, with only around 9% ever recycled. An estimated 10 to 12 million tonnes enter the ocean each year, and plastic-related chemicals are now linked to hundreds of thousands of deaths worldwide. A 2023 UNEP roadmap suggests an 80% cut in pollution is possible by 2040 through reduction, reuse and recycling reform, but a global treaty remains stalled amid heavy industry lobbying. Meanwhile, companies such as Notpla, Novoloop, The Ocean Cleanup and Ireland's Trifol Resources are developing practical alternatives and cleanup technologies.
+cover_image: "https://images.unsplash.com/photo-1706612204508-d48772f8731b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Naja Bertolt Jensen | https://unsplash.com/@naja_bertolt_jensen"
 ---
 
 ## Key facts 

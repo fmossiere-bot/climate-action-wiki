@@ -10,7 +10,8 @@ for: both
 sources: ["ScienceDirect, employment effects of energy spending. https://www.sciencedirect.com/science/article/abs/pii/S026499931630709X", "Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Christopher Burns | https://unsplash.com/@christopher__burns"
 summary: "green jobs, just transition, employment, fossil fuel jobs, retraining, regional investment, 7.49 jobs per million, 2.65 jobs, Boston Consulting Group, FactCheck.org, EV manufacturing jobs, refinery towns, energy efficiency jobs"
 claim_id: green-jobs
 verdict: mostly-false

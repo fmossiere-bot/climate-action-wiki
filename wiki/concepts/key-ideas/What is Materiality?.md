@@ -14,6 +14,8 @@ related:
   - What is ESG?
   - What is CSRD?
   - Why Reporting - Investors want companies to focus on ESG
+cover_image: "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Romain Dancre | https://unsplash.com/@romaindancre"
 ---
 
 # What is Materiality?

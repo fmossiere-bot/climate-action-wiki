@@ -10,7 +10,8 @@ for: both
 sources: ["New Scientist, wealthy environmentalists. https://www.newscientist.com/", "Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12"]
 created: 2026-07-27
 updated: 2026-12-04
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1713988653932-ef9909a7962a?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Dmitrii E. | https://unsplash.com/@dmitriielj"
 summary: "individual action, carbon footprint, BP 2004, personal responsibility, systemic change, social tipping point, 25% threshold, pension, banking, voting, behaviour contagion, norms, 100 companies claim, New Scientist, Tim Lenton Positive Tipping Points, first follower, Greta Thunberg, diets and social contagion, nudging"
 claim_id: individual-action-pointless
 verdict: incomplete

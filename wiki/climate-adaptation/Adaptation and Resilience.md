@@ -17,6 +17,8 @@ related:
   - la-stormwater-capture-el-nino-guardian-2026
   - Ireland Climate Adaptation
   - climate-change-and-health
+cover_image: "https://images.unsplash.com/photo-1508175688576-0c076b47b5b5?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Yulian Alexeyev | https://unsplash.com/@dev_qube"
 ---
 Climate change is already here. Carbon dioxide in the atmosphere is at record levels, and changing weather patterns can be seen everywhere. Floods are more frequent, droughts last longer, and heatwaves break records season after season.
 

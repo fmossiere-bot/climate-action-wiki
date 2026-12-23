@@ -16,6 +16,8 @@ summary: |-
   Food waste is one of the less visible but most significant parts of the climate problem. Around 30 percent of all food produced globally is wasted each year, according to WRAP, the UK based resource and waste charity. At the same time, food loss and waste are responsible for 8 to 10 percent of global greenhouse gas emissions, roughly five times the emissions from the entire aviation sector, according to figures from the UN and the IPCC. This waste happens while hundreds of millions of people worldwide still face hunger or food insecurity.
 
   Reducing food waste is therefore one of the more direct actions individuals can take against climate change, alongside its clear link to food justice. This is the space that chef and content creator Martyn Odell, known online as Lagom Chef, has built his brand around.
+cover_image: "https://images.unsplash.com/photo-1562571708-527276a391ac?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kim Deachul | https://unsplash.com/@wiaone72"
 ---
 
 

@@ -12,7 +12,8 @@ sources:
   - Maersk, 18 methanol ships announcement
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1619941400844-ec5ef7495cb8?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "willy wo | https://unsplash.com/@willywo"
 summary: aviation shipping decarbonisation, 2-3% global emissions each, contrails, aviation doubled since 1990, 40% of shipping is fossil fuels, Norway 60 electric ferries 100 km limit, green methanol $320-720 vs $250 fossil, biofuel 250-300 million tonnes vegetable oil impossible, hydrogen aviation 4000 TWh 15-20% of world electricity, frequent flyer tax, private jets, Maersk 18 methanol ships, Hannah Ritchie
 claim_id: flying-shipping-hopeless
 verdict: mostly-false

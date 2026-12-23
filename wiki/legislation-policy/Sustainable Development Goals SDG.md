@@ -13,6 +13,8 @@ summary: Sustainable Development Goals, SDGs, Global Goals, United Nations, 2030
 related:
   - What is CSRD?
   - What is ESG?
+cover_image: "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "NASA | https://unsplash.com/@nasa"
 ---
 
 # The Sustainable Development Goals (SDGs)

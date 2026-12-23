@@ -16,6 +16,8 @@ related:
   - carbon-impacts-tracer-conversation-2026
   - afp-climate-litigation-desk-ccnow-2026
   - Greenwashing
+cover_image: "https://images.unsplash.com/photo-1678532685208-54acdd41187d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Michael Pointner | https://unsplash.com/@pino_rumbero"
 ---
 
 

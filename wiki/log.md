@@ -2948,3 +2948,10 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 
 ## [2026-12-22] maintenance | Jean-Marc Jancovici
 - `wiki/concepts/key-ideas/jean-marc-jancovici.md`: removed the internal section "Why this matters for our Sustainability Workshops".
+
+## [2026-12-22] maintenance | Import notes removed
+- 9 imported articles: removed the closing "Notes" sections (glossary and import remarks) and the "not shown on the screenshot" lines. Open point before removal: in `wiki/biodiversity-land/the-twilight-of-a-glacier.md`, 260 hectares, 8.4 hectares, "ten years", 850,000 people and two names were hard to read in the source and still need checking against the magazine.
+- `mauritius-island-challenges.md`, `vineyards-adapting-fast.md`: removed "Gap check" remarks. `Companies and Communities Driving Sustainability.md`: removed a remark about screenshots.
+
+## [2026-12-22] maintenance | Photo captions removed
+- 6 imported articles: removed the "Photo captions" sections, since the photos are not on the pages.

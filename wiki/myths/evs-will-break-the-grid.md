@@ -12,7 +12,8 @@ sources:
   - UK National Grid, Future Energy Scenarios
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1617886322207-6f504e7472c5?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Michael Fousert | https://unsplash.com/@michaelfousert"
 summary: EV grid impact, 33 million UK cars, 20 miles per day average, 230 GW theoretical peak vs 60 GW actual peak, 25 to 29% peak rise if all cars electric, 40% including vans and lorries, UK 300 TWh 2005 400 TWh, smart charging, vehicle-to-grid V2G Germany Netherlands, Norway charging spread, off-peak tariffs, Texas grid Hannah Ritchie
 claim_id: evs-will-break-the-grid
 verdict: false

@@ -13,6 +13,8 @@ summary: pollution, air pollution, chemical pollution, land and soil pollution, 
 related:
   - Digital Transformation for Sustainable Development
   - Digital Sustainability for Biodiversity Action
+cover_image: "https://images.unsplash.com/flagged/photo-1572213426852-0e4ed8f41ff6?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Antoine GIRET | https://unsplash.com/@antoinegiret"
 ---
 
 # Digital Sustainability for Pollution Action

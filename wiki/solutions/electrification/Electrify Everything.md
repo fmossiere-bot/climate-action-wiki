@@ -17,6 +17,8 @@ related:
   - FACTS about Plastic
   - Decarbonising Aviation and Shipping
   - cop31-antalya-2026
+cover_image: "https://images.unsplash.com/photo-1606901900840-f3dba75bcd47?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Yuan Yang | https://unsplash.com/@jack_young022"
 ---
 
 # Electrify Everything

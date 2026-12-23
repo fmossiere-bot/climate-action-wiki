@@ -13,6 +13,8 @@ summary: carbon stock, carbon budget, 1.5 degree target, net-zero, bathtub metap
 related:
   - Emissions and the Global Carbon Cycle
   - Carbon Emission FACTS
+cover_image: "https://images.unsplash.com/photo-1466094899371-97b327dff551?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Mathyas Kurmann | https://unsplash.com/@mathyaskurmann"
 ---
 
 # Carbon Emissions and the Carbon Cycle

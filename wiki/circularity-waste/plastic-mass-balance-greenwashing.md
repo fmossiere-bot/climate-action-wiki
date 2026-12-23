@@ -17,6 +17,8 @@ related:
   - Greenwashing
   - Greenwashing lawsuits on the rise
   - fossil-fuel-banking
+cover_image: "https://images.unsplash.com/photo-1721622248541-001da7c67fbe?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "engin akyurt | https://unsplash.com/@enginakyurt"
 ---
 
 # The 'Recycled' Plastic That Isn't: Mass-Balance Accounting and the Pyrolysis Loophole

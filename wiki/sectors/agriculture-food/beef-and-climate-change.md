@@ -17,6 +17,8 @@ related:
   - Why Eating Less Meat Is One of the Most Powerful Things You Can Do for the Climate
   - lab-grown-meat
   - 6 Ways to Reduce Methane from Agriculture
+cover_image: "https://images.unsplash.com/photo-1620811004671-40b81b6f6978?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Gilles DETOT | https://unsplash.com/@gdetot"
 ---
 
 # Beef and Climate Change: Six Questions, Answered Plainly

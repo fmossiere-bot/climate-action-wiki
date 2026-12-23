@@ -10,7 +10,8 @@ for: both
 sources: ["Écologie 360, Olivier Martocq, n° 18, page 80, L'île laboratoire"]
 created: 2026-12-03
 updated: 2026-12-04
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1629215833533-32d13b7be56b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Benjamin L. Jones | https://unsplash.com/@boardshortsben"
 summary: Paul Ricard Oceanographic Institute, Île des Embiez, Var, Mediterranean, Paul Ricard, Alain Bombard, marine biology, sustainable aquaculture, fish feed, fish meal, microalgae, zooplankton, artemia brine shrimps, live prey, noble pen shell Pinna nobilis, parasite, Étang de Thau, seahorses Hippocampus guttulatus, endangered species, captive breeding, habitat restoration, dusky grouper
 related:
   - The Ocean - a key climate ally
@@ -31,7 +32,6 @@ related:
 > - **Section:** Biology
 > - **Original title:** L'île laboratoire
 > - **Author:** Olivier Martocq
-> - **Photo credits:** Delphine Prévot; Fanny Witkowski; Aurélie Vion; Institut océanographique Paul Ricard
 
 **BIOLOGY. In 1966, Paul Ricard and Alain Bombard set up the oceanographic institute to study and protect the Mediterranean. Sixty years later, the goals have not changed, and the means used have adapted to new challenges. A guided visit.**
 
@@ -54,25 +54,3 @@ Other tanks hold noble pen shells. This protected bivalve shellfish has been wip
 But that is not always the answer. Seahorses have disappeared from the French Mediterranean coast, and the team knows how to breed them. Even so, Robert Bunet insists that a working habitat has to come first: "Knowing how to breed and raise a species is not enough to give it back its place in the sea. We would rather restore the habitats, so that the populations then come back by themselves."
 
 *Olivier Martocq*
-
----
-
-## Photo captions
-
-1. Noble pen shell (*Pinna nobilis*).
-2. Pilgrim sea slug (*Cratena peregrina*).
-3. Dusky grouper (*Epinephelus marginatus*).
-4. Long-snouted seahorse (*Hippocampus guttulatus*).
-
-The large opening photo is credited to Delphine Prévot. Photos 1 to 4 are credited to Fanny Witkowski, Aurélie Vion and the Institut océanographique Paul Ricard (the PDF does not say which photo is by whom).
-
----
-
-## Notes
-
-- **Reading order fixed.** The PDF copy had two paragraphs swapped and a sentence cut in half ("Rien de tape-à-l'œil pour ... la plateforme de recherche"). I joined them back up. No text seems to be missing.
-- **Grande nacre** is the noble pen shell (*Pinna nobilis*), a large Mediterranean shellfish that is now critically endangered after a parasite killed most of them from 2016.
-- **Artémias** are brine shrimps, also sold as "sea monkeys". I kept "artemia" in brackets, as it is the usual name in fish farming.
-- **Étang de Thau** is a large salt-water lagoon near Sète, in Occitanie.
-- **Paul Ricard** founded the Ricard drinks company. **Alain Bombard** was a French doctor and biologist, known for crossing the Atlantic alone in a small boat in 1952.
-- The species names in the captions are the usual English names; the Latin names are as printed.

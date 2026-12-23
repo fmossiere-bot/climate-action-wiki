@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
 updated: 2026-12-04
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1659291456824-ba2a01b9fc95?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Wim van 't Einde | https://unsplash.com/@wimvanteinde"
 summary: renewables mining, coal 30x more than renewables, 100x more than nuclear, gas 125000 tonnes per TWh, ore concentration copper 0.6%, 25-50 million tonnes minerals for clean tech by 2040, silver efficiency doubled 5 years, fossil fuels ongoing extraction, one-off vs continuous, EV vs petrol lifetime materials, mineral recycling, Hannah Ritchie
 claim_id: renewables-more-mining
 verdict: false

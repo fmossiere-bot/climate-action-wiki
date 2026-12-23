@@ -14,6 +14,8 @@ related:
   - The Environmental Impact of Car Tyres
   - smaller-evs-better
   - Electrify Everything
+cover_image: "https://images.unsplash.com/photo-1763543007050-4dac73ffc67f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "smart-me AG | https://unsplash.com/@smartmemarketing"
 ---
 
 # Car Life Cycle Emissions: EV vs Combustion

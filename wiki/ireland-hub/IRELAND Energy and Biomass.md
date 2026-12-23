@@ -13,6 +13,8 @@ summary: Ireland peat-fired power stations, Edenderry power plant, peatland rest
 related:
   - FACTS about Biomass
   - IRELAND Wind Energy
+cover_image: "https://images.unsplash.com/photo-1513936024644-50689b4bcb5c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Oliver Paaske | https://unsplash.com/@photolli"
 ---
 
 # Ireland Energy and Biomass

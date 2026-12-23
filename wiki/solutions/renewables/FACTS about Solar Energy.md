@@ -15,6 +15,8 @@ related:
   - FACTS about NUCLEAR energy
   - FACTS about Wind Energy
   - positive-tipping-points
+cover_image: "https://images.unsplash.com/photo-1545209463-e2825498edbf?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Mariana Proença | https://unsplash.com/@marianaproenca"
 ---
 
 # Facts about Solar Energy

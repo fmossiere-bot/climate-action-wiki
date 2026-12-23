@@ -14,6 +14,8 @@ related:
   - Greenwashing
   - What is ESG?
   - The Environmental Impact of the FASHION industry
+cover_image: "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Joseph Barrientos | https://unsplash.com/@jbcreate_"
 ---
 
 Source: Green Digest. https://www.greendigest.co/p/nike-environmental-and-social-impact

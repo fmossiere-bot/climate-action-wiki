@@ -13,6 +13,8 @@ summary: Stena Line, ferry industry, IMO 2023 GHG strategy, net-zero 2050, e-met
 related:
   - Greenwashing
   - What is ESG?
+cover_image: "https://images.unsplash.com/photo-1791563037320-37287be57bbd?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Squids Z | https://unsplash.com/@squids93"
 ---
 
 ## The industry backdrop: IMO targets

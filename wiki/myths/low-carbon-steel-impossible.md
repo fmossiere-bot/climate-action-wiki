@@ -13,7 +13,8 @@ sources:
   - Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12
 created: 2026-07-30
 updated: 2026-12-04
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1600684249816-38cdfcf95c17?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ant Rozetsky | https://unsplash.com/@rozetsky"
 summary: low-carbon steel, 7% global emissions, 0.8 tonnes coal per tonne steel, hydrogen replaces coke, 4 MWh per tonne green steel, 5200 TWh global 1/5 of world electricity, 25% cost premium tiny finished product impact, house $400 offshore wind 0.5-2%, H2 Green Steel Sweden, Boston Metal Microsoft, ArcelorMittal Spain, electric arc furnace scrap, Hannah Ritchie, Tim Lenton Positive Tipping Points, HYBRIT, Pilbara, steel lock-in, Carbon Border Adjustment Mechanism, SteelZero, Contracts for Difference for green steel
 claim_id: low-carbon-steel-impossible
 verdict: false

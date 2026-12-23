@@ -16,6 +16,8 @@ related:
   - Wet-Bulb explained
   - carbon-impacts-tracer-conversation-2026
   - climate-change-and-health
+cover_image: "https://images.unsplash.com/photo-1657069345471-c54f2432b79c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Wes Warren | https://unsplash.com/@wcwarren"
 ---
 
 # Local Impact and Extreme Events Attribution: When Climate Change Hits Home

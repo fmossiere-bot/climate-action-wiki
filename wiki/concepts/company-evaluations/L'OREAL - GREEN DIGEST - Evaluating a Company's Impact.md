@@ -14,6 +14,8 @@ related:
   - Greenwashing
   - What is ESG?
   - FACTS about Circular Economy
+cover_image: "https://images.unsplash.com/photo-1636740599648-ae84f705fc2e?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Benjamin Ngo | https://unsplash.com/@benjamin_ngo"
 ---
 
 *Source: Green Digest, "Evaluating a Company's Impact: The Case of L'Oréal". https://www.greendigest.co/p/evaluating-a-company-s-impact-the-case-of-l-or-al*

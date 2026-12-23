@@ -13,6 +13,8 @@ summary: Climate TRACE, Al Gore, satellite emissions monitoring, artificial inte
 related:
   - IRELAND Real-time Emission data with Climate Trace
   - Emission Gap Report 2024 - UNEP
+cover_image: "https://images.unsplash.com/photo-1708738793054-32b71e3fc822?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kevin Stadnyk | https://unsplash.com/@obruta"
 ---
 
 # Climate TRACE: Real-time Emissions Data Goes Live

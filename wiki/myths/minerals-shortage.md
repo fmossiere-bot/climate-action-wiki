@@ -10,7 +10,8 @@ for: both
 sources: ["MIT Technology Review, busting materials myths. https://www.technologyreview.com/2023/02/02/1067641/busting-myths-about-materials-and-renewable-energy/", "IEA, critical minerals in clean energy transitions. https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/executive-summary"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1664578872549-f317015591f1?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ivan Bandura | https://unsplash.com/@unstable_affliction"
 summary: "critical minerals, lithium, copper, cobalt, nickel, Energy Transitions Commission, geological reserves, IEA, mineral demand 2030, 30 million tonnes, 15 billion tonnes fossil fuels, Joule study, recycling, resource scarcity"
 claim_id: minerals-shortage
 verdict: false

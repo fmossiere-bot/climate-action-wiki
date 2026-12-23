@@ -14,6 +14,8 @@ summary: cigarette butts, cigarette filters, cellulose acetate microplastics, 13
 related:
   - record-hot-ocean-el-nino-2026
   - the-island-laboratory
+cover_image: "https://images.unsplash.com/photo-1565886728200-9cb348e92978?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Brian Yurasits | https://unsplash.com/@brian_yurasits"
 ---
 
 # Cigarette Butts and Their Impact on Marine Environments

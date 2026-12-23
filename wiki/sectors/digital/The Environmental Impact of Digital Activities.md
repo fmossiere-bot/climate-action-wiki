@@ -16,6 +16,8 @@ related:
   - Carbon Footprint of an iPhone
   - The Environmental Impact of Bitcoin
   - ai-data-centre-energy-crisis
+cover_image: "https://images.unsplash.com/photo-1629757509637-7c99379d6d26?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Clay Banks | https://unsplash.com/@claybanks"
 ---
 
 # The Environmental Impact of Digital Activities

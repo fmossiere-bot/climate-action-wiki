@@ -10,7 +10,8 @@ for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1678903434882-d8bc7782b953?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Mohamed Elwaid | https://unsplash.com/@waidshots"
 summary: "hydrogen car, fuel cell, e-fuels, synthetic petrol, energy efficiency, IPCC, aviation fuel, shipping fuel, 72000 hydrogen vehicles, 26 million EVs, three times more energy, 53% higher emissions, thermodynamics"
 claim_id: ev-hydrogen-efuels
 verdict: false

@@ -10,7 +10,8 @@ for: both
 sources: ["UN Climate Mythbusters. https://www.un.org/en/climatechange/science/mythbusters", "WRI, ocean warming (2026). https://www.wri.org/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1777047023742-1607aeb1a5bb?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "NASA | https://unsplash.com/@nasa"
 summary: "natural climate change, ice ages, Milankovitch cycles, orbital forcing, volcanic activity, solar output, medieval warm period, attribution, rate of warming, the pause, ocean heat content, WRI, 91% of excess heat"
 claim_id: climate-always-changed
 verdict: incomplete

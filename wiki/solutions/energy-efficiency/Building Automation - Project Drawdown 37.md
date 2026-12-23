@@ -13,6 +13,8 @@ summary: building automation systems, BAS, centralised control systems, heating 
 related:
   - Net-Zero Buildings
   - Cool Roofs - A Simple Idea with a Surprisingly Large Impact
+cover_image: "https://images.unsplash.com/photo-1636569608385-58efc32690ea?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Sean | https://unsplash.com/@paus_d_"
 ---
 
 # Building Automation: Project Drawdown 37

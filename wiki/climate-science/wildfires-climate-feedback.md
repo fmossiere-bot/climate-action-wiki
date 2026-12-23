@@ -17,6 +17,8 @@ related:
   - The importance of Wetlands
   - amoc-collapse-carbon
   - Local Impact and Extreme Events Attribution
+cover_image: "https://images.unsplash.com/photo-1602980045360-d94be60e4775?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Malachi Brooks | https://unsplash.com/@mebrooks01"
 ---
 
 # Wildfires as a Climate Feedback

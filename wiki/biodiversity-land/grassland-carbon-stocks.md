@@ -17,6 +17,8 @@ related:
   - The importance of Wetlands
   - mangrove-forests-recovery
   - The importance of Hedgerows
+cover_image: "https://images.unsplash.com/photo-1627476443745-da1ab0c86a7d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Rida Fatima | https://unsplash.com/@ridashahid"
 ---
 
 # Grassland carbon stocks: the overlooked climate ally

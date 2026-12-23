@@ -10,7 +10,8 @@ for: both
 sources: ["Our World in Data, CO2 emissions. https://ourworldindata.org/co2-emissions"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1674606071893-2a9023075f70?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Manny Becerra | https://unsplash.com/@mannyb"
 summary: "China emissions, per capita emissions, cumulative emissions, historical responsibility, coal plants, solar installation, wind installation, manufacturing, Our World in Data, 30% of global CO2, whataboutism, small emitters"
 claim_id: china-emits-more
 verdict: incomplete

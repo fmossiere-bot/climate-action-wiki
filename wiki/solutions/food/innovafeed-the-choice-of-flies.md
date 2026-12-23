@@ -26,11 +26,9 @@ related:
 
 > [!info] Source
 > - **Magazine:** Écologie 360
-> - **Issue:** not shown on the screenshot
 > - **Page:** 45 (November-December 2026)
 > - **Original title:** Innovafeed, le choix des mouches
 > - **Author:** V.F. (initials only)
-> - **Photo credit:** Innovafeed
 > - **Website:** innovafeed.com
 
 **This company farms the larvae of the black soldier fly to produce meal for fish farms.**
@@ -46,27 +44,3 @@ World leader in its field, Innovafeed also gets its strength from where it is lo
 In its factory, Innovafeed raises the insects in rooms 15 to 30 metres high, where the temperature and humidity recreate a tropical climate. The meal produced is sold to fish farms in France, but also to customers across Europe, in Latin America and soon in Asia. With its 250 employees, the company is also exploring another market: food for dogs and cats. It also produces insect oil, whose antibacterial properties are used in feed products for poultry and pigs. This oil can also replace palm oil, in washing powder for example. As for the larvae's droppings, they are sold as organic fertiliser. All this thanks to an insect weighing only 50 milligrams.
 
 *V.F.*
-
----
-
-## Photo captions
-
-1. A scientist looking at a sample under a microscope in a laboratory. Photo: Innovafeed.
-2. Black soldier fly and samples of proteins taken from the larvae of the insect farmed by Innovafeed. Photo: Innovafeed.
-
----
-
-## Notes
-
-- **"Farine"** literally means "flour". For animal feed, the usual English word is **meal** (as in "fish meal" or "insect meal"): a dry powder made from ground-up animals or insects.
-- **"Ressources halieutiques"** means wild fish and seafood stocks. A lot of fish meal and fish oil used in fish farming comes from small wild fish like anchovies and sardines, which is the paradox the article points to.
-- **Krill** are small sea crustaceans, not fish, but they are also caught to make feed.
-- **The Somme** is a department in northern France, in the Hauts-de-France region.
-- **Hermetia illucens** is the Latin (scientific) name of the black soldier fly. The adult fly does not eat, so all the feeding happens at the larva stage.
-- **"Amidonnerie"** is a starch plant: a factory that extracts starch from crops like wheat or maize. Its by-products are used here as insect feed.
-- **"Effluents"** here means "waste water": the liquid waste coming out of the starch plant.
-- **"Cercle vertueux"** (virtuous circle) appears here as "circular model", since the point is that waste from one site becomes a resource for another (circular economy).
-- **"Lessive"** means "washing powder" (laundry detergent).
-- The 70 to 90% carbon figure is the company's own claim, quoted by the co-founder. The article does not give a source for it.
-- The first photo has no caption in the magazine. The short description above is mine.
-- The issue number is not visible on the screenshot. Other articles from the November-December 2026 issue are marked n° 18, so it is probably the same issue. Check against the printed copy.

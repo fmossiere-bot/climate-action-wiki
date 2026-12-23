@@ -16,6 +16,8 @@ summary: AMOC, Atlantic Meridional Overturning Circulation, Gulf Stream, ocean c
 related:
   - Ocean Based Climate Solutions
   - Global Impact of Climate Change
+cover_image: "https://images.unsplash.com/photo-1488278905738-514111aa236c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ant Rozetsky | https://unsplash.com/@rozetsky"
 ---
 
 # AMOC Collapse and Carbon Release

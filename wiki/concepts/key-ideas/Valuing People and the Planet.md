@@ -12,6 +12,8 @@ updated: 2026-10-28
 summary: Sarvodaya Shramadana movement Sri Lanka, Dr A.T. Ariyaratne, Green New Deal United States, Alexandria Ocasio-Cortez, Costa Rica sustainable development, carbon neutrality, petrol tax reforestation, forest coverage recovery, Doughnut Economics, Kate Raworth, Doughnut Economics Action Lab, planetary boundaries, Rockstrom 2009, ecological overshoot, social foundation, GDP growth critique, wellbeing economy, degrowth
 related:
   - live-good-life-planetary-boundaries
+cover_image: "https://images.unsplash.com/photo-1625005576665-a429a0b490f5?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kevin Dunlap | https://unsplash.com/@kevinadunlap"
 ---
 
 # Valuing People and the Planet: Four Models of Development Beyond GDP

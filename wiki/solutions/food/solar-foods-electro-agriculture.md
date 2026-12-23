@@ -17,6 +17,8 @@ related:
   - meat-substitutes-worse-for-climate
   - meat-substitutes-too-expensive
   - france-biomethane-boom
+cover_image: "https://images.unsplash.com/photo-1658298775754-5839ffd434cc?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Soren H | https://unsplash.com/@hosoren"
 ---
 
 # Solar foods and electro-agriculture: making food directly from electricity

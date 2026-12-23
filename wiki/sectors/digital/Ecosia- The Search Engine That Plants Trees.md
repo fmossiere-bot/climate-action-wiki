@@ -10,7 +10,8 @@ for: both
 sources: ["ecosia.org", "Good Good Good, Kamrin Baker, 11 December 2025. https://www.goodgoodgood.co/articles/nobel-prize-in-climate-and-planetary-health-ecosia"]
 created: 2026-06-05
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1597868165956-03a6827955b1?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jonathan Kemper | https://unsplash.com/@jupp"
 summary: Ecosia, search engine, Christian Kroll, tree planting, reforestation, renewable energy, Berlin, privacy, carbon negative, Microsoft Bing, native trees, Madagascar, Brazil, Togo, Uganda, Mali, 250 million trees, climate action, Nobel Prize, Climate Nobel Prize, Climate and Planetary Health Nobel, Nobel Foundation, endowment, Luisa Neubauer, Claudia Kemfert, climate recognition, climatenobelprize.org
 ---
 **What is Ecosia?**

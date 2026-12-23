@@ -12,6 +12,8 @@ updated: 2026-10-28
 summary: |-
   The specific of INDIA, What about the USA, A quick word on CHINA, Electricity Efficiency, Solar Panels, Wind Turbine, Source of Clean Energy, Biomass, Nuclear, Hydropower, Storage, Hydrogen as a Storage solution, Energy Access isn’t equal, Stop Subsidising Fossil Fuel, Renewable energy creates jobs, The Global Power sector has nearly reached Peak GHG Emissions, Wind farms and Solar, consumes 11x, 39% of electricity.
   Cleaning up electricity generation is the single most important step in the energy transition. The good news is that progress is real: clean energy reached nearly 41% of the global electricity mix in 2024, and in 2025, renewables overtook coal in global electricity generation for the first time in over a century. Solar and wind are growing at record pace, with over 4 terawatts of combined capacity now installed worldwide. But the speed is still not enough. To stay within 1.5 degrees of warming, we need to triple the current pace of deployment by 2030, while making sure the transition is fair and reaches every part of the world.
+cover_image: "https://images.unsplash.com/photo-1675116731363-c17d957f3444?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Zac Wolff | https://unsplash.com/@zacwolff"
 ---
 Electricity generation is still the largest single source of carbon emissions in the world, responsible for around 40% of the total. That makes cleaning up how we produce electricity the most important lever we have in the energy sector. There is no credible path to net zero without it.
 

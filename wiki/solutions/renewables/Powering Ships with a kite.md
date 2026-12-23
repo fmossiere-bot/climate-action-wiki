@@ -12,6 +12,8 @@ updated: 2026-10-28
 summary: wind-assisted shipping, kite propulsion, Airseas, Pyxis Ocean, Seakite, Beyond the Sea, Team for the Planet, shipping emissions, sails, rotors, France, Bordeaux, maritime decarbonisation
 related:
   - First Cargo ship running on BioMethanol
+cover_image: "https://images.unsplash.com/photo-1609203599090-1bea00d207b9?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Big Dodzy | https://unsplash.com/@bigdodzy"
 ---
 
 # Powering Ships with a Kite

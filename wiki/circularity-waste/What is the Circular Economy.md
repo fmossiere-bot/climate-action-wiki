@@ -10,6 +10,8 @@ for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: The circular economy offers an alternative to the linear model of take, make, dispose, keeping products and materials in use for as long as possible. It is a central pillar of the EU's climate strategy, yet progress has been slow. The EU's circularity rate stood at just 12.2% in 2024, against a 2030 target of 24%. New legislation, including the Right to Repair Directive, rules on textile and food waste, and the forthcoming Circular Economy Act, is pushing the transition forward. But financing gaps, uneven progress across member states, and persistent reliance on linear models mean the hard work is still ahead.
+cover_image: "https://images.unsplash.com/photo-1653406384710-08688ec6b979?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Killari Hotaru | https://unsplash.com/@killari_hotaru"
 ---
 We use more than the planet can regenerate. Each year, Earth Overshoot Day marks the date when humanity has used up more natural resources than the Earth can renew in twelve months. In 2024, that date fell on 1 August. For the rest of the year, we are living on borrowed resources.
 

@@ -13,6 +13,8 @@ summary: Climate TRACE, Al Gore, real-time emissions monitoring, satellite data,
 related:
   - The Al-Gore CLIMATE TRACE is live
   - IRELAND Transport Emissions
+cover_image: "https://images.unsplash.com/photo-1446776709462-d6b525c57bd3?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "NASA | https://unsplash.com/@nasa"
 ---
 
 # Ireland Real-Time Emission Data with Climate Trace

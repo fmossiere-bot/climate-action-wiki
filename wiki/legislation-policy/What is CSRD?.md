@@ -14,6 +14,8 @@ related:
   - What is CSDDD
   - What is ESG?
   - Sustainable Development Goals SDG
+cover_image: "https://images.unsplash.com/photo-1594810205183-18a8b0ce6c13?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Guillaume Périgois | https://unsplash.com/@guillaumeperigois"
 ---
 
 # What is CSRD? The EU Corporate Sustainability Reporting Directive

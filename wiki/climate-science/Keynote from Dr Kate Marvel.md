@@ -13,6 +13,8 @@ summary: Kate Marvel, cloud feedback, water vapour evaporation, climate sensitiv
 related:
   - Global Impact of Climate Change
   - The Work of Climate Science
+cover_image: "https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Billy Huynh | https://unsplash.com/@billy_huy"
 ---
 
 # Keynote: Dr Kate Marvel on Clouds and Climate Uncertainty

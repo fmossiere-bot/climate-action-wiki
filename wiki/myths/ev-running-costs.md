@@ -10,7 +10,8 @@ for: home
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1671782584185-1300064c5289?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "JUICE | https://unsplash.com/@juice_world"
 summary: "EV running cost, fuel cost comparison, electricity price, off peak tariff, public rapid charging, Climate Change Committee, total cost of ownership, servicing cost, Carbon Brief, Norway, UK, India, China"
 claim_id: ev-running-costs
 verdict: false

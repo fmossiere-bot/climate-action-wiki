@@ -14,7 +14,8 @@ sources:
   - UNSCEAR (2008, 2018)
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1630142897004-54134a9b0afb?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Lukáš Lehotský | https://unsplash.com/@llehotsky"
 summary: nuclear safety, deaths per TWh, coal 25 to 33 nuclear 0.1 solar wind 0.1, fossil fuels 4 to 8 million deaths per year air pollution, Chernobyl 300 to 500 deaths, Fukushima 2314 deaths mostly evacuation, Three Mile Island zero deaths, perception gap, headline events vs quiet daily harm, Hannah Ritchie
 claim_id: nuclear-too-dangerous
 verdict: false

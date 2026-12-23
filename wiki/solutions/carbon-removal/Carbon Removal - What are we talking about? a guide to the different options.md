@@ -14,6 +14,8 @@ related:
   - carbon-removal-reckless-foley-drawdown-2026
   - carbon-capture-will-fix-it
   - un-overshoot-2.8c-newscientist-2026
+cover_image: "https://images.unsplash.com/photo-1526025202335-cf944dc3f799?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "zhang kaiyv | https://unsplash.com/@zhangkaiyv"
 ---
 
 

@@ -11,7 +11,8 @@ sources:
   - Seaqual Initiative. https://www.seaqual.org/the-problem/
 created: 2026-06-12
 updated: 2026-06-12
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1614847780743-f23203e89064?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Dave Robinson | https://unsplash.com/@redevo"
 summary: Seaqual, marine plastic, upcycled plastic, ocean plastic, recycled polyester, rPET, fishing nets, polyamide, circular fashion, LCA, life cycle assessment, Spain, Mediterranean, Antex, Textil Santanderina, Ecoalf, supply chain, DNA tracer, GRS, Oeko-Tex, textile-to-textile, chemical recycling, microplastics, blue economy, seabed, fishermen, take-back, circular economy, fashion industry
 related:
   - FACTS about Plastic

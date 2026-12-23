@@ -17,6 +17,8 @@ related:
   - The rise of the batteries
   - ariana-mine-santander
   - home-cooling-heatwaves
+cover_image: "https://images.unsplash.com/photo-1777226807153-f73e2b74506c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Iker Merodio | https://unsplash.com/@ikermerodio"
 ---
 
 # Smaller EVs Are Better: Why Bigger Batteries Undermine the Transition

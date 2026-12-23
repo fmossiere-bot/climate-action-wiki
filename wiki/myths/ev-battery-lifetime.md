@@ -10,7 +10,8 @@ for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1671782298320-5f4fe4ded064?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "JUICE | https://unsplash.com/@juice_world"
 summary: "EV battery life, battery degradation, range loss, Recurrent Motors, 15000 EVs studied, 1.5% replacement rate, 100000 miles, eight year warranty, Nissan Leaf, battery second life, grid storage, lithium recovery"
 claim_id: ev-battery-lifetime
 verdict: false

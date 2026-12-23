@@ -12,7 +12,8 @@ sources:
   - Nesta, heat pump adoption survey
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1776860150272-653efc74193c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "alpha innotec | https://unsplash.com/@alpha_innotec"
 summary: heat pumps cost, £12000 install vs £2750 gas boiler, £7500 UK grant, £2000 net gap, electricity 4x gas UK, COP 3 breakeven, UK average COP 2.9, US Europe South Korea Japan savings, Octopus OVO heat pump tariffs half heating bill, lifetime cheaper than gas boiler, fuel poverty, energy tax reform, Hannah Ritchie
 claim_id: heat-pumps-too-expensive
 verdict: mostly-false

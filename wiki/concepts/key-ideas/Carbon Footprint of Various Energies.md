@@ -14,6 +14,8 @@ related:
   - Space necessary for the various Energy Sources
   - The Energy Supercycle is Unstoppable
   - Renewable on Track to overtake Coal
+cover_image: "https://images.unsplash.com/photo-1727806920040-b527d46221cd?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Johannes Heel | https://unsplash.com/@j_heel"
 ---
 
 # Carbon Footprint of Various Energies

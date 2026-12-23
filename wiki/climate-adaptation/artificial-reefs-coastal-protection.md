@@ -17,6 +17,8 @@ related:
   - Ocean Based Climate Solutions
   - dublin-sea-rise-emissions-2026
   - solomon-siren-kale-island-smithsonian-2026
+cover_image: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Hiroko Yoshii | https://unsplash.com/@hiro0718"
 ---
 
 # Artificial Reefs for Coastal Protection and Marine Biodiversity

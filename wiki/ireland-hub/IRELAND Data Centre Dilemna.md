@@ -13,6 +13,8 @@ summary: data centres, digital infrastructure, hyperscale, AWS, Microsoft, Googl
 related:
   - IRELAND Energy Systems
   - IRELAND Emissions, Climate Plans
+cover_image: "https://images.unsplash.com/photo-1594915440248-1e419eba6611?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kirill Sh | https://unsplash.com/@kirill2020"
 ---
 
 # Ireland's Data Centre Dilemma

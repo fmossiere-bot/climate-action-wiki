@@ -10,6 +10,8 @@ for: both
 created: 2023-11-01
 updated: 2026-10-28
 summary: "Climate change is not only an environmental crisis. It is a financial one. The World Economic Forum ranks climate-related failures among the top global risks of the next decade, and the numbers back that up. The Swiss Re Institute estimates the global economy could lose up to 18% of GDP by 2050 if warming continues unchecked. Climate risk takes two main forms: physical risk, from the direct damage caused by floods, droughts, and extreme weather, and transition risk, from the financial disruption that occurs as economies move away from fossil fuels. Both are already materialising. Insured losses from natural disasters reached 115 billion dollars in 2022, well above the ten-year average. Meanwhile, trillions of dollars in fossil fuel assets face the prospect of losing their value as clean energy becomes cheaper and climate policy tightens. Despite this, the world's 60 largest banks provided 673 billion dollars in fossil fuel financing in 2022 alone. This article examines both types of risk, the sectors most exposed, and the organisations working to bring greater transparency and accountability to climate risk in finance."
+cover_image: "https://images.unsplash.com/photo-1585143790814-b40d4b829e4a?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Napendra Singh | https://unsplash.com/@napender"
 ---
 ## Introduction
 

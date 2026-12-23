@@ -10,6 +10,8 @@ for: work
 created: 2025-09-01
 updated: 2026-10-28
 summary: Corporations can contribute significantly to Ireland’s and Irish farmers’ efforts to enhance biodiversity in through several impactful approaches like funding nature-positive farming, corporate biodiversity strategy, partnering with farmers and conservative groups, educating and advocating, Implementing Biodiversity-Friendly Land Management Practices and supporting Pollinator-Friendly Actions
+cover_image: "https://images.unsplash.com/photo-1511802269876-bf873cc7b2c5?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Aerial Nomad | https://unsplash.com/@aerialnomad"
 ---
 
 

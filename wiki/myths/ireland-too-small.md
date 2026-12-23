@@ -10,7 +10,8 @@ for: both
 sources: ["Irish Independent, Ireland data centre boom (Jun 2026). https://www.independent.ie/", "Guardian, Ireland data centre hidden tax (May 2026). https://www.theguardian.com/environment", "Climate Change Advisory Council, Annual Review 2026, Electricity, 14 October 2026. https://www.climatecouncil.ie/councilpublications/annualreviewandreport/CCAC-AR2026-2-electricity-final.pdf"]
 created: 2026-07-27
 updated: 2026-10-29
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1643330683233-ff2ac89b002c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Javier Miranda | https://unsplash.com/@nuvaproductions"
 summary: "Ireland emissions, per capita emissions, small country argument, data centres, EirGrid, 107 data centres, 1.3 GW, 31% of electricity 2034, household electricity bill, 360 euro, CRU, small emitters aggregate"
 claim_id: ireland-too-small
 verdict: incomplete

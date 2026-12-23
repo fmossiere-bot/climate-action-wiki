@@ -15,6 +15,8 @@ related:
   - Sustainable Aviation Fuel -  A Necessary but Complicated Solution
   - Sustainable FLighs with Hydrogen
   - The Economics of Climate Change and Carbon Pricing
+cover_image: "https://images.unsplash.com/photo-1625758476104-f2ed6c81248f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Vitor Monthay | https://unsplash.com/@vitormonthay"
 ---
 
 # Carbon Offsets: How They Work and Why They Often Fall Short

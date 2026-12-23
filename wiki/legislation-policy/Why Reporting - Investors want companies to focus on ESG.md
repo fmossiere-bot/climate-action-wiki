@@ -14,6 +14,8 @@ related:
   - What is CSRD?
   - Why Reporting is Important?
   - What is ESG?
+cover_image: "https://images.unsplash.com/photo-1614028674026-a65e31bfd27c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Tech Daily | https://unsplash.com/@techdailyca"
 ---
 
 # Why Investors Want Companies to Focus on ESG Reporting

@@ -16,6 +16,8 @@ related:
   - amoc-collapse-carbon
   - record-hot-ocean-el-nino-2026
   - state-of-the-climate-2026-carbonbrief
+cover_image: "https://images.unsplash.com/photo-1679729354919-2fe6201b1146?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Documerica | https://unsplash.com/@documerica"
 ---
 
 # Global Impact of Climate Change: 1.5°C, Tipping Points and What's Already Happening

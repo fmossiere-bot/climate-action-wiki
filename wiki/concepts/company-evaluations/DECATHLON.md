@@ -14,6 +14,8 @@ related:
   - FACTS about Circular Economy
   - Net-Zero target explained
   - The Environmental Impact of the FASHION industry
+cover_image: "https://images.unsplash.com/photo-1728532483490-708f6562b738?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Hannah Coleman | https://unsplash.com/@hvcoleman91"
 ---
 
 

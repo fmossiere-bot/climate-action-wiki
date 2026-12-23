@@ -17,6 +17,8 @@ related:
   - Net-Zero Buildings
   - unfccc-net-zero-recognition-eri-2026
   - SBTI - sbti-science-based-targets
+cover_image: "https://images.unsplash.com/photo-1543480907-070ccff6a667?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Thomas Galler | https://unsplash.com/@t_galler"
 ---
 
 # Net-Zero Target Explained

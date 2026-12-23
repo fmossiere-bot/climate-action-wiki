@@ -10,7 +10,8 @@ for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1666919643134-d97687c1826c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Hyundai Motor Group | https://unsplash.com/@hyundaimotorgroup"
 summary: "EV fire risk, battery fire, thermal runaway, Norway fire statistics, Swedish Civil Contingencies Agency, LASH FIRE, Fremantle Highway, car carrier fire, International Union of Marine Insurers, 30 per 100000, 5 per 100000, petrol car fires"
 claim_id: ev-fires
 verdict: false

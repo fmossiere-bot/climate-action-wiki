@@ -10,6 +10,8 @@ for: both
 created: 2025-06-01
 updated: 2026-10-28
 summary: B Corp certification is awarded by B Lab, a global non-profit, to companies that meet verified standards across governance, workers, community, environment, and customers. Companies must score at least 80 out of 200 on the B Impact Assessment, pass a verification review, and embed stakeholder accountability into their legal structure. Certification must be renewed every three years. Over 10,800 companies across 102 countries are now certified, including global brands such as Patagonia and Innocent Drinks. In Ireland, the movement has grown rapidly since its first certification in 2018, with over 90 companies now certified and state funding available to support the process through Enterprise Ireland.
+cover_image: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Dylan Gillis | https://unsplash.com/@mainermedia"
 ---
 [B Corp](https://www.bcorporation.net/en-us/certification/) has become one of the best-known marks of responsible business. This page looks at what being certified means, and who it is for.
 

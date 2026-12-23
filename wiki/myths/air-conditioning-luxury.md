@@ -12,7 +12,8 @@ sources:
   - IEA, Future of Cooling reports
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1601993198415-19d86ae28424?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jose Antonio Gallego Vázquez | https://unsplash.com/@joseantoniogall"
 summary: air conditioning demand, 2 billion AC units today 6 billion 2050, 3-4% of global GHG, 8% of world electricity, efficient AC halves demand, 3400 vs 6200 TWh 2050, India 45% peak demand risk, US 30% peak, humidity 50% of energy, fuel poverty cooling, heating causes 4x cooling emissions, solar aligns with cooling demand, Hannah Ritchie
 claim_id: air-conditioning-luxury
 verdict: false

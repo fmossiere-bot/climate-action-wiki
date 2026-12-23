@@ -10,6 +10,8 @@ for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: The Gold Standard is a carbon credit certification scheme founded in 2003 by WWF, run by a non-profit foundation in Geneva. It certifies projects such as renewable energy, clean cookstoves, forestry, and water access, requiring proof of additionality and measurable contributions to at least three UN Sustainable Development Goals. From 2026, its rules have tightened to align with the Paris Agreement. It is widely seen as one of the more rigorous carbon standards, though independent research has flagged over-crediting in some cookstove projects and additionality concerns in older renewable energy projects. Buyers should check individual projects rather than assume uniform quality.
+cover_image: "https://images.unsplash.com/photo-1661100545029-cc3fd140dbfa?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Blake Wisz | https://unsplash.com/@blakewisz"
 ---
 
 Carbon credits sold on the voluntary market vary a lot in quality, so the label on a project matters.

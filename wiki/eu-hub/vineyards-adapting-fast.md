@@ -17,6 +17,8 @@ related:
   - The importance of Hedgerows
   - france-biomethane-boom
   - record-hot-ocean-el-nino-2026
+cover_image: "https://images.unsplash.com/photo-1717240049346-b6a9f43f4e1c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Sue Winston | https://unsplash.com/@winniepix"
 ---
 
 > How French winegrowers are adapting to heatwaves, drought and a shifted calendar. From  agroforestry (Juliette Combe at Château Cheval Blanc planting 2,000 trees of 56 species), agrivoltaics (Sun'Agri's AI-controlled solar panels cutting watering 12-34% and keeping vines 3-5°C cooler), to the new "Vifa" grape varieties (Plaimont testing 39 varieties, with foreign imports like touriga nacional from Portugal and souvignier gris from Germany now approved in regional AOCs), and the northward march (Hauts-de-France, Brittany, Normandy now making wine, including the Pas-de-Calais vineyard of Antoine Bouin, 20km from Calais, aiming for 35,000 bottles by 2028).** The adaptation isn't optional: even northern France saw its first August harvest in Brittany in 2026.
@@ -43,8 +45,6 @@ But no project can simply be copied. The choice of trees depends on the local pl
 
 Bringing life back to the soil also means covering it with plants, which "limits erosion during heavy rain, lowers the soil temperature in a heatwave, helps water soak in, boosts microbe activity and captures carbon," explains Konrad Schreiber, a pioneer of this approach with his project La Belle Vigne, started in 2020 in the Beaujolais. He points out that "one tonne of straw digested by the soil releases 540 litres of water".
 
-> **Gap check:** page 65 ends with "pionnier de ..." and the next page starts with "... cette approche". The dots look like the magazine's "continued" marks, so the sentence reads as one. Nothing seems to be missing here.
-
 ## Under the shelter of mobile solar panels
 
 Against cold and heat, agrivoltaics has proved itself. Take the "shutters" from Sun'Agri, the French leader in solar solutions made for vineyards. Mobile solar panels, set 4 to 5 metres above the rows and controlled by AI, turn to shade the grapes when it is very hot, or, the other way round, let the light through during flowering.
@@ -61,8 +61,6 @@ A pioneer since 2003 with its ampelographic conservatory (a collection for the s
 
 Chosen because they resist disease and bad weather, these "new" grape varieties are called Vifa (varieties of interest for adaptation). They are now found "in every wine region", says Christian Paly, president of the AOC national committee at Inao (the French institute for origin and quality), which approves the rulebooks. "They can be local grape varieties brought back into use, varieties from other French regions or from French breeding, or foreign ones like touriga nacional and alvarinho from Portugal, nebbiolo from Italy, and souvignier gris from Germany."
 
-> **Gap check:** the SOLUTIONS page ends with "Ce peuvent être" ("They can be") and page 67 picks up with "des cépages locaux remis à l'honneur". It reads as one sentence, so nothing seems to be missing.
-
 Since 2019, the Bordeaux area has been testing ten Vifa varieties in red and white, including castets, touriga nacional, alvarinho and souvignier gris. The Rhône valley is testing xinomavro and marselan, the Loire valley floréal and souvignier gris, and even in Champagne, voltis is being tried. All these grape varieties are now part of the regional appellations.
 
 Adapting also happens underground. The rootstock, the root system the grape variety is grafted onto, decides how strong the vine is, how well it resists drought, and how well it can draw nutrients from the soil. Choosing new rootstocks means the roots can be adapted to drier soils, without changing the grape variety.
@@ -70,8 +68,6 @@ Adapting also happens underground. The rootstock, the root system the grape vari
 ## The call of the North
 
 Since the European Union freed up planting rights in 2016, vines are coming back to the north of France, where they were grown in the Middle Ages. It's true that the Hauts-de-France, Brittany and Normandy make up less than 0.1% of French vineyards, but these regions are gaining from the warming. They mostly make white and sparkling wine, from grape varieties like chardonnay, chenin and the German solaris, which ripen early and suit northern climates, where the ripening season is short.
-
-> **Gap check:** the left column ends with "moins de 0,1 %" and the next column starts with "du vignoble français". It follows on, nothing missing.
 
 Even so, these regions are not spared. "We can't keep up with the speed of climate change and its extremes. This year, for the first time, it is a real problem. More than a month without water, three heatwaves, a harvest in mid-August: that has never been seen in Brittany," says Aurélien Berthou, an agronomist and former wine adviser in Bordeaux, who planted his vines in Saint-Goustan (Morbihan) in 2022. "Even our northern vineyards are not safe any more. Climate change also means late spring frosts, or a lot of rain that encourages mildew and oidium (two fungal diseases). That is why we turn to resistant grape varieties, a safety net against a climate that is too uncertain."
 

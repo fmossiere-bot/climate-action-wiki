@@ -17,6 +17,8 @@ related:
   - the-unstoppable-rise-of-low-carbon-cement
   - Alternative Cement - Project Drawdown 32
   - low-carbon-cement-impossible
+cover_image: "https://images.unsplash.com/photo-1640101086894-7d70c3e70179?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Fons Heijnsbroek | https://unsplash.com/@fonsheijnsbroek_amsterdam_photos"
 ---
 
 Concrete is the most used material on Earth after water, and making it accounts for around 8% of global greenhouse gas emissions. Most of the problem lies with cement, its main ingredient. Making cement releases CO2 through a chemical reaction, on top of the emissions from the energy it uses. That makes it very hard to decarbonise.

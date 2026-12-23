@@ -20,6 +20,8 @@ related:
   - garden-climate-assessment-tool-guardian-2026
   - Adaptation and Resilience
   - dublin-sea-rise-emissions-2026
+cover_image: "https://images.unsplash.com/photo-1545276070-ec815f01c6ec?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Chris Gallagher | https://unsplash.com/@chriswebdog"
 ---
 # Climate Adaptation in Ireland
 

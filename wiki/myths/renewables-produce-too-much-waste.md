@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1515344905723-babc01aac23d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Zbynek Burival | https://unsplash.com/@zburival"
 summary: renewable waste, coal 89 kg per MWh vs solar 2 kg vs wind 0.2 kg, 25-year household comparison, coal ash mercury arsenic lead cadmium chromium, wind blades 80-85% recyclable, solar panels lead cadmium small, non-hazardous, Siemens recyclable blades, EU landfill ban proposals, aluminium glass recycling, Hannah Ritchie
 claim_id: renewables-produce-too-much-waste
 verdict: false

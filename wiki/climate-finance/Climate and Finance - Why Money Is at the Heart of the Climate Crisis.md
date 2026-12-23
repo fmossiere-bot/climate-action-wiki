@@ -17,6 +17,8 @@ related:
   - Is your Bank Is Funding Climate Change. Here Is What You Can Do About It.
   - Climate Change and Financial Risk - What Is at Stake
   - What is ESG?
+cover_image: "https://images.unsplash.com/photo-1586974710160-55f48f417990?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Dan Dennis | https://unsplash.com/@cameramandan83"
 ---
 ## Is Finance the Problem, the Solution, or Both?
 

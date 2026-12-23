@@ -14,6 +14,8 @@ related:
   - About Food and Farming
   - FACTS about Farming and Food production
   - beef-and-climate-change
+cover_image: "https://images.unsplash.com/photo-1596650499077-17bc92afd85f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jeana Bala | https://unsplash.com/@superfrenchlover"
 ---
 
 # Food Carbon Footprint: Does Food Mileage Really Matter?

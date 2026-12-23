@@ -12,7 +12,8 @@ sources:
   - Sam Dumitriu and Ben Hopkinson (Britain Remade), nuclear construction cost data
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1630142896875-d71a6ee6db03?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Lukáš Lehotský | https://unsplash.com/@llehotsky"
 summary: nuclear cost, US 1960s $1000 per kW, Vogtle $6000 per kW, South Korea £2.24 per MW, US £10.23 per MW, UK £9.42 per MW, five-fold cost gap, delays labour costs 80%, regulation changes, standardised design, small modular reactors, running cost low, firm backup for wind solar, Hannah Ritchie
 claim_id: nuclear-too-expensive
 verdict: mostly-false

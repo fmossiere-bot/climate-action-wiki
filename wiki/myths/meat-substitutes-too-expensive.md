@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1540432797114-187727adf19b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ella Olsson | https://unsplash.com/@ellaolsson"
 summary: meat substitutes cost, plant-based bacon burgers more expensive, chicken sausages mince overlap price UK supermarket, lab-grown meat cost fell 50000x since 2013, $10 to $100 per kg, precision fermentation, meat tax unpopular 1 in 5 UK, reallocate subsidies, regulatory approval Singapore US, Italy US states banned, Hannah Ritchie
 claim_id: meat-substitutes-too-expensive
 verdict: mostly-false

@@ -13,6 +13,8 @@ summary: solar irrigation, Chamwino Tanzania, mango farming, World Resources Ins
 related:
   - About Food and Farming
   - FACTS about Farming and Food production
+cover_image: "https://images.unsplash.com/photo-1488354028423-039ac1e23357?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ricardo Gomez Angel | https://unsplash.com/@rgaleriacom"
 ---
 
 # Some Positive Stories of Farming Adaptation

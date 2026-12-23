@@ -17,6 +17,8 @@ related:
   - home-cooling-heatwaves
   - Wet-Bulb explained
   - Glaciers in Retreat -  Facts, Risks, and What Can Be Done
+cover_image: "https://images.unsplash.com/photo-1566010503302-2564ae0d47b6?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "David Ballew | https://unsplash.com/@daveballew"
 ---
 
 # How the Jet Stream Makes Long European Heatwaves: Two Patterns Explained

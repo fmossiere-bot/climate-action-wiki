@@ -14,6 +14,8 @@ related:
   - First Cargo ship running on BioMethanol
   - Powering Ships with a kite
   - Decarbonising Aviation and Shipping
+cover_image: "https://images.unsplash.com/photo-1715198749916-3fab2a14074f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Hennie Stander | https://unsplash.com/@henniestander"
 ---
 
 # IMO Compromise Deal - Shipping Companies to Pay for Carbon Dioxide Produced by Vessels

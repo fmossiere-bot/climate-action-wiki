@@ -14,6 +14,8 @@ related:
   - Rice farming, a major Methane emitter, but with clear mitigating solutions
   - Methane emissions role in Global Warming
   - beef-and-climate-change
+cover_image: "https://images.unsplash.com/photo-1641062680671-fec389e4eeeb?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Paul .T | https://unsplash.com/@hooverpaul55"
 ---
 
 # 6 Ways to Reduce Methane from Agriculture

@@ -17,6 +17,8 @@ related:
   - The rise of the batteries
   - Decarbonising Aviation and Shipping
   - rail-diesel-to-electric-climate-drive-wbcsd
+cover_image: "https://images.unsplash.com/photo-1592844002373-a55ecd7af140?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Anirudh | https://unsplash.com/@underroot"
 ---
 
 # Decarbonising Trucking and Rail Freight

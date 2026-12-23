@@ -12,7 +12,8 @@ sources:
   - Gulf Oil, 33-country running-cost study
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1704475289650-6ab9fc4a0a5b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Zaptec | https://unsplash.com/@zaptec"
 summary: EV cost, running costs, 100 miles £6 vs £12-£18 petrol, £1000 annual saving, £10000 lifetime saving, upfront cost, price parity 2025 Citroën C4, second-hand EVs cheaper, BYD Seagull £10000, home vs public charging, £6 vs £16 vs £18, charging inequality, learning curve, tariffs on Chinese EVs, energy tax
 claim_id: evs-too-expensive
 verdict: mostly-false

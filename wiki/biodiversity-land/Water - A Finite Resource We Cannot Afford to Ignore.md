@@ -17,6 +17,8 @@ related:
   - IRELAND Water Usage and Water Management
   - Glaciers in Retreat -  Facts, Risks, and What Can Be Done
   - The importance of Wetlands
+cover_image: "https://images.unsplash.com/photo-1500332988905-1bf2a5733f63?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Vanessa Ochotorena | https://unsplash.com/@vanephoto"
 ---
 
 

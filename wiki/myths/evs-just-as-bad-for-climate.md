@@ -12,7 +12,8 @@ sources:
   - Transport & Environment, Battery electric vehicles lifecycle emissions
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1639302610362-4c86747e8680?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Eren Goldman | https://unsplash.com/@erengoldman"
 summary: EV carbon footprint, battery manufacturing carbon debt, lifecycle emissions, UK 66% less, Europe up to 70% less, US two thirds less, China 37 to 45% less, India nearly a third less, CATL 45% factory emissions cut, grid decarbonisation, walking cycling first, EV vs petrol whole life, Hannah Ritchie
 claim_id: evs-just-as-bad-for-climate
 verdict: false

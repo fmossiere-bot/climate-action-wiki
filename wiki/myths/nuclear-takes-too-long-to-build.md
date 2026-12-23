@@ -12,7 +12,8 @@ sources:
   - IEA, nuclear plant age and construction data
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1630142896898-428afa17ee36?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Lukáš Lehotský | https://unsplash.com/@llehotsky"
 summary: nuclear build time, Hinkley Point C 14 years, Flamanville 17 years, 600 plants since 1950, 80% under 10 years, 20% under 5 years, average 6 to 8 years, China South Korea 5 to 7 years, US EU plants over 30 years old, standardised design, small modular reactors SMR, Google data centres nuclear, Hannah Ritchie
 claim_id: nuclear-takes-too-long-to-build
 verdict: mostly-false

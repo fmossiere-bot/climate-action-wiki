@@ -10,7 +10,8 @@ for: both
 sources: ["New Scientist, Alec Luhn, from raw/papers/Wealthy people with environmental ideals are the biggest emitters.pdf"]
 created: 2026-06-11
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1549298385-f62e042575a8?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Anton Shuvalov | https://unsplash.com/@a8ka"
 summary: "carbon footprint, high income, environmental values, frequent flying, ecological footprint, behaviour change, policy vs attitude, Cambridge study, socioeconomic status, individual responsibility, aviation tax, degrowth, BP carbon footprint, environmentalists, emissions inequality, individual action vs system change"
 related:
   - Facts about Air Travel

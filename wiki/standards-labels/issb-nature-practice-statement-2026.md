@@ -17,6 +17,8 @@ related:
   - SBTI - sbti-science-based-targets
   - climate-finance/bp-shareholder-rebellion-2026
   - fossil-fuel-banking
+cover_image: "https://images.unsplash.com/flagged/photo-1559733404-9b79677fc959?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Loui Kiær | https://unsplash.com/@plutonicmedia"
 ---
 
 # ISSB Chooses a 'Practice Statement' Over a Mandatory Nature Standard: The 2026 Controversy

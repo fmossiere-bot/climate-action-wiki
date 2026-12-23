@@ -10,6 +10,8 @@ for: home
 created: 2026-06-01
 updated: 2026-12-22
 summary: Sustainability Commitment, ACCREDITATIONS, SOCIAL Search Perplexity, How does it compare to others, without additives or binders. WillowWarm is an Irish company selling biomass briquettes made from willow grown and processed in Ireland. Available in local shops around the country, the product markets itself as carbon neutral. It is worth looking at what that actually means in practice, and whether the claims hold up. Advertising Standards Authority ruling 2025, misleading green claims, manufacturing emissions, good for the environment claim, greenwashing.
+cover_image: "https://images.unsplash.com/photo-1598833775803-99eea89ad6a1?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "R.D. Smith | https://unsplash.com/@rd421"
 ---
 
 

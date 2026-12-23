@@ -19,6 +19,8 @@ related:
   - seaqual-ocean-plastic-fashion
   - plastic-mass-balance-greenwashing
   - What is the Circular Economy
+cover_image: "https://images.unsplash.com/photo-1540221652346-e5dd6b50f3e7?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Fujiphilm | https://unsplash.com/@fujiphilm"
 ---
 ## 1. Where the impact comes from
 

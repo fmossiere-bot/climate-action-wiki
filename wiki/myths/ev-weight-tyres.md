@@ -10,7 +10,8 @@ for: both
 sources: ["MIT Technology Review, huge EVs. https://www.technologyreview.com/2023/02/16/1068708/huge-evs-safety-climate/", "Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1753030148904-16130157a3e5?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Rob Wingate | https://unsplash.com/@robwingate"
 summary: "non-exhaust emissions, tyre wear, brake wear, particulate matter, PM2.5, regenerative braking, vehicle weight, Hummer EV, Toyota Corolla, 341 grams per mile, 269 grams per mile, SUV, air quality, road dust"
 claim_id: ev-weight-tyres
 verdict: incomplete

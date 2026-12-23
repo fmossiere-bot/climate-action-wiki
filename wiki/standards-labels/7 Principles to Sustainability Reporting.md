@@ -13,6 +13,8 @@ summary: |-
   Sustainability reporting has moved well beyond a voluntary exercise. Stakeholders across the board, from investors to employees to local communities, are holding companies accountable for their environmental and social impacts. According to the 2022 Edelman Trust Barometer, 58% of consumers buy or advocate for brands based on their beliefs and values, 60% choose employers the same way, 64% invest based on values, and 88% of institutional investors now subject ESG to the same scrutiny as financial performance.
 
   Getting sustainability reporting right matters. These 7 principles provide a practical framework for doing so.Principles: Stakeholder Engagement, Principles: COMPLETENESS, Principles: OPERATING CONTEXT, Principles: MATERIALITY, Principles: ALIGNMENT, Principles: BALANCE, Principles: EXTERNBAL ASSURANCE
+cover_image: "https://images.unsplash.com/photo-1681505504714-4ded1bc247e7?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Amina Atar | https://unsplash.com/@minaslens"
 ---
 
 Sustainability reporting is no longer something companies do only if they feel like it. Investors, employees and local communities are all holding companies to account for their impact on the environment and on people. According to the 2022 Edelman Trust Barometer, 58% of consumers buy or support brands based on their beliefs and values, and 60% choose employers the same way. 64% invest based on their values, and **88% of institutional investors** now examine ESG (environmental, social and governance) performance as closely as financial performance.

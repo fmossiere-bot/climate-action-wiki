@@ -14,6 +14,8 @@ related:
   - 6 Ways to Reduce Methane from Agriculture
   - Methane emissions role in Global Warming
   - About Food and Farming
+cover_image: "https://images.unsplash.com/photo-1596622897385-0086202d383d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "David Gardiner | https://unsplash.com/@bkkdavidg"
 ---
 
 # FACTS about Rice Production

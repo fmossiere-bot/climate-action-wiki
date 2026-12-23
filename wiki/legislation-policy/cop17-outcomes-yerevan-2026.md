@@ -10,7 +10,8 @@ for: both
 sources: ["Carbon Brief, Carbon Brief Staff, 31 October 2026 (corrected 3 November 2026). https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan", "Reuters, Simon Jessop and Virginia Furness, 31 October 2026. https://www.reuters.com/sustainability/cop/countries-reach-cop17-deal-speed-up-biodiversity-action-money-still-short-2026-10-31/", "UN Environment Programme, 28 October 2026. https://www.unep.org/en/news-and-stories/press-release/armenia-partnership-unep-launches-global-initiative-drive-action"]
 created: 2026-11-22
 updated: 2026-11-22
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1773829020694-413e879d2957?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Marwen Larafa | https://unsplash.com/@marwen_larafa"
 summary: COP17 outcomes Yerevan Armenia 19-31 October 2026, Yerevan Pathway, first global review Kunming-Montreal Global Biodiversity Framework, 22 of 23 targets off track, nature finance $20bn 2025 missed $200bn Target 19, broaden the contributor base donor list Article 20 signal interest, permanent financial mechanism deferred COP18 Quito Ecuador 2028, $1.8 billion announced, Cali Fund digital sequence information $10,565, harmful subsidies Target 18 $500bn friends of target 18, High Seas Treaty BBNJ Russia, ICJ advisory opinion dropped, IPBES nexus, Article 8(j) Indigenous permanent body, nature credits EU Friends of Credits, China Sichuan pilot, biodiversity offsets additionality study Peru, Yerevan Platform mountains freshwater, Ireland Christopher O'Sullivan, Amulsar gold mine
 related:
   - halfway-to-2030-biodiversity-cop17-overview

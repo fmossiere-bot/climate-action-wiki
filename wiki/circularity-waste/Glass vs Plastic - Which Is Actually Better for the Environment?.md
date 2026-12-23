@@ -10,6 +10,8 @@ for: both
 created: 2026-06-01
 updated: 2026-10-28
 summary: "Health Impacts, Environmental Impacts, Environmental Impact: A Closer Look, Glass: Recyclable but Resource-Intensive, Plastic: Lightweight but Persistent, Key Environmental Considerations, Microplastic Contamination: The Invisible Threat, Recyclability and Reusability: Closing the Loop, Glass: A Champion of Circularity, Plastic: A Recycling Maze, Reusability: Extending the Life Cycle, Health Implications: A Tale of Two Chemistries, Glass: Inert and Safe, Plastic: A Chemical Cocktail, Key Health Considerations, Energy Consumption and Carbon Footprint: A Life Cycle Perspective, Glass: High Energy Demands, Plastic: Fossil Fuel Reliance, Conclusion: Making Informed Choices, Glass, Plastic, Pros, Cons, Conclusion"
+cover_image: "https://images.unsplash.com/photo-1481761289552-381112059e05?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Lacey Williams | https://unsplash.com/@travelwithlace"
 ---
 
 

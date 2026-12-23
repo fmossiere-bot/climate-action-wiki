@@ -13,6 +13,8 @@ summary: emissions inequality, top 1% emitters, IEA, country pledges, Gambia, ho
 related:
   - FACTS on EVERYTHING - Under the Sky we Make
   - Carbon Emission FACTS
+cover_image: "https://images.unsplash.com/photo-1698349861416-cf6407fd696c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Dmitrii E. | https://unsplash.com/@dmitriielj"
 ---
 
 # Climate Change Isn't Fair: The Inequality of Who Emits and Who Pays

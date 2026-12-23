@@ -19,7 +19,8 @@ related:
   - jetstream-heatwave-patterns-2026
   - wildfires-climate-feedback
   - Wet-Bulb explained
-cover_image: "https://images.unsplash.com/photo-1757782032725-3fc6755d6c4d?fm=jpg&q=80&w=1600&fit=crop"
+cover_image: "https://images.unsplash.com/photo-1560977501-7cb367eccebe?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jarosław Kwoczała | https://unsplash.com/@sumekler"
 ---
 
 # Heatwave myths

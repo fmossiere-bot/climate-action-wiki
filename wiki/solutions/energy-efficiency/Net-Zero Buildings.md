@@ -14,6 +14,8 @@ related:
   - Cool Roofs - A Simple Idea with a Surprisingly Large Impact
   - Building Automation - Project Drawdown 37
   - aerogel-insulation-old-homes-newscientist-2026
+cover_image: "https://images.unsplash.com/photo-1693517596637-8190ac7afc0e?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Zach Rowlandson | https://unsplash.com/@zachr1992"
 ---
 
 # Net-Zero Buildings

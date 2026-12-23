@@ -13,6 +13,8 @@ summary: animal agriculture climate disinformation, industry-funded research, Je
 related:
   - beef-and-climate-change
   - eat-lancet-planetary-diet-2025
+cover_image: "https://images.unsplash.com/photo-1498191923457-88552caeccb3?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Priscilla Du Preez 🇨🇦 | https://unsplash.com/@priscilladupreez"
 ---
 
 # Is the Meat Industry Following the Oil Industry's Climate Playbook?

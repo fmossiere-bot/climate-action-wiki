@@ -10,6 +10,8 @@ for: both
 created: 2024-06-01
 updated: 2026-10-28
 summary: How about the impact of your tyres, Environmental Impact, CO2-e Impact, Update on Michelin Sustainability Goals, Resource Consumption, Energy Use and Emissions, Pollution, Waste and Disposal Issues, Tyre Burning, Microplastics and Particulate Emissions, Water Runoff, Innovation and Sustainability Efforts, Manufacturing Emissions, Raw Material Extraction, Transport Emissions, End-of-Life Emissions, Lifecycle Emissions, Innovations to Reduce CO2
+cover_image: "https://images.unsplash.com/photo-1623706897185-32d543db92cf?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jaye Haych | https://unsplash.com/@jaye_haych"
 ---
 
 

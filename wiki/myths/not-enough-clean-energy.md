@@ -12,7 +12,8 @@ sources:
   - IEA, Global electricity data 2010-2022
 created: 2026-07-28
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1509389928833-fe62aef36deb?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "American Public Power Association | https://unsplash.com/@publicpowerorg"
 summary: clean energy replace fossil fuels, efficiency, coal one third efficient, gas power 50%, solar wind waste nothing, 1 unit renewable replaces 2-3 units coal, EV 80% efficient, petrol car 20% efficient, 40% less total energy after electrification, 416 EJ to 247 EJ, Hannah Ritchie, primary energy fallacy, electrification everything, electricity demand rises, renewables 57% of growth 2010-2022, 92% of new demand 2022, keep existing nuclear
 claim_id: not-enough-clean-energy
 verdict: false

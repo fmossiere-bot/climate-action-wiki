@@ -13,6 +13,8 @@ summary: underwater data centre powered by offshore wind energy, UDC, China, off
 related:
   - ai-data-centre-energy-crisis
   - AI Emissions and Corporate Responsibility
+cover_image: "https://images.unsplash.com/photo-1597138768744-9f97be8cdd64?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Marc PEZIN | https://unsplash.com/@fennings"
 ---
 
 

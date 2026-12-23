@@ -15,6 +15,8 @@ related:
   - Long-Haul Shipping
   - Decarbonising Aviation and Shipping
   - First Cargo ship running on BioMethanol
+cover_image: "https://images.unsplash.com/photo-1694633934232-23675706469a?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Eryk Piotr Munk | https://unsplash.com/@piotrmunk"
 ---
 
 # Facts about Energy for Transport

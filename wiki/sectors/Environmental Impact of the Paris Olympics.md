@@ -9,6 +9,8 @@ kind: example
 place: [france]
 for: both
 summary: Carbon Footprint Slashed, Per-Visitor Impact, The Reuse Strategy, Sources of Emissions, Renewable Energy Grid, Low-Impact Dining, Context vs. Other Sports - Paris Olympics Carbon footprint
+cover_image: "https://images.unsplash.com/photo-1553455427-c38fa28dc586?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Yovan Verma | https://unsplash.com/@yovanverma"
 ---
 
 

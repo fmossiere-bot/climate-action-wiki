@@ -17,6 +17,8 @@ related:
   - Sustainable FLighs with Hydrogen
   - Decarbonising Trucking and Rail Freight
   - Efficient Aviation
+cover_image: "https://images.unsplash.com/photo-1597139416651-bf9a3b3e9014?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Athanasios Papazacharias | https://unsplash.com/@thanasis_p"
 ---
 
 # Decarbonising Aviation and Shipping

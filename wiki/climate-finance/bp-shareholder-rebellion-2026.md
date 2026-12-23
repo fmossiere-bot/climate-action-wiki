@@ -17,6 +17,8 @@ related:
   - Greenwashing lawsuits on the rise
   - FACTS About Fossil Fuel (Oil and Gaz) Industry
   - SBTI - sbti-science-based-targets
+cover_image: "https://images.unsplash.com/photo-1624771002998-4aadfd43e7c4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "David Thielen | https://unsplash.com/@david_thielen"
 ---
 
 # BP's Triple Climate Rebellion: Shareholders Push Back at the April 2026 AGM

@@ -16,6 +16,8 @@ related:
   - IRELAND Energy Systems
   - IRELAND Data Centre Dilemna
   - Carbon Emission FACTS
+cover_image: "https://images.unsplash.com/photo-1660551719682-c3d03649c6e6?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "NIR HIMI | https://unsplash.com/@nirhimi"
 ---
 
 # Ireland's Emissions and Climate Action Plans

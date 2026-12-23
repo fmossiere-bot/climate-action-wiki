@@ -10,7 +10,8 @@ for: both
 sources: ["UN Climate Mythbusters. https://www.un.org/en/climatechange/science/mythbusters", "ScienceDirect, wind turbine energy payback. https://www.sciencedirect.com/science/article/abs/pii/S0960148111002254"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1562519990-50eb51e282b2?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Thomas Réaubourg | https://unsplash.com/@thomasreaubourg"
 summary: "energy payback time, carbon payback, solar panel manufacturing, wind turbine manufacturing, embodied energy, 4 to 8 months, 7 months, 25 year lifespan, EROI, UN mythbusters, ScienceDirect, lifecycle emissions"
 claim_id: renewables-energy-payback
 verdict: false

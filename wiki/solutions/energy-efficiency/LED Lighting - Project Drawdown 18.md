@@ -13,6 +13,8 @@ summary: LED lighting, light-emitting diodes, incandescent bulbs, halogen bulbs,
 related:
   - Building Automation - Project Drawdown 37
   - Net-Zero Buildings
+cover_image: "https://images.unsplash.com/photo-1674659719067-8735479ba10c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ian Talmacs | https://unsplash.com/@iantalmacs"
 ---
 
 # LED Lighting: Project Drawdown 18

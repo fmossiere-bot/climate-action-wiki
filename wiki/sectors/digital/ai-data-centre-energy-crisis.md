@@ -16,6 +16,8 @@ related:
   - FACTS about AI, Emissions impacts and mitigation potential
   - What is JEVONS Paradox
   - The Energy Supercycle is Unstoppable
+cover_image: "https://images.unsplash.com/photo-1594915854088-2128db6a8db5?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kirill Sh | https://unsplash.com/@kirill2020"
 ---
 
 # AI Data Centres and the Energy Crisis

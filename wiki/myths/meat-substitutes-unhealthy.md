@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1661529515642-fef696c86f64?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Theo Crazzolara | https://unsplash.com/@theocrazzolara"
 summary: meat substitutes health, ultra-processed food UPF, plant-based meat less calories fat saturated fat, more fibre, protein 15-25g, protein quality amino acids, calcium zinc B12 fortified, processed meat sugary drinks disease link, UPF blanket rule wrong, Hannah Ritchie, NOVA classification, veggie burger vs Coke
 claim_id: meat-substitutes-unhealthy
 verdict: false

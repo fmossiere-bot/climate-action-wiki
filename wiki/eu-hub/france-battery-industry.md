@@ -17,6 +17,8 @@ related:
   - The rise of the batteries
   - sodium-ion-batteries
   - philibert-ev-ifri-interview-2026
+cover_image: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "CHUTTERSNAP | https://unsplash.com/@chuttersnap"
 ---
 
 > France battery Valley in Hauts-de-France: four gigafactories now operating or being built:ACC (Stellantis / TotalEnergies / Mercedes), Verkor (Renault / Schneider / Arkema), AESC (Chinese Envision), and ProLogium (Taiwanese, solid-state) are a sign of the rise interest in bringing battery production back on our continent. The challenge is ramping up production, dealing with the China gap, and training enough skilled workers. The École de la batterie aims to train 10,000-20,000 people by 2030, a tough target against CATL's single-firm total of ~30,000 R&D engineers.

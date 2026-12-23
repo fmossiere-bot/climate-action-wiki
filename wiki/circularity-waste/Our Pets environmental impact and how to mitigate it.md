@@ -10,6 +10,8 @@ for: home
 created: 2025-11-01
 updated: 2026-10-28
 summary: "Carbon 'PawPrint' of having a pet, Food, Is Vegetarian Food a good option for Pets, What is the impact of Meat in Pet Food overall Carbon Footprint, The Circular Economy and Blue Waste Upcycling - HARLEY & MARLEY, Renewable Infrastructure and Biodiversity Reserves: Go Native, Conclusions and Recommendations"
+cover_image: "https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Andrew S | https://unsplash.com/@sita2"
 ---
 
 

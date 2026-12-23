@@ -10,7 +10,8 @@ for: both
 sources: ["Écologie 360, V.F., n° 18, November-December 2026, page 60, L'irrésistible ascension du ciment bas carbone"]
 created: 2026-12-21
 updated: 2026-12-21
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1641698680673-edab78703c0b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Mattes Buskies | https://unsplash.com/@mattbu"
 summary: Hoffmann Green Cement, Vendée, Bournezeau, France, clinker-free cement, 0% clinker, low-carbon cement, 200 kg CO2 per tonne, 800 to 900 kg CO2 classic cement, blast furnace slag, clay, crushed scallop shells, cold activation, Portland cement, Julien Blanchard, Bricomarché, Trecobat 800 houses, wind turbine foundation, Plaine des Moulins, Jazeneuil, 50,000 tonnes 2025, 0.3% of French market, 100,000 tonnes 2026, curing
 related:
   - Cement and Concrete - A Hidden Climate Problem
@@ -31,7 +32,6 @@ related:
 > - **Page:** 60 (November-December 2026)
 > - **Original title:** L'irrésistible ascension du ciment bas carbone
 > - **Author:** V.F. (initials only)
-> - **Photo credit:** Presse
 > - **Website:** ciments-hoffmann.com
 
 **In Vendée, Hoffmann Green Cement makes a cement with low CO2 emissions. It is a solution whose volumes are growing, but they are still modest compared with the size of the French market.**
@@ -51,24 +51,3 @@ Volumes are growing, even if they are still modest at national level. The roughl
 *V.F.*
 
 → ciments-hoffmann.com
-
----
-
-## Photo captions
-
-1. A Hoffmann Green Cement truck for carrying cement, at the company's original site in Bournezeau (Vendée). Photo: Presse.
-
----
-
-## Notes
-
-- **Title.** "L'irrésistible ascension" literally means "the irresistible rise". I used "unstoppable", which sounds more natural in English.
-- **Clinker** is the main part of classic cement. It is made by heating limestone and clay in a kiln at about 1,450 °C. Most of the CO2 from cement comes from this step: from the fuel burned and from the limestone itself, which releases CO2 when heated.
-- **Portland cement** is the standard cement used around the world.
-- **Blast furnace waste** ("déchets de hauts fourneaux") means slag from steel making, a common cement ingredient.
-- **Curing** ("la cure") is the period after pouring when concrete is kept damp and at the right temperature so it hardens well.
-- **Vendée** and **Vienne** are departments in the west of France. **Grand Ouest** is the common name for the western regions (Brittany, Pays de la Loire and around).
-- **Bricomarché** is a French DIY and hardware chain. **Trecobat** is a house builder based in Brittany.
-- **The 32% saving** on the wind turbine is for the whole job, not per tonne of cement. The article does not explain why it is lower than the "divided by four" figure. It is likely because concrete also has other ingredients (sand, gravel, steel) and transport, but this is my guess.
-- **The figures add up:** 50,000 out of 16 million tonnes is 0.31%, and 100,000 is 0.63%.
-- **"Équilibre opérationnel"** appears here as "break even on operations", meaning the business stops losing money on its day-to-day activity.

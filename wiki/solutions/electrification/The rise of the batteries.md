@@ -16,6 +16,8 @@ related:
   - smaller-evs-better
   - sodium-ion-batteries
   - sand-battery-finland-pornainen-2026
+cover_image: "https://images.unsplash.com/photo-1670322196746-e8c6ea72ab90?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Vardan Papikyan | https://unsplash.com/@varpap"
 ---
 
 # The Rise of Batteries

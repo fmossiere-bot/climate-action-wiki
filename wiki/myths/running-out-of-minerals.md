@@ -13,7 +13,8 @@ sources:
   - IRENA, energy transition mineral demand
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1776012203102-a024822685cc?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Chenyue Huang | https://unsplash.com/@lassssso"
 summary: minerals running out, lithium reserves growing 20 million tonnes 2022, production 150000 tonnes, clean energy 5-15% material demand rise, silver panel halved in 5 years polysilicon 1/8, reserves vs resources, IEA IRENA ETC RMI no fundamental shortage, aluminium copper substitute, cobalt free batteries Tesla LFP, 5-10 year supply crunch mining lead times, Hannah Ritchie
 claim_id: running-out-of-minerals
 verdict: false

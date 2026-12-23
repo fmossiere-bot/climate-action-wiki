@@ -10,6 +10,8 @@ for: both
 created: 2025-06-01
 updated: 2026-10-28
 summary: Ecobalyse is a free, open-source tool developed by the French government to calculate the environmental impact of products sold in France. It uses life cycle assessment methodology across 16 indicators, including carbon emissions, water use, and microplastic pollution, to produce a single "environmental cost" score. Currently focused on clothing and food, it is the official reference tool under France's 2021 Climate and Resilience Law. From October 2026, any third party can publish a score on behalf of a brand that has not calculated its own. The tool is also being watched at European level as a potential model for EU-wide textile labelling by 2030.
+cover_image: "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Parker Burchfield | https://unsplash.com/@parkerburchfield"
 ---
 
 Clothing sold in France is starting to carry a new kind of environmental label, and Ecobalyse is the tool behind it. (source: See https://ecobalyse.beta.gouv.fr/ )

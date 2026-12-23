@@ -14,6 +14,8 @@ related:
   - What is Climate Change
   - The Work of Climate Science
   - Methane emissions role in Global Warming
+cover_image: "https://images.unsplash.com/photo-1624330281159-75bd56dec3c2?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Sam LaRussa | https://unsplash.com/@samlarussaphoto"
 ---
 
 # Emissions and the Global Carbon Cycle

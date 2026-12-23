@@ -16,6 +16,8 @@ related:
   - The Environmental Cost of Coffee
   - About Food and Farming
   - christmas-chocolate-climate-guardian-2026
+cover_image: "https://images.unsplash.com/photo-1543840312-56c8bf2c350d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Tomáš Malík | https://unsplash.com/@malcoo"
 ---
 
 # FACTS about Chocolate and Cacao

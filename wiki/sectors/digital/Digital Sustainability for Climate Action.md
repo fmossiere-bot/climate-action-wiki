@@ -14,6 +14,8 @@ related:
   - Digital Transformation for Sustainable Development
   - Digital Sustainability for Biodiversity Action
   - Adaptation and Resilience
+cover_image: "https://images.unsplash.com/photo-1773332585698-cba3c91b73e4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Microsoft Copilot | https://unsplash.com/@microsoftcopilot"
 ---
 
 # Digital Sustainability for Climate Action

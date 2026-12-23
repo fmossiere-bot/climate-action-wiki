@@ -16,6 +16,8 @@ related:
   - Why Reporting - Investors want companies to focus on ESG
   - Greenwashing
   - Greenwashing lawsuits on the rise
+cover_image: "https://images.unsplash.com/photo-1758518730037-a16581a040e8?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Vitaly Gariev | https://unsplash.com/@silverkblack"
 ---
 
 # What is ESG?

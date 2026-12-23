@@ -12,7 +12,8 @@ sources:
   - IEA, World Energy Employment Report 2023
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1565954786194-d22abeaac3ae?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Rafael Juárez | https://unsplash.com/@movidagrafica"
 summary: energy jobs, 63 to 68 million energy jobs 2019 to 2023, clean energy jobs overtook fossil 2021, 72 to 82 million by 2030, US energy jobs 3.8% growth 2022, UK green jobs 4x normal rate, 32 million fossil fuel workers 0.4% population, 6 million car industry, 2.5 million oil gas, VW Mercedes Ford retraining, Ratcliffe-on-Soar just transition, wage gap fossil to renewable, Hannah Ritchie
 claim_id: energy-transition-kills-jobs
 verdict: mostly-false

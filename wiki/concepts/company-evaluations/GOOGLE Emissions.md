@@ -14,6 +14,8 @@ related:
   - FACTS about AI, Emissions impacts and mitigation potential
   - Net-Zero target explained
   - Space necessary for the various Energy Sources
+cover_image: "https://images.unsplash.com/photo-1762163516269-3c143e04175c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Domaintechnik | https://unsplash.com/@fslfsl"
 ---
 
 ## Google's emissions rise 48% as AI demand grows

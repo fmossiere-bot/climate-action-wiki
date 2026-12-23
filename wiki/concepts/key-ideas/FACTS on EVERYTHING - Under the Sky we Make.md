@@ -16,6 +16,8 @@ related:
   - Car Life Cycle Emissions - EV vs Combustion
   - Clean Electricity - Why It Has to Come First
   - IRELAND Water Usage and Water Management
+cover_image: "https://images.unsplash.com/photo-1714073909601-65987f896d96?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Dmitrii E. | https://unsplash.com/@dmitriielj"
 ---
 
 # Under the Sky We Make: Book Summary

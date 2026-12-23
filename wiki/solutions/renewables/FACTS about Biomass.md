@@ -16,6 +16,8 @@ related:
   - First Cargo ship running on BioMethanol
   - WillowWarm Briquettes - Carbon neutral alternative?
   - france-biomethane-boom
+cover_image: "https://images.unsplash.com/photo-1566744883356-fb704591844e?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Nicola Pavan | https://unsplash.com/@pavan_nicola"
 ---
 
 ## What Is Biomass Energy

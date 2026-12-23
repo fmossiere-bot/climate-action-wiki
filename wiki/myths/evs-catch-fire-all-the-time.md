@@ -13,7 +13,8 @@ sources:
   - Norwegian fire statistics 2018-2022
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1671785120538-c24cbe823ccc?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "JUICE | https://unsplash.com/@juice_world"
 summary: EV fires, 0.004% vs 0.08% petrol, 19 times higher petrol, Norway 4 per 100000 EVs, EV FireSafe 0.0012% risk, London 2024 diesel Range Rover, lithium-ion thermal runaway, harder to extinguish, BYD Blade battery, emergency services training, Hannah Ritchie
 claim_id: evs-catch-fire-all-the-time
 verdict: false

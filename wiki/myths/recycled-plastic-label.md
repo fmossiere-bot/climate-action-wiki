@@ -10,7 +10,8 @@ for: both
 sources: ["Guardian / IJ4EU, mass balance investigation (Jan 2026). https://www.theguardian.com/environment"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1613792962823-946490e6fbd7?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Nareeta Martin | https://unsplash.com/@splashabout"
 summary: "mass balance accounting, recycled plastic, chemical recycling, pyrolysis, virgin naphtha, Kraft Heinz, Mondelez, PPWR, EU packaging regulation, greenwashing, IJ4EU, Guardian investigation, recycled content claims"
 claim_id: recycled-plastic-label
 verdict: false

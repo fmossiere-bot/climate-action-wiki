@@ -13,7 +13,8 @@ sources:
   - Climate Policy Initiative, Cost of Capital Observatory
 created: 2026-07-28
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1758797899821-46e9aa667409?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Gabriela | https://unsplash.com/@gabigi"
 summary: poor countries fossil fuels development, sub-Saharan Africa 14% population 0.6% emissions, energy not fossil fuels lifts out of poverty, mobile phones landline leapfrog, Namibia Brazil Chile Morocco solar wind, Pakistan rooftop solar, Kigali petrol motorbikes banned, 2 million indoor air pollution deaths, EU fertiliser Africa delay, G7 blocked fossil fuel finance Africa, $100 billion climate finance missed, 12% vs 5% cost of capital, cost of borrowing, Hannah Ritchie
 claim_id: poor-countries-need-fossil-fuels
 verdict: mostly-false

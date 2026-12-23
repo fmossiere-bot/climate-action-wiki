@@ -15,6 +15,8 @@ related:
   - nature-at-a-crossroads-reuters-2026
   - issb-nature-practice-statement-2026
   - Ireland Biodiversity Plan
+cover_image: "https://images.unsplash.com/photo-1744668828238-1338de400581?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Élysa Lanteigne | https://unsplash.com/@elysalbgraphiste"
 ---
 ### Beyond carbon: why biodiversity matters to business
 

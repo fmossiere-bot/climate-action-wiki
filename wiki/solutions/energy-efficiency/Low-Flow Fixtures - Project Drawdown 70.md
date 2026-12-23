@@ -12,6 +12,8 @@ updated: 2026-10-28
 summary: low-flow fixtures, showerheads, taps, hot water heating, water conservation, water treatment emissions, water pumping, Project Drawdown, household water use, sustainable water resource management
 related:
   - Water - A Finite Resource We Cannot Afford to Ignore
+cover_image: "https://images.unsplash.com/photo-1637939157373-2198d933afdf?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "João Paulo Carnevalli de Oliveira | https://unsplash.com/@jpcarnevalli"
 ---
 
 # Low-Flow Fixtures: Project Drawdown 70

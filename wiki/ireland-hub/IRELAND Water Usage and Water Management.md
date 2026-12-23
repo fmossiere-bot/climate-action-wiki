@@ -14,6 +14,8 @@ related:
   - Water - A Finite Resource We Cannot Afford to Ignore
   - Keynote Dr Chip FLETCHER
   - FACTS on EVERYTHING - Under the Sky we Make
+cover_image: "https://images.unsplash.com/photo-1653112521311-a09057757049?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Zhivko Minkov | https://unsplash.com/@lazywhiskey"
 ---
 
 # Ireland Water Usage and Water Management

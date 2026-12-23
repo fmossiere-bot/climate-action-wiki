@@ -13,6 +13,8 @@ summary: |-
   One interesting use for captured carbon is turning it into jet fuel. The process combines CO2 with green hydrogen to produce what is called a synthetic or electrofuel. These fuels can work on existing aircraft engines, which makes them more practical than a full technology switch, and they can be up to 70% less carbon intensive than conventional jet fuel.
 
   The aviation sector is notoriously hard to decarbonise, and a few alternatives are being explored. Sustainable Aviation Fuel (SAF) is the broad category covering these options. Today, SAF represents only around 0.2% of aviation fuel, roughly 300 million litres, though some projections suggest it could reach 30 billion litres by 2030.
+cover_image: "https://images.unsplash.com/photo-1778529658426-12062ad89ced?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Henry Möllers | https://unsplash.com/@henry_moellers1901"
 ---
 
 

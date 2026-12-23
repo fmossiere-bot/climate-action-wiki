@@ -13,6 +13,8 @@ summary: François Gemenne, IPCC AR6, Sciences Po, HEC, University of Liège, 20
 related:
   - Greenwashing
   - What is ESG?
+cover_image: "https://images.unsplash.com/photo-1569060368746-4b99609d49d8?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Markus Spiske | https://unsplash.com/@markusspiske"
 ---
 
 # Companies and Communities Are Driving Sustainability, Not Governments
@@ -25,7 +27,7 @@ Government climate policy tends to move slowly, shaped by election cycles and co
 
 ## Go deeper
 
-The original material for this page was a set of screenshots of the printed interview, which cannot be reproduced here. For the full detail of Gemenne's argument, see the winter 2024 issue of *Ecologie360*.
+For the full detail of Gemenne's argument, see the winter 2024 issue of *Ecologie360*.
 
 ## Sources
 

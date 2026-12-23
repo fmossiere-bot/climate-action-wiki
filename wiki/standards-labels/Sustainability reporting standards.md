@@ -10,6 +10,8 @@ for: work
 created: 2026-06-01
 updated: 2026-10-28
 summary: Sustainability reporting is split between mandatory regional rules and voluntary global standards. The EU's CSRD remains the most comprehensive mandatory regime, though its scope was sharply narrowed in 2026 to companies with over 1,000 employees and €450 million turnover. In the US, the federal SEC climate rule is being rescinded, leaving California's SB 253 and SB 261 as the main mandatory drivers. Elsewhere, over 30 jurisdictions have adopted ISSB-based standards. GRI remains the most widely used voluntary framework, CDP the leading disclosure and scoring platform, and TNFD an emerging nature-focused counterpart to climate reporting, now formally mapped against the EU's own standards.
+cover_image: "https://images.unsplash.com/photo-1635859890085-ec8cb5466806?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Dimitri Karastelev | https://unsplash.com/@dkfra19"
 ---
 Sustainability reporting can be confusing. **More than 600 different standards, frameworks and initiatives** are in circulation worldwide, but only a handful matter to most companies. This page goes through the main ones, groups them by region, and explains which are required by law, which are voluntary but widely used, and how things shifted during 2026, a year of real change on both sides of the Atlantic.
 

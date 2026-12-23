@@ -10,7 +10,8 @@ for: both
 sources: ["Project Drawdown, Jonathan Foley, 30 March 2024. https://drawdown.org/insights/how-food-and-farming-will-determine-the-fate-of-planet-earth"]
 created: 2026-06-04
 updated: 2026-10-28
-cover_image:
+cover_image: "https://images.unsplash.com/photo-1516822277566-bb38424a2b77?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "jean wimmerlin | https://unsplash.com/@jwimmerli"
 summary: agriculture land use, food systems, deforestation, biodiversity loss, species extinction, water use, irrigation, freshwater depletion, nitrogen pollution, fertiliser runoff, dead zones, Gulf of Mexico, Aral Sea, methane from cattle, nitrous oxide, greenhouse gas emissions, animal feed, meat and dairy, Green Revolution, cerrado, Amazon, oil palm, soy, food and climate change, Project Drawdown
 related:
   - Food Carbon FootPrint

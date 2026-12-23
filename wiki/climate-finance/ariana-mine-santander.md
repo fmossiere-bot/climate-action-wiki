@@ -17,6 +17,8 @@ related:
   - Climate and Finance - Why Money Is at the Heart of the Climate Crisis
   - santa-marta-fossil-fuel-conference-2026
   - Greenwashing
+cover_image: "https://images.unsplash.com/photo-1616694906857-2c938fe630bf?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Aedrian Salazar | https://unsplash.com/@aedrian"
 ---
 
 # Ariana Mine and Santander: When a $100m Loan Meets Lima's Water Supply

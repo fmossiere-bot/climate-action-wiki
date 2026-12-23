@@ -10,7 +10,8 @@ for: both
 sources: ["BBC Sport, Andrew Benson, 17 June 2026. https://www.bbc.com/sport/formula1/articles/cvgjp4rj2p5o"]
 created: 2026-06-22
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1699138346782-8a8b211c3da2?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Isaac Maffeis | https://unsplash.com/@isaacmaffeis"
 summary: Formula 1, net zero 2030, carbon footprint reduction, sustainable aviation fuel, SAF, sea freight, logistics emissions, calendar rationalisation, factory emissions, greenhouse gas, sport sustainability, Stefano Domenicali, Ellen Jones, third-party reporting
 related:
   - Environmental Impact of football world cups

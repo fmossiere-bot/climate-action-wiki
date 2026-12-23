@@ -10,7 +10,8 @@ for: both
 sources: ["Écologie 360, n° 18, November-December 2026, pages 26 to 27, L'eau douce : une ressource sous pression, infographic by Datagora, data from SDES, MNHN, CNES, OFB, OMM and eaufrance"]
 created: 2026-12-21
 updated: 2026-12-21
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1609492168569-53f901811809?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Vivek | https://unsplash.com/@viveksxr"
 summary: fresh water, 3% of Earth's water, 1.4 billion km3, glaciers and ice caps 70%, groundwater 29%, lakes and rivers 1%, continental water storage, catchment areas below normal, global glacier mass loss 1,400 gigatonnes 2023 to 2025, France drought restrictions crisis level, water withdrawals 29 billion m3, cooling power stations, nuclear, navigation canals, irrigation, drinking water, leaking pipes 1 litre in 5, water bill 49 euro a month, 143 litres per person per day, Datagora, Écologie 360
 related:
   - Water - A Finite Resource We Cannot Afford to Ignore
@@ -113,22 +114,3 @@ A line chart shows the average monthly bill going up steadily from about 35 euro
 ---
 
 *Sources: SDES; MNHN; CNES; OFB; OMM; eaufrance. Infographic: Datagora.*
-
----
-
-## Notes
-
-- **Infographic, not an article.** There is no body text, so each panel is a section here, and the charts are described in words. Values read from the bar chart and the price chart are approximate.
-- **Rounding.** The flow figures in the magazine do not add up exactly: the consumed parts add up to 3.7 (not 3.8) and the returned parts to 25.3 (not 25.2). This is likely rounding in the source data. I kept the magazine's totals.
-- **Navigation canals:** no "consumed" figure is shown for this use, so I put 0. All 5.9 billion m³ are shown as returned.
-- **"Prélevés / consommés / restitués"** are the standard French water terms: "prélèvement" is water taken (withdrawn) from rivers or groundwater, "consommation" is water that does not go back to the environment, and "restitution" is water returned.
-- **"Niveau crise"** is the highest level of drought restriction in France. At this level, only essential uses (drinking water, health, safety) are allowed.
-- **Acronyms of the sources:**
-  - **SDES:** the statistics service of the French Ministry for Ecological Transition.
-  - **MNHN:** Muséum national d'Histoire naturelle (French National Museum of Natural History).
-  - **CNES:** Centre national d'études spatiales (French space agency), which provides satellite data such as the water storage measurements.
-  - **OFB:** Office français de la biodiversité (French Biodiversity Agency).
-  - **OMM:** Organisation météorologique mondiale, in English the WMO (World Meteorological Organization).
-  - **eaufrance:** the French public information service on water.
-- **Datagora** is a French studio that makes data infographics.
-- **"Continental waters"** means all the water on land (not the sea): snow, ice, rivers, lakes, soil moisture and groundwater.

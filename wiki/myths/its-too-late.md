@@ -14,7 +14,8 @@ sources:
   - Tim Lenton, Positive Tipping Points, Part II: Transformation, chapters 7-12
 created: 2026-07-27
 updated: 2026-12-04
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1777047023536-8e47688b77f9?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "NASA | https://unsplash.com/@nasa"
 summary: it's too late, doomism, RCP8.5, 5 degrees, 6 degrees, Mark Lynas Six Degrees, 1.5C dead, 2C unlikely, current policies 2.5 to 3C, net zero pledges 1.8C, every fraction of a degree matters, tipping points not one global switch, Hannah Ritchie, Emissions Gap Report, catastrophism, defeatism, we're doomed, nothing matters, why bother, moral licensing, coral reefs, food security, heatwaves, Tim Lenton Positive Tipping Points Part II, Norway 90 percent EVs 2023, last UK coal plant 2024, renewables cheapest new power 82 percent
 claim_id: its-too-late
 verdict: mostly-false

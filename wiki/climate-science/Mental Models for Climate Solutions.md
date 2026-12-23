@@ -10,6 +10,8 @@ for: both
 created: 2023-06-01
 updated: 2026-10-28
 summary: "Climate solutions are not just a technical question. They are also a question of how we think. This article introduces four mental models that shape how experts and decision-makers evaluate and compare solutions: a cost and impact framework, the growth versus degrowth debate, a systems approach that looks at multiple problems together, and a reflective lens that asks not just what to do but how to do it well. Understanding these models, and their blind spots, is essential before deciding where to invest time, money or policy attention."
+cover_image: "https://images.unsplash.com/photo-1670272498425-e13ce4fcf5f0?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Samsung UK | https://unsplash.com/@samsunguk"
 ---
 
 

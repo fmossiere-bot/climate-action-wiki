@@ -22,6 +22,8 @@ related:
   - AI Emissions and Corporate Responsibility
   - The Environmental Impact of Digital Activities
   - jean-marc-jancovici
+cover_image: "https://images.unsplash.com/photo-1753513291124-4f615bf1f6de?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Sumaid pal Singh Bakshi | https://unsplash.com/@sumaidsingh"
 ---
 
 > **Editorial summary:** A video in which Jean-Marc Jancovici of The Shift Project sets out two worries about AI. The first is energy: data centres already use about as much electricity as France and are growing fast, taking power we need to decarbonise transport, homes and industry. The second is that relying on AI may wear away the critical thinking of a generation that never learns to do the work by hand. Each figure he quotes is checked against other sources, and the page is still marked for fact-checking.

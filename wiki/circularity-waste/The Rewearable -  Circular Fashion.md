@@ -10,6 +10,8 @@ for: home
 created: 2026-06-01
 updated: 2026-10-28
 summary: “Fast fashion isn’t free. Someone, somewhere is paying.” – Lucy Siegle, A Primer on Circular Fashion, Actions to Make Your Fashion More Circular, Circular Fashion Resources, Information, Repair Resources, Online Shopping, Clothing Rental, Brands, Dive Deeper
+cover_image: "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Amanda Vick | https://unsplash.com/@amandavickcreative"
 ---
 
 Go fully circular with your fashion choices (buy only pre-loved) and reduce the harm that comes with expressing yourself through clothes.

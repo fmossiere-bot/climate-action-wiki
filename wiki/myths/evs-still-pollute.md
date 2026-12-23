@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1567409378873-888d6fa7debc?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Andrew Roberts | https://unsplash.com/@studiodenley"
 summary: EV air pollution, tailpipe emissions NOx PM2.5, brake wear regenerative braking, tyre wear car weight, road dust, EVs heavier batteries, four sources car pollution, France SUV tax, brake drums capture particles, walking cycling public transport, Hannah Ritchie
 claim_id: evs-still-pollute
 verdict: mostly-false

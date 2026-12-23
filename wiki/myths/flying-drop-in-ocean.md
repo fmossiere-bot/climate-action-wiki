@@ -10,7 +10,8 @@ for: both
 sources: ["Guardian, IATA net zero admission (Jun 2026). https://www.theguardian.com/environment", "New Scientist, wealthy environmentalists. https://www.newscientist.com/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1645884956076-2260c26cc9b6?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Gabriela Natiello | https://unsplash.com/@gabrielanatielloartgallery"
 summary: "aviation emissions, flying, frequent flyers, carbon budget, IATA, Willie Walsh, net zero 2050, sustainable aviation fuel, SAF, 0.8% of target, flight shame, wealthy environmentalists, New Scientist, personal footprint"
 claim_id: flying-drop-in-ocean
 verdict: false

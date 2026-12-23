@@ -10,7 +10,8 @@ for: both
 sources: ["UN Climate Mythbusters. https://www.un.org/en/climatechange/science/mythbusters"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1669725807131-a518ee3ec1cc?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "e24 | https://unsplash.com/@e_heizung_24"
 summary: "heat pump, coefficient of performance, COP, gas boiler efficiency, cold weather performance, Norway, Finland, Nordic adoption, insulation, retrofit, sizing, installation quality, electricity gas price ratio, home heating"
 claim_id: heat-pumps
 verdict: false

@@ -13,6 +13,8 @@ summary: blue energy, wave power, ocean current energy, ocean thermal energy, hy
 related:
   - First Osmotic Power Plants
   - FACTS about NUCLEAR energy
+cover_image: "https://images.unsplash.com/photo-1606050309588-741702cceb9b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Tejj | https://unsplash.com/@tejjj"
 ---
 
 # Facts about Blue Energy and Hydropower

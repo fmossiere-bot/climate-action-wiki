@@ -10,7 +10,8 @@ for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1615901555268-839b7a1ede54?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "myenergi | https://unsplash.com/@myenergi"
 summary: "electric vehicle, EV, carbon payback, break even mileage, battery manufacturing emissions, embodied carbon, VW e-Golf, Volvo C40, Tesla Model Y, Carbon Brief, lifecycle emissions, 11000 miles, 13000 miles, 77000 miles, fuel economy gap, real world driving, petrol production emissions, carbon debt"
 claim_id: ev-carbon-payback
 verdict: false

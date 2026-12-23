@@ -12,6 +12,8 @@ updated: 2026-10-28
 summary: Solar Impulse Foundation, Bertrand Piccard, solar-powered plane, clean technology solutions, Solutions Explorer, carbon neutrality, policy roadmap, decision-makers, profitable climate solutions
 related:
   - The Energy Supercycle is Unstoppable
+cover_image: "https://images.unsplash.com/photo-1768839722298-0491a671634d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Sasun Bughdaryan | https://unsplash.com/@sasun1990"
 ---
 
 # Solar Impulse Foundation: A Guide to Clean and Profitable Solutions

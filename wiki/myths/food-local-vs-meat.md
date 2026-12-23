@@ -10,7 +10,8 @@ for: both
 sources: ["WRI, 6 questions about beef and climate. https://www.wri.org/insights/6-pressing-questions-about-beef-and-climate-change-answered", "Carbon Brief, EAT-Lancet 2025. https://www.carbonbrief.org/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1567306295427-94503f8300d7?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Shelley Pauls | https://unsplash.com/@shelleypauls"
 summary: "food miles, local food, beef emissions, land use, methane, enteric fermentation, WRI, 20 times land, EAT-Lancet 2025, planetary health diet, LSHTM, Cornell, Nature, grass fed beef, Ireland, protein comparison, beans"
 claim_id: food-local-vs-meat
 verdict: false

@@ -12,7 +12,8 @@ sources:
   - US Fish and Wildlife Service, bird mortality statistics
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1565085360602-de694f1d7650?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "ZHANG FENGSHENG | https://unsplash.com/@samyzfs"
 summary: wind farms birds, cats 2.4 billion buildings 600 million cars 200 million wind turbines 1.2 million, 4 to 18 birds per turbine per year, 6 to 20 bats, raptors migratory routes, low wind cutoff bats 44 to 93% reduction, black paint 70% reduction Norway, GPS tracking eagle detection, RSPB own turbine, fossil fuels harm birds, Trump kill all the birds, Hannah Ritchie
 claim_id: wind-farms-kill-birds
 verdict: mostly-false

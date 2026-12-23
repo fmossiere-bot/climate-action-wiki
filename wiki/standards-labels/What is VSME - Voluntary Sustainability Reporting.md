@@ -16,6 +16,8 @@ related:
   - What is CSRD?
   - Sustainability reporting standards
   - Why Reporting is Important?
+cover_image: "https://images.unsplash.com/photo-1707157281599-d155d1da5b4c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jakub Żerdzicki | https://unsplash.com/@jakubzerdzicki"
 ---
 
 

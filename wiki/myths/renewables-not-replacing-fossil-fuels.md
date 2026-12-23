@@ -13,7 +13,8 @@ sources:
   - Our World in Data, Energy transition tracking
 created: 2026-07-28
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1698752822107-69f8973936e4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Dad hotel | https://unsplash.com/@dadhotel"
 summary: energy transition, renewables replacing fossil fuels, energy addition vs displacement vs transition, Hannah Ritchie, China energy displacement, Denmark real transition, UK -50% since 2008, Denmark -80% since 2000, Finland -2/3 since 2000, 92% new demand from renewables 2022, peak fossil fuels in electricity, coal oil gas peak within 5 years, UK 2030 low-carbon electricity, petrol diesel car sales peaked 2017
 claim_id: renewables-not-replacing-fossil-fuels
 verdict: mostly-false

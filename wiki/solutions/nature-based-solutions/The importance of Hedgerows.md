@@ -10,6 +10,8 @@ for: both
 created: 2025-09-01
 updated: 2026-10-28
 summary: Hedgerows are a powerful nature-based solution, storing carbon, supporting biodiversity, improving water quality, and protecting farmland. The EU Biodiversity Strategy and CAP 2023–27 target at least 10% of agricultural land under landscape features including hedgerows, as part of broader climate goals. In Ireland, around 689,000 km of hedgerows exist but are declining, with the Climate Action Plan 2024 targeting 40,000 km of new planting. France faces similar pressure, having lost over 40% of its hedgerows since the 1970s. Its 2023 Hedgerow Pact aims for a net gain of 50,000 km by 2030.
+cover_image: "https://images.unsplash.com/photo-1543251761-43b97d2bfabc?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Annie Spratt | https://unsplash.com/@anniespratt"
 ---
 # Summary
 This page looks at the part hedgerows play in supporting wildlife and limiting climate change. Hedgerows have a central place in the EU's land-use strategy, and the page looks in particular at the situation in Ireland and France.

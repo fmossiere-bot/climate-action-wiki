@@ -16,6 +16,8 @@ related:
   - Recycling is still an important action
   - Divert your food waste from landfill - the benefit of composting
   - belfast-reusable-cups-belfast-telegraph-2026
+cover_image: "https://images.unsplash.com/photo-1722482445685-91a6b17d5d02?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Austin | https://unsplash.com/@austin_7792"
 ---
 
 # Ireland's Waste Management, Recycling and Plastic Problem

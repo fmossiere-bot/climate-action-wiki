@@ -17,6 +17,8 @@ related:
   - Ocean Based Climate Solutions
   - wildfires-climate-feedback
   - Glaciers in Retreat -  Facts, Risks, and What Can Be Done
+cover_image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Silas Baisch | https://unsplash.com/@silasbaisch"
 ---
 
 # A Record-Hot Ocean, Rising Seas, and the 2026 El Niño

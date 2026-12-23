@@ -26,7 +26,8 @@ related:
   - alps-glaciers-record-loss-newscientist-2026
   - cryosphere-overshoot-glaciers-rte-2026
   - the-twilight-of-a-glacier
-cover_image: "https://images.unsplash.com/photo-1549598685-0058b114c9d6?fm=jpg&q=80&w=1600&fit=crop"
+cover_image: "https://images.unsplash.com/photo-1648538114895-e6f6ae2c54c3?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Colin + Meg | https://unsplash.com/@colinandmeg"
 ---
 
 

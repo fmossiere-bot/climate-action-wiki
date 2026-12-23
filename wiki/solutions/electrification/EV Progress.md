@@ -17,6 +17,8 @@ related:
   - sodium-ion-batteries
   - france-urban-transport
   - positive-tipping-points
+cover_image: "https://images.unsplash.com/photo-1615903214534-582a77a2a85e?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "myenergi | https://unsplash.com/@myenergi"
 ---
 
 # EV Progress

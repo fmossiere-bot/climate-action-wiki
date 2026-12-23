@@ -10,6 +10,8 @@ for: both
 created: 2024-06-01
 updated: 2026-10-28
 summary: Managed grazing covers approaches like rotational grazing and reduced stocking density that aim to improve soil health and store more carbon in grassland soils. Because livestock grazing covers roughly 25% of all land on Earth, better management of that land has real climate potential. Project Drawdown recognises this, but currently places both alternative grazing and reduced grazing intensity in a "Keep Watching" category. Evidence of consistent soil carbon gains is limited, results vary significantly by climate and soil type, and methane from livestock remains an unresolved issue. Managed grazing is a useful tool, but not a standalone climate solution.
+cover_image: "https://images.unsplash.com/photo-1716819487547-913db6986792?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Marc Pell | https://unsplash.com/@blinky264"
 ---
 ## Summary
 

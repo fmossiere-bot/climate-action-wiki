@@ -14,6 +14,8 @@ related:
   - About Carbon Accounting and GHG
   - Carbon Emission FACTS
   - FACTS about Circular Economy
+cover_image: "https://images.unsplash.com/photo-1788774264402-e5b66f0254ee?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ousseynou Cissé | https://unsplash.com/@frenchouze"
 ---
 
 # Average Carbon Footprint in Ireland

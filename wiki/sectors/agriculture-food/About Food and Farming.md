@@ -16,6 +16,8 @@ related:
   - agriculture-planetary-footprint
   - beef-and-climate-change
   - lab-grown-meat
+cover_image: "https://images.unsplash.com/photo-1619719826894-89d6c4fd5739?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Red Zeppelin | https://unsplash.com/@redzeppelin"
 ---
 
 # About Food and Farming: Challenges, Regenerative Agriculture and Decarbonisation Levers

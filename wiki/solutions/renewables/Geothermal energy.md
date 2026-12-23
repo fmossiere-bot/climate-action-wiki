@@ -14,6 +14,8 @@ summary: "geothermal basics, shallow and deep geothermal, closed-loop open-loop 
 related:
   - FACTS about Wind Energy
   - FACTS about Clean & GREEN Hydrogen
+cover_image: "https://images.unsplash.com/photo-1699391618617-e70493b6cd9e?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Job Savelsberg | https://unsplash.com/@jobsavelsberg"
 ---
 
 ## What Is Geothermal Energy

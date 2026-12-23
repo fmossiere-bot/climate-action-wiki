@@ -10,7 +10,8 @@ for: both
 sources: ["Carbon Brief, 21 EV myths factchecked. https://www.carbonbrief.org/factcheck-21-misleading-myths-about-electric-vehicles/", "WRI, smaller EVs. https://www.wri.org/insights/smaller-electric-vehicles-benefits"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1631347826177-de288776ed3b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Oxana Melis | https://unsplash.com/@oksdesign"
 summary: "EVs alone, transport decarbonisation, IPCC, technology adoption, modal shift, public transport, car dependency, vehicle size, WRI, 50% of reductions, behaviour change, infrastructure change"
 claim_id: ev-not-enough-alone
 verdict: incomplete

@@ -10,7 +10,8 @@ for: both
 sources: ["RTE, CCAC 2026 Annual Review. https://www.rte.ie/news/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1534951009808-766178b47a4f?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ibrahim Rifath | https://unsplash.com/@ripey__"
 summary: "climate justice, affordability, just transition, energy poverty, retrofit grants, public transport, EV cost, Climate Change Advisory Council, Ireland, price shocks, fossil fuel dependence, regressive policy, equity"
 claim_id: transition-unfair-to-poor
 verdict: true-but

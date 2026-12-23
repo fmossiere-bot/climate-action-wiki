@@ -13,6 +13,8 @@ summary: energy balance model, solar flux, albedo, Stefan-Boltzmann law, blackbo
 related:
   - Cool Roofs - A Simple Idea with a Surprisingly Large Impact
   - FACTS on EVERYTHING - Under the Sky we Make
+cover_image: "https://images.unsplash.com/photo-1659835547789-cb00dbd213c4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Javier Miranda | https://unsplash.com/@nuvaproductions"
 ---
 
 # What Is Climate Change? Earth's Energy Balance and the Greenhouse Effect

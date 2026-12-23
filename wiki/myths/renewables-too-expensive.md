@@ -13,7 +13,8 @@ sources:
   - Lazard LCOE annual analysis
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1630672607721-48e0a0187a92?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Michael Förtsch | https://unsplash.com/@michael_f"
 summary: renewable costs, solar 85% cost drop since 2010, 96% new solar wind cheaper than new coal gas, three-quarters cheaper than existing fossil plants, Australia solar batteries 30% cheaper than gas peak, India solar batteries cheaper, learning curve, $6 trillion hidden fossil fuel cost air pollution, LCOE caveat, carbon tax, cost of capital poorer countries, Hannah Ritchie
 claim_id: renewables-too-expensive
 verdict: false

@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1664566606471-c18c78b48d96?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Chris | https://unsplash.com/@silverdaddy"
 summary: mineral dependency, China rare earths 80% refining, DRC cobalt 70%, South Africa platinum 70%, 86% world imports fossil fuels 14% exports, Russia Ukraine 50000 European deaths cold energy poverty, 92% renewable resource rich, minerals build vs fuel run, IRA lithium home, Norway rare earths largest Europe, KoBold Metals HyperSpectral AI mineral discovery, Hannah Ritchie
 claim_id: mineral-dependency-same-as-oil
 verdict: mostly-false

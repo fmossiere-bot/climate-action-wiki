@@ -13,6 +13,8 @@ sources:
 created: 2026-06-01
 updated: 2026-10-28
 summary: methane digester, anaerobic digester, biogas, dairy farming, manure, methane emissions, agricultural emissions, California, Low Carbon Fuel Standard, perverse incentives, ammonia, pollution swapping, leaks, herd size, Project Drawdown, Rebecca Larson, Brent Kim, EU digesters, biogas fuel, fertiliser, digestate, electricity generation, livestock emissions
+cover_image: "https://images.unsplash.com/photo-1566310203664-bb0828838943?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Ronnie Overgoor | https://unsplash.com/@ronnieovergoor"
 ---
 
 Livestock farming and organic waste give off a lot of methane as they rot. Over a 20-year period, methane is around 80 times more potent than CO2, which makes it one of the most urgent greenhouse gases to tackle. Methane digesters offer a practical way to deal with it at the source, and they can also make money for farmers.

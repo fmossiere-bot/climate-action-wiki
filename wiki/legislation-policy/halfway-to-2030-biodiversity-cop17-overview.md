@@ -18,6 +18,8 @@ related:
   - cali-fund-big-pharma-freerider-guardian-2026
   - cop15-targets-slipping-guardian-2026
   - ipbes-nexus-assessment-2024
+cover_image: "https://images.unsplash.com/photo-1617157382389-771cf2691904?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Gary Yost | https://unsplash.com/@gyostimages"
 ---
 
 # Halfway to 2030: what the biodiversity COP17 in Armenia is about

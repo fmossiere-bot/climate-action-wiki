@@ -14,6 +14,8 @@ related:
   - Powering Ships with a kite
   - Carbon Footprint of Various Energies
   - Space necessary for the various Energy Sources
+cover_image: "https://images.unsplash.com/photo-1724597500306-a4cbb7d1324e?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Bent Van Aeken | https://unsplash.com/@bentje"
 ---
 
 # First Cargo Ship Running on BioMethanol

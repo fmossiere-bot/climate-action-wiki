@@ -17,6 +17,8 @@ related:
   - The importance of Wetlands
   - Ocean Based Climate Solutions
   - Ireland Climate Adaptation
+cover_image: "https://images.unsplash.com/photo-1717292741426-d050f4f25503?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Kristin Hoel | https://unsplash.com/@hoelk"
 ---
 
 # Mangrove Forests Recovery

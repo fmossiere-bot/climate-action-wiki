@@ -13,6 +13,8 @@ summary: energy supercycle, electrification, clean energy generation, artificial
 related:
   - Renewable on Track to overtake Coal
   - SOLUTIONS - Solar Impulse Foundation
+cover_image: "https://images.unsplash.com/photo-1644567103258-6da3857faab4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Evgeniy Alyoshin | https://unsplash.com/@oqtave"
 ---
 
 # The Energy Supercycle Is Unstoppable

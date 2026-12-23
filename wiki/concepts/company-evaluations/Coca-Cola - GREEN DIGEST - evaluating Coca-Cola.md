@@ -14,6 +14,8 @@ related:
   - Greenwashing
   - What is ESG?
   - The Environmental Impact of the FASHION industry
+cover_image: "https://images.unsplash.com/photo-1595278069441-2cf29f8005a4?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Nick Fewings | https://unsplash.com/@jannerboy62"
 ---
 
 Source: Green Digest, "Evaluating a Company's Impact: The Case of Coca-Cola". https://www.greendigest.co/p/cocacola-environmental-and-social-impact

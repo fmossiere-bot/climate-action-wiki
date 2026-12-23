@@ -12,7 +12,8 @@ sources:
   - International Atomic Energy Agency
 created: 2026-07-29
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Lukáš Lehotský | https://unsplash.com/@llehotsky"
 summary: nuclear waste, low intermediate high level, 96% recyclable France Japan Russia China, zero deaths from waste storage, three types of waste, deep geological storage, Finland Onkalo 430m 100000 years, US Yucca Mountain failed, coal ash more radioactive, 29000 cubic metres HLW, football pitch 5 metres high, 100000 years storage, Hannah Ritchie
 claim_id: nuclear-waste-unsolved
 verdict: mostly-false

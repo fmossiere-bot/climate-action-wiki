@@ -17,6 +17,8 @@ related:
   - high-income-carbon-paradox
   - live-good-life-planetary-boundaries
   - Talking about Climate Change ACTION GUIDE
+cover_image: "https://images.unsplash.com/photo-1612890877778-f7d9703c6023?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Marek Piwnicki | https://unsplash.com/@marekpiwnicki"
 ---
 
 # The Sustainability Mindset Principles (Isabel Rimanoczy)

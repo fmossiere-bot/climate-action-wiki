@@ -13,6 +13,8 @@ summary: |-
   Landfills release 12% of the world's methane emissions. This methane can be captured and burned for energy. The by-product is CO2; not completely a win-win, but up to 34x less bad for the climate. This solution sits at the bottom of the waste hierarchy. Landfill waste will decline as diets change, waste is reduced, and recycling and composting grow. Wastes that cannot, or should not, be combusted in waste-to-energy facilities will reach landfills as a last resort, where they will produce methane and other gases. That said, it is a simple short to medium terms solution and should not be ignored. 
 
   Most landfill content is organic materials: food scraps, yard trimmings, junk wood, wastepaper. Their decomposition produces biogas, which includes methane, a potent greenhouse gas.
+cover_image: "https://images.unsplash.com/photo-1717667745836-145a38948ebf?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Nathan Cima | https://unsplash.com/@nathan_cima"
 ---
 
 

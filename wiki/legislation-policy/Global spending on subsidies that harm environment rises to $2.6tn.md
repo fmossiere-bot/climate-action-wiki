@@ -13,6 +13,8 @@ summary: environmentally harmful subsidies, fossil fuel subsidies, agricultural 
 related:
   - Clean Electricity - Why It Has to Come First
   - FACTS on EVERYTHING - Under the Sky we Make
+cover_image: "https://images.unsplash.com/photo-1587403335644-fa8fef06b261?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Chris Briggs | https://unsplash.com/@cgbriggs19"
 ---
 
 # Global Spending on Subsidies That Harm the Environment Rises to $2.6tn

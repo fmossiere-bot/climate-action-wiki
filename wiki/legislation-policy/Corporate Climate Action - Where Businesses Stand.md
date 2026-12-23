@@ -14,6 +14,8 @@ related:
   - tesco-openclimat-supplier-programme-2026
   - Greenwashing
   - Net-Zero target explained
+cover_image: "https://images.unsplash.com/photo-1551135049-8a33b5883817?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Sebastian Herrmann | https://unsplash.com/@officestock"
 ---
 
 

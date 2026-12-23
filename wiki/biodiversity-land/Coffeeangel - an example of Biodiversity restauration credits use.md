@@ -10,7 +10,8 @@ for: work
 sources: ["Coffeeangel. https://coffeeangel.com/pages/coffeeangel-brewing-a-better-future-with-biodiversity"]
 created: 2024-11-01
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1607681034540-2c46cc71896d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Tim Mossholder | https://unsplash.com/@timmossholder"
 summary: "Coffeeangel, Dunsany Nature Reserve, Bionua, biodiversity credits, Nature Capital Credits, biodiversity restoration, carbon sequestration, Ireland biodiversity crisis, farmland birds, bee species, semi-natural grasslands, ISO 14064, satellite imaging, ground sensors, AI monitoring, reusable cups, YourCupOurFuture, Environmental Coupon, nature capital, ReCup, EarthCoating, carbon offsetting, Ireland, Co. Meath, 30x30, protected habitats"
 ---
 ### Summary

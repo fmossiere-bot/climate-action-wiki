@@ -12,6 +12,8 @@ updated: 2026-10-28
 summary: Silicate, Irish start-up, concrete dust, enhanced weathering, carbon removal, concrete waste, Sligo, farm fields, soil enhancement, cement industry emissions, limestone, carbon sequestration, carbon credits, construction waste, climate tech
 related:
   - Cement and Concrete - A Hidden Climate Problem
+cover_image: "https://images.unsplash.com/photo-1772620461831-7c14a2a1f50e?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Alessandro Santoro | https://unsplash.com/@asantoro90"
 ---
 
 # Cool Irish Companies

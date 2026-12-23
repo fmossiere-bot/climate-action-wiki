@@ -16,6 +16,8 @@ related:
   - agriculture-planetary-footprint
   - Why Eating Less Meat Is One of the Most Powerful Things You Can Do for the Climate
   - FACTS About Food Waste
+cover_image: "https://images.unsplash.com/photo-1514864151880-d1bef4892f29?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Rod Long | https://unsplash.com/@rodlong"
 ---
 
 # FACTS about Farming and Food Production

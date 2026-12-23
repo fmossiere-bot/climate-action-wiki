@@ -14,6 +14,8 @@ related:
   - Facts about Air Travel
   - Carbon Offsets
   - Carbon Footprint Calculator
+cover_image: "https://images.unsplash.com/photo-1558882423-bebedae70ea8?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Julian Hochgesang | https://unsplash.com/@julianhochgesang"
 ---
 
 # Flight Carbon Footprint and Offset Guide

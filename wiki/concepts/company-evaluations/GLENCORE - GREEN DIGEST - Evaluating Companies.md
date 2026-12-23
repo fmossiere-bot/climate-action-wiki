@@ -14,6 +14,8 @@ related:
   - Greenwashing
   - What is ESG?
   - FACTS About Fossil Fuel (Oil and Gaz) Industry
+cover_image: "https://images.unsplash.com/photo-1651673206446-4fe392ac52b7?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Jandira Sonnendeck | https://unsplash.com/@jandira_sonnendeck"
 ---
 
 Source: Green Digest, https://www.greendigest.co/

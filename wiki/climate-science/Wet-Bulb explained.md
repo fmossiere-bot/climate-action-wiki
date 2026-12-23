@@ -13,6 +13,8 @@ summary: wet-bulb temperature, evaporative cooling, sweating, human survivabilit
 related:
   - Local Impact and Extreme Events Attribution
   - Global Impact of Climate Change
+cover_image: "https://images.unsplash.com/photo-1570692780115-fd0765652f86?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Sam te Kiefte | https://unsplash.com/@samtekiefte"
 ---
 
 # Wet-Bulb Temperature Explained: Why Humidity Can Be More Dangerous Than Heat Alone

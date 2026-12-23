@@ -10,7 +10,8 @@ for: both
 sources: ["MIT Technology Review, busting materials myths. https://www.technologyreview.com/2023/02/02/1067641/busting-myths-about-materials-and-renewable-energy/", "Hannah Ritchie, energy transition materials. https://www.sustainabilitybynumbers.com/p/energy-transition-materials"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1659291457360-13ef34276765?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Wim van 't Einde | https://unsplash.com/@wimvanteinde"
 summary: "mining impacts, cobalt, child labour, lithium extraction, water use, habitat loss, waste rock, supply chain traceability, fossil fuel extraction, one time build, recycling, human rights, MIT Technology Review"
 claim_id: mining-worse-than-oil
 verdict: mostly-false

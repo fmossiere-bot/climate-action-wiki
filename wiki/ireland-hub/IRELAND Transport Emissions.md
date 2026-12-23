@@ -13,6 +13,8 @@ summary: Ireland transport emissions, fossil fuel dependence, price shocks, Clim
 related:
   - IRELAND - Climate Change in the Irish Mind
   - IRELAND Wind Energy
+cover_image: "https://images.unsplash.com/photo-1689388125574-a6d4f622ed61?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Alexander London | https://unsplash.com/@alxndr_london"
 ---
 
 # Ireland Transport Emissions

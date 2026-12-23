@@ -10,6 +10,8 @@ for: both
 created: 2024-06-01
 updated: 2026-10-28
 summary: On a Positive Note, OZONE Layer Damaging, China
+cover_image: "https://images.unsplash.com/photo-1534996858221-380b92700493?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "ActionVance | https://unsplash.com/@actionvance"
 ---
 ## 1. How the problem was discovered
 

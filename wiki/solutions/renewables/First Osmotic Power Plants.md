@@ -12,6 +12,8 @@ updated: 2026-10-28
 summary: osmotic power, salinity gradient energy, Fukuoka Japan, Denmark osmotic plant, desalination, membrane technology, freshwater seawater energy, renewable electricity, 2050 energy demand
 related:
   - FACTS about BLUE energy and Hydropower
+cover_image: "https://images.unsplash.com/photo-1552920206-29263d9b2a1c?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Valentin Walter | https://unsplash.com/@valwal"
 ---
 
 # First Osmotic Power Plants

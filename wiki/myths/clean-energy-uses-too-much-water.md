@@ -11,7 +11,8 @@ sources:
   - Hannah Ritchie, Not the End of the World (2024)
 created: 2026-07-30
 updated: 2026-12-04
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1564324738432-676df00ac9cd?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Sergei Wing | https://unsplash.com/@sergeiwing"
 summary: clean energy water, 16% critical mineral mines high water stress, copper lithium half from water stressed, Chile lithium 4% water 72% farming, EV 262 m3 China 137 petrol, EV 82% water from electricity, solar wind 5-10x less than gas 10-100x less than coal, cooling nuclear coal gas water, lithium brine triangle Chile Argentina Bolivia, direct lithium extraction, Hannah Ritchie
 claim_id: clean-energy-uses-too-much-water
 verdict: mostly-false

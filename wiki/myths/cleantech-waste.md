@@ -10,7 +10,8 @@ for: both
 sources: ["MIT Technology Review, GEM battery recycling. https://www.technologyreview.com/2023/10/04/1080126/2023-climate-tech-companies-gem-battery-recycling-factory-electronic-waste/", "Inside Climate News, solar panel waste reality check. https://insideclimatenews.org/news/12102023/inside-clean-energy-reality-check-solar-panel-waste/"]
 created: 2026-07-27
 updated: 2026-10-28
-cover_image: ""
+cover_image: "https://images.unsplash.com/photo-1643472018814-d9981b44162d?fm=jpg&q=80&w=1600&fit=crop"
+cover_credit: "Vidar Nordli-Mathisen | https://unsplash.com/@vidarnm"
 summary: "turbine blade waste, solar panel waste, landfill, e-waste, 160 million tonnes, plastic waste, battery recycling, GEM, lithium recovery, Redwood Materials, second life batteries, microgrids, circular economy"
 claim_id: cleantech-waste
 verdict: mostly-false
