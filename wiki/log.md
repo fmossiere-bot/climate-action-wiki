@@ -2980,3 +2980,6 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - 19 pages of Fabien's own writing and Écologie 360 articles: removed the "Editorial summary" paragraph at the top. Body text and `updated:` dates unchanged.
 - The same pages now carry `origin: own` in the frontmatter, which replaces the label as the sign that a page is never rewritten.
 - `CLAUDE.md`: ingest and automatic draft rules updated. `build_feed.py`: skips the source box, so feed cards show the first real paragraph.
+
+## [2026-12-25] ingest | Skipped
+- `raw/infographics/Forest Coverage EU.md` + image `ForestCoverage-EU.jpg` (saved in the repo root): map of forest area in Europe by "Dmitar Zvonimir mapping". Not used, Fabien's decision. Creator's profile not found, no date or data source on the map, some figures differ from World Bank data, and the note's LinkedIn link belongs to an unrelated post.
