@@ -7,6 +7,7 @@ subject: [farming, ocean]
 kind: example
 place: [france]
 for: both
+origin: own
 sources: ["Écologie 360, V.F., November-December 2026, page 45, Innovafeed, le choix des mouches"]
 created: 2026-12-21
 updated: 2026-12-21
@@ -19,8 +20,6 @@ related:
   - solar-foods-electro-agriculture
   - Ocean Based Climate Solutions
 ---
-
-> **Editorial summary:** An Écologie 360 profile of Innovafeed, a French company in the Somme that farms black soldier fly larvae and turns them into meal for fish farms, so that fewer wild sardines, anchovies and krill are caught to feed farmed fish. It produces 5,000 tonnes of protein a year, feeds its insects on waste from a neighbouring starch plant and uses waste heat from a biomass plant. The 70 to 90% lower carbon footprint quoted in the piece is the company's own claim.
 
 # Innovafeed, the Choice of Flies
 

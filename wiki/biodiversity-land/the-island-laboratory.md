@@ -7,6 +7,7 @@ subject: [ocean]
 kind: example
 place: [france]
 for: both
+origin: own
 sources: ["Écologie 360, Olivier Martocq, n° 18, page 80, L'île laboratoire"]
 created: 2026-12-03
 updated: 2026-12-04
@@ -20,8 +21,6 @@ related:
   - mangrove-forests-recovery
   - vineyards-adapting-fast
 ---
-
-> **Editorial summary:** An Écologie 360 visit to the Paul Ricard Oceanographic Institute on the Île des Embiez, in the south of France, set up in 1966 to study and protect the Mediterranean. Its research platform, opened in 2023, tests fish feed that needs less wild fish, grows local live prey for fish farms and breeds endangered species such as the noble pen shell and seahorses. Its research director makes the point that restoring habitats matters more than breeding animals alone.
 
 # The Island Laboratory
 

@@ -7,6 +7,7 @@ subject: []
 kind: example
 place: [france]
 for: both
+origin: own
 sources: ["Écologie 360, V.F., n° 18, November-December 2026, page 60, L'irrésistible ascension du ciment bas carbone"]
 created: 2026-12-21
 updated: 2026-12-21
@@ -20,9 +21,6 @@ related:
   - low-carbon-cement-impossible
   - plasma-cement-microwave-anthropocene-2026
 ---
-
-> **Editorial summary:** An Écologie 360 profile of Hoffmann Green Cement, a company in the Vendée, in the west of France, that makes cement with no clinker at all. Its cement gives off about 200 kg of CO2 per tonne, against 800 to 900 kg for classic cement, using industrial by-products, clay and crushed shells activated without heat. Sales are growing, with about 50,000 tonnes in 2025, but that is still only around 0.3% of the French market.
-
 
 # The Unstoppable Rise of Low-Carbon Cement
 

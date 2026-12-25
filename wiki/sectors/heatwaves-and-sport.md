@@ -7,6 +7,7 @@ subject: [sport]
 kind: explainer
 place: [world]
 for: both
+origin: own
 sources: ["Bloomberg Green, Zero: The Climate Race podcast, 'Is the world becoming too hot for summer sports?', 2 July 2026", "Covering Climate Now, 23 July 2026. https://coveringclimatenow.org/from-us-story/the-world-cup-story-almost-no-one-told/"]
 created: 2026-07-06
 updated: 2026-08-26
@@ -20,8 +21,6 @@ related:
 cover_image: "https://images.unsplash.com/photo-1581889470536-467bdbe30cd0?fm=jpg&q=80&w=1600&fit=crop"
 cover_credit: "Isaac Wendland | https://unsplash.com/@isaacwendland"
 ---
-
-> **Editorial summary:** This page distils a July 2026 episode of Bloomberg's Zero podcast with Jessica Murfree (University of North Carolina) on how sport and climate change now shape each other. It sits alongside the [Environmental Impact of football world cups](Environmental Impact of football world cups.md), [Environmental Impact of the Paris Olympics](Environmental Impact of the Paris Olympics.md) and [Formula 1 Sustainability 2026](formula-1-sustainability-2026.md), and complements the [Wet-Bulb](../climate-science/Wet-Bulb%20explained.md) explainer on the physiology side.
 
 ## 1. A problem that runs in both directions
 

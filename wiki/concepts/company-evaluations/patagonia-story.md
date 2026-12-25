@@ -7,6 +7,7 @@ subject: [fashion, company-reviews]
 kind: example
 place: [world]
 for: both
+origin: own
 sources: ["Own research by Fabien Mossière"]
 created: 2026-06-12
 updated: 2026-08-26
@@ -20,8 +21,6 @@ related:
   - high-income-carbon-paradox
   - ben-jerrys-story
 ---
-
-> **Editorial summary:** A portrait of Yvon Chouinard, founder of Patagonia, tracing how a self-taught climber who never wanted to run a company built one of the most environmentally radical businesses in history, from forging pitons in the 1960s to suing the US President over national monument protections, to giving the entire company away to an environmental trust in 2022. The piece also acknowledges the tensions and contradictions in Patagonia's model honestly.
 
 **The Reluctant Billionaire Who Gave It All Away**
 

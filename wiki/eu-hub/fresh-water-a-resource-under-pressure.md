@@ -7,6 +7,7 @@ subject: [water]
 kind: explainer
 place: [france]
 for: both
+origin: own
 sources: ["Écologie 360, n° 18, November-December 2026, pages 26 to 27, L'eau douce : une ressource sous pression, infographic by Datagora, data from SDES, MNHN, CNES, OFB, OMM and eaufrance"]
 created: 2026-12-21
 updated: 2026-12-21
@@ -20,8 +21,6 @@ related:
   - la-stormwater-capture-el-nino-guardian-2026
   - IRELAND Water Usage and Water Management
 ---
-
-> **Editorial summary:** A double-page Écologie 360 infographic by Datagora on fresh water. Only 3% of the planet's water is fresh, most of it locked in ice, and in France water reserves are falling: in 2025 more than 40% of catchment areas had abnormally low storage. It sets out how France's 29 billion m³ of yearly withdrawals are used (mostly to cool power stations), and notes that 1 litre of drinking water in 5 is lost to leaks while household bills keep rising.
 
 # Fresh Water: A Resource Under Pressure
 

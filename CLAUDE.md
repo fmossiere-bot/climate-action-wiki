@@ -694,11 +694,10 @@ When asked to ingest new files:
    proposal for that file.
 2. For each new file:
    - If it is in raw/own-research/: file directly into the right wiki 
-     category, add frontmatter, tags and wikilinks. Add a short 
-     editorial summary (2–3 sentences) immediately after the frontmatter 
-     and before the original content, introduced with a `> ` blockquote 
-     and the label **Editorial summary:**. This gives readers a quick 
-     orientation without altering the original text. Do not summarise 
+     category, add frontmatter, tags and wikilinks. Add the line 
+     `origin: own` to the frontmatter, under `for:`: it marks the page as 
+     Fabien's own writing, which is never rewritten. Do not add an 
+     editorial summary or any other introduction. Do not summarise 
      or rewrite anything in the body.
    - If it is in raw/myths/: create a new page in wiki/myths/ using the 
      Myth template. One myth per raw file. The filename must equal the 
@@ -852,7 +851,7 @@ out, or ingest it by hand as described above.
 **How automatic drafts differ from a normal ingest:**
 - There is no file in raw/. The log entry holds the link instead.
 - They never create pages in myths/, infographics/ or synthesis/, and never 
-  change Fabien's own writing (pages with an **Editorial summary**).
+  change Fabien's own writing (pages with `origin: own` in the frontmatter).
 - Cover images are left out. Add them later.
 - `updated:`, index.md and log.md are filled in when the draft is published.
 - Published drafts arrive on GitHub first: pull before working in Obsidian. 

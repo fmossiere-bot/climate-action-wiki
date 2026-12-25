@@ -7,6 +7,7 @@ subject: []
 kind: example
 place: [world]
 for: both
+origin: own
 sources: ["Écologie 360, Guillaume Jan (text) and Gwenn Dubourthoumieu (photos), Champ libre, Le crépuscule d'un glacier"]
 created: 2026-12-21
 updated: 2026-12-21
@@ -20,8 +21,6 @@ related:
   - The importance of Wetlands
   - Adaptation and Resilience
 ---
-
-> **Editorial summary:** An Écologie 360 photo reportage from the Rwenzori mountains, on the border between Uganda and the Democratic Republic of the Congo. The Stanley Plateau glacier, one of the sources of the Nile, has lost 90% of its area in a century and could be gone by 2035. With less snow and drying mountain wetlands, the Nyamwamba river now floods every spring, and in Kasese district the WWF is planting bamboo and working with local people to limit tree cutting while the population keeps growing.
 
 # The Twilight of a Glacier
 

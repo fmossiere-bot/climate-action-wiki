@@ -7,6 +7,7 @@ subject: [ocean]
 kind: explainer
 place: [france]
 for: both
+origin: own
 sources: ["raw/own-research/Artificial Reefs for Coastal Protection and Marine Biodiversity.md", "Écologie 360, issue 16 (July-August 2026, print magazine)"]
 created: 2026-08-04
 updated: 2026-08-04
@@ -22,8 +23,6 @@ cover_credit: "Hiroko Yoshii | https://unsplash.com/@hiro0718"
 ---
 
 # Artificial Reefs for Coastal Protection and Marine Biodiversity
-
-> **Editorial summary:** Original research by Fabien Mossière drawing on Écologie 360 magazine coverage of the Blue Living Reef project in northern France. Coastal erosion already affects ~20% of the French coastline; Cerema projects €1.2 billion in property at risk by 2050. Instead of more concrete dikes, LineUp Ocean is testing 3D-printed reef modules made with recycled oyster-shell mortar. In a two-year Nausicaá aquarium trial, 28 marine species colonised the modules, and modelling suggests 30% wave dampening on install rising to 45% after colonisation. Open-sea trials on the Opale coast (Wimereux) and Mediterranean (Palavas-les-Flots) are next. Promising but not yet peer-reviewed or field-verified at scale.
 
 ## 1. The problem: a coastline under pressure
 

@@ -7,6 +7,7 @@ subject: []
 kind: example
 place: [france]
 for: both
+origin: own
 sources: ["Own research by Fabien Mossière", "Jean-Marc Jancovici, Wikipedia (English and French). https://en.wikipedia.org/wiki/Jean-Marc_Jancovici", "Jancovici.com, What is the impact of individual actions? (2000, updated 2012). https://jancovici.com/en/climate-change/acting-individually/doing-ones-good-deed-regarding-climate-change-what-is-the-impact-of-individual-actions/", "Carbone 4, Faire sa part ? (Doing your fair share), 2019. https://www.carbone4.com/files/wp-content/uploads/2019/11/Doing-your-fair-share-for-the-climate-Carbone-4.pdf", "Citizens' Convention for Climate, Wikipedia. https://en.wikipedia.org/wiki/Citizens_Convention_for_Climate", "LSE Grantham Research Institute, Policy impact of the French Citizens' Convention for the Climate, June 2025. https://www.lse.ac.uk/granthaminstitute/publication/policy-impact-of-the-french-citizens-convention-for-the-climate-untangling-the-fate-of-the-citizens-recommendations/", "Vert, 21 September 2026. https://vert.eco/politique/nous-nous-sommes-auto-saisis-lassemblee-citoyenne-de-jean-marc-jancovici-est-lancee-et-compte-peser-sur-la-presidentielle/", "Carenews, 26 August 2026. https://www.carenews.com/carenews-info/news/jean-marc-jancovici-lance-une-assemblee-citoyenne-en-perspective-de-2027", "Association négaWatt, Wikipedia. https://en.wikipedia.org/wiki/Association_n%C3%A9gaWatt", "The Climate Fresk, Wikipedia. https://en.wikipedia.org/wiki/The_Climate_Fresk"]
 created: 2026-11-29
 updated: 2026-12-04
@@ -20,8 +21,6 @@ related:
   - Why Knowing Is Not Enough - How Our Brains Get in the Way of Climate Action
   - high-income-carbon-paradox
 ---
-
-> **Editorial summary:** A portrait of Jean-Marc Jancovici, the French engineer who made energy and climate a mainstream topic in France. It covers who he is, how he sees the problem, how he links to the 2019 Citizens' Convention for Climate, the new citizens' assembly he launched in 2026 ("Un commun accord"), and what he asks each of us to do. It ends with where the ideas of sobriety and the Climate Fresk come from.
 
 ## Who he is
 

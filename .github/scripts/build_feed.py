@@ -49,9 +49,11 @@ def first_text(body: str, kind: str) -> str:
             return plain(m[1])
     for block in re.split(r'\n\s*\n', body):
         text = plain(block)
-        if len(text) > 70 and not re.match(r'[#|!<-]|\d+\.|\* |https?:|\W*Sources?:', block.strip()):
-            return re.sub(r'^Editorial summary:? *', '', text)
-    return ''
+        if len(text) > 70 and not re.match(r'[#|!<-]|> *\[!|\d+\.|\* |https?:|\W*Sources?:', block.strip()):
+            return text
+    # A page made only of lists: use its first list item, so it stays in the feed.
+    m = re.search(r'^(?:\d+\.|[-*]) +(.{70,})$', body, re.M)
+    return plain(m[1]) if m else ''
 
 
 def build() -> list[dict]:

@@ -7,6 +7,7 @@ subject: [company-reviews]
 kind: example
 place: [world]
 for: both
+origin: own
 sources:
   - The Guardian, Heather Timmons, 31 July 2026
   - Zero, Bloomberg Green podcast, interview with Ben Cohen
@@ -22,8 +23,6 @@ related:
   - What is ESG?
   - Methane emissions role in Global Warming
 ---
-
-> **Editorial summary:** Ben & Jerry's built its reputation as proof that a company could sell ice cream and fight for social causes at the same time. This page traces that story from a Vermont petrol station in 1978, through its unusual 2000 sale to Unilever with an independent board written into the deal, to the 2025 spin-off into the Magnum Ice Cream Company and the bitter, ongoing "Free Ben & Jerry's" campaign that followed. It draws on a July 2026 Guardian investigation and a Bloomberg Green podcast interview with co-founder Ben Cohen, and looks honestly at where the brand's climate commitments hold up and where they do not.
 
 ## The ice cream that started a movement
 

@@ -7,6 +7,7 @@ subject: []
 kind: explainer
 place: [france]
 for: both
+origin: own
 sources: ["Écologie 360, n° 18, November-December 2026, L'écologie que veulent vraiment les Français", "Ifop for the Fondation Jean-Jaurès and Urba 2000, survey of 1,000 French adults, 19 to 22 June 2026"]
 created: 2026-12-21
 updated: 2026-12-21
@@ -20,8 +21,6 @@ related:
   - home-cooling-heatwaves
   - how-to-decarbonise-quickly-and-at-lower-cost
 ---
-
-> **Editorial summary:** An Écologie 360 article on an Ifop survey of 1,000 French adults for the Fondation Jean-Jaurès and Urba 2000, carried out in June 2026. It finds that people in France see ecology first as protecting nature, food, health and housing, with big energy transition symbols such as the electric car far behind, and that they trust citizens and mayors more than distant global goals. Many already expect to need air conditioning and water filters in thirty years, a sign that adapting to a harder climate is on their minds.
 
 # What the French Really Want from Ecology
 

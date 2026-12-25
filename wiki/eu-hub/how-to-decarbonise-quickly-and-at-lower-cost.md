@@ -7,6 +7,7 @@ subject: [electric-cars, heating]
 kind: explainer
 place: [france]
 for: both
+origin: own
 sources: ["Écologie 360, Christophe Doré, Comment décarboner vite et à moindre coût", "Christian Gollier and François-Xavier Oliveau, Décarboner plus, dépenser moins, Écologie & Solutions, October 2026. https://ecologie-solutions.fr"]
 created: 2026-12-21
 updated: 2026-12-21
@@ -20,8 +21,6 @@ related:
   - heat-pumps-too-expensive
   - what-the-french-really-want-from-ecology
 ---
-
-> **Editorial summary:** An Écologie 360 article by Christophe Doré on a report by the economists Christian Gollier and François-Xavier Oliveau for the think tank Écologie & Solutions. The report ranks climate actions by their abatement cost, the net cost per tonne of CO2 avoided, and finds electric cars and heat pumps replacing oil boilers among the best value when they are used a lot. It asks that every new climate subsidy, rule or ban state publicly what it costs and what it avoids, and shows why choices like driving at 110 km/h look costly once travel time is given a value.
 
 # How to Decarbonise Quickly and at Lower Cost
 

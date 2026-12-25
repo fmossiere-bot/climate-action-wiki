@@ -7,6 +7,7 @@ subject: [meat-and-diet]
 kind: explainer
 place: [world]
 for: home
+origin: own
 sources: ["Écologie 360, Pierre Sommé, Bonne ou mauvaise idée ?, Devenir végétarien ?"]
 created: 2026-12-21
 updated: 2026-12-21
@@ -20,8 +21,6 @@ related:
   - eat-lancet-planetary-diet-2025
   - lab-grown-meat
 ---
-
-> **Editorial summary:** A one-page "good or bad idea?" piece from the French magazine Écologie 360, weighing the case for going vegetarian. It answers the worry about protein, sets out the climate case (livestock produces more than 14% of global greenhouse gas emissions, and a kilo of beef emits 99.5 kg CO2e against 3.2 kg for tofu) and the ethical case made by Peter Singer. It ends by recommending flexitarianism, for example going without meat three days a week, which it says halves the carbon footprint of your plate.
 
 # Going Vegetarian?
 

@@ -7,6 +7,7 @@ subject: [fashion]
 kind: example
 place: [france, netherlands]
 for: both
+origin: own
 sources: ["Écologie 360, E.B., November-December 2026, page 49, Réutiliser à l'infini la fibre textile"]
 created: 2026-12-21
 updated: 2026-12-21
@@ -20,9 +21,6 @@ related:
   - seaqual-ocean-plastic-fashion
   - plastic-mass-balance-greenwashing
 ---
-
-> **Editorial summary:** An Écologie 360 article on Reju, a subsidiary of the French engineering group Technip Energies that recycles used polyester clothes into new fibre at industrial scale, with half the CO2 emissions of new polyester. After a demonstrator plant in Frankfurt, it has 135 million euros of Dutch funding for a factory at Chemelot in the Netherlands and plans another in Lacq, France. Only 1% of polyester textile waste is recycled each year.
-
 
 # Reusing Textile Fibre Endlessly
 

@@ -7,6 +7,7 @@ subject: [renewables, low-carbon-fuels, farming, methane]
 kind: explainer
 place: [france]
 for: both
+origin: own
 sources: ["raw/own-research/France's Biomethane Boom.md", "Nathalie Mayer, La ruée vers le biogaz, Écologie 360 issue 16"]
 created: 2026-08-04
 updated: 2026-08-04
@@ -22,8 +23,6 @@ cover_credit: "Bernd 📷 Dittrich | https://unsplash.com/@hdbernd"
 ---
 
 # France's Biomethane Boom: Farm Waste Becomes a National Energy Source
-
-> **Editorial summary:** Original research by Fabien Mossière drawing on Nathalie Mayer's Écologie 360 feature. France has built one of Europe's largest biomethane networks: 820+ farm and industrial digesters injecting purified biogas into the national gas grid, together the equivalent of three nuclear reactors of capacity. The Quaak brothers' Arcy farm in Seine-et-Marne was one of the first to switch from combined-heat-and-power to grid injection via GRDF. Biomethane emits about six times less CO2 than fossil gas (Ademe), covers 3.9% of French gas consumption today, and could plausibly reach ~20% at scale. Limits: feedstock is finite, projects depend on regulated purchase prices, and methane leaks remain a live concern. Big players, Shell (Nature Energy), TotalEnergies (BioBéarn), Engie, Waga Energy (landfill gas), have entered, and start-up Sublime Énergie is testing an on-farm liquefaction / truck-collection model to reach digesters far from the grid.
 
 ## 1. Overview
 
