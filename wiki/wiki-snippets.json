@@ -341,7 +341,6 @@
       "food"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "issue",
       "page",
@@ -350,9 +349,10 @@
       "author",
       "fish",
       "feed",
-      "species",
-      "visit",
-      "paul"
+      "biology",
+      "aquaculture",
+      "meal",
+      "species"
     ]
   },
   {
@@ -368,18 +368,18 @@
       "biodiversity"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "section",
       "original title",
       "text",
       "glacier",
       "rwenzori",
-      "river",
-      "floods",
       "metres",
       "back",
-      "foot"
+      "foot",
+      "floods",
+      "river",
+      "peaks"
     ]
   },
   {
@@ -731,18 +731,18 @@
       "eu-policy"
     ],
     "keywords": [
-      "editorial summary",
       "137,000 butts are dropped",
       "7,000 chemical compounds",
       "cigarette",
       "plastic",
-      "filters",
       "litter",
       "butts",
+      "filters",
       "tobacco",
       "item",
-      "filter",
-      "vapes"
+      "pollution",
+      "france",
+      "small"
     ]
   },
   {
@@ -788,18 +788,18 @@
       "netherlands"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "page",
       "original title",
       "author",
       "website",
+      "textile",
       "technip",
       "energies",
-      "polyester",
       "clothes",
-      "textile",
-      "reju"
+      "reju",
+      "factory",
+      "polyester"
     ]
   },
   {
@@ -868,18 +868,18 @@
       "nature-based-solutions"
     ],
     "keywords": [
-      "editorial summary",
       "coastal",
       "marine",
-      "modules",
       "test",
-      "erosion",
+      "modules",
       "biodiversity",
+      "erosion",
+      "results",
+      "coast",
       "lineup",
       "ocean",
-      "species",
-      "coast",
-      "results"
+      "early",
+      "species"
     ]
   },
   {
@@ -1787,9 +1787,6 @@
       "adaptation"
     ],
     "keywords": [
-      "editorial summary",
-      "12 thinking habits",
-      "lohas",
       "information is not enough",
       "feelings are the fuel",
       "it gives power back",
@@ -1798,7 +1795,10 @@
       "stop, reflect, write, share",
       "ask the contribution question gently",
       "look at influence, not only control",
-      "take small, real actions"
+      "take small, real actions",
+      "spend regular time in nature",
+      "try several practices and keep one",
+      "do it with others"
     ]
   },
   {
@@ -2064,18 +2064,18 @@
       "agriculture"
     ],
     "keywords": [
-      "editorial summary",
       "jerry's",
       "company",
       "cohen",
-      "cream",
       "magnum",
+      "cream",
       "unilever",
-      "board",
       "brand",
-      "social",
       "greenfield",
-      "business"
+      "board",
+      "business",
+      "rather",
+      "support"
     ]
   },
   {
@@ -2091,7 +2091,6 @@
       "behaviour"
     ],
     "keywords": [
-      "editorial summary",
       "the moment that changed everything",
       "one percent for the planet",
       "repair instead of buy",
@@ -2100,9 +2099,10 @@
       "the honest picture",
       "chouinard",
       "patagonia",
-      "wanted",
-      "company",
-      "business"
+      "business",
+      "climbing",
+      "clothing",
+      "wanted"
     ]
   },
   {
@@ -2743,7 +2743,6 @@
       "nuclear"
     ],
     "keywords": [
-      "editorial summary",
       "bilan carbone",
       "carbone 4",
       "the shift project",
@@ -2754,7 +2753,8 @@
       "convention citoyenne pour le climat",
       "gilets jaunes",
       "who",
-      "the mission"
+      "the mission",
+      "when"
     ]
   },
   {
@@ -2884,7 +2884,6 @@
       "water"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "issue",
       "pages",
@@ -2895,7 +2894,8 @@
       "1.4 billion km³",
       "salt water",
       "fresh water",
-      "how to read it"
+      "how to read it",
+      "box: 1,400 gigatonnes of fresh water"
     ]
   },
   {
@@ -2913,7 +2913,6 @@
       "finance"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "original title",
       "author",
@@ -2921,10 +2920,11 @@
       "to download",
       "cost",
       "report",
+      "money",
       "cologie",
       "heat",
-      "money",
-      "christian"
+      "pump",
+      "authors"
     ]
   },
   {
@@ -2942,7 +2942,6 @@
       "buildings"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "issue",
       "page",
@@ -2952,8 +2951,9 @@
       "cement",
       "green",
       "hoffmann",
+      "classic",
       "clinker",
-      "classic"
+      "less"
     ]
   },
   {
@@ -2998,7 +2998,6 @@
       "nature"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "issue",
       "pages",
@@ -3009,7 +3008,8 @@
       "survey method",
       "ecology",
       "french",
-      "first"
+      "first",
+      "level"
     ]
   },
   {
@@ -5939,7 +5939,6 @@
       "france"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "pages",
       "section",
@@ -5950,7 +5949,8 @@
       "animal",
       "animals",
       "idea",
-      "going"
+      "diet",
+      "eating"
     ]
   },
   {
@@ -6350,7 +6350,6 @@
       "energy"
     ],
     "keywords": [
-      "editorial summary",
       "energy",
       "philosophy",
       "13% a year growth, tripling in 10 years",
@@ -6361,7 +6360,8 @@
       "\"frugal ai\"",
       "an electricity quota for data centres",
       "year",
-      "electricity"
+      "electricity",
+      "data"
     ]
   },
   {
@@ -6483,18 +6483,18 @@
       "fossil-fuels"
     ],
     "keywords": [
-      "editorial summary",
       "sport",
       "athletes",
       "heat",
       "already",
-      "murfree",
-      "football",
       "events",
+      "murfree",
       "fossil",
       "risk",
+      "football",
       "breaks",
-      "sponsorship"
+      "sponsorship",
+      "sports"
     ]
   },
   {
@@ -6566,18 +6566,18 @@
       "eu-policy"
     ],
     "keywords": [
-      "editorial summary",
-      "30–40% cut",
       "materials",
       "reused",
+      "square",
       "reuse",
       "construction",
-      "square",
       "percent",
       "metre",
       "building",
-      "concrete",
-      "french"
+      "metres",
+      "french",
+      "close",
+      "reusing"
     ]
   },
   {
@@ -7607,7 +7607,6 @@
       "france"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "page",
       "original title",
@@ -7616,9 +7615,10 @@
       "innovafeed",
       "fish",
       "feed",
-      "farms",
       "company",
-      "larvae"
+      "farms",
+      "larvae",
+      "meal"
     ]
   },
   {
@@ -8190,18 +8190,18 @@
       "methane"
     ],
     "keywords": [
-      "editorial summary",
       "biomethane",
-      "grid",
       "france",
-      "farm",
-      "biogas",
-      "french",
       "production",
       "sector",
       "waste",
-      "national",
-      "methanisation"
+      "biogas",
+      "grid",
+      "methanisation",
+      "french",
+      "france's",
+      "farm",
+      "national"
     ]
   },
   {
