@@ -11,12 +11,13 @@ sources:
   - Irish Times, Powerscourt hedges piece
   - Irish Independent, Liam Coates and Azmia Riaz, 29 January 2026. https://www.independent.ie/county/dublin/dublin-faces-complex-emissions-challenges-as-sea-rises-twice-as-fast-as-global-average/a/126667590.html
   - The Journal, Ottoline Spearman, 21 December 2026. https://www.thejournal.ie/climate-change-ireland-4-7260906-Dec2026/
+  - Agriland, 21 December 2026. https://www.agriland.ie/farming-news/warning-that-ireland-must-prepare-for-more-weather-extremes/
   - Guardian, Miatta Mbriwa, 3 November 2026. https://www.theguardian.com/environment/2026/nov/03/garden-climate-assessment-tool-drought-gardening
 created: 2026-06-01
-updated: 2026-12-23
+updated: 2026-12-27
 summary: |-
   
-  Ireland's second statutory National Adaptation Framework (NAF), published in June 2024 by Minister Eamon Ryan, replaces the original 2018 framework. It sets the national strategy for reducing vulnerability to climate impacts such as flooding, drought, heatwaves and sea level rise, citing recent events like the Midleton floods and the 2023 fodder crisis. It requires 13 priority sectors, led by 7 government departments, to prepare Sectoral Adaptation Plans by Q3 2025, with Planning and Built Environment added as a new sector. It also introduces concepts of Just Resilience and stronger local authority requirements for climate-proofed development.Powerscourt hedges, box tree moth, Dublin Bay sea level rise 7-8mm per year, planned retreat, Voluntary Homeowners Relocation Scheme, East Coast Railway Infrastructure Protection Projects, DART line coastal flooding, Portrane Beach SeaBees, DCC DLRCC FCC SDCC, decarbonisation zones, Storm Bram, Garden Climate Assessment Tool, drought-resistant gardening, RHS, silver birch, hydrangeas, lawns, WASITUS Maynooth University, marine heatwave 2026, Irish Sea, Celtic Sea, hottest summer 2026, flash drought, Storm Chandra, extreme event attribution
+  Ireland's second statutory National Adaptation Framework (NAF), published in June 2024 by Minister Eamon Ryan, replaces the original 2018 framework. It sets the national strategy for reducing vulnerability to climate impacts such as flooding, drought, heatwaves and sea level rise, citing recent events like the Midleton floods and the 2023 fodder crisis. It requires 13 priority sectors, led by 7 government departments, to prepare Sectoral Adaptation Plans by Q3 2025, with Planning and Built Environment added as a new sector. It also introduces concepts of Just Resilience and stronger local authority requirements for climate-proofed development.Powerscourt hedges, box tree moth, Dublin Bay sea level rise 7-8mm per year, planned retreat, Voluntary Homeowners Relocation Scheme, East Coast Railway Infrastructure Protection Projects, DART line coastal flooding, Portrane Beach SeaBees, DCC DLRCC FCC SDCC, decarbonisation zones, Storm Bram, Garden Climate Assessment Tool, drought-resistant gardening, RHS, silver birch, hydrangeas, lawns, WASITUS Maynooth University, marine heatwave 2026, Irish Sea, Celtic Sea, hottest summer 2026, flash drought, Storm Chandra, late May heat 2026, extreme event attribution
 related:
   - irish-sea-temperatures-wasitus-thejournal-2026
   - garden-climate-assessment-tool-guardian-2026
@@ -72,16 +73,18 @@ Ireland had its warmest summer on record in 2026, and the sea around it was unus
 
 - **Sea:** the warmest 60 days of the year in the seas around Ireland were made **over 900 times more likely**. That is a best estimate with a very wide range, from 4.5 to 752,000 times. Such heat was expected about once every 9,000 years before warming, and about once every 10 years now.
 - **Summer:** the record warmth was made 40 times more likely, and 1.4°C warmer.
+- **Late May heat:** it would have been impossible in the climate before industrialisation, which was 1.4°C cooler ([Agriland](https://www.agriland.ie/farming-news/warning-that-ireland-must-prepare-for-more-weather-extremes/)).
 - **Drought:** the evaporation that dried out the soil was made 8 times more likely. The very low rainfall itself has no clear link to human activities.
 - **Rain:** the week of heavy rain up to Storm Chandra was made 3 times more likely, with 9% more rain.
 
-At 2°C of global warming, similar sea heat is expected three years in every ten. That matters for fishing communities, because fish change their routes or move to cooler water.
+At 2°C of global warming, similar sea heat is expected three years in every ten. That matters for fishing communities, because fish change their routes or move to cooler water. There are few ways to adapt the sea itself to the heat, so the report says the answer there is to cut fossil fuel emissions significantly.
 
 Dr Claire Bergin, one of the researchers, thinks Ireland is not prepared enough. She points to flood defences, shutters on buildings and heat pumps that can also cool.
 
 ## Sources and Further Reading
 
 - The Journal, Ottoline Spearman, 21 December 2026. https://www.thejournal.ie/climate-change-ireland-4-7260906-Dec2026/
+- Agriland, 21 December 2026. https://www.agriland.ie/farming-news/warning-that-ireland-must-prepare-for-more-weather-extremes/
 - WASITUS, Maynooth University, Year in Review 2026, 21 December 2026. https://wasitus.ie/events/year_in_review_2026/
 - National Adaptation Framework 2024 (full PDF): [https://assets.gov.ie/static/documents/national-adaptation-framework-2024-0fa761a3-84e5-4bcf-ac40-0f91f6431ae8.pdf](https://assets.gov.ie/static/documents/national-adaptation-framework-2024-0fa761a3-84e5-4bcf-ac40-0f91f6431ae8.pdf)
 - NAF landing page, Department of Climate, Energy and the Environment: [https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/national-adaptation-framework-naf/](https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/national-adaptation-framework-naf/)

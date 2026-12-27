@@ -341,7 +341,6 @@
       "food"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "issue",
       "page",
@@ -350,9 +349,10 @@
       "author",
       "fish",
       "feed",
-      "species",
-      "visit",
-      "paul"
+      "biology",
+      "aquaculture",
+      "meal",
+      "species"
     ]
   },
   {
@@ -368,18 +368,18 @@
       "biodiversity"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "section",
       "original title",
       "text",
       "glacier",
       "rwenzori",
-      "river",
-      "floods",
       "metres",
       "back",
-      "foot"
+      "foot",
+      "floods",
+      "river",
+      "peaks"
     ]
   },
   {
@@ -731,18 +731,18 @@
       "eu-policy"
     ],
     "keywords": [
-      "editorial summary",
       "137,000 butts are dropped",
       "7,000 chemical compounds",
       "cigarette",
       "plastic",
-      "filters",
       "litter",
       "butts",
+      "filters",
       "tobacco",
       "item",
-      "filter",
-      "vapes"
+      "pollution",
+      "france",
+      "small"
     ]
   },
   {
@@ -788,18 +788,18 @@
       "netherlands"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "page",
       "original title",
       "author",
       "website",
+      "textile",
       "technip",
       "energies",
-      "polyester",
       "clothes",
-      "textile",
-      "reju"
+      "reju",
+      "factory",
+      "polyester"
     ]
   },
   {
@@ -868,18 +868,18 @@
       "nature-based-solutions"
     ],
     "keywords": [
-      "editorial summary",
       "coastal",
       "marine",
-      "modules",
       "test",
-      "erosion",
+      "modules",
       "biodiversity",
+      "erosion",
+      "results",
+      "coast",
       "lineup",
       "ocean",
-      "species",
-      "coast",
-      "results"
+      "early",
+      "species"
     ]
   },
   {
@@ -1787,9 +1787,6 @@
       "adaptation"
     ],
     "keywords": [
-      "editorial summary",
-      "12 thinking habits",
-      "lohas",
       "information is not enough",
       "feelings are the fuel",
       "it gives power back",
@@ -1798,7 +1795,10 @@
       "stop, reflect, write, share",
       "ask the contribution question gently",
       "look at influence, not only control",
-      "take small, real actions"
+      "take small, real actions",
+      "spend regular time in nature",
+      "try several practices and keep one",
+      "do it with others"
     ]
   },
   {
@@ -2064,18 +2064,18 @@
       "agriculture"
     ],
     "keywords": [
-      "editorial summary",
       "jerry's",
       "company",
       "cohen",
-      "cream",
       "magnum",
+      "cream",
       "unilever",
-      "board",
       "brand",
-      "social",
       "greenfield",
-      "business"
+      "board",
+      "business",
+      "rather",
+      "support"
     ]
   },
   {
@@ -2091,7 +2091,6 @@
       "behaviour"
     ],
     "keywords": [
-      "editorial summary",
       "the moment that changed everything",
       "one percent for the planet",
       "repair instead of buy",
@@ -2100,9 +2099,10 @@
       "the honest picture",
       "chouinard",
       "patagonia",
-      "wanted",
-      "company",
-      "business"
+      "business",
+      "climbing",
+      "clothing",
+      "wanted"
     ]
   },
   {
@@ -2743,7 +2743,6 @@
       "nuclear"
     ],
     "keywords": [
-      "editorial summary",
       "bilan carbone",
       "carbone 4",
       "the shift project",
@@ -2754,7 +2753,8 @@
       "convention citoyenne pour le climat",
       "gilets jaunes",
       "who",
-      "the mission"
+      "the mission",
+      "when"
     ]
   },
   {
@@ -2884,7 +2884,6 @@
       "water"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "issue",
       "pages",
@@ -2895,7 +2894,8 @@
       "1.4 billion km³",
       "salt water",
       "fresh water",
-      "how to read it"
+      "how to read it",
+      "box: 1,400 gigatonnes of fresh water"
     ]
   },
   {
@@ -2913,7 +2913,6 @@
       "finance"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "original title",
       "author",
@@ -2921,10 +2920,11 @@
       "to download",
       "cost",
       "report",
+      "money",
       "cologie",
       "heat",
-      "money",
-      "christian"
+      "pump",
+      "authors"
     ]
   },
   {
@@ -2942,7 +2942,6 @@
       "buildings"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "issue",
       "page",
@@ -2952,8 +2951,9 @@
       "cement",
       "green",
       "hoffmann",
+      "classic",
       "clinker",
-      "classic"
+      "less"
     ]
   },
   {
@@ -2998,7 +2998,6 @@
       "nature"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "issue",
       "pages",
@@ -3009,7 +3008,8 @@
       "survey method",
       "ecology",
       "french",
-      "first"
+      "first",
+      "level"
     ]
   },
   {
@@ -3439,11 +3439,11 @@
       "sea",
       "over 900 times more likely",
       "summer",
+      "late may heat",
       "drought",
       "rain",
       "garden climate assessment tool",
-      "planned retreat",
-      "174 potentially eligible homes"
+      "planned retreat"
     ]
   },
   {
@@ -3877,7 +3877,7 @@
     "slug": "cop31-antalya-outcomes-2026",
     "filename": "legislation-policy/cop31-antalya-outcomes-2026.md",
     "label": "What COP31 decided: the outcomes of the Antalya climate talks",
-    "summary": "COP31 outcomes Antalya Türkiye 9-22 November 2026, longest COP ever, Antalya Pact cover decision rejected, no consensus, Murat Kurum, Chris Bowen, dual presidency Türkiye Australia, transition away from fossil fuels UAE Consensus recalled in its entirety, Saudi Arabia Russia Arab Group, progressive coalition 130 countries, EU Panama Norway UK Vanuatu Marshall Islands Belize objections, Darragh O'Brien Ireland, carbon capture CCUS gigatonne scale 2.5 gigatonnes, 700 CCUS lobbyists, 35 by 35 electrification China Australia joint statement, just transition mechanism Belém-Antalya deferred to 2027, loss and damage fund $2.8bn requests $342m, tripling adaptation finance $120bn baseline 2019, NCQG $300bn, Adaptation Fund board, mitigation work programme blocked, 1.5C overshoot dialogue, Pacific Resilience Facility, Santa Marta TAFF Tuvalu Ireland 2027 roadmaps 25 countries, Colombia withdraws, Antalya AI Pledge nine countries, CAAD disinformation survey, COP32 Addis Ababa Ethiopia, Copenhagen The Hague precedent, at least 32 countries rejected, Prince Abdulaziz bin Salman, EU ETS revision Brussels 12 December 2026, Italy Poland, Sweden Germany Netherlands Denmark Finland, Emma Ytterell",
+    "summary": "COP31 outcomes Antalya Türkiye 9-22 November 2026, longest COP ever, Antalya Pact cover decision rejected, no consensus, Murat Kurum, Chris Bowen, dual presidency Türkiye Australia, transition away from fossil fuels UAE Consensus recalled in its entirety, Saudi Arabia Russia Arab Group, progressive coalition 130 countries, EU Panama Norway UK Vanuatu Marshall Islands Belize objections, Darragh O'Brien Ireland, carbon capture CCUS gigatonne scale 2.5 gigatonnes, 700 CCUS lobbyists, 35 by 35 electrification China Australia joint statement, just transition mechanism Belém-Antalya deferred to 2027, loss and damage fund $2.8bn requests $342m, tripling adaptation finance $120bn baseline 2019, NCQG $300bn, Adaptation Fund board, mitigation work programme blocked, 1.5C overshoot dialogue, Pacific Resilience Facility, Santa Marta TAFF Tuvalu Ireland 2027 roadmaps 25 countries, Colombia withdraws, Antalya AI Pledge nine countries, CAAD disinformation survey, COP32 Addis Ababa Ethiopia, Copenhagen The Hague precedent, at least 32 countries rejected, Prince Abdulaziz bin Salman, EU ETS revision Brussels 12 December 2026, Italy Poland, Sweden Germany Netherlands Denmark Finland, Emma Ytterell, history of cover decisions, Climate Analytics, COP process reform",
     "category": "legislation-policy",
     "tags": [
       "diplomacy",
@@ -5939,7 +5939,6 @@
       "france"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "pages",
       "section",
@@ -5950,7 +5949,8 @@
       "animal",
       "animals",
       "idea",
-      "going"
+      "diet",
+      "eating"
     ]
   },
   {
@@ -6148,7 +6148,7 @@
     "slug": "digital-transformation-for-sustainable-development",
     "filename": "sectors/digital/Digital Transformation for Sustainable Development.md",
     "label": "Digital Transformation for Sustainable Development",
-    "summary": "digitization, digitalization, digital transformation, CODES coalition, Coalition for Digital Environmental Sustainability, data centre energy use, ICT electricity consumption, e-waste, critical minerals, lithium, cobalt, graphite, misinformation, prebunking, debunking, digital divide, digital rights, digital surveillance, digital privacy, Climate TRACE, Destination Earth, NVIDIA Earth-2, Digital Product Passport, circular economy, sustainable consumption, Domestic Material Consumption",
+    "summary": "digitization, digitalization, digital transformation, CODES coalition, Coalition for Digital Environmental Sustainability, data centre energy use, ICT electricity consumption, e-waste, critical minerals, lithium, cobalt, graphite, misinformation, prebunking, debunking, digital divide, digital rights, digital surveillance, digital privacy, Climate TRACE, Destination Earth, NVIDIA Earth-2, Digital Product Passport, circular economy, sustainable consumption, Domestic Material Consumption, eco-innovation, company productivity, Spanish manufacturing firms",
     "category": "sectors",
     "tags": [
       "digital",
@@ -6166,8 +6166,8 @@
       "digital",
       "transformation",
       "data",
-      "consumption",
       "https",
+      "consumption",
       "need"
     ]
   },
@@ -6350,7 +6350,6 @@
       "energy"
     ],
     "keywords": [
-      "editorial summary",
       "energy",
       "philosophy",
       "13% a year growth, tripling in 10 years",
@@ -6361,7 +6360,8 @@
       "\"frugal ai\"",
       "an electricity quota for data centres",
       "year",
-      "electricity"
+      "electricity",
+      "data"
     ]
   },
   {
@@ -6483,18 +6483,18 @@
       "fossil-fuels"
     ],
     "keywords": [
-      "editorial summary",
       "sport",
       "athletes",
       "heat",
       "already",
-      "murfree",
-      "football",
       "events",
+      "murfree",
       "fossil",
       "risk",
+      "football",
       "breaks",
-      "sponsorship"
+      "sponsorship",
+      "sports"
     ]
   },
   {
@@ -6566,18 +6566,18 @@
       "eu-policy"
     ],
     "keywords": [
-      "editorial summary",
-      "30–40% cut",
       "materials",
       "reused",
+      "square",
       "reuse",
       "construction",
-      "square",
       "percent",
       "metre",
       "building",
-      "concrete",
-      "french"
+      "metres",
+      "french",
+      "close",
+      "reusing"
     ]
   },
   {
@@ -7607,7 +7607,6 @@
       "france"
     ],
     "keywords": [
-      "editorial summary",
       "magazine",
       "page",
       "original title",
@@ -7616,9 +7615,10 @@
       "innovafeed",
       "fish",
       "feed",
-      "farms",
       "company",
-      "larvae"
+      "farms",
+      "larvae",
+      "meal"
     ]
   },
   {
@@ -8190,18 +8190,18 @@
       "methane"
     ],
     "keywords": [
-      "editorial summary",
       "biomethane",
-      "grid",
       "france",
-      "farm",
-      "biogas",
-      "french",
       "production",
       "sector",
       "waste",
-      "national",
-      "methanisation"
+      "biogas",
+      "grid",
+      "methanisation",
+      "french",
+      "france's",
+      "farm",
+      "national"
     ]
   },
   {
@@ -9261,6 +9261,33 @@
     ]
   },
   {
+    "slug": "cop31-wreckage-harvey-guardian-2026",
+    "filename": "sources/cop31-wreckage-harvey-guardian-2026.md",
+    "label": "What happened in Türkiye? Picking through the wreckage of COP31 (Guardian, Fiona Harvey, November 2026)",
+    "summary": "COP31 Antalya Türkiye, cover decision rejected, transition away from fossil fuels, progressive coalition 130 countries, EU, UK, Saudi Arabia, Russia, China, India, Murat Kurum, Mohamed Adow, PowerShift Africa, adaptation finance, just transition mechanism, 1.5C overshoot, 35% electrification target 2035, carbon capture and storage CCS CCUS, Climate Analytics, multilateralism, COP reform consensus, Bonn June 2027, Tuvalu July 2027, COP32 Addis Ababa Ethiopia, Gedion Timothewos",
+    "category": "sources",
+    "tags": [
+      "diplomacy",
+      "fossil-fuels",
+      "finance",
+      "adaptation"
+    ],
+    "keywords": [
+      "source",
+      "cover decision",
+      "countries",
+      "harvey",
+      "november",
+      "fossil",
+      "said",
+      "wreckage",
+      "guardian",
+      "fiona",
+      "agenda",
+      "cover"
+    ]
+  },
+  {
     "slug": "copernicus-november-2026-2c-month",
     "filename": "sources/copernicus-november-2026-2c-month.md",
     "label": "November 2026 is the first month on record above 2°C (Copernicus, December 2026)",
@@ -9388,6 +9415,34 @@
       "value",
       "electric",
       "since"
+    ]
+  },
+  {
+    "slug": "digital-eco-innovation-productivity-spain-phys-2026",
+    "filename": "sources/digital-eco-innovation-productivity-spain-phys-2026.md",
+    "label": "Digital transformation and eco-innovation together are linked to higher productivity in Spanish firms (Phys.org / Open University of Catalonia, December 2026)",
+    "summary": "digital transformation, eco-innovation, total factor productivity, Spanish manufacturing firms, Spain, Universitat Oberta de Catalunya, UOC, Business Strategies Survey, ESEE, social sustainability, employee well-being, diversity, end-of-pipe solutions, energy saving, material reuse, sustainable product design, business case for sustainability, competitiveness, Cogent Business & Management",
+    "category": "sources",
+    "tags": [
+      "digital",
+      "industry",
+      "esg",
+      "research",
+      "spain"
+    ],
+    "keywords": [
+      "source",
+      "eco-innovation",
+      "digital",
+      "phys",
+      "productivity",
+      "transformation",
+      "firms",
+      "spanish",
+      "business",
+      "company",
+      "university",
+      "manufacturing"
     ]
   },
   {
@@ -10788,7 +10843,7 @@
     "slug": "irish-sea-temperatures-wasitus-thejournal-2026",
     "filename": "sources/irish-sea-temperatures-wasitus-thejournal-2026.md",
     "label": "Extreme sea temperatures around Ireland made over 900 times more likely by climate change (The Journal, December 2026)",
-    "summary": "WASITUS Maynooth University Year in Review 2026, extreme event attribution Ireland, marine heatwave 2026, Celtic Sea, Irish Sea, sea surface temperature 60 days, over 900 times more likely, hottest summer on record 40 times more likely, flash drought evaporation, Storm Chandra rainfall, saturated soil flooding, wildfire risk, Claire Bergin, Peter Thorne, fish migration, bacteria swimming, flood defences, shutters, heat pumps, Climate Action Plan 2026",
+    "summary": "WASITUS Maynooth University Year in Review 2026, extreme event attribution Ireland, marine heatwave 2026, Celtic Sea, Irish Sea, sea surface temperature 60 days, over 900 times more likely, hottest summer on record 40 times more likely, flash drought evaporation, Storm Chandra rainfall, late May heat 2026, limits of ocean adaptation, saturated soil flooding, wildfire risk, Claire Bergin, Peter Thorne, fish migration, bacteria swimming, flood defences, shutters, heat pumps, Climate Action Plan 2026",
     "category": "sources",
     "tags": [
       "ireland",
@@ -10803,12 +10858,12 @@
       "sea",
       "looking ahead",
       "summer",
+      "late may heat",
       "drought",
       "storm chandra",
       "preparation",
       "times",
-      "likely",
-      "wasitus"
+      "likely"
     ]
   },
   {

@@ -2983,3 +2983,25 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 
 ## [2026-12-25] ingest | Skipped
 - `raw/infographics/Forest Coverage EU.md` + image `ForestCoverage-EU.jpg` (saved in the repo root): map of forest area in Europe by "Dmitar Zvonimir mapping". Not used, Fabien's decision. Creator's profile not found, no date or data source on the map, some figures differ from World Bank data, and the note's LinkedIn link belongs to an unrelated post.
+
+## [2026-12-27] ingest | Going digital and green together, and company productivity in Spain
+- Created: wiki/sources/digital-eco-innovation-productivity-spain-phys-2026.md
+- Updated: wiki/sectors/digital/Digital Transformation for Sustainable Development.md (new section on companies going digital and green together, keywords, source)
+- Tagged #spain: "A 2026 study of 2,240 Spanish manufacturing companies..." in Digital Transformation for Sustainable Development
+- Source: https://phys.org/news/2026-12-digital-eco-company-productivity.html
+- Drafted by Claude, accepted in the news app.
+
+## [2026-12-27] ingest | Why COP31 fell apart, and what comes next
+- Created: wiki/sources/cop31-wreckage-harvey-guardian-2026.md
+- Updated: wiki/legislation-policy/cop31-antalya-outcomes-2026.md (how common cover decisions are, pressure on Ethiopia before COP32, sources, summary)
+- Passages tagged: none
+- Source: https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next
+- Drafted by Claude, accepted in the news app.
+
+## [2026-12-27] ingest | Ireland's 2026 weather extremes: two missing points
+- Source: Agriland, 21 December 2026. https://www.agriland.ie/farming-news/warning-that-ireland-must-prepare-for-more-weather-extremes/
+- Updated: Ireland Climate Adaptation (late May heat, limits of adaptation at sea)
+- Updated: the existing source summary of The Journal's article on the same WASITUS study (same two points). No separate source page created, as the study was already covered.
+- Passages tagged: none
+- Source: https://www.agriland.ie/farming-news/warning-that-ireland-must-prepare-for-more-weather-extremes/
+- Drafted by Claude, accepted in the news app.
