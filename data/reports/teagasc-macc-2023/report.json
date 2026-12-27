@@ -1,0 +1,28 @@
+{
+ "slug": "teagasc-macc-2023",
+ "title": "Marginal Abatement Cost Curve 2023",
+ "publisher": "Teagasc",
+ "publisher_short": "Teagasc",
+ "year": 2023,
+ "series": "Teagasc MACC",
+ "place": "ireland",
+ "page_url": "https://teagasc.ie/publications/macc-2023-php/",
+ "pdf_url": "https://teagasc.ie/wp-content/uploads/media/website/environment/climate-action/climate-centre/MACC-2023.pdf",
+ "reuse": "notes",
+ "licence": "Personal, non-commercial use only",
+ "licence_url": "https://teagasc.ie/about/corporate-responsibility/terms-of-use/",
+ "sha256": "580533e38a33a09d3891be65013b6d660f4d871c12058b5bd55eed47ff496b47",
+ "pages": 363,
+ "pages_kept": [
+  [
+   9,
+   23
+  ],
+  [
+   45,
+   84
+  ]
+ ],
+ "entries": 20,
+ "approved_on": "2026-12-27"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "wmo-global-climate-2025",
+ "title": "State of the Global Climate 2025",
+ "publisher": "World Meteorological Organization",
+ "publisher_short": "WMO",
+ "year": 2026,
+ "series": "WMO State of the Global Climate",
+ "place": "global",
+ "page_url": "https://wmo.int/publication-series/state-of-global-climate/state-of-global-climate-2025",
+ "pdf_url": "",
+ "reuse": "notes",
+ "licence": "Short extracts only, all rights reserved",
+ "licence_url": "",
+ "sha256": "f92fb1cc47a14addd01c8e5507f46a39cc6ec9287266825d87762edeb6002d4f",
+ "pages": 46,
+ "pages_kept": [
+  [
+   1,
+   46
+  ]
+ ],
+ "entries": 21,
+ "approved_on": "2026-12-27"
+}

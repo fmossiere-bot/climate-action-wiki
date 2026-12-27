@@ -1,0 +1,24 @@
+{
+ "slug": "seai-national-energy-projections-2025",
+ "title": "National Energy Projections",
+ "publisher": "SEAI",
+ "publisher_short": "SEAI",
+ "year": 2025,
+ "series": "SEAI National Energy Projections",
+ "place": "ireland",
+ "page_url": "https://www.seai.ie/data-and-insights/seai-statistics/key-publications/national-energy-projections",
+ "pdf_url": "https://www.seai.ie/sites/default/files/publications/National-Energy-Projections-Report-2025.pdf",
+ "reuse": "text",
+ "licence": "May be reproduced if credited to SEAI (notice in the report)",
+ "licence_url": "",
+ "sha256": "4c753a3e91d0ffe1c82f1a9e9631e946695bf30fb545f0b9286c4942d9922f6b",
+ "pages": 65,
+ "pages_kept": [
+  [
+   4,
+   49
+  ]
+ ],
+ "entries": 91,
+ "approved_on": "2026-12-27"
+}

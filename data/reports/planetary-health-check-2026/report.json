@@ -1,0 +1,32 @@
+{
+ "slug": "planetary-health-check-2026",
+ "title": "Planetary Health Check 2026",
+ "publisher": "Potsdam Institute and partners",
+ "publisher_short": "Potsdam Institute",
+ "year": 2026,
+ "series": "Planetary Health Check",
+ "place": "global",
+ "page_url": "https://www.planetaryhealthcheck.org/",
+ "pdf_url": "https://publications.pik-potsdam.de/pubman/item/item_35009/component/file_35022/PlanetaryHealthCheck2026.pdf",
+ "reuse": "text",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "sha256": "180a6c59731a8805c0956241223395dacf4b3e6edbd1e9cd547a7efaa90814a3",
+ "pages": 124,
+ "pages_kept": [
+  [
+   5,
+   25
+  ],
+  [
+   35,
+   41
+  ],
+  [
+   104,
+   107
+  ]
+ ],
+ "entries": 86,
+ "approved_on": "2026-12-27"
+}

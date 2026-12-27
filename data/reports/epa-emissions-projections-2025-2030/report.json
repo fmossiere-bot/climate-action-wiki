@@ -1,0 +1,24 @@
+{
+ "slug": "epa-emissions-projections-2025-2030",
+ "title": "Greenhouse Gas Emissions Projections 2025-2030",
+ "publisher": "EPA",
+ "publisher_short": "EPA",
+ "year": 2026,
+ "series": "EPA Emissions Projections",
+ "place": "ireland",
+ "page_url": "https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/irelands-greenhouse-gas-emissions-projections-2025-2030.php",
+ "pdf_url": "https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/EPA-GHG-Projections-2025-2030-Web.pdf",
+ "reuse": "text",
+ "licence": "May be reproduced without further permission if the source is acknowledged (notice in the report)",
+ "licence_url": "",
+ "sha256": "fdfa06ef20b265c5abf6e2e10d6eebaccaafbb5b0e0de561b09609e55f9d9817",
+ "pages": 39,
+ "pages_kept": [
+  [
+   1,
+   39
+  ]
+ ],
+ "entries": 82,
+ "approved_on": "2026-12-27"
+}

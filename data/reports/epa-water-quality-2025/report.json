@@ -1,0 +1,24 @@
+{
+ "slug": "epa-water-quality-2025",
+ "title": "Water Quality in 2025",
+ "publisher": "EPA",
+ "publisher_short": "EPA",
+ "year": 2026,
+ "series": "EPA Water Quality",
+ "place": "ireland",
+ "page_url": "https://www.epa.ie/publications/monitoring--assessment/freshwater--marine/water-quality-in-ireland-2025.php",
+ "pdf_url": "https://www.epa.ie/publications/monitoring--assessment/freshwater--marine/EPA-Water-Quality-2025-An-Indicators-Report-Accessible-FINAL.pdf",
+ "reuse": "text",
+ "licence": "May be reproduced without further permission if the source is acknowledged (notice in the report)",
+ "licence_url": "",
+ "sha256": "9491229624eb8b3ac90744cc4bb92668d8e6fb17695d6d540f1b7050384bcf3c",
+ "pages": 33,
+ "pages_kept": [
+  [
+   1,
+   33
+  ]
+ ],
+ "entries": 45,
+ "approved_on": "2026-12-27"
+}

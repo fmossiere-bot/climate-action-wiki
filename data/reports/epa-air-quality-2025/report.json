@@ -1,0 +1,24 @@
+{
+ "slug": "epa-air-quality-2025",
+ "title": "Air Quality in Ireland 2025",
+ "publisher": "EPA",
+ "publisher_short": "EPA",
+ "year": 2026,
+ "series": "EPA Air Quality",
+ "place": "ireland",
+ "page_url": "https://www.epa.ie/publications/monitoring--assessment/air/air-quality-in-ireland-2025.php",
+ "pdf_url": "https://www.epa.ie/publications/monitoring--assessment/air/Air-Quality-in-Ireland-2025-FLAT.pdf",
+ "reuse": "text",
+ "licence": "May be reproduced without further permission if the source is acknowledged (notice in the report)",
+ "licence_url": "",
+ "sha256": "5370babb787677c4be468b9873ca09aebd6f87c774c08ec97d4a160c79762f0f",
+ "pages": 26,
+ "pages_kept": [
+  [
+   1,
+   26
+  ]
+ ],
+ "entries": 20,
+ "approved_on": "2026-12-27"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "budget-2027",
+ "title": "Budget 2027",
+ "publisher": "Department of Finance",
+ "publisher_short": "Dept of Finance",
+ "year": 2026,
+ "series": "Budget in Brief",
+ "place": "ireland",
+ "page_url": "https://www.gov.ie/en/department-of-finance/campaigns/budget/",
+ "pdf_url": "https://assets.gov.ie/static/documents/4131c603/BIB2027_Online_Interactive_Version_Final_V2.pdf",
+ "reuse": "text",
+ "licence": "Irish public sector information, free to reuse with credit (CC BY 4.0)",
+ "licence_url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/organisation-information/re-use-of-public-sector-information-in-the-department-of-public-expenditure-ndp-delivery-and-reform",
+ "sha256": "41f753739183867ede78f6feef6e7cba38e9bc72f8989161b1e80ad9dbe8fea9",
+ "pages": 30,
+ "pages_kept": [
+  [
+   3,
+   29
+  ]
+ ],
+ "entries": 25,
+ "approved_on": "2026-12-27"
+}

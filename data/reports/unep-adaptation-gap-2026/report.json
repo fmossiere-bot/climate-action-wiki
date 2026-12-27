@@ -1,0 +1,40 @@
+{
+ "slug": "unep-adaptation-gap-2026",
+ "title": "Adaptation Gap Report 2026",
+ "publisher": "UNEP",
+ "publisher_short": "UNEP",
+ "year": 2026,
+ "series": "UNEP Adaptation Gap Report",
+ "place": "global",
+ "page_url": "https://unep.org/en/publications/report/adaptation-gap-report-2026",
+ "pdf_url": "",
+ "reuse": "text",
+ "licence": "May be reproduced for educational or non-profit use with credit, no commercial use (notice in the report)",
+ "licence_url": "",
+ "sha256": "9db0fe105788a8e7bde5f44ae651de6085e1fc9fb28d9ed5166a3a4f17fc45c3",
+ "pages": 116,
+ "pages_kept": [
+  [
+   12,
+   18
+  ],
+  [
+   28,
+   36
+  ],
+  [
+   47,
+   50
+  ],
+  [
+   54,
+   54
+  ],
+  [
+   72,
+   73
+  ]
+ ],
+ "entries": 92,
+ "approved_on": "2026-12-27"
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "unep-food-waste-index-2024",
+ "title": "Food Waste Index Report 2024",
+ "publisher": "UNEP",
+ "publisher_short": "UNEP",
+ "year": 2024,
+ "series": "UNEP Food Waste Index",
+ "place": "global",
+ "page_url": "https://www.unep.org/resources/publication/food-waste-index-report-2024",
+ "pdf_url": "",
+ "reuse": "text",
+ "licence": "May be reproduced for educational or non-profit use with credit, no commercial use (notice in the report)",
+ "licence_url": "",
+ "sha256": "d4d04a1abde2a59e7ca5e8d0194a499589be0096255f51bd229d34c6e1bc902a",
+ "pages": 191,
+ "pages_kept": [
+  [
+   11,
+   18
+  ],
+  [
+   20,
+   22
+  ],
+  [
+   51,
+   51
+  ]
+ ],
+ "entries": 36,
+ "approved_on": "2026-12-27"
+}

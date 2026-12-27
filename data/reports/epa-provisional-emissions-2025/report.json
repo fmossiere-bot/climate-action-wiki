@@ -1,0 +1,24 @@
+{
+ "slug": "epa-provisional-emissions-2025",
+ "title": "Provisional Greenhouse Gas Emissions 1990-2025",
+ "publisher": "EPA",
+ "publisher_short": "EPA",
+ "year": 2026,
+ "series": "EPA Provisional Emissions",
+ "place": "ireland",
+ "page_url": "https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/irelands-provisional-greenhouse-gas-emissions-1990-2025.php",
+ "pdf_url": "https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/EPA-Provisional-GHG-Emissions-1990-2025-web.pdf",
+ "reuse": "text",
+ "licence": "May be reproduced without further permission if the source is acknowledged (notice in the report)",
+ "licence_url": "",
+ "sha256": "ae69056d4ed0d930870de37f68ddd1e813f95d3aaea97dc930b53a50d8e46264",
+ "pages": 42,
+ "pages_kept": [
+  [
+   1,
+   42
+  ]
+ ],
+ "entries": 66,
+ "approved_on": "2026-12-27"
+}

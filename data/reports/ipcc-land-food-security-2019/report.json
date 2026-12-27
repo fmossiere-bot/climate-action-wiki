@@ -1,0 +1,24 @@
+{
+ "slug": "ipcc-land-food-security-2019",
+ "title": "Climate Change and Land, chapter 5: Food security",
+ "publisher": "IPCC",
+ "publisher_short": "IPCC",
+ "year": 2019,
+ "series": "",
+ "place": "global",
+ "page_url": "https://www.ipcc.ch/srccl/chapter/chapter-5/",
+ "pdf_url": "",
+ "reuse": "notes",
+ "licence": "Short excerpts only, permission needed for more",
+ "licence_url": "https://www.ipcc.ch/copyright/",
+ "sha256": "5831729a7b65cfe24faa7533f913441b8c42b22fc0eeb249c9639c79737431e9",
+ "pages": 114,
+ "pages_kept": [
+  [
+   3,
+   6
+  ]
+ ],
+ "entries": 11,
+ "approved_on": "2026-12-27"
+}

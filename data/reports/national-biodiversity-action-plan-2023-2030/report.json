@@ -1,0 +1,28 @@
+{
+ "slug": "national-biodiversity-action-plan-2023-2030",
+ "title": "4th National Biodiversity Action Plan 2023-2030",
+ "publisher": "NPWS",
+ "publisher_short": "NPWS",
+ "year": 2024,
+ "series": "National Biodiversity Action Plan",
+ "place": "ireland",
+ "page_url": "https://www.npws.ie/legislation/national-biodiversity-action-plan",
+ "pdf_url": "https://www.npws.ie/sites/default/files/files/4th_National_Biodiversity_Action_Plan.pdf",
+ "reuse": "notes",
+ "licence": "Government copyright, personal use only",
+ "licence_url": "https://www.npws.ie/copyright",
+ "sha256": "997efdba7c112e9ddcc2c4c8c81f9f745fd8ed92fdbb41bf74b2be7d5db03c66",
+ "pages": 128,
+ "pages_kept": [
+  [
+   8,
+   36
+  ],
+  [
+   53,
+   114
+  ]
+ ],
+ "entries": 18,
+ "approved_on": "2026-12-27"
+}

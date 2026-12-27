@@ -1,0 +1,36 @@
+{
+ "slug": "forest-statistics-ireland-2026",
+ "title": "Forest Statistics Ireland 2026",
+ "publisher": "Department of Agriculture",
+ "publisher_short": "Dept of Agriculture",
+ "year": 2026,
+ "series": "Forest Statistics Ireland",
+ "place": "ireland",
+ "page_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/collections/forest-statistics-and-mapping/",
+ "pdf_url": "https://assets.gov.ie/static/documents/a1481d26/Forest_Statistics_-_Ireland_2026.pdf",
+ "reuse": "text",
+ "licence": "Irish public sector information, free to reuse with credit (CC BY 4.0)",
+ "licence_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/re-use-of-public-sector-information",
+ "sha256": "6af777cf2d6efe99fde1ab30a73748952f4b014c1eed81f3623c2e529aa3005c",
+ "pages": 113,
+ "pages_kept": [
+  [
+   7,
+   42
+  ],
+  [
+   53,
+   57
+  ],
+  [
+   65,
+   83
+  ],
+  [
+   96,
+   99
+  ]
+ ],
+ "entries": 108,
+ "approved_on": "2026-12-27"
+}

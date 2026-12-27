@@ -1,0 +1,32 @@
+{
+ "slug": "seai-energy-in-ireland-2025",
+ "title": "Energy in Ireland 2025",
+ "publisher": "SEAI",
+ "publisher_short": "SEAI",
+ "year": 2025,
+ "series": "SEAI Energy in Ireland",
+ "place": "ireland",
+ "page_url": "https://www.seai.ie/data-and-insights/seai-statistics/key-publications/energy-in-ireland",
+ "pdf_url": "https://www.seai.ie/sites/default/files/publications/Energy-in-Ireland-2025.pdf",
+ "reuse": "text",
+ "licence": "May be reproduced if credited to SEAI (notice in the report)",
+ "licence_url": "",
+ "sha256": "efd39ec823e3ee6bb54b1b933d0286d663c1f7b59257392de00fcf60cdb3b3b7",
+ "pages": 238,
+ "pages_kept": [
+  [
+   11,
+   42
+  ],
+  [
+   47,
+   55
+  ],
+  [
+   112,
+   166
+  ]
+ ],
+ "entries": 134,
+ "approved_on": "2026-12-27"
+}

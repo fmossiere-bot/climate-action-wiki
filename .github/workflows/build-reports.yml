@@ -1,0 +1,69 @@
+name: Build report search files
+
+# Runs whenever a report is added or changed in data/reports/. Builds the files both Ask AIs search
+# (Envie's in Environmentle and The Uptake's) and puts them on the reports-data branch.
+# Apps read manifest.json there and download the files when the version changes.
+#
+# Needs the repository secret MISTRAL_API_KEY, the same one as build-search.yml.
+#
+# reports-data holds one commit, replaced each time. Never merge it into main.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/reports/**'
+      - '.github/scripts/build_reports.py'
+      - '.github/workflows/build-reports.yml'
+
+  workflow_dispatch:            # manual start from the Actions tab
+
+concurrency:                    # two reports in a row: only the latest state is built
+  group: build-reports
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write           # to replace the reports-data branch
+
+    steps:
+      - name: Checkout the wiki
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Get the last build
+        run: |
+          mkdir -p _prev
+          if git fetch --depth 1 origin reports-data; then
+            git archive FETCH_HEAD | tar -x -C _prev
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+        run: python3 .github/scripts/build_reports.py --prev _prev --out _out
+
+      - name: Publish to the reports-data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f _out/manifest.json ]; then
+            echo "Nothing new to publish."
+            exit 0
+          fi
+          cd _out
+          git init -q -b reports-data
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Report search files, version $(python3 -c "import json; print(json.load(open('manifest.json'))['version'])")"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" reports-data

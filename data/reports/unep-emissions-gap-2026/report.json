@@ -1,0 +1,44 @@
+{
+ "slug": "unep-emissions-gap-2026",
+ "title": "Emissions Gap Report 2026",
+ "publisher": "UNEP",
+ "publisher_short": "UNEP",
+ "year": 2026,
+ "series": "UNEP Emissions Gap Report",
+ "place": "global",
+ "page_url": "https://www.unep.org/emissions-gap-report-2026",
+ "pdf_url": "",
+ "reuse": "text",
+ "licence": "May be reproduced for educational or non-profit use with credit, no commercial use (notice in the report)",
+ "licence_url": "",
+ "sha256": "4b0db7c3068266c0e43b080c7b6dffb97520735756ea7aab8f26df40e9e2fe5b",
+ "pages": 112,
+ "pages_kept": [
+  [
+   13,
+   23
+  ],
+  [
+   28,
+   34
+  ],
+  [
+   36,
+   40
+  ],
+  [
+   42,
+   48
+  ],
+  [
+   51,
+   56
+  ],
+  [
+   58,
+   60
+  ]
+ ],
+ "entries": 119,
+ "approved_on": "2026-12-27"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "epa-climate-risk-assessment-2025",
+ "title": "National Climate Change Risk Assessment",
+ "publisher": "EPA",
+ "publisher_short": "EPA",
+ "year": 2025,
+ "series": "",
+ "place": "ireland",
+ "page_url": "https://www.epa.ie/publications/monitoring--assessment/climate-change/national-climate-change-risk-assessment-main-report.php",
+ "pdf_url": "https://www.epa.ie/publications/monitoring--assessment/climate-change/EPA_NCCRA_Main-Report_Published_June_2025.pdf",
+ "reuse": "text",
+ "licence": "May be reproduced without further permission if the source is acknowledged (notice in the report)",
+ "licence_url": "",
+ "sha256": "2d51a08513b336205c8147fa0cb5427af3ff7461217132836d21b4b2cbf89e00",
+ "pages": 82,
+ "pages_kept": [
+  [
+   1,
+   82
+  ]
+ ],
+ "entries": 128,
+ "approved_on": "2026-12-27"
+}

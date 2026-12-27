@@ -1,0 +1,24 @@
+{
+ "slug": "ipcc-ar6-synthesis-2023",
+ "title": "Climate Change 2023: Synthesis Report",
+ "publisher": "IPCC",
+ "publisher_short": "IPCC",
+ "year": 2023,
+ "series": "",
+ "place": "global",
+ "page_url": "https://www.ipcc.ch/report/ar6/syr/",
+ "pdf_url": "",
+ "reuse": "notes",
+ "licence": "Short excerpts only, permission needed for more",
+ "licence_url": "https://www.ipcc.ch/copyright/",
+ "sha256": "67becf4e7e3349945cc4422e353e96e44159ea08daf25f5d1b5331e1a1511a37",
+ "pages": 81,
+ "pages_kept": [
+  [
+   1,
+   81
+  ]
+ ],
+ "entries": 25,
+ "approved_on": "2026-12-27"
+}

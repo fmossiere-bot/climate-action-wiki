@@ -1,0 +1,24 @@
+{
+ "slug": "eea-european-climate-risk-assessment-2024",
+ "title": "European Climate Risk Assessment",
+ "publisher": "European Environment Agency",
+ "publisher_short": "EEA",
+ "year": 2024,
+ "series": "",
+ "place": "eu",
+ "page_url": "https://www.eea.europa.eu/en/analysis/publications/european-climate-risk-assessment/",
+ "pdf_url": "https://www.eea.europa.eu/en/analysis/publications/european-climate-risk-assessment/european-climate-risk-assessment/@@download/file",
+ "reuse": "text",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "sha256": "21a889c95a3ab9b87f5e64c50da59abe02f715d4a682ed29102b46f830b2b35d",
+ "pages": 39,
+ "pages_kept": [
+  [
+   3,
+   39
+  ]
+ ],
+ "entries": 93,
+ "approved_on": "2026-12-27"
+}

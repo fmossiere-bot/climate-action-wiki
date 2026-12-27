@@ -1,0 +1,24 @@
+{
+ "slug": "copernicus-european-state-of-the-climate-2025",
+ "title": "European State of the Climate 2025",
+ "publisher": "Copernicus and WMO",
+ "publisher_short": "Copernicus and WMO",
+ "year": 2026,
+ "series": "European State of the Climate",
+ "place": "eu",
+ "page_url": "https://climate.copernicus.eu/esotc/2025",
+ "pdf_url": "https://climate.copernicus.eu/sites/default/files/custom-uploads/ESOTC-2025/ESOTC-2025-report.pdf",
+ "reuse": "notes",
+ "licence": "Short extracts only, all rights reserved",
+ "licence_url": "",
+ "sha256": "bc8c7614836beff4c574626fa069516941c7219adf4729ad4655898e506d2321",
+ "pages": 173,
+ "pages_kept": [
+  [
+   1,
+   173
+  ]
+ ],
+ "entries": 20,
+ "approved_on": "2026-12-27"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "iea-global-energy-review-2026",
+ "title": "Global Energy Review 2026",
+ "publisher": "IEA",
+ "publisher_short": "IEA",
+ "year": 2026,
+ "series": "IEA Global Energy Review",
+ "place": "global",
+ "page_url": "https://www.iea.org/reports/global-energy-review-2026",
+ "pdf_url": "https://www.iea.org/files/df903e1c-49c6-4757-8cbf-6fbcfe7611a0/GlobalEnergyReview2026.pdf",
+ "reuse": "text",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "sha256": "150e332147b822241689428b88f93dc37d8ed68e4892335a8463935cd78d2392",
+ "pages": 48,
+ "pages_kept": [
+  [
+   5,
+   42
+  ]
+ ],
+ "entries": 72,
+ "approved_on": "2026-12-27"
+}
