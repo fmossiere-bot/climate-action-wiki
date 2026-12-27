@@ -3005,3 +3005,7 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Passages tagged: none
 - Source: https://www.agriland.ie/farming-news/warning-that-ireland-must-prepare-for-more-weather-extremes/
 - Drafted by Claude, accepted in the news app.
+
+## [2026-12-27] update | Data centre share of Ireland's electricity corrected to 23%
+- Updated: wiki/sectors/digital/ai-data-centre-energy-crisis.md (22% in 2025 corrected to 23% of metered electricity in three places, source added)
+- Source: Central Statistics Office, 7 July 2026. https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/

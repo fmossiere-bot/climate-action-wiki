@@ -8,7 +8,7 @@ kind: explainer
 place: [world]
 for: both
 created: 2026-06-06
-updated: 2026-12-21
+updated: 2026-12-27
 summary: data centres, datacentres, datacenter, datacentre, AI energy demand, gas generators, National Grid, UK clean power 2030, carbon emissions underestimate, Ofgem, Foxglove, Carbon Brief, Ireland data centres, hidden datacentre tax, household electricity bills, Friends of the Earth, Beyond Fossil Fuels, renewable energy, Jevons paradox, fossil gas, grid congestion, AI infrastructure, data centre location, water cooling, offshore wind, power demand, Slough datacentre cluster, urban heat island, Cambridge research, Marinoni, waste heat recovery, 9C local heat increase, hyperscale, AI chips cooling, Water UK fatally flawed forecasts, 125 Affinity Water datacentres, 3 million litres per day, drought hierarchy, critical national infrastructure designation, Jon Chappel, Oliver Hayes Global Action Plan, House of Lords 5bn litre shortfall 2055, Wapseys Wood, Quest Park, ExxonMobil UK emissions comparison, NSIP nationally significant infrastructure project, Caroline Lucas, ClientEarth, PFAS forever chemicals, two-phase cooling, TFA trifluoroacetic acid, Meta RE100 exit, natural gas power purchase agreements, InfluenceMap AI fossil fuel arguments, UN Priorities for Action on AI and Climate Information Integrity, COP31, AI footprint disclosure energy water land, US hyperscale data centres 82 TWh, 1.8 percent of US electricity, 25.7 million tonnes CO2, OpenAI, ChatGPT, ClientEarth, Leitmotiv, UN Human Rights Council complaint, 115.78 million tonnes CO2e
 related:
   - IRELAND Data Centre Dilemna
@@ -28,7 +28,7 @@ The fast growth of AI infrastructure is running into climate targets. **Data cen
 
 ## Why it matters
 
-AI data centres are changing how whole countries use energy. Ireland already uses 22% of its electricity for data centres, more than all urban homes combined. The UK government raised its estimate of AI-related carbon emissions by a factor of over 100 after the original figure turned out to be a serious undercount. Left unchecked, this building boom could undo clean energy progress in both countries, push up household bills and lock grids into decades of fossil fuel use.
+AI data centres are changing how whole countries use energy. Ireland already uses 23% of its metered electricity for data centres (2025), more than all urban homes combined. The UK government raised its estimate of AI-related carbon emissions by a factor of over 100 after the original figure turned out to be a serious undercount. Left unchecked, this building boom could undo clean energy progress in both countries, push up household bills and lock grids into decades of fossil fuel use.
 
 ## The UK: gas as a permanent solution
 <!-- tag: uk -->
@@ -49,7 +49,7 @@ Foxglove's head of strategy said: *"The government has a legally binding commitm
 ## Ireland: a 'hidden data centre tax'
 <!-- tag: ireland -->
 
-Ireland shows most clearly what unmanaged data centre growth means for ordinary households. Data centres used **22% of Ireland's electricity in 2025**, more than all urban homes combined. A 2026 report commissioned by Friends of the Earth Ireland and Beyond Fossil Fuels found this had:
+Ireland shows most clearly what unmanaged data centre growth means for ordinary households. Data centres used **23% of Ireland's metered electricity in 2025**, more than all urban homes combined (Central Statistics Office). A 2026 report commissioned by Friends of the Earth Ireland and Beyond Fossil Fuels found this had:
 
 - **Drained €715 million from the Irish economy** over 2015–2023
 - Added a cumulative average of **€360 to each household's electricity bill** over the same period
@@ -76,7 +76,7 @@ The heat comes from the **cooling systems** that keep AI chips and tightly packe
 - UK: the government revised its AI emissions estimate from 0.142m to **34–123m tonnes CO₂ over 2025–35**, a 100× increase.
 - Slough hosts an estimated **30–40 data centres totalling roughly 1 GW**, the largest hub in Europe.
 - Cambridge research (Marinoni et al., 2026 preprint): data centres raise local temperatures by **2°C on average and up to 9°C** in their immediate surroundings.
-- Ireland: data centres used **22% of national electricity** in 2025, more than all urban homes.
+- Ireland: data centres used **23% of metered electricity** in 2025, more than all urban homes (Central Statistics Office).
 - Ireland: data centres added a cumulative **€360 per household (2015–2023)** to electricity bills.
 - Ireland: proposed new data centres could need up to **5,800 MW**, almost equal to Ireland's entire peak demand of 6,000 MW.
 - Globally: nearly **7,000 of 8,808 data centres** are built in places poorly suited to their climate.
@@ -171,3 +171,4 @@ On 3 December 2026, the environmental lawyers at ClientEarth and the European th
 - The Climate Watch, TCW Report, 14 November 2026. https://theclimatewatch.com/un-takes-on-ai-climate-misinformation-as-cop31-fossil-fuel-tensions-rise/
 - New Scientist, Madeleine Cuff, 16 November 2026, "Massive data centres collectively use as much electricity as an entire US state" (Guidi et al., Nature Sustainability, DOI: 10.1038/s41893-026-01985-7)
 - Leitmotiv, "Leading AI company OpenAI faces legal action over climate impact", 3 December 2026. https://leitmotiv.digital/publications/leading-ai-company-openai-faces-legal-action-over-climate-impact
+- Central Statistics Office, Data Centres Metered Electricity Consumption 2025, 7 July 2026. https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/
