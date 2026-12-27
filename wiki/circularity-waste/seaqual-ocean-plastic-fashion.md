@@ -169,4 +169,4 @@ The commercial growth of the Seaqual Initiative highlights several key opportuni
 ---
 # LCA example 
 
-See also: [Antex LCA](../../wiki/sources/Antex_LCA_EN.pdf)
+See also: [Antex LCA brochure (in Spanish)](https://antex.net/wp-content/uploads/2023/06/es_2023_03-antex_lca_brochure_digital.pdf)

@@ -3016,3 +3016,7 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Updated: wiki/index.md (both descriptions)
 - Source: https://assets.gov.ie/static/documents/e23ebb44/Climate_Action_Plan_Q1__Q2_2026_Progress_Report_on_Legacy_Actions.pdf
 - Source: https://assets.gov.ie/static/documents/9ea4ee83/Climate_Action_Plan_2026-2027_Publication.pdf
+
+## [2026-12-27] maintenance | Two PDFs removed from the public repository
+- Moved to raw/papers/ (not published): Hidden-assets.pdf (UNEP, 2026) and Antex_LCA_EN.pdf
+- Link updated: wiki/circularity-waste/seaqual-ocean-plastic-fashion.md now points to Antex's own brochure
