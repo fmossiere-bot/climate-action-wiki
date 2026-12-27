@@ -13,7 +13,7 @@ The official figures in data/figures/ get one each too.
 fingerprint, so a normal run only pays for what is new. Nothing is written if nothing changed.
 
 Writes to --out:
-  manifest.json                          version, counts, and size + SHA-256 of each file
+  manifest.json                          version, content (same text, same value), counts, and size + SHA-256 of each file
   <version>/sections.json                [{id, slug, title, heading, text}]
   <version>/bm25.json                    keyword index: {avgdl, doclen, postings}
   <version>/emb-mistral-embed.f32        float32, one row of 1,024 per section, length 1
@@ -21,7 +21,7 @@ Writes to --out:
   <version>/emb-official.f32             one row per figure
   <version>/meta.json                    when it was built, pages, sections
 
-The version is made from the content, so a file's address never changes meaning and caches are safe.
+Every build has its own version, so a file's address never changes meaning and caches are safe.
 Needs MISTRAL_API_KEY. The section and keyword rules must match api-proxy.php in the Environmentle app.
 """
 import argparse
@@ -205,8 +205,8 @@ def main():
     digest = hashlib.sha256(MODEL.encode())
     for name in sorted(files):
         digest.update(files[name])
-    version = digest.hexdigest()[:16]
-    if version == old.get("version"):
+    content = digest.hexdigest()[:16]
+    if content == old.get("content"):
         print("No change since the last build.")
         return
 
@@ -214,7 +214,12 @@ def main():
                                                known_rows(prev, "sections.json", "emb-mistral-embed.f32", section_text), key, "sections")
     files["emb-official.f32"] = fill_rows([figure_text(f) for f in figures],
                                           known_rows(prev, "official-figures.json", "emb-official.f32", figure_text), key, "figures")
+    # The version covers the fingerprints and the time too: GitHub remembers a file's address for 5 minutes,
+    # so an address must never be reused for a file that differs, even slightly.
     built = time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime())
+    for part in (files["emb-mistral-embed.f32"], files["emb-official.f32"], built.encode()):
+        digest.update(part)
+    version = digest.hexdigest()[:16]
     files["meta.json"] = dump({"version": version, "built": built, "pages": len(pages), "sections": len(sections), "model": MODEL, "dims": DIMS})
 
     folder = args.out / version
@@ -222,7 +227,7 @@ def main():
     for name, blob in files.items():
         (folder / name).write_bytes(blob)
     (args.out / "manifest.json").write_text(json.dumps({
-        "version": version, "built": built, "pages": len(pages), "sections": len(sections), "figures": len(figures),
+        "version": version, "content": content, "built": built, "pages": len(pages), "sections": len(sections), "figures": len(figures),
         "model": MODEL, "dims": DIMS,
         "files": {n: {"bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()} for n, b in sorted(files.items())},
     }, indent=1) + "\n")
