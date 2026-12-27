@@ -1,0 +1,509 @@
+{
+ "tier_order": [
+  "ireland_official",
+  "eu_official",
+  "international_body",
+  "data_platform",
+  "global_report"
+ ],
+ "domains": {
+  "epa.ie": {
+   "name": "Environmental Protection Agency",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "airquality.ie": {
+   "name": "EPA air quality monitoring",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "catchments.ie": {
+   "name": "Catchments.ie (EPA and local authorities, water quality)",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "climateireland.ie": {
+   "name": "Climate Ireland (EPA adaptation platform)",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "seai.ie": {
+   "name": "Sustainable Energy Authority of Ireland",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "cso.ie": {
+   "name": "Central Statistics Office (includes Ireland's SDG indicator reports)",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "irelandsdg.geohive.ie": {
+   "name": "Ireland's SDG data hub (CSO and Tailte Éireann)",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "gov.ie": {
+   "name": "Government departments (includes assets.gov.ie, climatetoolkit4business.gov.ie)",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "climatecouncil.ie": {
+   "name": "Climate Change Advisory Council",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "oireachtas.ie": {
+   "name": "Oireachtas",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "revenue.ie": {
+   "name": "Revenue",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "citizensinformation.ie": {
+   "name": "Citizens Information",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "eirgrid.ie": {
+   "name": "EirGrid",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "eirgridgroup.com": {
+   "name": "EirGrid Group",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "esb.ie": {
+   "name": "ESB",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "esbnetworks.ie": {
+   "name": "ESB Networks",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "cru.ie": {
+   "name": "Commission for Regulation of Utilities",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "gasnetworks.ie": {
+   "name": "Gas Networks Ireland",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "water.ie": {
+   "name": "Uisce Éireann",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "nationaltransport.ie": {
+   "name": "National Transport Authority",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "teagasc.ie": {
+   "name": "Teagasc",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "coillte.ie": {
+   "name": "Coillte",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "npws.ie": {
+   "name": "National Parks and Wildlife Service",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "biodiversityireland.ie": {
+   "name": "National Biodiversity Data Centre",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "marine.ie": {
+   "name": "Marine Institute",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "fisheriesireland.ie": {
+   "name": "Inland Fisheries Ireland",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "gsi.ie": {
+   "name": "Geological Survey Ireland",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "met.ie": {
+   "name": "Met Éireann",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "repak.ie": {
+   "name": "Repak",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "weeeireland.ie": {
+   "name": "WEEE Ireland",
+   "role": "ireland_official",
+   "covers": [
+    "ireland"
+   ]
+  },
+  "ec.europa.eu": {
+   "name": "European Commission (includes Eurostat, EDGAR at the JRC, DG CLIMA, Eurostat SDG monitoring)",
+   "role": "eu_official",
+   "covers": [
+    "eu",
+    "ireland",
+    "global"
+   ]
+  },
+  "eea.europa.eu": {
+   "name": "European Environment Agency",
+   "role": "eu_official",
+   "covers": [
+    "eu",
+    "ireland"
+   ]
+  },
+  "climate.copernicus.eu": {
+   "name": "Copernicus Climate Change Service",
+   "role": "eu_official",
+   "covers": [
+    "eu",
+    "global"
+   ]
+  },
+  "europarl.europa.eu": {
+   "name": "European Parliament",
+   "role": "eu_official",
+   "covers": [
+    "eu"
+   ]
+  },
+  "consilium.europa.eu": {
+   "name": "Council of the EU",
+   "role": "eu_official",
+   "covers": [
+    "eu"
+   ]
+  },
+  "eur-lex.europa.eu": {
+   "name": "EU law",
+   "role": "eu_official",
+   "covers": [
+    "eu"
+   ]
+  },
+  "unfccc.int": {
+   "name": "UN Climate Change (includes Ireland's inventory and transparency reports)",
+   "role": "international_body",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "ipcc.ch": {
+   "name": "IPCC",
+   "role": "international_body",
+   "covers": [
+    "global"
+   ]
+  },
+  "unep.org": {
+   "name": "UN Environment Programme (Emissions Gap Report)",
+   "role": "international_body",
+   "covers": [
+    "global"
+   ]
+  },
+  "wmo.int": {
+   "name": "World Meteorological Organization (includes GCOS)",
+   "role": "international_body",
+   "covers": [
+    "global"
+   ]
+  },
+  "unstats.un.org": {
+   "name": "UN Statistics Division (SDG indicators database, SDG Report)",
+   "role": "international_body",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "sdgs.un.org": {
+   "name": "UN Sustainable Development Goals",
+   "role": "international_body",
+   "covers": [
+    "global"
+   ]
+  },
+  "iea.org": {
+   "name": "International Energy Agency (country profiles)",
+   "role": "international_body",
+   "covers": [
+    "global",
+    "eu",
+    "ireland"
+   ]
+  },
+  "irena.org": {
+   "name": "International Renewable Energy Agency (energy profiles)",
+   "role": "international_body",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "worldbank.org": {
+   "name": "World Bank (Climate Knowledge Portal, open data)",
+   "role": "international_body",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "fao.org": {
+   "name": "UN Food and Agriculture Organization (FAOSTAT)",
+   "role": "international_body",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "unbiodiversitylab.org": {
+   "name": "UN Biodiversity Lab",
+   "role": "international_body",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "ourworldindata.org": {
+   "name": "Our World in Data",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "eu",
+    "ireland"
+   ]
+  },
+  "ember-climate.org": {
+   "name": "Ember (electricity data)",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "eu",
+    "ireland"
+   ]
+  },
+  "climatetrace.org": {
+   "name": "Climate TRACE",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "globalcarbonatlas.org": {
+   "name": "Global Carbon Atlas (Global Carbon Project)",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "climatewatchdata.org": {
+   "name": "Climate Watch (WRI)",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "eu",
+    "ireland"
+   ]
+  },
+  "zerotracker.net": {
+   "name": "Net Zero Tracker",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "climateactiontracker.org": {
+   "name": "Climate Action Tracker",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "eu"
+   ]
+  },
+  "overshootday.org": {
+   "name": "Earth Overshoot Day (Global Footprint Network)",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "wid.world": {
+   "name": "World Inequality Database",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "dashboards.sdgindex.org": {
+   "name": "Sustainable Development Report (SDSN SDG Index, country profiles)",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "eu",
+    "ireland"
+   ]
+  },
+  "statista.com": {
+   "name": "Statista (much is paywalled: use the original source it credits when shown)",
+   "role": "data_platform",
+   "covers": [
+    "global",
+    "eu",
+    "ireland"
+   ]
+  },
+  "wri.org": {
+   "name": "World Resources Institute (State of Climate Action)",
+   "role": "global_report",
+   "covers": [
+    "global"
+   ]
+  },
+  "ren21.net": {
+   "name": "REN21 Global Status Report",
+   "role": "global_report",
+   "covers": [
+    "global"
+   ]
+  },
+  "climatepolicyinitiative.org": {
+   "name": "Climate Policy Initiative (Global Landscape of Climate Finance)",
+   "role": "global_report",
+   "covers": [
+    "global"
+   ]
+  },
+  "climateanalytics.org": {
+   "name": "Climate Analytics (Climate Impact Explorer)",
+   "role": "global_report",
+   "covers": [
+    "global",
+    "ireland"
+   ]
+  },
+  "carbontracker.org": {
+   "name": "Carbon Tracker",
+   "role": "global_report",
+   "covers": [
+    "global"
+   ]
+  },
+  "cdp.net": {
+   "name": "CDP (corporate and city disclosures)",
+   "role": "global_report",
+   "covers": [
+    "global"
+   ]
+  },
+  "sciencebasedtargets.org": {
+   "name": "Science Based Targets initiative",
+   "role": "global_report",
+   "covers": [
+    "global"
+   ]
+  },
+  "weforum.org": {
+   "name": "World Economic Forum (Global Risks Report)",
+   "role": "global_report",
+   "covers": [
+    "global"
+   ]
+  },
+  "lse.ac.uk": {
+   "name": "Grantham Research Institute, LSE (climate litigation snapshot)",
+   "role": "global_report",
+   "covers": [
+    "global"
+   ]
+  }
+ }
+}

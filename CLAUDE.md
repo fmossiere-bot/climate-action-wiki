@@ -80,6 +80,11 @@ wiki/                   → Everything here is written and maintained by you.
   sources/              → One summary page per ingested external source file
   synthesis/            → Deep comparisons and multi-topic analysis
 
+data/                   → Shared data for every app that uses this wiki, not
+                          wiki pages. See data/README.md. Official figures and
+                          approved sites. Changed only by the yearly refresh,
+                          after Fabien's review: never edit it during an ingest.
+
 ## Core Principles
 
 1. Raw is immutable. Never edit, move, or delete anything in raw/.
