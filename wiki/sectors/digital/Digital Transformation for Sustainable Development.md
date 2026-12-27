@@ -8,8 +8,8 @@ kind: explainer
 place: [world]
 for: both
 created: 2026-06-01
-updated: 2026-10-28
-summary: digitization, digitalization, digital transformation, CODES coalition, Coalition for Digital Environmental Sustainability, data centre energy use, ICT electricity consumption, e-waste, critical minerals, lithium, cobalt, graphite, misinformation, prebunking, debunking, digital divide, digital rights, digital surveillance, digital privacy, Climate TRACE, Destination Earth, NVIDIA Earth-2, Digital Product Passport, circular economy, sustainable consumption, Domestic Material Consumption
+updated: 2026-12-27
+summary: digitization, digitalization, digital transformation, CODES coalition, Coalition for Digital Environmental Sustainability, data centre energy use, ICT electricity consumption, e-waste, critical minerals, lithium, cobalt, graphite, misinformation, prebunking, debunking, digital divide, digital rights, digital surveillance, digital privacy, Climate TRACE, Destination Earth, NVIDIA Earth-2, Digital Product Passport, circular economy, sustainable consumption, Domestic Material Consumption, eco-innovation, company productivity, Spanish manufacturing firms
 related:
   - Digital Sustainability for Climate Action
   - IRELAND Data Centre Dilemna
@@ -80,6 +80,11 @@ Some notable examples of digital innovation helping the planet:
 
 Digital transformation can also help drive the shift to a sustainable circular economy. Smart, connected and monitored products make it easier to scale up circularity. A [**Digital Product Passport**](https://wupperinst.org/en/a/wi/a/s/ad/7784), which tracks a product's climate, environmental and social impacts along its whole value chain, could do a great deal to speed up that shift.
 
+### Going digital and green together in companies
+
+<!-- tag: spain -->
+A 2026 study of 2,240 Spanish manufacturing companies suggests that digital and green plans work better together. Firms that combined digital transformation with eco-innovation (new products or processes that reduce environmental impact) tended to be more productive than firms that did only one. This is a link, not proof of cause, and the article about the study gives no figures on emissions. The researchers add that some environmental investments may cost money in the short term before they pay off. See the [source summary](../../sources/digital-eco-innovation-productivity-spain-phys-2026.md).
+
 ### Empowering sustainable consumption
 
 Unsustainable consumption comes from rising demand for fossil fuels, growing carbon emissions and deepening inequalities, all of which harm people and the planet. As global greenhouse gas emissions rise from pollution and industrial processes, so do global temperatures, and extreme weather such as heatwaves, droughts and irregular rainfall becomes more frequent. This puts extra pressure on farming and food production. Combined with overconsumption and economic shocks, it pushes up food prices, making food harder to afford and less secure. In 2019, the amount of materials used to meet global demand for goods and services, known as Domestic Material Consumption, came to **95.1 billion tonnes**. Most of it is not properly managed, creating more and more waste and pollution.
@@ -95,3 +100,4 @@ Unsustainable consumption comes from rising demand for fossil fuels, growing car
 - UN, Sustainable Development Goals Report 2022
 - GeSI/Deloitte, Digital with Purpose: Delivering a SMARTer2030
 - University of Cambridge Institute for Sustainability Leadership (CISL), Digital Product Passport research
+- Phys.org, Open University of Catalonia, 20 December 2026. https://phys.org/news/2026-12-digital-eco-company-productivity.html

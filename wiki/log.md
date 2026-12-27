@@ -2980,3 +2980,10 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - 19 pages of Fabien's own writing and Écologie 360 articles: removed the "Editorial summary" paragraph at the top. Body text and `updated:` dates unchanged.
 - The same pages now carry `origin: own` in the frontmatter, which replaces the label as the sign that a page is never rewritten.
 - `CLAUDE.md`: ingest and automatic draft rules updated. `build_feed.py`: skips the source box, so feed cards show the first real paragraph.
+
+## [2026-12-27] ingest | Going digital and green together, and company productivity in Spain
+- Created: wiki/sources/digital-eco-innovation-productivity-spain-phys-2026.md
+- Updated: wiki/sectors/digital/Digital Transformation for Sustainable Development.md (new section on companies going digital and green together, keywords, source)
+- Tagged #spain: "A 2026 study of 2,240 Spanish manufacturing companies..." in Digital Transformation for Sustainable Development
+- Source: https://phys.org/news/2026-12-digital-eco-company-productivity.html
+- Drafted by Claude, accepted in the news app.
