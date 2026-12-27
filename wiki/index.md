@@ -97,7 +97,7 @@ Summaries of every ingested source file.
 | [[seaweed-offshore-wind-denmark-oceanographic-2026]] | Oceanographic Magazine (Aug 2026): Aarhus University shows offshore wind farms can double as sugar kelp cultivation sites: no extra marine space, nitrogen/phosphorus removal, food and biorefining uses |
 | [[french-solar-farms-pollinators-2026]] | The Economic Times (Aug 2026): 20 French solar parks: pollinator activity fell 76% and plant-pollinator interactions 86% under panels; land management (mowing vs grazing) matters as much as shading |
 | [[world-cup-hydration-breaks-fifpro-ccnow-2026]] | Covering Climate Now (Jul 2026): FIFPRO's negotiated wet-bulb thresholds behind the 2026 World Cup's hydration breaks; Telemundo's Vanessa Hauc as a rare example of on-air climate-linked coverage |
-| [[ireland-climate-plan-progress-thejournal-2026]] | TheJournal.ie (Jul 2026): Ireland has completed only 10 of 74 committed climate measures across the 2023-2025 Climate Action Plans; neither agriculture-specific commitment delivered |
+| [[ireland-climate-plan-progress-thejournal-2026]] | TheJournal.ie (Jul 2026): 10 of 74 overdue climate actions, carried over from the 2023-2025 Climate Action Plans, were delivered in the first half of 2026; neither of the two farming actions was |
 | [[uk-datacentres-exxonmobil-emissions-guardian-2026]] | Guardian (Aug 2026): Foxglove analysis: two planned English datacentres (Wapseys Wood, Quest Park) will emit more CO2 than the whole of ExxonMobil's UK operations |
 | [[guardian-extreme-weather-qa-watts-niranjan-2026]] | Guardian (Aug 2026): Watts & Niranjan reader Q&A: wildfire smoke deaths (1.5M/yr globally), 40-70% heatwave death toll attribution, degrowth/doughnut economics, reasons for hope |
 | [[ipbes-nexus-assessment-2024]] | IPBES (Dec 2024): landmark Nexus Assessment linking biodiversity, water, food, health and climate; 165 authors, 6,500 publications, 71 response options; $7tn/yr in damaging activity vs $0.3-1tn/yr biodiversity finance gap; costs double if biodiversity action delayed 10 years |
@@ -641,7 +641,7 @@ Content about the European Union and its member states. Same logic as the Irelan
 |------|-------------|
 | [[Average Carbon Footprint in Ireland]] | Irish average carbon footprint, production vs consumption-based |
 | [[Cool Irish Companies]] | Silicate: Sligo carbon-removal start-up using concrete dust and enhanced weathering |
-| [[IRELAND Emissions, Climate Plans]] | Ireland's overall climate plans: **updated** July 2026 with a progress report finding only 10 of 74 committed climate measures delivered since 2023 |
+| [[IRELAND Emissions, Climate Plans]] | Ireland's overall climate plans: **updated** July 2026 with a progress report finding 10 of 74 overdue climate actions delivered in the first half of 2026 |
 | [[IRELAND - Climate Change in the Irish Mind]] | Irish public opinion on climate |
 | IRELAND Climate Adaptation | Ireland's adaptation measures: **updated** with Dublin Bay sea level rising 7–8 mm/yr, planned retreat, €230m East Coast Railway Protection, decarbonising zones, and December 2026 with the year's Irish extremes (WASITUS) |
 | [[invasive-species-ireland]] | **NEW**: Ireland's invasive species response: Invasive Alien Species Bureau announced May 2026 has no staff by October; community groups blocked by unclear "qualified professional" rules and no NPWS/EPA waste-facility list. Rhododendron, Japanese knotweed, gunnera, Spanish bluebells, Asian hornets, box tree moth |

@@ -3009,3 +3009,10 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 ## [2026-12-27] update | Data centre share of Ireland's electricity corrected to 23%
 - Updated: wiki/sectors/digital/ai-data-centre-energy-crisis.md (22% in 2025 corrected to 23% of metered electricity in three places, source added)
 - Source: Central Statistics Office, 7 July 2026. https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/
+
+## [2026-12-27] update | Two Irish figures corrected at the source
+- Updated: wiki/ireland-hub/IRELAND Emissions, Climate Plans.md and wiki/sources/ireland-climate-plan-progress-thejournal-2026.md. The 10 of 74 count covers overdue actions carried over into 2026 and delivered in the first half of 2026, not every measure in the 2023-2025 plans. The report is by the Department of the Taoiseach. This replaces the wording in the July 2026 ingest entry.
+- Updated: wiki/biodiversity-land/The importance of Wetlands.md (Bord na Móna rehabilitation: 18,585 hectares at the end of October 2024, now about 24,500 hectares)
+- Updated: wiki/index.md (both descriptions)
+- Source: https://assets.gov.ie/static/documents/e23ebb44/Climate_Action_Plan_Q1__Q2_2026_Progress_Report_on_Legacy_Actions.pdf
+- Source: https://assets.gov.ie/static/documents/9ea4ee83/Climate_Action_Plan_2026-2027_Publication.pdf

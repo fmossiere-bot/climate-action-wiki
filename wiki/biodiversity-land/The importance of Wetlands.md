@@ -7,9 +7,9 @@ subject: []
 kind: explainer
 place: [world]
 for: both
-sources: ["EU Nature Restoration Law (2024)", "Kovács GM et al., Nature (2026), DOI: 10.1038/s41586-026-10760-9", "Phys.org / University of Copenhagen, 15 July 2026. https://phys.org/news/2026-07-europe-critical-wetlands-climate-action.html", "Department of Climate, Energy and the Environment, Climate Action Plan 2025, 15 April 2025. https://assets.gov.ie/static/documents/Climate_Action_Plan_2025_updated_cover.pdf", "World Resources Institute, Gibbs et al., November 2026. https://www.wri.org/insights/soil-carbon-explained"]
+sources: ["EU Nature Restoration Law (2024)", "Kovács GM et al., Nature (2026), DOI: 10.1038/s41586-026-10760-9", "Phys.org / University of Copenhagen, 15 July 2026. https://phys.org/news/2026-07-europe-critical-wetlands-climate-action.html", "Department of Climate, Energy and the Environment, Climate Action Plan 2026-2027, 16 December 2026. https://assets.gov.ie/static/documents/9ea4ee83/Climate_Action_Plan_2026-2027_Publication.pdf", "World Resources Institute, Gibbs et al., November 2026. https://www.wri.org/insights/soil-carbon-explained"]
 created: 2025-06-01
-updated: 2026-11-22
+updated: 2026-12-27
 summary: "wetlands, peatlands, bogs, fens, marshes, mangroves, swamps, floodplains, carbon storage, salt marsh, rewetting, Ireland peatlands, Bord na Móna, EU Nature Restoration Law, biodiversity, flooding, water quality, methane, rising sea levels, Steart Marshes, Lough Neagh, solar on peatland, peatland PV, Germany, bird species, Wattmanufactur, triple win, drained peat, carbon emissions, Global Wetland Center Copenhagen, European Wetland Types map, 10m resolution, 38 countries, 5 billion tonnes CO2, one-fifth of wetlands highly affected, over one-fifth of peatlands degraded, 27-33% wetlands under 25 hectares fragmentation, WRI soil carbon 3.9 billion tonnes, peat drainage 80 percent, peat fires, Indonesia, 600 billion tonnes peat carbon, Portrane wetland rehydration"
 related:
   - soil-carbon-emissions-wri-2026
@@ -96,7 +96,7 @@ Ireland has many types of wetland, including bogs (both raised and blanket bogs)
 The largest restoration programme in Ireland is run by Bord na Móna, which has stopped all commercial peat harvesting:
 
 - The aim is to rehabilitate about **33,000 hectares** of former industrial peatland across 82 bogs in the midlands.
-- According to the Climate Action Plan 2025 (published on 15 April 2025), the total area rehabilitated as of the end of October 2024 stood at 18,585 hectares, and delivery of the scheme is ongoing.
+- About **24,500 hectares** have been rehabilitated so far, and a further 8,500 hectares are planned before 2030, according to the [Climate Action Plan 2026-2027](https://assets.gov.ie/static/documents/9ea4ee83/Climate_Action_Plan_2026-2027_Publication.pdf#page=100), published on 16 December 2026. That is roughly three-quarters of the target.
 - The scheme is funded by **€108 million** from the EU Recovery and Resilience Facility, through Ireland's National Recovery and Resilience Plan.
 - It is expected to cut emissions by a net **3.3 million tonnes of CO2 equivalent**.
 
@@ -152,5 +152,5 @@ Kovács is now working on a global version to improve worldwide estimates of wet
 - Salt levels and methane: [Scientific American](https://www.scientificamerican.com/article/wetlands-made-salty-by-rising-seas-produce-more-heat-trapping-methane/)
 - European Wetland Types map (2026): Kovács GM et al., *Nature*, DOI: [10.1038/s41586-026-10760-9](https://dx.doi.org/10.1038/s41586-026-10760-9), [Google Earth Engine viewer](https://ee-gmkovacs.projects.earthengine.app/view/european-wetland-types); [Phys.org press release](https://phys.org/news/2026-07-europe-critical-wetlands-climate-action.html)
 - Wetland and peatland condition figures: University of Copenhagen, 2026. https://globalwetlandcenter.ku.dk/news/2026/new-study-pinpoints-europes-most-critical-wetlands-for-climate-action/ ; University of Greifswald, 2026. https://www.uni-greifswald.de/en/university/information/current-news/details/n/new-study-involving-researchers-from-greifswald-identifies-europes-most-important-wetlands-for-climate-protection-284669/
-- Department of Climate, Energy and the Environment, Climate Action Plan 2025, 15 April 2025. https://assets.gov.ie/static/documents/Climate_Action_Plan_2025_updated_cover.pdf
+- Department of Climate, Energy and the Environment, Climate Action Plan 2026-2027, 16 December 2026. https://assets.gov.ie/static/documents/9ea4ee83/Climate_Action_Plan_2026-2027_Publication.pdf
 - World Resources Institute, Gibbs, Glen, Harris, Scafidi and Isik, "Soils Emit Massive Amounts of Greenhouse Gases. Here's What's Behind It", November 2026. https://www.wri.org/insights/soil-carbon-explained

@@ -8,8 +8,8 @@ kind: explainer
 place: [ireland]
 for: both
 created: 2026-06-01
-updated: 2026-12-23
-summary: greenhouse gas emissions, EPA, SEAI, per capita emissions, emissions by gas, carbon budgets, 2030 targets, 51% reduction target, Climate Action Plan CAP23, agriculture emissions, transport emissions, energy emissions, LULUCF, Dublin mountains land restoration, waste separation, cold blob, Gulf Stream, Storm Éowyn, weather extremes, Wild Atlantic Nature Scheme, blanket bogs, Climate in the Irish Mind, Ireland's Climate Change Assessment, biodiversity plan, 74 climate commitments, carbon farming framework, Climate Action Plan 2026-2027, WASITUS, marine heatwave 2026
+updated: 2026-12-27
+summary: greenhouse gas emissions, EPA, SEAI, per capita emissions, emissions by gas, carbon budgets, 2030 targets, 51% reduction target, Climate Action Plan CAP23, agriculture emissions, transport emissions, energy emissions, LULUCF, Dublin mountains land restoration, waste separation, cold blob, Gulf Stream, Storm Éowyn, weather extremes, Wild Atlantic Nature Scheme, blanket bogs, Climate in the Irish Mind, Ireland's Climate Change Assessment, biodiversity plan, 74 overdue climate actions, carbon farming framework, Climate Action Plan 2026-2027, WASITUS, marine heatwave 2026
 related:
   - IRELAND Land use, Soil and Forestry
   - IRELAND Waste Management, Recycling and Plastic
@@ -85,21 +85,21 @@ A later Irish Times report (January 2026) found the picture had got worse. Inste
 
 The government's Climate Action Plan 2023 sets out the policies and measures needed in every sector to meet Ireland's climate targets. The full plan and a summary are available from [gov.ie](https://www.gov.ie/en/publication/7bd8c-climate-action-plan-2023/).
 
-## July 2026: only 10 of 74 climate commitments delivered
+## July 2026: 10 of 74 overdue climate actions delivered
 
-A progress report from the Department of Climate and the Environment found that the government has completed just **10 of the 74 measures** promised across the 2023, 2024 and 2025 Climate Action Plans. The 2026 plan itself had still not been published at the time, and was delayed to Q3 2026.
+A progress report from the Department of the Taoiseach looked at 74 actions from the 2023, 2024 and 2025 Climate Action Plans that were running late and had been carried over into 2026. By the end of June 2026, **10 of these 74 overdue actions** had been delivered. Actions from those plans that were already finished before 2026 are not part of this count. The 2026 plan itself had still not been published at the time, and was delayed to Q3 2026.
 
 The plan, now covering 2026 and 2027, was eventually published on 16 December 2026. Critics said it added no new actions to close the gap to the 2030 target ([Irish Times](https://www.irishtimes.com/environment/climate-crisis/2026/12/16/overdue-climate-action-plan-criticised-for-failing-to-include-new-actions/)). Climate Minister Darragh O'Brien has admitted that the target will be missed by around **15 million tonnes of CO2 equivalent** ([The Journal](../sources/irish-sea-temperatures-wasitus-thejournal-2026.md)).
 
-Completed items include the second Circular Economy Strategy, 200km of cycling infrastructure, and a new national strategy for managing transport demand. Delays to the remaining **64 measures** are put down to limited capacity, consultation requirements, funding and procurement problems, and the need to line up with other national or EU policy. The report itself warns that these delays "threaten Ireland's ability to meet" its binding emissions targets.
+Completed items include the second Circular Economy Strategy, 200km of cycling infrastructure, and a new national strategy for managing transport demand. Delays to the remaining **64 actions** are put down to limited capacity, consultation requirements, funding and procurement problems, and the need to line up with other national or EU policy. The report itself warns that these delays "threaten Ireland's ability to meet" its binding emissions targets.
 
-Neither of the **two agriculture commitments** in the 2023-2025 plans has been delivered. One was a framework to reduce feed costs for organic livestock. The other was a draft carbon farming framework, now over two years late. This matters because agriculture was Ireland's highest-emitting sector in 2025, at 38.7% of national emissions (excluding LULUCF) according to Ireland's Provisional Greenhouse Gas Emissions 1990-2025, published in July 2026, with methane (mostly from cattle, sheep and manure) making up 70% of that sector's total.
+Neither of the **two overdue agriculture actions** has been delivered. One was a framework to reduce feed costs for organic livestock. The other was a draft carbon farming framework, now over two years late. This matters because agriculture was Ireland's highest-emitting sector in 2025, at 38.7% of national emissions (excluding LULUCF) according to Ireland's Provisional Greenhouse Gas Emissions 1990-2025, published in July 2026, with methane (mostly from cattle, sheep and manure) making up 70% of that sector's total.
 
 Other measures not yet delivered include shared mobility hubs in four cities and towns, about 225 electric car charging points at sports clubs, a roadmap to phase out fossil fuel heating in buildings, and an OPW retrofit programme for historic buildings.
 
 Taoiseach Micheál Martin called the findings "a clear reminder that we must move faster". Climate Minister Darragh O'Brien said there is "no room for delay."
 
-Source: [Ireland climate plan progress (source summary)](../sources/ireland-climate-plan-progress-thejournal-2026.md); TheJournal.ie, Jane Matthews, 29 July 2026
+Source: [Department of the Taoiseach progress report, p. 3](https://assets.gov.ie/static/documents/e23ebb44/Climate_Action_Plan_Q1__Q2_2026_Progress_Report_on_Legacy_Actions.pdf#page=3); [Ireland climate plan progress (source summary)](../sources/ireland-climate-plan-progress-thejournal-2026.md); TheJournal.ie, Jane Matthews, 29 July 2026
 
 ## Land restoration in the Dublin Mountains
 
@@ -162,6 +162,7 @@ Several other official reports and plans feed into Ireland's climate picture, wi
 - RTÉ, 1 June 2023. EPA climate report. https://www.rte.ie/news/2023/0601/1387019-epa-climate-report/
 - Irish Times, January 2026. Ireland on course to miss 2030 targets by nearly half
 - gov.ie. Climate Action Plan 2023 (CAP23). https://www.gov.ie/en/publication/7bd8c-climate-action-plan-2023/
+- Department of the Taoiseach, Climate Action Plan, Q1 and Q2 2026 Progress Report on Legacy Actions, 29 July 2026. https://assets.gov.ie/static/documents/e23ebb44/Climate_Action_Plan_Q1__Q2_2026_Progress_Report_on_Legacy_Actions.pdf
 - TheJournal.ie, Jane Matthews, 29 July 2026. Via [source summary](../sources/ireland-climate-plan-progress-thejournal-2026.md)
 - TheJournal.ie, May 2023. Degraded land in Dublin mountains to be restored. https://www.thejournal.ie/dublin-mountains-land-restored-6074681-May2023/
 - RTÉ, 22 September 2023. EPA waste report. https://www.rte.ie/news/ireland/2023/0922/1406665-epa-waste-report/
