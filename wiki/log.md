@@ -2994,3 +2994,11 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Passages tagged: none
 - Source: https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next
 - Drafted by Claude, accepted in the news app.
+
+## [2026-12-27] ingest | Ireland's 2026 weather extremes: two missing points
+- Source: Agriland, 21 December 2026. https://www.agriland.ie/farming-news/warning-that-ireland-must-prepare-for-more-weather-extremes/
+- Updated: Ireland Climate Adaptation (late May heat, limits of adaptation at sea)
+- Updated: the existing source summary of The Journal's article on the same WASITUS study (same two points). No separate source page created, as the study was already covered.
+- Passages tagged: none
+- Source: https://www.agriland.ie/farming-news/warning-that-ireland-must-prepare-for-more-weather-extremes/
+- Drafted by Claude, accepted in the news app.
