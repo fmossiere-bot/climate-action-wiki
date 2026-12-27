@@ -200,6 +200,7 @@ Summaries of every ingested source file.
 | [[grid-batteries-newscientist-2026]] | New Scientist (Dec 2026): grid and home batteries: 209 GW expected worldwide in 2027, Thorpe Marsh 3.1 GWh, LFP, V2G, and the 2026 price rise |
 | [[feldspar-artificial-snow-ski-resorts-guardian-2026]] | Guardian (Dec 2026): feldspar in snow cannon made 27% more snow in a small Pyrenees trial, not yet peer reviewed |
 | [[digital-eco-innovation-productivity-spain-phys-2026]] | Study of 2,240 Spanish manufacturers: combining digital transformation with eco-innovation is linked to higher productivity than either alone |
+| [[cop31-wreckage-harvey-guardian-2026]] | Fiona Harvey on why COP31 ended without a cover decision, who she holds responsible, and the task facing Ethiopia at COP32 |
 
 ---
 

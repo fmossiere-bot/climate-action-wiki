@@ -2987,3 +2987,10 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Tagged #spain: "A 2026 study of 2,240 Spanish manufacturing companies..." in Digital Transformation for Sustainable Development
 - Source: https://phys.org/news/2026-12-digital-eco-company-productivity.html
 - Drafted by Claude, accepted in the news app.
+
+## [2026-12-27] ingest | Why COP31 fell apart, and what comes next
+- Created: wiki/sources/cop31-wreckage-harvey-guardian-2026.md
+- Updated: wiki/legislation-policy/cop31-antalya-outcomes-2026.md (how common cover decisions are, pressure on Ethiopia before COP32, sources, summary)
+- Passages tagged: none
+- Source: https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next
+- Drafted by Claude, accepted in the news app.
