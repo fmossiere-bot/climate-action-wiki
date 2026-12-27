@@ -6148,7 +6148,7 @@
     "slug": "digital-transformation-for-sustainable-development",
     "filename": "sectors/digital/Digital Transformation for Sustainable Development.md",
     "label": "Digital Transformation for Sustainable Development",
-    "summary": "digitization, digitalization, digital transformation, CODES coalition, Coalition for Digital Environmental Sustainability, data centre energy use, ICT electricity consumption, e-waste, critical minerals, lithium, cobalt, graphite, misinformation, prebunking, debunking, digital divide, digital rights, digital surveillance, digital privacy, Climate TRACE, Destination Earth, NVIDIA Earth-2, Digital Product Passport, circular economy, sustainable consumption, Domestic Material Consumption",
+    "summary": "digitization, digitalization, digital transformation, CODES coalition, Coalition for Digital Environmental Sustainability, data centre energy use, ICT electricity consumption, e-waste, critical minerals, lithium, cobalt, graphite, misinformation, prebunking, debunking, digital divide, digital rights, digital surveillance, digital privacy, Climate TRACE, Destination Earth, NVIDIA Earth-2, Digital Product Passport, circular economy, sustainable consumption, Domestic Material Consumption, eco-innovation, company productivity, Spanish manufacturing firms",
     "category": "sectors",
     "tags": [
       "digital",
@@ -6166,8 +6166,8 @@
       "digital",
       "transformation",
       "data",
-      "consumption",
       "https",
+      "consumption",
       "need"
     ]
   },
@@ -9388,6 +9388,34 @@
       "value",
       "electric",
       "since"
+    ]
+  },
+  {
+    "slug": "digital-eco-innovation-productivity-spain-phys-2026",
+    "filename": "sources/digital-eco-innovation-productivity-spain-phys-2026.md",
+    "label": "Digital transformation and eco-innovation together are linked to higher productivity in Spanish firms (Phys.org / Open University of Catalonia, December 2026)",
+    "summary": "digital transformation, eco-innovation, total factor productivity, Spanish manufacturing firms, Spain, Universitat Oberta de Catalunya, UOC, Business Strategies Survey, ESEE, social sustainability, employee well-being, diversity, end-of-pipe solutions, energy saving, material reuse, sustainable product design, business case for sustainability, competitiveness, Cogent Business & Management",
+    "category": "sources",
+    "tags": [
+      "digital",
+      "industry",
+      "esg",
+      "research",
+      "spain"
+    ],
+    "keywords": [
+      "source",
+      "eco-innovation",
+      "digital",
+      "phys",
+      "productivity",
+      "transformation",
+      "firms",
+      "spanish",
+      "business",
+      "company",
+      "university",
+      "manufacturing"
     ]
   },
   {
