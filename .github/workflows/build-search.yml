@@ -1,0 +1,78 @@
+name: Build search files
+
+# Runs whenever a wiki page or an official figure changes. Builds the files Envie's Ask AI searches
+# (every section of the wiki, with its meaning fingerprint) and puts them on the search-data branch.
+# Apps read manifest.json there and download the files when the version changes.
+#
+# Needs the repository secret MISTRAL_API_KEY
+# (GitHub: Settings, Secrets and variables, Actions, New repository secret).
+#
+# search-data holds one commit, replaced each time, so 16 MB of files never pile up in the history.
+# Never merge it into main.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'wiki/**/*.md'
+      - 'data/figures/official-figures.json'
+      - '.github/scripts/build_search.py'
+      - '.github/workflows/build-search.yml'
+
+  workflow_dispatch:            # manual start from the Actions tab
+    inputs:
+      allow_loss:
+        description: 'Publish even if many sections are gone'
+        type: boolean
+        default: false
+
+concurrency:                    # two articles in a row: only the latest state is built
+  group: build-search
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write           # to replace the search-data branch
+
+    steps:
+      - name: Checkout the wiki
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Get the last build
+        run: |
+          mkdir -p _prev
+          if git fetch --depth 1 origin search-data; then
+            git archive FETCH_HEAD | tar -x -C _prev
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          ALLOW_LOSS: ${{ inputs.allow_loss && '--allow-loss' || '' }}
+        run: python3 .github/scripts/build_search.py --prev _prev --out _out $ALLOW_LOSS
+
+      - name: Publish to the search-data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f _out/manifest.json ]; then
+            echo "Nothing new to publish."
+            exit 0
+          fi
+          cd _out
+          git init -q -b search-data
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Search files, version $(python3 -c "import json; print(json.load(open('manifest.json'))['version'])")"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" search-data

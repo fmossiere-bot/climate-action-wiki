@@ -8,6 +8,17 @@ Each app decides for itself what to use and how to show it.
 | `figures/official-figures.json` | 132 official figures for Ireland, each with its source, page, date and link |
 | `figures/approved-sites.json` | The sites a figure may come from, by level of trust |
 
+## Search files
+
+To find the right passage of the wiki, not just the right page, read the `search-data` branch. A GitHub job
+(`build-search.yml`) rebuilds it a minute or two after any page or figure changes. Never edit or merge that branch.
+
+1. Read `https://raw.githubusercontent.com/fmossiere-bot/climate-action-wiki/search-data/manifest.json`.
+2. If its `version` is new to you, download the files from the folder with that name and check each one's `sha256`.
+3. Compare a question (embedded with `mistral-embed`) with the rows of `emb-mistral-embed.f32`: row n is section n of
+   `sections.json`. `emb-official.f32` does the same for the official figures. `bm25.json` is a keyword index, for when
+   embeddings are not available.
+
 ## One figure
 
 | Field | Meaning |
