@@ -14,7 +14,7 @@ fingerprint, so a normal run only pays for what is new. Nothing is written if no
 
 Writes to --out:
   manifest.json                          version, content (same text, same value), counts, and size + SHA-256 of each file
-  <version>/sections.json                [{id, slug, title, heading, text}]
+  <version>/sections.json                [{id, slug, title, path, heading, text}]
   <version>/bm25.json                    keyword index: {avgdl, doclen, postings}
   <version>/emb-mistral-embed.f32        float32, one row of 1,024 per section, length 1
   <version>/official-figures.json        copy of data/figures/official-figures.json
@@ -179,7 +179,7 @@ def main():
         md = (ROOT / "wiki" / e["filename"]).read_text(encoding="utf-8")
         for head, text in split_sections(clean(md)):
             sections.append({"id": len(sections), "slug": e["slug"].lower(), "title": (e["label"] or e["slug"]).strip(),
-                             "heading": head, "text": text})
+                             "path": "wiki/" + e["filename"], "heading": head, "text": text})
     print(f"{len(pages)} pages, {len(sections)} sections", flush=True)
     if not sections:
         sys.exit("No sections found. Nothing was published.")
