@@ -3020,3 +3020,10 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 ## [2026-12-27] maintenance | Two PDFs removed from the public repository
 - Moved to raw/papers/ (not published): Hidden-assets.pdf (UNEP, 2026) and Antex_LCA_EN.pdf
 - Link updated: wiki/circularity-waste/seaqual-ocean-plastic-fashion.md now points to Antex's own brochure
+
+## [2026-12-28] ingest | What gets people to take climate action
+- Created: wiki/concepts/behavior-change/what-gets-people-to-act-on-climate.md
+- Updated: wiki/index.md, and the related pages list of Why Knowing Is Not Enough, Climate Change in the Irish Mind and the myth page on public support
+- Report library: added ESRI Research Series 207 (2025) and Special Eurobarometer 565 (2025, notes from the official data annex)
+- Passages tagged: People in Ireland (ireland), Across the EU (eu)
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10068847/ , https://pmc.ncbi.nlm.nih.gov/articles/PMC12836310/ , https://doi.org/10.26504/rs207 , https://europa.eu/eurobarometer/surveys/detail/3472

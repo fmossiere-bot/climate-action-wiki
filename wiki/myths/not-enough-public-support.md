@@ -24,6 +24,7 @@ related:
   - Climate Communications
   - live-good-life-planetary-boundaries
   - its-too-late
+  - what-gets-people-to-act-on-climate
 ---
 
 # Myth: there isn't enough public support to tackle climate change

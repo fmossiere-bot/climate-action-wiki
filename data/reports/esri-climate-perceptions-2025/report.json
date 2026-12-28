@@ -1,0 +1,28 @@
+{
+ "slug": "esri-climate-perceptions-2025",
+ "title": "Perceptions of climate change and policy among farmers and the public in Ireland",
+ "publisher": "ESRI",
+ "publisher_short": "ESRI",
+ "year": 2025,
+ "series": "",
+ "place": "ireland",
+ "page_url": "https://doi.org/10.26504/rs207",
+ "pdf_url": "https://www.esri.ie/system/files/publications/RS207.pdf",
+ "reuse": "text",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "sha256": "88176ad04d6a93714b9819f8e8bd0ceb5d49ac8eb62a49b39753a9eecb7e9934",
+ "pages": 81,
+ "pages_kept": [
+  [
+   9,
+   12
+  ],
+  [
+   69,
+   74
+  ]
+ ],
+ "entries": 29,
+ "approved_on": "2026-12-28"
+}

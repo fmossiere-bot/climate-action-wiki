@@ -313,6 +313,7 @@ Funding the transition: investment, risk, green banking.
 | How Countries Can Use Behavior Change to Further Reduce Emissions | Policy-level behaviour change |
 | Meat Token ACTION GUIDE | Reducing meat consumption |
 | Talking about Climate Change ACTION GUIDE | Conversation guide for climate |
+| [[what-gets-people-to-act-on-climate]] | **NEW** (December 2026): what research says gets people to act: other people's example and saving money work best, information alone does little; cost and convenience; what people in Ireland are willing to do (ESRI, Eurobarometer 2025) |
 | [[high-income-carbon-paradox]] | **NEW**: High-income environmentalists emit more than high-income peers due to frequent flying; policy beats attitude campaigns: **updated** October 2026 with the Oxfam superyacht ratio: 23 billionaire yachts avg. 5,672 t CO2/yr each = 860 years of an average citizen |
 | [[sustainability-mindset-principles]] | **NEW**: Isabel Rimanoczy's 12 Sustainability Mindset Principles (Ecoliteracy, My Contribution, Long-term Thinking, Both+and, Flow in Cycles, Interconnectedness, Creative Innovation, Reflection, Self-awareness, Purpose, Oneness with Nature, Mindfulness); LOHAS comparison; five essential principles for time-limited practice |
 

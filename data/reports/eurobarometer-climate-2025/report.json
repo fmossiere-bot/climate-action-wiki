@@ -1,0 +1,24 @@
+{
+ "slug": "eurobarometer-climate-2025",
+ "title": "Special Eurobarometer 565: Climate change",
+ "publisher": "European Commission",
+ "publisher_short": "European Commission",
+ "year": 2025,
+ "series": "Special Eurobarometer on climate change",
+ "place": "eu",
+ "page_url": "https://europa.eu/eurobarometer/surveys/detail/3472",
+ "pdf_url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=99200",
+ "reuse": "notes",
+ "licence": "CC BY 4.0 (the annex is all tables, so we wrote notes from it)",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "sha256": "343ef6e88a4cd2c61a81e3afa26ac0b336ceb198e92ecb343614978ffd5196a7",
+ "pages": 42,
+ "pages_kept": [
+  [
+   1,
+   42
+  ]
+ ],
+ "entries": 20,
+ "approved_on": "2026-12-28"
+}

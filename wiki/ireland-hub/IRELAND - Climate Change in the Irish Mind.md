@@ -13,6 +13,7 @@ summary: Climate Change in the Irish Mind Wave 2 Report, EPA survey, public opin
 related:
   - IRELAND Transport Emissions
   - changeable-disability-climate-survey-gap-2026
+  - what-gets-people-to-act-on-climate
 cover_image: "https://images.unsplash.com/photo-1644955508643-e7b550b1ef51?fm=jpg&q=80&w=1600&fit=crop"
 cover_credit: "Alexandra Mitache | https://unsplash.com/@ilincayolanda"
 ---
