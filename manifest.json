@@ -1,0 +1,19 @@
+{
+ "version": "1e3768a1ae2ec8b5",
+ "content": "e989ed8575d2cfb0",
+ "built": "2026-12-28 09:34:11",
+ "reports": 49,
+ "passages": 2998,
+ "model": "mistral-embed",
+ "dims": 1024,
+ "files": {
+  "emb-reports.f32": {
+   "bytes": 12279808,
+   "sha256": "ab8ef5c205bcbcef09fb613cc5d428c998a6e5c4083d041c9d6333d7dce295b8"
+  },
+  "reports.json": {
+   "bytes": 2935299,
+   "sha256": "a2bcc7f49a5a5cc6547f4f20756430052fdef7443ea4986164cd9546ca650e78"
+  }
+ }
+}
