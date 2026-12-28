@@ -7,10 +7,10 @@ subject: []
 kind: explainer
 place: [world, ireland]
 for: both
-sources: ["Bergquist et al., PNAS, 2023", "A megastudy of climate advocacy, PNAS Nexus, 2026", "Vlasceanu et al., Science Advances, 2024", "OECD, How Green is Household Behaviour?, 2023", "ESRI Research Series 207, 2025", "ESRI Research Bulletin 2026/08", "Special Eurobarometer 565, 2025"]
+sources: ["Bergquist et al., PNAS, 2023", "Vlasceanu et al., Science Advances, 2024", "OECD, How Green is Household Behaviour?, 2023", "ESRI Research Series 207, 2025", "ESRI Research Bulletin 2026/08", "Special Eurobarometer 565, 2025"]
 created: 2026-12-28
 updated: 2026-12-28
-summary: what triggers climate action, behaviour change evidence, motivation, willingness to act, social comparison, social norms, financial incentives, saving money, education alone is weak, feedback, commitment and goal setting, collective efficacy, positive emotions, cost and convenience, perception gap, pluralistic ignorance, lifestyle change Ireland, farmers and climate, ESRI survey, Eurobarometer 2025, OECD household survey
+summary: what triggers climate action, behaviour change evidence, motivation, willingness to act, social comparison, social norms, financial incentives, saving money, education alone is weak, feedback, commitment and goal setting, climate messages, cost and convenience, perception gap, pluralistic ignorance, lifestyle change Ireland, farmers and climate, ESRI survey, Eurobarometer 2025, OECD household survey
 related:
   - Why Knowing Is Not Enough - How Our Brains Get in the Way of Climate Action
   - not-enough-public-support
@@ -23,13 +23,13 @@ related:
 
 ## What is it
 
-Most people say they are worried about climate change and willing to do something about it. Fewer follow through. Researchers have tested what helps, in real homes and streets as well as in large online experiments.
+Most people say they are worried about climate change and willing to do something about it. Fewer follow through. Researchers have tested what helps, in real homes and streets as well as in a large online experiment.
 
 The approaches that work best are **seeing what other people do** and saving money. Information on its own does little. The effects are real but modest, and they shrink when an idea is rolled out to very large numbers of people. This page covers the evidence. For the psychology behind it, see [Why Knowing Is Not Enough](Why%20Knowing%20Is%20Not%20Enough%20-%20How%20Our%20Brains%20Get%20in%20the%20Way%20of%20Climate%20Action.md).
 
 ## Why it matters
 
-A lot of climate communication assumes that people will act once they know the facts. The evidence says facts need company: a good example nearby, a lower price, an easier option, or the sense that acting together works.
+A lot of climate communication assumes that people will act once they know the facts. The evidence says facts need company: a good example nearby, a lower price or an easier option.
 
 ## What works best: other people and money
 
@@ -46,13 +46,9 @@ Some habits move more easily than others. Littering changed the most and transpo
 
 Money has a side effect too. Rewards can weaken people's own reasons for acting, so the review suggests pairing them with something that builds commitment.
 
-## The messages that move people
+## What messages can and cannot do
 
-In a US experiment published in 2026, 31,324 people each saw one of 17 climate messages or none. The most consistent message combined two ideas: **people acting together have changed things before**, and taking part feels good. It raised public support, such as joining a group or starting a conversation, by 10 points, and political support by 6 points. The two together worked better than either one alone.
-
-For lifestyle promises, such as flying less or eating less beef, the best message corrected people's misjudgement of the risks. It added 6 points. These were promises, so the study does not show how many people kept them.
-
-A 2024 test with 59,440 people in 63 countries is a useful caution. Messages shifted beliefs by 2.3% and support for policies by 2.6% at best. None of them increased the one task that took real effort, and several reduced it. Gloomy messages made people more likely to share a post, but lowered support for climate policy among doubters.
+A 2024 test with 59,440 people in 63 countries compared 11 climate messages. They shifted beliefs by 2.3% and support for policies by 2.6% at best. None of them increased the one task that took real effort, and several reduced it. Gloomy messages made people more likely to share a post, but lowered support for climate policy among doubters.
 
 ## Cost and convenience
 
@@ -82,13 +78,11 @@ In the EU's 2025 survey, 63% of people in Ireland said they had taken climate ac
 - Say what people save, in money, comfort or time, before talking about carbon.
 - Make the better option the easy one. Convenience often decides it.
 - Ask people to pick one realistic goal and tell someone about it.
-- Point to things people have achieved together.
 - Use facts to steer people towards the actions that count most, such as food, travel and home heating.
 
 ## Sources
 
 - PNAS, Bergquist M., Thiel M., Goldberg M., van der Linden S., 2023. "Field interventions for climate change mitigation behaviors: A second-order meta-analysis". https://pmc.ncbi.nlm.nih.gov/articles/PMC10068847/
-- PNAS Nexus, 2026. "A megastudy of behavioral interventions to catalyze public, political, and financial climate advocacy". https://pmc.ncbi.nlm.nih.gov/articles/PMC12836310/
 - Science Advances, Vlasceanu M. et al., 7 February 2024. "Addressing climate change with behavioral science: A global intervention tournament in 63 countries". https://eprints.whiterose.ac.uk/209101/1/sciadv.adj5778.pdf
 - OECD, 13 June 2023. "How Green is Household Behaviour?", press release. https://www.oecd.org/en/about/news/press-releases/2023/06/survey-shows-households-are-willing-to-shift-to-greener-lifestyles-but-that-cost-and-convenience-are-key-.html
 - ESRI, Martin L. et al., April 2025. "Perceptions of climate change and policy among farmers and the public in Ireland", Research Series 207. https://doi.org/10.26504/rs207

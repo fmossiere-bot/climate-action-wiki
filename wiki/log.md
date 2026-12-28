@@ -3026,4 +3026,4 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Updated: wiki/index.md, and the related pages list of Why Knowing Is Not Enough, Climate Change in the Irish Mind and the myth page on public support
 - Report library: added ESRI Research Series 207 (2025) and Special Eurobarometer 565 (2025, notes from the official data annex)
 - Passages tagged: People in Ireland (ireland), Across the EU (eu)
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10068847/ , https://pmc.ncbi.nlm.nih.gov/articles/PMC12836310/ , https://doi.org/10.26504/rs207 , https://europa.eu/eurobarometer/surveys/detail/3472
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10068847/ , https://doi.org/10.26504/rs207 , https://europa.eu/eurobarometer/surveys/detail/3472
