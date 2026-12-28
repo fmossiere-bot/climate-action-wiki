@@ -3027,3 +3027,8 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Report library: added ESRI Research Series 207 (2025) and Special Eurobarometer 565 (2025, notes from the official data annex)
 - Passages tagged: People in Ireland (ireland), Across the EU (eu)
 - Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10068847/ , https://doi.org/10.26504/rs207 , https://europa.eu/eurobarometer/surveys/detail/3472
+
+## [2026-12-28] update | Ireland's fossil fuel share corrected to 81.3%
+- Updated: wiki/ireland-hub/IRELAND Emissions, Climate Plans.md (around 86% of the energy system corrected to 81.3% of energy supply in 2024, source added)
+- Updated: data/figures/official-figures.json (figure i047, previously 93.1% for 2022)
+- Source: SEAI, Energy in Ireland 2025, p. 17. https://www.seai.ie/sites/default/files/publications/Energy-in-Ireland-2025.pdf#page=17

@@ -8,7 +8,7 @@ kind: explainer
 place: [ireland]
 for: both
 created: 2026-06-01
-updated: 2026-12-27
+updated: 2026-12-28
 summary: greenhouse gas emissions, EPA, SEAI, per capita emissions, emissions by gas, carbon budgets, 2030 targets, 51% reduction target, Climate Action Plan CAP23, agriculture emissions, transport emissions, energy emissions, LULUCF, Dublin mountains land restoration, waste separation, cold blob, Gulf Stream, Storm Éowyn, weather extremes, Wild Atlantic Nature Scheme, blanket bogs, Climate in the Irish Mind, Ireland's Climate Change Assessment, biodiversity plan, 74 overdue climate actions, carbon farming framework, Climate Action Plan 2026-2027, WASITUS, marine heatwave 2026
 related:
   - IRELAND Land use, Soil and Forestry
@@ -138,7 +138,7 @@ Findings from the ICCA include a recent flood that was found to be twice as like
 
 Nearly every sector is cutting emissions except agriculture, which is still Ireland's largest emitting sector. That is unusual within the EU, given how much support farming receives. Proposed solutions include planting more forests (from around 8,000 hectares a year towards a target of 35,000 hectares), aiming for a climate-neutral farming system by 2050, moving beyond livestock, and more research and innovation, including new feed additives and fertilisers that still need to move from trials into everyday use.
 
-On energy, the renewable share of Ireland's electricity generation rose from 39.8% in 2024 to 40.6% in 2025, according to Ireland's Provisional Greenhouse Gas Emissions 1990-2025, published in July 2026. Transport, heat and data centres are still big unsolved problems, and around **86%** of Ireland's overall energy system still depends on fossil fuels despite the progress made. To reach the 51% cut by 2030, Ireland needs to cut emissions by around 12% a year on average. Actual progress has been closer to 2%. Progress is held back by the economy's continued reliance on fossil fuels, a link that needs to be broken in favour of clean, renewable energy. The public is also often unsure which personal actions matter most. Flying has a very large impact, while the impact of recycling is often overestimated compared with steps like changing diet. This points to a need for clearer public information on where individual action counts most.
+On energy, the renewable share of Ireland's electricity generation rose from 39.8% in 2024 to 40.6% in 2025, according to Ireland's Provisional Greenhouse Gas Emissions 1990-2025, published in July 2026. Transport, heat and data centres are still big unsolved problems, and fossil fuels still supplied **81.3%** of Ireland's energy in 2024. That is down from 90.5% in 2014, according to Energy in Ireland 2025, published in December 2025. To reach the 51% cut by 2030, Ireland needs to cut emissions by around 12% a year on average. Actual progress has been closer to 2%. Progress is held back by the economy's continued reliance on fossil fuels, a link that needs to be broken in favour of clean, renewable energy. The public is also often unsure which personal actions matter most. Flying has a very large impact, while the impact of recycling is often overestimated compared with steps like changing diet. This points to a need for clearer public information on where individual action counts most.
 
 Source: 180 Degrees podcast (EPA). https://podcasts.apple.com/ie/podcast/180-degrees/id1480205675?i=1000652125625
 
@@ -183,6 +183,7 @@ Several other official reports and plans feed into Ireland's climate picture, wi
 - Agriland, January 2026. 2025 was second warmest year on record for Ireland, Met Éireann. https://www.agriland.ie/farming-news/2025-was-second-warmest-year-on-record-for-ireland-met-eireann/
 - University of Reading, Weather and Climate at Reading blog, 2022. Has the Atlantic Ocean circulation been in long-term decline? https://blogs.reading.ac.uk/weather-and-climate-at-reading/2022/has-the-atlantic-ocean-circulation-been-in-long-term-decline
 - EPA, Ireland's Provisional Greenhouse Gas Emissions 1990-2025, July 2026. https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/EPA-Provisional-GHG-Emissions-1990-2025-web.pdf
+- SEAI, Energy in Ireland 2025, December 2025, p. 17. https://www.seai.ie/sites/default/files/publications/Energy-in-Ireland-2025.pdf#page=17
 - CSO, Environment Measuring Ireland's Progress 2026, 2026. https://www.cso.ie/en/releasesandpublications/ep/p-mip/measuringirelandsprogress2026/environment/
 - Climate Change Advisory Council, Annual Review 2026, Electricity, 14 October 2026. https://www.climatecouncil.ie/councilpublications/annualreviewandreport/CCAC-AR2026-2-electricity-final.pdf
 - EPA, Ireland's Greenhouse Gas Emissions Projections 2025-2030, May 2026. https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/EPA-GHG-Projections-2025-2030-Web.pdf
