@@ -3097,7 +3097,7 @@
     "slug": "heating-ireland-a-sector-behind-on-climate-targets",
     "filename": "ireland-hub/Heating Ireland - A Sector Behind on Climate Targets.md",
     "label": "Heating Ireland: A Sector Behind on Climate Targets",
-    "summary": "Some of the Key Findings, Energy Used for Heating Buildings in Ireland, District heating potential, Prominence of heat pumps, Electricity, Natural Gas, Coal and Peat, Renewables. Heating is one of Ireland's most overlooked climate problems. It accounts for nearly a quarter of all national greenhouse gas emissions, it is still dominated by oil and fossil fuels, and emissions from the sector have actually been rising since 2014. The SEAI National Heat Study, commissioned by the Sustainable Energy Authority of Ireland, provides the most comprehensive analysis to date of what it will take to decarbonise heating by 2050. The findings are clear: current policy is not enough, and the pace of change needs to accelerate significantly.",
+    "summary": "Some of the Key Findings, Energy Used for Heating Buildings in Ireland, District heating potential, Prominence of heat pumps, Electricity, Natural Gas, Coal and Peat, Renewables, home energy upgrades 2026, retrofit grants, solar panel installations, Home Energy Upgrade Loan Scheme. Heating is one of Ireland's most overlooked climate problems. It accounts for nearly a quarter of all national greenhouse gas emissions, it is still dominated by oil and fossil fuels, and emissions from the sector have actually been rising since 2014. The SEAI National Heat Study, commissioned by the Sustainable Energy Authority of Ireland, provides the most comprehensive analysis to date of what it will take to decarbonise heating by 2050. The findings are clear: current policy is not enough, and the pace of change needs to accelerate significantly.",
     "category": "ireland-hub",
     "tags": [
       "ireland",
@@ -3396,7 +3396,7 @@
     "slug": "ireland-wind-energy",
     "filename": "ireland-hub/IRELAND Wind Energy.md",
     "label": "Ireland Wind Energy",
-    "summary": "Ireland wind energy, offshore wind, floating wind, renewable energy targets 2030 2050, electricity demand growth, EDF, Simply Blue, Emerald Floating Wind, Western Star, energy storage, batteries, renewable capacity, electricity grid, decarbonisation, energy security",
+    "summary": "Ireland wind energy, offshore wind, floating wind, renewable energy targets 2030 2050, electricity demand growth, EDF, Simply Blue, Emerald Floating Wind, Western Star, energy storage, batteries, renewable capacity, electricity grid, decarbonisation, energy security, wind power record December 2026, EirGrid, unused wind energy, curtailment, grid limits, onshore wind capacity",
     "category": "ireland-hub",
     "tags": [
       "ireland",
@@ -3407,16 +3407,16 @@
     "keywords": [
       "60%",
       "77twh by 2050",
+      "3,906 mw",
       "wind",
       "ireland's",
       "ireland",
       "electricity",
-      "around",
       "offshore",
-      "today",
-      "capacity",
-      "storage",
-      "floating"
+      "around",
+      "december",
+      "grid",
+      "https"
     ]
   },
   {
@@ -10796,6 +10796,33 @@
     ]
   },
   {
+    "slug": "ireland-home-energy-upgrades-seai-2026",
+    "filename": "sources/ireland-home-energy-upgrades-seai-2026.md",
+    "label": "Ireland records around 80,000 home energy upgrades in 2026 (Sustainability Online, December 2026)",
+    "summary": "Ireland, SEAI, Sustainable Energy Authority of Ireland, home energy upgrades, retrofit, National Retrofit Plan, grant applications, Warmer Homes Scheme, energy poverty, rooftop solar, solar PV, heat pumps, Building Energy Rating, BER, Home Energy Upgrade Loan Scheme, Darragh O'Brien, William Walsh",
+    "category": "sources",
+    "tags": [
+      "ireland",
+      "buildings",
+      "energy-efficiency",
+      "renewables"
+    ],
+    "keywords": [
+      "source",
+      "79,800 home energy upgrades",
+      "home",
+      "upgrades",
+      "target",
+      "ireland",
+      "seai",
+      "completed",
+      "heat",
+      "december",
+      "above",
+      "homes"
+    ]
+  },
+  {
     "slug": "ireland-temperate-rainforest-southern-star-2026",
     "filename": "sources/ireland-temperate-rainforest-southern-star-2026.md",
     "label": "Why restoring Ireland's temperate rainforests matters (Southern Star, November 2026)",
@@ -10864,6 +10891,33 @@
       "better",
       "good",
       "phosphorus"
+    ]
+  },
+  {
+    "slug": "ireland-wind-record-electrek-2026",
+    "filename": "sources/ireland-wind-record-electrek-2026.md",
+    "label": "Ireland breaks its wind power record, but the grid can't use it all (Electrek, December 2026)",
+    "summary": "Ireland wind power record, 3906 MW, 18 December 2026, EirGrid, unused wind energy, curtailment, grid limits, variable renewables, 75% limit, 95% goal, onshore wind capacity, offshore wind capacity, 2030 wind targets, wind share of electricity, solar",
+    "category": "sources",
+    "tags": [
+      "ireland",
+      "renewables",
+      "energy",
+      "energy-transition"
+    ],
+    "keywords": [
+      "source",
+      "3,906 megawatts (mw)",
+      "record",
+      "share of electricity",
+      "unused wind",
+      "grid limit",
+      "capacity in december 2026",
+      "2030 aims, as reported by electrek",
+      "wind",
+      "grid",
+      "electrek",
+      "december"
     ]
   },
   {
