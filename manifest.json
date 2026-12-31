@@ -1,0 +1,36 @@
+{
+ "version": "7476445d88080fe0",
+ "content": "08a339c05e634d2f",
+ "built": "2026-12-31 13:44:02",
+ "pages": 331,
+ "sections": 2530,
+ "figures": 132,
+ "model": "mistral-embed",
+ "dims": 1024,
+ "files": {
+  "bm25.json": {
+   "bytes": 1948425,
+   "sha256": "8b07ece6d24ae112cc0ca0503851bf2e13606c0be0c55d38b2d1d27be959b370"
+  },
+  "emb-mistral-embed.f32": {
+   "bytes": 10362880,
+   "sha256": "d1e58f95f358a26ddb03c0afe50d22be86b59576d7b716ecb41dd01302937d32"
+  },
+  "emb-official.f32": {
+   "bytes": 540672,
+   "sha256": "f983f4011c7fb8eeeddcd387c7ddf1e49f7dbc8a4189734d4667d61dec8099be"
+  },
+  "meta.json": {
+   "bytes": 124,
+   "sha256": "52e117e87d3e211f22f88123979184ccbddde7e3950433589a2017cd4608f53e"
+  },
+  "official-figures.json": {
+   "bytes": 107875,
+   "sha256": "b5decf01ed87c3655dfd6530b4672db64e8c0bef5831efb213cce8394c83e2de"
+  },
+  "sections.json": {
+   "bytes": 3059244,
+   "sha256": "85106e13d57eb499cbfbd56b8eccf6b9ab60c6af761454673d05a9854bb1776c"
+  }
+ }
+}
