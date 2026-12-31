@@ -8,8 +8,8 @@ kind: explainer
 place: [ireland]
 for: both
 created: 2026-06-01
-updated: 2026-10-28
-summary: "Some of the Key Findings, Energy Used for Heating Buildings in Ireland, District heating potential, Prominence of heat pumps, Electricity, Natural Gas, Coal and Peat, Renewables. Heating is one of Ireland's most overlooked climate problems. It accounts for nearly a quarter of all national greenhouse gas emissions, it is still dominated by oil and fossil fuels, and emissions from the sector have actually been rising since 2014. The SEAI National Heat Study, commissioned by the Sustainable Energy Authority of Ireland, provides the most comprehensive analysis to date of what it will take to decarbonise heating by 2050. The findings are clear: current policy is not enough, and the pace of change needs to accelerate significantly."
+updated: 2026-12-31
+summary: "Some of the Key Findings, Energy Used for Heating Buildings in Ireland, District heating potential, Prominence of heat pumps, Electricity, Natural Gas, Coal and Peat, Renewables, home energy upgrades 2026, retrofit grants, solar panel installations, Home Energy Upgrade Loan Scheme. Heating is one of Ireland's most overlooked climate problems. It accounts for nearly a quarter of all national greenhouse gas emissions, it is still dominated by oil and fossil fuels, and emissions from the sector have actually been rising since 2014. The SEAI National Heat Study, commissioned by the Sustainable Energy Authority of Ireland, provides the most comprehensive analysis to date of what it will take to decarbonise heating by 2050. The findings are clear: current policy is not enough, and the pace of change needs to accelerate significantly."
 cover_image: "https://images.unsplash.com/photo-1642799829852-4049c0a74d97?fm=jpg&q=80&w=1600&fit=crop"
 ---
 ### Summary
@@ -82,6 +82,8 @@ The investment needed is large. The study calls for major spending on energy eff
 
 For households, the main barriers are the upfront cost, finding reliable contractors, and not knowing which option is best in the long run. SEAI already offers **grants** for heat pumps and home insulation, but far more people need to use them. The study stresses that policy needs to be long-term and stable. If homeowners and businesses are not confident that support schemes and market conditions will last, they will put off their decisions.
 
+Use of the grants grew quickly in 2026. SEAI counted about **79,800 home energy upgrades** by 18 December, 9% above its target for the year, and more than 156,000 grant applications, up 135% on 2025. Heat pumps are still a small part of this: SEAI supported 5,653 of them, against 39,703 solar panel installations. Both numbers beat their targets, of 4,924 and 36,400. The government has also extended its Home Energy Upgrade Loan Scheme to the end of 2027 ([Sustainability Online](../sources/ireland-home-energy-upgrades-seai-2026.md)).
+
 ---
 
 ### Where Ireland stands against its own targets
@@ -97,3 +99,4 @@ The way forward is clear. The gap between where the sector is and where it needs
 ## Sources
 - SEAI National Heat Study, Element Energy and Ricardo Energy and Environment for the Sustainable Energy Authority of Ireland, 2022. [seai.ie/data-and-insights/national-heat-study](https://www.seai.ie/data-and-insights/national-heat-study/key-insights)
 - Houses of the Oireachtas, Parliamentary question on S.I. No. 749 of 2024 (fossil fuel boiler incentives), 22 January 2025. https://www.oireachtas.ie/en/debates/question/2025-01-22/768
+- Sustainability Online, Ireland records around 80,000 home energy upgrades in 2026, 29 December 2026. https://sustainabilityonline.net/news/ireland-records-around-80000-home-energy-upgrades-in-2026/

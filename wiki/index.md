@@ -202,6 +202,7 @@ Summaries of every ingested source file.
 | [[digital-eco-innovation-productivity-spain-phys-2026]] | Study of 2,240 Spanish manufacturers: combining digital transformation with eco-innovation is linked to higher productivity than either alone |
 | [[cop31-wreckage-harvey-guardian-2026]] | Fiona Harvey on why COP31 ended without a cover decision, who she holds responsible, and the task facing Ethiopia at COP32 |
 | [[ireland-wind-record-electrek-2026]] | Irish wind power hit a record 3,906 MW on 18 December 2026, while 13.2% of available wind energy went unused in the first half of the year |
+| [[ireland-home-energy-upgrades-seai-2026]] | Ireland completed about 79,800 home energy upgrades in 2026, 9% above target, with 39,703 solar installations and 5,653 heat pumps supported by SEAI |
 
 ---
 

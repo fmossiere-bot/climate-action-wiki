@@ -3040,3 +3040,10 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Source link: https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/
 - Source: https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/
 - Drafted by Claude, accepted in the news app.
+
+## [2026-12-31] ingest | Ireland's home energy upgrades in 2026
+- Created source summary: Ireland records around 80,000 home energy upgrades in 2026 (Sustainability Online, 29 December 2026). https://sustainabilityonline.net/news/ireland-records-around-80000-home-energy-upgrades-in-2026/
+- Updated Heating Ireland: A Sector Behind on Climate Targets, with 2026 SEAI figures on upgrades, applications, heat pumps and solar, plus keywords and source
+- Passages tagged: none (the updated page is already in the Ireland hub)
+- Source: https://sustainabilityonline.net/news/ireland-records-around-80000-home-energy-upgrades-in-2026/
+- Drafted by Claude, accepted in the news app.
