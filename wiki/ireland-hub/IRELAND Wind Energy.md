@@ -8,8 +8,8 @@ kind: explainer
 place: [ireland]
 for: both
 created: 2026-06-01
-updated: 2026-10-29
-summary: Ireland wind energy, offshore wind, floating wind, renewable energy targets 2030 2050, electricity demand growth, EDF, Simply Blue, Emerald Floating Wind, Western Star, energy storage, batteries, renewable capacity, electricity grid, decarbonisation, energy security
+updated: 2026-12-31
+summary: Ireland wind energy, offshore wind, floating wind, renewable energy targets 2030 2050, electricity demand growth, EDF, Simply Blue, Emerald Floating Wind, Western Star, energy storage, batteries, renewable capacity, electricity grid, decarbonisation, energy security, wind power record December 2026, EirGrid, unused wind energy, curtailment, grid limits, onshore wind capacity
 related:
   - IRELAND Energy and Biomass
   - FACTS about Wind Energy
@@ -39,6 +39,14 @@ Ireland's roadmap sees wind output rising from around 10TWh today to more than *
 
 For more detail on Ireland's wind capacity and plans, see [FACTS about Wind Energy](../solutions/renewables/FACTS%20about%20Wind%20Energy.md).
 
+## A record in December 2026, and wind that goes unused
+
+Irish wind farms reached a new high of **3,906 MW** at 6:39 pm on 18 December 2026, just above the 3,898 MW set on 14 February. Wind supplies roughly a third of Ireland's electricity, and it passed 40% in February, March and October 2026.
+
+Some of the available wind never reaches anyone's home. In the first half of 2026, 13.2% of it went unused because the grid could not take it all, according to the grid operator, EirGrid. The grid can currently run with up to 75% of its electricity coming from wind, solar and other sources that vary with the weather. EirGrid is working to raise that to 95%.
+
+There is also a lot left to build. In December 2026 the Republic had roughly 5.1 GW of onshore wind and 25 MW offshore. Electrek reports that the aim for 2030 is 9 GW onshore and 7 GW offshore ([Electrek, 2026](../sources/ireland-wind-record-electrek-2026.md)).
+
 ## The Storage Challenge
 
 Growing wind to the level Ireland's targets need will also mean building enough energy storage. Wind output goes up and down, and the more of the grid runs on wind, the more storage it needs to stay reliable.
@@ -49,4 +57,5 @@ Growing wind to the level Ireland's targets need will also mean building enough 
 - Wind Energy Ireland, Wind Energy Roadmap 2011-2050
 - Arklow Bank Wind Park 1 (25.2MW) as Ireland's only operational offshore wind farm: An Coimisiún Pleanála, Arklow Bank Wind Park 2 EIAR, revised March 2026. https://www.pleanala.ie/publicaccess/FurtherInformation/319864/EIAR%20Vol%20II%20(Annotated)/abwp2_0_preface_revised_march_2026_annotated.pdf
 - 80% renewable electricity target for 2030: Government of Ireland, Climate Action Plan 2024. https://www.gov.ie/en/publication/79659-climate-action-plan-2024/
+- Electrek, Michelle Lewis, 28 December 2026. https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/
 - SEAI, Energy in Ireland 2025, December 2025. https://www.seai.ie/sites/default/files/publications/Energy-in-Ireland-2025.pdf

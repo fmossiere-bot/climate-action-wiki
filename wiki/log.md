@@ -3032,3 +3032,11 @@ All from `raw/myths/` — book-summary notes turned into Myth-template pages. No
 - Updated: wiki/ireland-hub/IRELAND Emissions, Climate Plans.md (around 86% of the energy system corrected to 81.3% of energy supply in 2024, source added)
 - Updated: data/figures/official-figures.json (figure i047, previously 93.1% for 2022)
 - Source: SEAI, Energy in Ireland 2025, p. 17. https://www.seai.ie/sites/default/files/publications/Energy-in-Ireland-2025.pdf#page=17
+
+## [2026-12-31] ingest | Ireland's new wind power record, and the wind it can't use
+- Created: wiki/sources/ireland-wind-record-electrek-2026.md
+- Updated: wiki/ireland-hub/IRELAND Wind Energy.md (new section on the December 2026 wind record, unused wind, grid limit and 2030 aims; summary and sources extended)
+- Passages tagged: none (the updated page is already in ireland-hub)
+- Source link: https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/
+- Source: https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/
+- Drafted by Claude, accepted in the news app.
